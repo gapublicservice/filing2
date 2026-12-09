@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110377,
+      "bytes": 1366137,
+      "fetched": "2026-12-09T19:06:09+00:00",
+      "name": "dkt_40161_solar_const_monitoring_q3_2026_pd.zip",
+      "sha256": "81e6842a80233a9b54c78c6fda75632412a58e3f58fc9f0b3a23a0b97af0a60b",
+      "text": "zip (4 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/229/229455/110377.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229455/110377"
+    }
+  ],
+  "dockets": [
+    40161
+  ],
+  "document_id": 229455,
+  "filed_date": "2026-11-16",
+  "read": "2026-12-09"
+}

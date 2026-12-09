@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110380,
+      "bytes": 689690,
+      "fetched": "2026-12-09T19:06:03+00:00",
+      "name": "tpx_-_georgia_ga_transfer_of_control_toc_emergence_filing.pdf",
+      "sha256": "5d9f3bdceb19d495b6fe92f428b1e5bbf35f03e08f3d9688f50de10b7dbf9ca5",
+      "text": "pdftotext",
+      "text_file": "text/229/229458/110380.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229458/110380"
+    }
+  ],
+  "dockets": [
+    28153,
+    28154
+  ],
+  "document_id": 229458,
+  "filed_date": "2026-11-16",
+  "read": "2026-12-09"
+}

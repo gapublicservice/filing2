@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110383,
+      "bytes": 207290,
+      "fetched": "2026-12-09T19:05:59+00:00",
+      "name": "dkt_57454_cares_2027_us_renewable_rfp_cop_team_list_rev_2.zip",
+      "sha256": "86bf34b46d48e9f61d97a535bc080e4119ffec6d53c1aba2d3f70dc90869334a",
+      "text": "zip (3 read)",
+      "text_file": "text/229/229469/110383.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229469/110383"
+    }
+  ],
+  "dockets": [
+    57454
+  ],
+  "document_id": 229469,
+  "filed_date": "2026-11-16",
+  "read": "2026-12-09"
+}

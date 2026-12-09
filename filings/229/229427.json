@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110348,
+      "bytes": 239894,
+      "fetched": "2026-12-09T19:06:45+00:00",
+      "name": "dn_43510_bryan_usf_noc_11122026.zip",
+      "sha256": "0a2e05edc806cbd4ec3d0b40485cf9e36c678f893b07730f2bea0621adfdbfb5",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/229/229427/110348.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229427/110348"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 229427,
+  "filed_date": "2026-11-12",
+  "read": "2026-12-09"
+}
