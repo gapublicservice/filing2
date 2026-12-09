@@ -1,0 +1,75 @@
+name: Read filings
+
+# Reads the text of filings the main record lists but hasn't read, newest first,
+# and commits it here. Runs nightly until every filing is read; each run picks up
+# where the last stopped. Code: harvester/alltext.py in gapublicservice/records.
+on:
+  schedule:
+    - cron: "30 2 * * *"   # 9:30 PM Eastern standard time; ends before the 3 AM nightly harvest
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Stop after this many filings (0: read until the time limit)"
+        required: false
+        default: "0"
+      max_minutes:
+        description: "Minutes to read before stopping"
+        required: false
+        default: "300"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: read-filings
+  cancel-in-progress: false
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      # Only the per-filing notes, not the text, so a night's checkout stays small.
+      - uses: actions/checkout@v4
+        with:
+          path: filing2
+          sparse-checkout: |
+            /filings/
+            /progress.json
+            /README.md
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          repository: gapublicservice/records
+          path: records
+          sparse-checkout: |
+            harvester
+            data/filings
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # tesseract-ocr reads scanned PDFs; antiword and catdoc read older Word files; unrtf reads rich text.
+      - run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils antiword catdoc unrtf tesseract-ocr
+      - run: pip install -q openpyxl
+      - name: Read
+        working-directory: records
+        env:
+          LIMIT: ${{ inputs.limit || '0' }}
+          MINUTES: ${{ inputs.max_minutes || '300' }}
+        run: |
+          case "$LIMIT$MINUTES" in *[!0-9]*) echo "limit and minutes must be numbers"; exit 1;; esac
+          python -m harvester.alltext --out ../filing2 --limit "$LIMIT" --max-minutes "$MINUTES"
+      - name: Save
+        if: always()
+        working-directory: filing2
+        run: |
+          git config user.name "records-harvester"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --sparse text filings progress.json 2>/dev/null || git add --sparse filings progress.json
+          git diff --cached --quiet && { echo "nothing to save"; exit 0; }
+          git commit -q -m "Read filings $(date -u +%Y-%m-%d)"
+          for attempt in 1 2 3 4 5; do
+            git push -q origin HEAD:main && { echo "saved on attempt $attempt"; exit 0; }
+            sleep $((attempt * 15))
+          done
+          echo "could not push after 5 attempts"; exit 1
