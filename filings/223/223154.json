@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104433,
+      "bytes": 450421,
+      "fetched": "2026-12-10T06:30:00+00:00",
+      "name": "DN37026-223154 JJ24-055 Bainbridge Comp Insp Filed 6-26-2025.pdf",
+      "sha256": "deb1248b79c73246a6789c9f6f96a53e27362fed4f8e55b4ad5a24f6f0ec303a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223154/104433"
+    }
+  ],
+  "dockets": [
+    37026
+  ],
+  "document_id": 223154,
+  "filed_date": "2025-06-26",
+  "read": "2026-12-10"
+}

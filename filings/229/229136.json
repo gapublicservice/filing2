@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110050,
+      "bytes": 322836,
+      "fetched": "2026-12-10T04:15:53+00:00",
+      "name": "dkt_11949_plant_perf_-_august_2026.zip",
+      "sha256": "ac3643b6e2e982d9cb85f345d0f7dd2f28192aaaf990c632992faa335fff8e5d",
+      "text": "zip (3 read)",
+      "text_file": "text/229/229136/110050.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229136/110050"
+    }
+  ],
+  "dockets": [
+    11949
+  ],
+  "document_id": 229136,
+  "filed_date": "2026-10-14",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105262,
+      "bytes": 404716,
+      "fetched": "2026-12-10T06:13:01+00:00",
+      "name": "ga_terracom_name_change_as_filed (2).pdf",
+      "sha256": "bd043b91ff6701ea8b4a75b8e0df45c6a194d0784b489c7d08a1199ba6c54a5b",
+      "text": "pdftotext",
+      "text_file": "text/223/223936/105262.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223936/105262"
+    }
+  ],
+  "dockets": [
+    55239
+  ],
+  "document_id": 223936,
+  "filed_date": "2025-09-11",
+  "read": "2026-12-10"
+}

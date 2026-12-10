@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105744,
+      "bytes": 1668536,
+      "fetched": "2026-12-10T06:01:24+00:00",
+      "name": "pd_clec_application_exhibits_and_verification.zip",
+      "sha256": "883824a7d6711b0c45302fae324bd6efbef64fab4976e6a271166b1084c1e07f",
+      "text": "not read yet: zip (11 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/224/224468/105744.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224468/105744"
+    }
+  ],
+  "dockets": [
+    56668
+  ],
+  "document_id": 224468,
+  "filed_date": "2025-11-12",
+  "read": "2026-12-10"
+}

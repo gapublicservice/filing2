@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98886,
+      "bytes": 4613880,
+      "fetched": "2026-12-10T08:28:49+00:00",
+      "name": "dn_37064_operator_response_form_at23-044_filed_2024-03-01.zip",
+      "sha256": "4a68f4c7e5e9e70172aef86731bf3d3e5c81ceb88bd734a029a398358c997c2d",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/217/217771/98886.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217771/98886"
+    }
+  ],
+  "dockets": [
+    37064
+  ],
+  "document_id": 217771,
+  "filed_date": "2024-03-01",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106893,
+      "bytes": 196807,
+      "fetched": "2026-12-10T05:35:21+00:00",
+      "name": "affidavit_for_agl_2025_rtu_filing.pdf",
+      "sha256": "4a9c9be730f832ed9d3de2a95aa4cfb63cf238dfba22eb01cabcf7a33635d1c8",
+      "text": "pdftotext",
+      "text_file": "text/225/225634/106893.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225634/106893"
+    },
+    {
+      "attachment_id": 106905,
+      "bytes": 605385,
+      "fetched": "2026-12-10T05:35:23+00:00",
+      "name": "Docket 42315 Revenue True Up 03022026.zip",
+      "sha256": "dc4360436dc9d318ed34f7b0c533e75d3d61ee6a1a3715669f7e0b2d6187eb19",
+      "text": "zip (3 read)",
+      "text_file": "text/225/225634/106905.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225634/106905"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 225634,
+  "filed_date": "2026-03-02",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109641,
+      "bytes": 381950,
+      "fetched": "2026-12-10T04:34:05+00:00",
+      "name": "public_disclosure (43).zip",
+      "sha256": "cb8e3aa3a5d5c19eef9e8ec8eca73c70a116d1e7382dfa60ca4a11fcb5681e2f",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/228/228389/109641.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228389/109641"
+    },
+    {
+      "attachment_id": 109644,
+      "bytes": 228245,
+      "fetched": "2026-12-10T04:34:07+00:00",
+      "name": "2026-09-10 Cover Letter - Responses to 19th DRs (PUBLIC DISCLOSURE).pdf",
+      "sha256": "3b3dd17e5bb5966dfd3c47233e5aafd0c38a7b649d34fb3b69516cb4f241bf22",
+      "text": "pdftotext",
+      "text_file": "text/228/228389/109644.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228389/109644"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 228389,
+  "filed_date": "2026-09-10",
+  "read": "2026-12-10"
+}

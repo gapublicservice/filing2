@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102384,
+      "bytes": 1050389,
+      "fetched": "2026-12-10T07:09:29+00:00",
+      "name": "rates_effective_january_1_2025_public_disclosure_version.zip",
+      "sha256": "25ff899db848afc4e0d2e417cdc0b342a924374b1719aeedc86a967567961e61",
+      "text": "zip (2 read)",
+      "text_file": "text/221/221197/102384.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221197/102384"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 221197,
+  "filed_date": "2025-01-29",
+  "read": "2026-12-10"
+}

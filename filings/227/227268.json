@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108510,
+      "bytes": 432445,
+      "fetched": "2026-12-10T05:00:36+00:00",
+      "name": "2026-07-15_ga_q2_2026_ll_non-usage_report_public.zip",
+      "sha256": "cdea436f47c5439207765f6f705948da436b73dba9233f84783106743cb46508",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/227/227268/108510.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227268/108510"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 227268,
+  "filed_date": "2026-07-16",
+  "read": "2026-12-10"
+}

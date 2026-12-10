@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97432,
+      "bytes": 116593,
+      "fetched": "2026-12-10T09:04:10+00:00",
+      "name": "ga_etc_letter_addressing_3_statements_11_1_23.pdf",
+      "sha256": "a1f6f6a35b1716b3cc9e34b1f38e94607510654a0cb7acfd2d49040f4017cb28",
+      "text": "pdftotext",
+      "text_file": "text/216/216213/97432.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216213/97432"
+    }
+  ],
+  "dockets": [
+    55239
+  ],
+  "document_id": 216213,
+  "filed_date": "2023-11-01",
+  "read": "2026-12-10"
+}

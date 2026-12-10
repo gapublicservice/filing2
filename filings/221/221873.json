@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103002,
+      "bytes": 58817,
+      "fetched": "2026-12-10T06:56:56+00:00",
+      "name": "maxsip_tel_llc_ga_contact_and_escalation_information_update_clec_ilec.pdf",
+      "sha256": "40e16af8d386093d0783fb380768f8a5015d76ee2c0a346a6cb66b3505aad3a2",
+      "text": "pdftotext",
+      "text_file": "text/221/221873/103002.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221873/103002"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221873,
+  "filed_date": "2025-03-19",
+  "read": "2026-12-10"
+}

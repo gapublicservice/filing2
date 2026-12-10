@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105931,
+      "bytes": 340645,
+      "fetched": "2026-12-10T05:56:19+00:00",
+      "name": "camdencommlettaccessreform-local_benchmark_1225.pdf",
+      "sha256": "0990d3959166c50fc3a08d0d01fb79bd9b12ba5ba1f42ce11412cc8726cd25db",
+      "text": "pdftotext",
+      "text_file": "text/224/224693/105931.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224693/105931"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 224693,
+  "filed_date": "2025-12-02",
+  "read": "2026-12-10"
+}

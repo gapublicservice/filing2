@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97991,
+      "bytes": 356926,
+      "fetched": "2026-12-10T08:50:06+00:00",
+      "name": "psc_fin_tech_15969_q3_2023_tng_public_disclosure.zip",
+      "sha256": "6b17ad5021d59da117a2c628996e3b00935e47dcaf63c66ce2b00ab30136afe8",
+      "text": "zip (2 read)",
+      "text_file": "text/216/216779/97991.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216779/97991"
+    }
+  ],
+  "dockets": [
+    15969
+  ],
+  "document_id": 216779,
+  "filed_date": "2023-12-18",
+  "read": "2026-12-10"
+}

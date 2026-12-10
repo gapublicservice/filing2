@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109976,
+      "bytes": 172816,
+      "fetched": "2026-12-10T04:18:22+00:00",
+      "name": "withdraw_of_revised_petition_to_modify_tariff.zip",
+      "sha256": "5f862ebf7c5cae33e48003fde1055ba26a68ce4f8ee07a42660d7488f5deb09e",
+      "text": "zip (1 read)",
+      "text_file": "text/229/229058/109976.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229058/109976"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 229058,
+  "filed_date": "2026-10-07",
+  "read": "2026-12-10"
+}

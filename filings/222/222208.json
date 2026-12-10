@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103391,
+      "bytes": 453365,
+      "fetched": "2026-12-10T06:50:13+00:00",
+      "name": "public_disclosure_dn_40797_xoom_energy_georgia_response_to_staffs_24th_set_data_requests_4-8-25.zip",
+      "sha256": "5bcb48f27f275c414d5127d3e7e974f7cdc9a37a22be16f96c17cfa3199f9669",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222208/103391.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222208/103391"
+    }
+  ],
+  "dockets": [
+    40797
+  ],
+  "document_id": 222208,
+  "filed_date": "2025-04-08",
+  "read": "2026-12-10"
+}

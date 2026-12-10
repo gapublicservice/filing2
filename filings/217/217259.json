@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98428,
+      "bytes": 232078,
+      "fetched": "2026-12-10T08:39:31+00:00",
+      "name": "GA Quincy Data Increases Ltr 1123.pdf",
+      "sha256": "2fb4632d1a9cbd1e9432ee74e840498f8c04b863b39c5514fe0a717c01506e42",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217259/98428"
+    },
+    {
+      "attachment_id": 98429,
+      "bytes": 900294,
+      "fetched": "2026-12-10T08:39:33+00:00",
+      "name": "GA Quincy Data Increases Tariff 1123.pdf",
+      "sha256": "4c637038021bc6d2c0f6d7585d1a1192bc3ec0078b5baa8c9aeb66172aea90eb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217259/98429"
+    }
+  ],
+  "dockets": [
+    55567
+  ],
+  "document_id": 217259,
+  "filed_date": "2023-11-16",
+  "read": "2026-12-10"
+}

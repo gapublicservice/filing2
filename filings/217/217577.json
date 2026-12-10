@@ -1,0 +1,38 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98710,
+      "name": "2023 IRP Newsome Hayet Wellborn Final PD.docx",
+      "text": "not stored: trade-secret marker in file title",
+      "trade_secret_marked": true,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217577/98710",
+      "withheld": "trade-secret marker in file title"
+    },
+    {
+      "attachment_id": 98711,
+      "bytes": 276821,
+      "fetched": "2026-12-10T08:33:09+00:00",
+      "name": "55378.John L. Kaduk IRP Update EERE Direct Testimony.pdf",
+      "sha256": "c4bb6ab8d91ba9383152ef5f85dd8ebb112695ebb13391ae29ccba7dc8de3b02",
+      "text": "pdftotext",
+      "text_file": "text/217/217577/98711.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217577/98711"
+    },
+    {
+      "attachment_id": 98712,
+      "bytes": 93497,
+      "fetched": "2026-12-10T08:33:10+00:00",
+      "name": "55378.John L. Kaduk IRP Update EERE Exhibit.pdf",
+      "sha256": "9b8a7839561b2967ec08d6acf3de1f9a226c0384c5094d99a9073a3c65d44df0",
+      "text": "pdftotext",
+      "text_file": "text/217/217577/98712.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217577/98712"
+    }
+  ],
+  "dockets": [],
+  "document_id": 217577,
+  "filed_date": "2024-02-15",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98278,
+      "bytes": 156163,
+      "fetched": "2026-12-10T08:43:17+00:00",
+      "name": "ga_amx_q4_2023_and_semi_annual_e-filing_1_15_24.pdf",
+      "sha256": "601f7a665166e22bb57db8703fddbf003a7a7736814b734f862ef676007576c2",
+      "text": "pdftotext",
+      "text_file": "text/217/217062/98278.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217062/98278"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217062,
+  "filed_date": "2024-01-16",
+  "read": "2026-12-10"
+}

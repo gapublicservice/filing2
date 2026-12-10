@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100652,
+      "bytes": 183051,
+      "fetched": "2026-12-10T07:49:19+00:00",
+      "name": "240804-georgia_force_majeure_declaration_wire_centers_hurricane_debby.zip",
+      "sha256": "414727615a4ece1e09cfad13afa1d50541fd8ab646c15200b77222d7a4816c11",
+      "text": "zip (2 read)",
+      "text_file": "text/219/219593/100652.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219593/100652"
+    }
+  ],
+  "dockets": [
+    7892
+  ],
+  "document_id": 219593,
+  "filed_date": "2024-08-07",
+  "read": "2026-12-10"
+}

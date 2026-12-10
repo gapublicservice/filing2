@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108132,
+      "bytes": 222129,
+      "fetched": "2026-12-10T05:11:14+00:00",
+      "name": "atg_ga_completed_update_form.pdf",
+      "sha256": "838f94fbcf0895222f6d9c914ab4e92c2214af937aaaeabb711471b0d2f3ddfb",
+      "text": "pdftotext",
+      "text_file": "text/226/226799/108132.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226799/108132"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 226799,
+  "filed_date": "2026-06-05",
+  "read": "2026-12-10"
+}

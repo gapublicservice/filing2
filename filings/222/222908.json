@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104130,
+      "bytes": 206452,
+      "fetched": "2026-12-10T06:35:04+00:00",
+      "name": "mpg_-_monthly_marketer_pricing_report_6_2025.pdf",
+      "sha256": "1f7755b86deacbe7a0eca0c843e2779639a96582c4366b9078ad4376e8c7814d",
+      "text": "pdftotext",
+      "text_file": "text/222/222908/104130.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222908/104130"
+    }
+  ],
+  "dockets": [
+    37735
+  ],
+  "document_id": 222908,
+  "filed_date": "2025-06-04",
+  "read": "2026-12-10"
+}

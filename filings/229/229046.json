@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109996,
+      "bytes": 626028,
+      "fetched": "2026-12-10T04:19:40+00:00",
+      "name": "DN37043-229046_JJ25-041_Dawson_Comp Insp_Filed10-6-2026.pdf",
+      "sha256": "bdb51c43e3a707fc78a53bd371055c69d5e80cb8f5b905f8edfbf5a176a469f0",
+      "text": "ocr (tesseract; 12 pages)",
+      "text_file": "text/229/229046/109996.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229046/109996"
+    }
+  ],
+  "dockets": [
+    37043
+  ],
+  "document_id": 229046,
+  "filed_date": "2026-10-06",
+  "read": "2026-12-10"
+}

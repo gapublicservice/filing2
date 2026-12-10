@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102712,
+      "bytes": 594266,
+      "fetched": "2026-12-10T07:03:07+00:00",
+      "name": "dynalink_ga_family_violence_protection_affidavit_efiled_022625.pdf",
+      "sha256": "4938955a6356cba72868713b90f00d2e92d285b16aa7425995be1adc93bf3d58",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221579/102712"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221579,
+  "filed_date": "2025-02-26",
+  "read": "2026-12-10"
+}

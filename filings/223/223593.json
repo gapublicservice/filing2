@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104902,
+      "bytes": 982836,
+      "fetched": "2026-12-10T06:20:40+00:00",
+      "name": "lettter_certificate_and_pd_version_-_dn_15296_sqm_july_2025.zip",
+      "sha256": "f1872af2c6260e51b9dbc16d656c4fbf0c88751f5ca8fe623ffbd457538c4240",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/223/223593/104902.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223593/104902"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 223593,
+  "filed_date": "2025-08-08",
+  "read": "2026-12-10"
+}

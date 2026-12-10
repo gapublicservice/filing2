@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104016,
+      "bytes": 180187,
+      "fetched": "2026-12-10T06:37:13+00:00",
+      "name": "operator_response_form-gm24-038-hawkinsville-_comp (1).pdf",
+      "sha256": "1e111995eef7ab07cd65aad9e604598db155ccaa5e70905f12613c12fdafe8af",
+      "text": "pdftotext",
+      "text_file": "text/222/222801/104016.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222801/104016"
+    }
+  ],
+  "dockets": [
+    37058
+  ],
+  "document_id": 222801,
+  "filed_date": "2025-05-27",
+  "read": "2026-12-10"
+}

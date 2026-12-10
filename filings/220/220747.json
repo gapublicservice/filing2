@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101923,
+      "bytes": 799197,
+      "fetched": "2026-12-10T07:19:58+00:00",
+      "name": "extenet_lvs_llc_-_georgia_ga_ixc_application_public.zip",
+      "sha256": "944ab6a7f965c4f730c184c574927b6171c3694ebf03a688001b5f28e42f0b1f",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/220/220747/101923.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220747/101923"
+    }
+  ],
+  "dockets": [
+    56025
+  ],
+  "document_id": 220747,
+  "filed_date": "2024-12-18",
+  "read": "2026-12-10"
+}

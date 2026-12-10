@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97467,
+      "bytes": 29225,
+      "fetched": "2026-12-10T09:03:14+00:00",
+      "name": "DN15296 GNG's Comments Regarding Oct 4 2023 NOPR.docx",
+      "sha256": "bfb009f7c8ffbdc433d62991b09631f9113e38fc35ed9cc901b85ac51ca5a3a0",
+      "text": "docx",
+      "text_file": "text/216/216260/97467.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216260/97467"
+    },
+    {
+      "attachment_id": 97468,
+      "bytes": 4055075,
+      "fetched": "2026-12-10T09:03:16+00:00",
+      "name": "Exhibit A.pdf",
+      "sha256": "4c50e74ce5731c5e97d0b481b5c660dc522af0bd3995b7c4577697691a113196",
+      "text": "pdftotext",
+      "text_file": "text/216/216260/97468.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216260/97468"
+    },
+    {
+      "attachment_id": 97469,
+      "bytes": 585871,
+      "fetched": "2026-12-10T09:03:17+00:00",
+      "name": "Exhibit B.pdf",
+      "sha256": "492a030ba0c07a14e01c8dc23f785902d0607f9466b05796589c950016fc8814",
+      "text": "pdftotext",
+      "text_file": "text/216/216260/97469.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216260/97469"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 216260,
+  "filed_date": "2023-11-03",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97508,
+      "bytes": 209144,
+      "fetched": "2026-12-10T09:01:56+00:00",
+      "name": "19404 Telecom Management Inc 11-07-2023.docx",
+      "sha256": "123a6005f2a85ee7e9357caad1371860cb6c115a6bf023fa4c4b928479cff683",
+      "text": "docx",
+      "text_file": "text/216/216319/97508.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216319/97508"
+    },
+    {
+      "attachment_id": 97509,
+      "bytes": 332897,
+      "fetched": "2026-12-10T09:01:57+00:00",
+      "name": "216319.pdf",
+      "sha256": "e91e92f0bfe4d110c41607ad5b5374c44104a6df47a0202f0869842b8c2ecb89",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216319/97509"
+    }
+  ],
+  "dockets": [
+    19404
+  ],
+  "document_id": 216319,
+  "filed_date": "2023-11-08",
+  "read": "2026-12-10"
+}

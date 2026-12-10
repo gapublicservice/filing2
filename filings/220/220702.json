@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101879,
+      "bytes": 1068775,
+      "fetched": "2026-12-10T07:21:04+00:00",
+      "name": "comsouth_telecommunications_-_2024_uaf_application.zip",
+      "sha256": "d075bb068a9c07c6675bbf84cf4123df8d727cdcc4aa69e0618f59f66756789c",
+      "text": "not read yet: zip (12 read; 2 not read: 1 scanned PDF, OCR time used up, 1 .xls; 1 trade-secret-marked files skipped)",
+      "text_file": "text/220/220702/101879.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220702/101879"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 220702,
+  "filed_date": "2024-12-13",
+  "read": "2026-12-10"
+}

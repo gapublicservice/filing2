@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101056,
+      "bytes": 598936,
+      "fetched": "2026-12-10T07:41:17+00:00",
+      "name": "pdd_dn_9574_gngs_response_to_staffs_62nd_drs.zip",
+      "sha256": "3076bffccfd1f18b7c59752c2e87e1f3d9c9198307a5c2d8210aa3f4996fb592",
+      "text": "zip (4 read)",
+      "text_file": "text/219/219906/101056.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219906/101056"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 219906,
+  "filed_date": "2024-09-13",
+  "read": "2026-12-10"
+}

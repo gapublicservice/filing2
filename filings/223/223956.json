@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105271,
+      "bytes": 214411,
+      "fetched": "2026-12-10T06:12:50+00:00",
+      "name": "slash_pine_emc_emer_line_of_credit_sept_2025.pdf",
+      "sha256": "a9fd87e6d1dda08e650f9b253742e497d3cf58fbd4f7fe13dc1ec47104964c52",
+      "text": "pdftotext",
+      "text_file": "text/223/223956/105271.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223956/105271"
+    }
+  ],
+  "dockets": [
+    56508
+  ],
+  "document_id": 223956,
+  "filed_date": "2025-09-12",
+  "read": "2026-12-10"
+}

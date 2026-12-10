@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103744,
+      "bytes": 1953262,
+      "fetched": "2026-12-10T06:42:14+00:00",
+      "name": "dkt_55338_financing_authority_-_may_2025.zip",
+      "sha256": "44158a50183f57f76b51dcd565a0ac3a3f694f2855ab0a145badc30ce9fad27e",
+      "text": "zip (3 read)",
+      "text_file": "text/222/222588/103744.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222588/103744"
+    }
+  ],
+  "dockets": [
+    55338
+  ],
+  "document_id": 222588,
+  "filed_date": "2025-05-12",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102333,
+      "bytes": 267824,
+      "fetched": "2026-12-10T07:10:17+00:00",
+      "name": "georgia_power_company_revised_request_to_seek_alternate_cod_dcds.zip",
+      "sha256": "78c92a949a3a287e13da4dfbce2075a50196fb2a038c2d9b86abb7150b9d1113",
+      "text": "zip (2 read)",
+      "text_file": "text/221/221167/102333.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221167/102333"
+    }
+  ],
+  "dockets": [
+    55268
+  ],
+  "document_id": 221167,
+  "filed_date": "2025-01-28",
+  "read": "2026-12-10"
+}

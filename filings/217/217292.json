@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98457,
+      "bytes": 145487,
+      "fetched": "2026-12-10T08:38:42+00:00",
+      "name": "ga_form_5322_cos_4041434449_2022_win_georgia_-_public_version.pdf",
+      "sha256": "317367949f00dc31a925320fab3fe64463fe7e6dc85b8dd25b63dbb1cd03aa8a",
+      "text": "pdftotext",
+      "text_file": "text/217/217292/98457.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217292/98457"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217292,
+  "filed_date": "2024-02-01",
+  "read": "2026-12-10"
+}

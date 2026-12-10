@@ -1,0 +1,54 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108898,
+      "bytes": 866833,
+      "fetched": "2026-12-10T04:53:10+00:00",
+      "name": "dn_57062_staffs_third_set_of_drs_-_response.zip",
+      "sha256": "1c2d6229f762099a074695035a42e8eb1fd97e84f89ed0029f0668386bef15c5",
+      "text": "zip (4 read)",
+      "text_file": "text/227/227591/108898.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227591/108898"
+    },
+    {
+      "attachment_id": 108899,
+      "bytes": 866833,
+      "fetched": "2026-12-10T04:53:12+00:00",
+      "name": "dn_57062_staffs_third_set_of_drs_-_response.zip",
+      "sha256": "1c2d6229f762099a074695035a42e8eb1fd97e84f89ed0029f0668386bef15c5",
+      "text": "zip (4 read)",
+      "text_file": "text/227/227591/108899.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227591/108899"
+    },
+    {
+      "attachment_id": 108900,
+      "bytes": 171404,
+      "fetched": "2026-12-10T04:53:13+00:00",
+      "name": "Transmittal Letter and Cert of Service - conformed.docx",
+      "sha256": "f220067f2456f03fca2feaf1fbd04b1c2f2d9aa61d38aeefca5a0a6bd3b93e0e",
+      "text": "docx",
+      "text_file": "text/227/227591/108900.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227591/108900"
+    },
+    {
+      "attachment_id": 108901,
+      "bytes": 244918,
+      "fetched": "2026-12-10T04:53:14+00:00",
+      "name": "Transmittal Letter and Cert of Service - conformed.pdf",
+      "sha256": "465c7e9fdb0954cc99f9c4d50fd219ffbacba8b414b18fbaacfa3f09de6817af",
+      "text": "pdftotext",
+      "text_file": "text/227/227591/108901.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227591/108901"
+    }
+  ],
+  "dockets": [
+    57062
+  ],
+  "document_id": 227591,
+  "filed_date": "2026-08-13",
+  "read": "2026-12-10"
+}

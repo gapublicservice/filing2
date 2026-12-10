@@ -1,0 +1,23 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107149,
+      "bytes": 18692887,
+      "fetched": "2026-12-10T05:30:12+00:00",
+      "name": "meriweather_cwsp.zip",
+      "sha256": "bd46cbaf82c828973292bf9c4d421b33b6c0284d2c941b43450fe21cca37eddd",
+      "text": "not read yet: zip (8 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/225/225870/107149.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225870/107149"
+    }
+  ],
+  "dockets": [
+    29309,
+    30300,
+    41159
+  ],
+  "document_id": 225870,
+  "filed_date": "2026-03-16",
+  "read": "2026-12-10"
+}

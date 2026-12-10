@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100655,
+      "bytes": 241359,
+      "fetched": "2026-12-10T07:49:16+00:00",
+      "name": "fcv_revised_page_55_08_06_24.pdf",
+      "sha256": "c1f97ae89181981fd36e861dd3b010368b65437f0cb54a06cb4e4c02f10e3ce6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219598/100655"
+    }
+  ],
+  "dockets": [
+    55775
+  ],
+  "document_id": 219598,
+  "filed_date": "2024-08-07",
+  "read": "2026-12-10"
+}

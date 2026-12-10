@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103500,
+      "bytes": 61866,
+      "fetched": "2026-12-10T06:47:01+00:00",
+      "name": "scana-dn55356-petition_for_regulated_provider_3rd_year.zip",
+      "sha256": "c68cc8b1e98f1a28698c7c341954772d2bc09c566b28254c1e5e30a9f0be55b4",
+      "text": "zip (2 read)",
+      "text_file": "text/222/222349/103500.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222349/103500"
+    }
+  ],
+  "dockets": [
+    55356
+  ],
+  "document_id": 222349,
+  "filed_date": "2025-04-22",
+  "read": "2026-12-10"
+}

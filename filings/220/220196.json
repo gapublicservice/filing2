@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101358,
+      "bytes": 223624,
+      "fetched": "2026-12-10T07:34:14+00:00",
+      "name": "55200- Order Affirming and Adopting Hearing Officer's Decision.docx",
+      "sha256": "a596d4280fced19d05f5eb067f4c467c047569759eaf8a4b4ff51b6f69b2aee3",
+      "text": "docx",
+      "text_file": "text/220/220196/101358.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220196/101358"
+    },
+    {
+      "attachment_id": 101359,
+      "bytes": 974034,
+      "fetched": "2026-12-10T07:34:16+00:00",
+      "name": "220196.pdf",
+      "sha256": "a13a532136e40ddaccd911fa7f65a787e2fafed429c399e267a4f6648e1f078c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220196/101359"
+    }
+  ],
+  "dockets": [
+    55200
+  ],
+  "document_id": 220196,
+  "filed_date": "2024-10-16",
+  "read": "2026-12-10"
+}

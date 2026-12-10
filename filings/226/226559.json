@@ -1,0 +1,54 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107828,
+      "bytes": 247753,
+      "fetched": "2026-12-10T05:16:37+00:00",
+      "name": "DN 41560 Staffs 12th Set of DRs.docx",
+      "sha256": "6915d4843485ba7a7a022c9e9e685de05e08f3d04879058edc00394c4deac3c7",
+      "text": "docx",
+      "text_file": "text/226/226559/107828.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226559/107828"
+    },
+    {
+      "attachment_id": 107829,
+      "bytes": 35082,
+      "fetched": "2026-12-10T05:16:39+00:00",
+      "name": "Staff-Banks-1.xlsx",
+      "sha256": "177b70b0a802830bf587dcd24a11b2cb313e4e53d0e3a52532e647306f97da34",
+      "text": "xlsx",
+      "text_file": "text/226/226559/107829.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226559/107829"
+    },
+    {
+      "attachment_id": 107830,
+      "bytes": 34764,
+      "fetched": "2026-12-10T05:16:40+00:00",
+      "name": "Staff-Cherokee-2.xlsx",
+      "sha256": "ec1dd38953339c96df3b71257a33e8e12c604ed65ea855b138ce611c8242139f",
+      "text": "xlsx",
+      "text_file": "text/226/226559/107830.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226559/107830"
+    },
+    {
+      "attachment_id": 107831,
+      "bytes": 34384,
+      "fetched": "2026-12-10T05:16:42+00:00",
+      "name": "Staff-Gwinnett-3.xlsx",
+      "sha256": "6fc1a49d3d6ca1578d640d1d08c725889b1d2743719e20d18f42df48cd529c13",
+      "text": "xlsx",
+      "text_file": "text/226/226559/107831.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226559/107831"
+    }
+  ],
+  "dockets": [
+    41560
+  ],
+  "document_id": 226559,
+  "filed_date": "2026-05-12",
+  "read": "2026-12-10"
+}

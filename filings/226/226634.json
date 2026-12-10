@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107894,
+      "bytes": 349690,
+      "fetched": "2026-12-10T05:15:19+00:00",
+      "name": "waverly_hall-tariff_revisions_due_to_switch_investment.zip",
+      "sha256": "4c96ce640f6fd4eed04e2e722d9f8f7f0d809a4810f3ee46769b5cce55f08a64",
+      "text": "zip (3 read)",
+      "text_file": "text/226/226634/107894.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226634/107894"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 226634,
+  "filed_date": "2026-05-15",
+  "read": "2026-12-10"
+}

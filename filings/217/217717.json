@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98835,
+      "bytes": 155966,
+      "fetched": "2026-12-10T08:30:04+00:00",
+      "name": "docket_no_14232_-_2024_-_ellijay_telephone_company_-_customer_service_company_contact_escalation_list.pdf",
+      "sha256": "1222072d23907670d87fa44e9ed0ea1182f29b378900f5a58629ec95dc09b315",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217717/98835"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 217717,
+  "filed_date": "2024-02-26",
+  "read": "2026-12-10"
+}

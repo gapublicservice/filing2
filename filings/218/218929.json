@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99944,
+      "bytes": 245750,
+      "fetched": "2026-12-10T08:04:49+00:00",
+      "name": "STF-2.DR-55357.docx",
+      "sha256": "0a166efc41660334f55beab596f2a89339b668331205d7037c9f0a30ed5755e0",
+      "text": "docx",
+      "text_file": "text/218/218929/99944.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218929/99944"
+    }
+  ],
+  "dockets": [
+    55357
+  ],
+  "document_id": 218929,
+  "filed_date": "2024-06-03",
+  "read": "2026-12-10"
+}

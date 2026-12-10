@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105586,
+      "bytes": 1324656,
+      "fetched": "2026-12-10T06:05:23+00:00",
+      "name": "gpc-24120_254-16_tri_party_agreement_ga_power_signed.pdf",
+      "sha256": "e27b9f9aea4c0e39b8904e13ca1ab1881c0850879f30d895cd231c3988630719",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/224/224307/105586.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224307/105586"
+    }
+  ],
+  "dockets": [
+    56650
+  ],
+  "document_id": 224307,
+  "filed_date": "2025-10-21",
+  "read": "2026-12-10"
+}

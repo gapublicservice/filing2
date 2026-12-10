@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101237,
+      "bytes": 169527,
+      "fetched": "2026-12-10T07:37:17+00:00",
+      "name": "public_redacted_truconnect_response_to_georgia_psc_staff_data_requests_-_as_filed.pdf",
+      "sha256": "12e94d7807101f9b555dc816168e71cc5fa70ac55172e7dd7614cee5ad944739",
+      "text": "pdftotext",
+      "text_file": "text/220/220058/101237.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220058/101237"
+    }
+  ],
+  "dockets": [
+    55633
+  ],
+  "document_id": 220058,
+  "filed_date": "2024-09-27",
+  "read": "2026-12-10"
+}

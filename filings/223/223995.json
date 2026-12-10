@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105302,
+      "bytes": 228489,
+      "fetched": "2026-12-10T06:11:55+00:00",
+      "name": "29304_56292_30335 Hart CWSP Cert Sep 17 2025 .docx",
+      "sha256": "0168dcd5cc02d80d2e3d1c6043f9134d4c43108a94cdf41342227fd9f5bf82a9",
+      "text": "docx",
+      "text_file": "text/223/223995/105302.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223995/105302"
+    },
+    {
+      "attachment_id": 105303,
+      "bytes": 2446544,
+      "fetched": "2026-12-10T06:11:56+00:00",
+      "name": "223995.pdf",
+      "sha256": "2fe10645384e3915b5eaf32769c2fe981f688edf49e61480beaeda2157f86b3d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223995/105303"
+    },
+    {
+      "attachment_id": 105365,
+      "bytes": 1342626,
+      "fetched": "2026-12-10T06:11:58+00:00",
+      "name": "29304_56292_30335 Hart CWSP Cert Order with Exhibit A.pdf",
+      "sha256": "71fa103e270dfce5d237e1c7c72e90c69458c1a329dec57645f561fbf8d6cc70",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223995/105365"
+    }
+  ],
+  "dockets": [
+    29304,
+    30335,
+    56292
+  ],
+  "document_id": 223995,
+  "filed_date": "2025-09-17",
+  "read": "2026-12-10"
+}

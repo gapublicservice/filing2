@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102534,
+      "bytes": 462883,
+      "fetched": "2026-12-10T07:06:46+00:00",
+      "name": "DN37031-221396 DJ24-036_Camilla_DIMP_Filed 2-11-2025.pdf",
+      "sha256": "fea94c288589911b83d998b95bd23869a526ed7e1c8974e580c2ca6413c37824",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221396/102534"
+    }
+  ],
+  "dockets": [
+    37031
+  ],
+  "document_id": 221396,
+  "filed_date": "2025-02-11",
+  "read": "2026-12-10"
+}

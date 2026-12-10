@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106259,
+      "bytes": 137914,
+      "fetched": "2026-12-10T05:48:32+00:00",
+      "name": "QF20-1117 SR Baxley, LLC Form 556 Recert (TE Exit).pdf",
+      "sha256": "42bb9f6874f5ca7099ed5aeab1ef8da39e1c29db54bb9c78c266e8451a678c36",
+      "text": "pdftotext",
+      "text_file": "text/224/224997/106259.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224997/106259"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 224997,
+  "filed_date": "2026-01-06",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107612,
+      "bytes": 1722390,
+      "fetched": "2026-12-10T05:20:45+00:00",
+      "name": "axium_us_solar_-_ferc_form_556_ga_solar_2_llc_qf12-85 (1).pdf",
+      "sha256": "fe8212a720782dfeb39758f5a8090d8edb25dca9bc10648fd7dc8f9ee07b08a7",
+      "text": "pdftotext",
+      "text_file": "text/226/226336/107612.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226336/107612"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 226336,
+  "filed_date": "2026-04-22",
+  "read": "2026-12-10"
+}

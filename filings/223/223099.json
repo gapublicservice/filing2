@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104370,
+      "bytes": 1753633,
+      "fetched": "2026-12-10T06:31:14+00:00",
+      "name": "fiber_assetco_llc_-_georgia_ga_ixc_application.pdf",
+      "sha256": "3cb4e3082d39bc755f93bd219e820bedf0f79c0d2ab471630e19d8837f64a3e8",
+      "text": "pdftotext",
+      "text_file": "text/223/223099/104370.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223099/104370"
+    }
+  ],
+  "dockets": [
+    56280
+  ],
+  "document_id": 223099,
+  "filed_date": "2025-06-25",
+  "read": "2026-12-10"
+}

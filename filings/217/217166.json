@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98470,
+      "bytes": 426850,
+      "fetched": "2026-12-10T08:41:32+00:00",
+      "name": "DN44675-217166 DJ23-012 Dalton St College Clear Viol Filed 1-24-2024.pdf",
+      "sha256": "845ca20d3a2f2858f5a7716d5c1004a00620a4aaa4d59b6df5435a6d4a7c7f4d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217166/98470"
+    }
+  ],
+  "dockets": [
+    44675
+  ],
+  "document_id": 217166,
+  "filed_date": "2024-01-24",
+  "read": "2026-12-10"
+}

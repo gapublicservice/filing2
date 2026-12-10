@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106434,
+      "bytes": 823748,
+      "fetched": "2026-12-10T05:45:07+00:00",
+      "name": "ga_psc_cc_name_change_fidium.pdf",
+      "sha256": "47fdd1462d70a1026c2fa4e6c6e33b41f5f0087e0de347b6e8d78c8d3a608787",
+      "text": "pdftotext",
+      "text_file": "text/225/225135/106434.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225135/106434"
+    }
+  ],
+  "dockets": [
+    41558
+  ],
+  "document_id": 225135,
+  "filed_date": "2026-01-16",
+  "read": "2026-12-10"
+}

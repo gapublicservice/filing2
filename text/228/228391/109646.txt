@@ -1,0 +1,213 @@
+===== DKT 11941 STF-PIA-1/STF-PIA-1-3.docx =====
+STF-PIA-1-3
+
+Question: 
+
+Provide a list of all PQ factors used and where they are used.
+Harmonics
+Total Harmonic Distortion (THD)
+Crest factor
+K-factor
+Others
+
+Response:
+
+The Southern Company Power Quality Policy uses total harmonic distortion (THD), individual harmonics, total demand distortion (TDD), total rated harmonic distortion (TRHD), interharmonics, flicker indices (Pst and Plt), rapid voltage change, and voltage imbalance as adherence PQ factors.
+Please refer to the Southern Company Power Quality Policy listed on OASIS for the application of these PQ factors and where they are used.
+
+
+===== DKT 11941 STF-PIA-1/STF-PIA-1-1.docx =====
+STF-PIA-1-1
+
+Question: 
+
+Explain the present Company mitigation strategies for harmonic distortion.
+Identification
+Measurement
+Analysis
+Solution Implementation
+Present and future system correction and design plans
+
+Response:
+
+The Company manages harmonic distortion under the Southern Company Power Quality Policy listed on OASIS, which establishes harmonic performance criteria and applies to the Company as an owner of that system. Consistent with IEEE Standard 519, the Policy treats harmonic control as a shared responsibility: the customer is responsible for limiting the harmonic current its facility injects, and the Company and the customer share responsibility for maintaining harmonic voltage distortion within the Policy limits at the point of common coupling.
+
+The Company identifies potential sources of harmonic distortion through its review of customer facilities containing significant nonlinear or power-electronic equipment. Under the Policy, a customer is required to notify the Company of changes, additions or expansions to its facility so the Company can determine whether a harmonic study or additional review is warranted before the facility is placed in service. For distributed energy resources connected to transmission or distribution, potential harmonic distortion is identified through the interconnection study process and through witness testing performed prior to granting parallel operation. Harmonic distortion is also identified in response to customer-reported power quality concerns and the resulting field investigation.
+
+For the purposes of measuring a facility’s harmonic injection, measurements are taken at the point of common coupling unless the Company specifies another location. Where measurement directly at the point of common coupling is not practical, measurements are taken at the closest practical location and levels at the point of common coupling are calculated from those measurements. Instruments used for harmonic assessment conform to IEC 61000-4-7 and IEC 61000-4-30.
+
+From a system perspective, the Company uses a layered set of monitoring tools across the transmission and distribution systems to support the identification, analysis and investigation of power quality conditions, including voltage disturbances, harmonics and flicker.  Such tools include:
+Protective relay event records and oscillography
+Digital fault recorders
+Permanent power quality enabled monitors, installed at select distribution customer’s point of service, transmission and distribution substations and at select distributed energy resource interconnection points
+Portable power quality monitors, deployed on feeders, at substations or at a customer service entrance in response to a customer concern or for a temporary investigation.
+Phasor measurement units, which provide time-synchronized measurement of voltage, current, frequency and phase angle on the transmission system.
+
+Harmonic performance is characterized statistically rather than from a single instantaneous reading, using 3-second very short time values and 10-minute short time values evaluated as daily 99th percentile and weekly 95th and 99th percentile values. 
+
+Measured or modeled harmonic levels are compared against the distortion limits established in the Policy. Harmonic current distortion is evaluated as Total Demand Distortion (“TDD”), expressed as a percentage of the customer's maximum demand load current, for load facilities, and as Total Rated Harmonic Distortion (“TRHD”), expressed as a percentage of plant rated current, for inverter-based resources. Harmonic voltage distortion is evaluated as Total Harmonic Distortion (“THD”) and as individual harmonic voltage distortion at the point of common coupling. Allowable harmonic current distortion varies by voltage class and by the ratio of available short-circuit current to maximum demand load current. Where shunt capacitors, harmonic filters or system impedance may amplify harmonic currents or voltages, resonance conditions are evaluated on a case-by-case basis. For planned facilities and planned facility modifications, a study is performed when appropriate to evaluate the interaction between the anticipated customer operation and the electric system.
+
+Where a study of a planned facility indicates that Policy limits would not be met, the customer is required to engineer, design and install the necessary mitigation at the customer’s expense before the facility is interconnected. Where studies or measurements indicate that an existing facility does not meet Policy limits, the Company notifies the customer in writing and identifies a date for achieving adherence; the corrective action required depends on the severity of the distortion, the impact on other customers and the impact on the electric system. This approach is also consistent with Section F-4 of the Company’s Rules, Regulations and Rate Schedules for Retail Electric Service, which authorizes the Company to require corrective action when a customer’s equipment or its operation adversely affects other customers or the reliability of the electric system. For distributed energy resources, where elevated harmonic injection has been identified during witness testing, inverter setting and firmware changes have been used to resolve the condition. Performance is verified by follow-up measurement after mitigation is in place.
+
+The Company’s present approach applies the Policy limits prospectively - during the review and study of new and modified customer facilities, and during the interconnection of distributed energy and inverter-based resources – rather than solely after a condition arises.
+
+===== DKT 11941 STF-PIA-1/STF-PIA-1-9.docx =====
+STF-PIA-1-9
+
+Question: 
+
+Provide information on any known cause of system malfunction or interference attributed to harmonics
+
+Response:
+
+The Company is aware of isolated instances in which harmonic distortion has been identified as a contributing factor to equipment, power quality, or system-related events. However, the Company does not maintain a centralized repository or permanent database that categorizes events by harmonic distortion, as noted in response to STF-PIA-1-6, and therefore cannot provide a historical inventory of all instances in which harmonics may have contributed to system malfunction or interference. The Company employs harmonic reviews, testing, monitoring, and corrective action processes to identify, evaluate, and address harmonic issues to ensure adherence with our power quality policy.
+
+
+===== DKT 11941 STF-PIA-1/STF-PIA-1 Verification - Grubb (11941).pdf =====
+STATE OF GEORGIA
+BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+
+IN RE:
+Georgia Power
+
+Reliability and Quality of Electric Service
+Annual Filing
+
+Docket No. 11941
+
+Nee eee
+
+VERIFICATION
+
+Jeffrey R. Grubb, first being duly sworn, deposes and states that he has reviewed
+Georgia Power Company’s responses in the above-styled Dockets to Staff's Data Request
+STF-PIA-1 and that such responses were prepared at his direction and under his
+supervision and that the information included in such responses is accurate to the best of
+
+his knowledge. pf
+Jeffrey R. G
+
+Director of urce Planning
+Georgia Power Company
+
+Subscribed and sworn to before me this q day of September 2026.
+
+Notary oa
+
+My Commission expires:
+
+
+===== DKT 11941 STF-PIA-1/STF-PIA-1-8.docx =====
+STF-PIA-1-8
+
+Question: 
+
+Have you attributed harmonic distortion to the increased number of inverters, converters, and batteries? Other facilities?
+
+
+Response:
+
+Power electronics-based equipment, including inverters, converters, and battery energy storage systems, can produce harmonic distortion under certain operating conditions. While harmonic distortion has been identified at individual facilities and has been evaluated in connection with isolated equipment, power quality, or system-related events, the Company has not identified a recurring pattern of reliability issues or adverse system impacts attributable to the increased deployment of inverters, converters, battery energy storage systems, or similar facilities. The Company evaluates such facilities through its interconnection review process and performs testing and monitoring, as appropriate, to verify compliance with applicable harmonic limits.
+
+
+===== DKT 11941 STF-PIA-1/STF-PIA-1-5.docx =====
+STF-PIA-1-5
+
+Question: 
+
+Does the Company maintain a database of harmonic spectrum analysis for any facility?
+What determines whether a connected facility harmonic spectrum is monitored?
+What determines whether a connected facility harmonic spectrum is measured?
+If just measured, how often is it measured?
+Can the connected facility harmonic spectrum be measured via (AMI)?
+
+Response:
+
+The Company does not maintain a database of harmonic spectrum analysis. Harmonic spectrum data is developed on a case-by-case basis rather than compiled in a central database.
+
+Harmonic spectrum monitoring is determined by the purpose of the installed monitoring equipment and the need for harmonic information at a particular location. Harmonic spectrum monitoring may occur at locations where permanent power quality monitoring equipment has been installed or where monitoring is warranted to support system planning, operational needs, compliance assessments, or the investigation of a specific power quality concern.
+
+Harmonic spectrum measurements are performed when necessary to characterize harmonic conditions on the system, investigate a power quality concern, support interconnection reviews or studies, verify adherence with applicable power quality requirements, or assess ongoing adherence to harmonic limits. Such measurements may be taken at the PCC, POI, or another suitable location as determined by the Company.
+
+Measurement is event and condition driven rather than performed on a recurring schedule. Where a measurement is taken to evaluate adherence to the Policy, it is taken over a period sufficient to develop the statistical values described in the response to STF-PIA-1-1.
+
+No.
+
+
+===== DKT 11941 STF-PIA-1/STF-PIA-1-6.docx =====
+STF-PIA-1-6
+
+Question: 
+
+Has the Company experienced any damage to equipment or any reliability issues traced back to harmonic distortion?
+Provide any costs incurred.
+Provide outage and damage details of Company equipment or customer equipment along with the source of the harmonic.
+
+Response:
+
+The Company is aware of instances where harmonic distortion contributed to equipment damage and/or power quality concerns. The Company does not classify costs associated with such events as stemming from harmonic distortion, so providing costs for all such events is not possible. Similarly, the Company’s historical data does not use harmonic distortion as a cause code since harmonics are not typically known at the time of the outage. The Company does not continuously retain all harmonic measurements collected by its power quality monitoring equipment. Rather, harmonic data is generally maintained for a limited period, typically approximately 30 days, after which the data is overwritten in the normal course of operation to conserve available memory and storage capacity. The Company retains harmonic data on a longer-term basis when such data is associated with a reported or identified power quality concern requiring investigation. Accordingly, while harmonic information may be available for specific events or investigations, the Company does not maintain a centralized, permanent database of all harmonic measurements collected throughout its electric system.
+
+
+===== DKT 11941 STF-PIA-1/STF-PIA-1-7.docx =====
+STF-PIA-1-7
+
+Question: 
+
+Has the Company experienced any mis-operation (unintentional operation or a grid interrupting device per NERC PRC-004-6) of system protective schemes due to suspected or actual harmonic distortion? If so, was a root-cause analysis performed, and a corrective action plan developed?
+
+
+Response:
+
+No. 
+
+
+===== DKT 11941 STF-PIA-1/STF-PIA-1-2.docx =====
+STF-PIA-1-2
+
+Question: 
+
+How does the Company use IEEE 519 standard or other standards? If so, where, and when? Does North Electric Reliability Corporation (NERC) and IEEE 519 Intersect- please explain - if any?
+
+Response:
+
+Use of IEEE 519 and other standards. The Company applies harmonic distortion limits through the Southern Company Power Quality Policy, which is based on IEEE 519, IEEE Standard for Harmonic Control in Electric Power Systems. The Policy limits are applied at the point of common coupling for load customers and at the point of interconnection for inverter-based resources. 
+ 
+These limits apply to all customers and generation owners, transmission and distribution connected, with the adherence investigated under any of the following conditions:
+A new customer facility containing nonlinear or harmonic-producing equipment requests service.
+An existing customer notifies the Company of a change, addition, or expansion to its facility.
+A distributed energy resource or inverter-based resource requests interconnection.
+The company investigates a power quality condition.
+ 
+The Company also applies the following standards in connection with harmonic and power quality evaluation: 
+IEC 61000-4-7 and IEC 61000-4-30 — instrumentation and measurement methods for harmonics and power quality quantities.
+IEEE Standard 1547-2018, IEEE Standard for Interconnection and Interoperability of Distributed Energy Resources with Associated Electric Power Systems Interfaces — distributed energy resource interconnection. (See also STF-PIA-6-40, Docket No. 44280.)
+IEEE Standard 2800-2022 — interconnection of transmission-connected inverter-based resources. 
+IEEE Standard 1453-2022 — voltage fluctuation and flicker. 
+ 
+Intersection of NERC Reliability Standards and IEEE 519. The two do not directly intersect; they differ in legal status, scope and subject matter. NERC Reliability Standards are mandatory and enforceable under Section 215 of the Federal Power Act and apply to the Bulk Electric System; no NERC Reliability Standard establishes harmonic distortion limits. IEEE 519 is a voluntary industry consensus standard that establishes harmonic voltage and current distortion limits at the point of common coupling; IEEE has no enforcement authority, and the standard applies only where it is adopted by reference into a utility’s rules and regulations, requirements, tariffs or agreements.
+
+
+===== DKT 11941 STF-PIA-1/STF-PIA-1-4.docx =====
+STF-PIA-1-4
+
+Question: 
+
+Does the Company maintain a database of basic PQ and harmonic levels for each connected facility? (e.g., voltage and current THD)
+What determines whether a connected facility THD is monitored?
+What determines whether a connected facility THD is measured?
+If just measured, how often is it measured?
+Can the connected facility THD be measured via Advanced Metering Infrastructure (AMI)?
+
+Response:
+
+The Company does not maintain a database of power quality and harmonic levels for each connected facility. Power quality monitoring is performed at selected locations and for defined purposes rather than as continuous, facility by facility measurement.
+
+As described in the response to STF-PIA-1-1, the Company uses protective relay event records and oscillography, digital fault recorders, permanent power quality monitors, portable power quality monitors, and phasor measurement units. Of these, relay event records, oscillography and digital fault recorders capture data when triggered by a system event rather than continuously; permanent power quality monitors are installed at select transmission and distribution substations and select distributed energy resource interconnection points rather than at each connected facility; and portable power quality monitors are deployed for a defined period in response to a customer concern or a specific investigation.
+
+Monitoring of THD is determined by the purpose of the installed equipment and the operational needs of the electric system consistent with the Company’s power quality practices and applicable harmonic standards.
+
+THD measurements are performed when necessary to evaluate system conditions, investigate a customer or operational concern, support an interconnection review or study, verify adherence with applicable power quality requirements, or assess ongoing adherence to harmonic limits. Consistent with industry practice and IEEE 519, harmonic evaluations may be conducted at the point of common coupling (“PCC”), point of interconnection (“POI”), or another suitable location as determined by the Company.
+
+Measurement is event and condition driven rather than performed on a recurring schedule. Where a measurement is taken to evaluate adherence to the Policy, it is taken over a period sufficient to develop the statistical values described in the response to STF-PIA-1-1.
+
+The current residential/commercial AMI meter being deployed has the capability to measure and log Total Harmonic Distortion (“THD”) for current and voltage for each phase and Total Demand Distortion (“TDD”) for each phase. These capabilities are not enabled but may be used in the future for specific applications, as necessary or feasible.

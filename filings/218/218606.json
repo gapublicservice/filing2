@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99679,
+      "bytes": 210018,
+      "fetched": "2026-12-10T08:11:39+00:00",
+      "name": "55745 ServiceTitan Inc 5-7-24.docx",
+      "sha256": "1f43e9a4c2df0965bd4ca50a64c4958d0ad26dff316fceb1539a22fd3bfb7811",
+      "text": "docx",
+      "text_file": "text/218/218606/99679.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218606/99679"
+    },
+    {
+      "attachment_id": 99680,
+      "bytes": 652721,
+      "fetched": "2026-12-10T08:11:40+00:00",
+      "name": "218606.pdf",
+      "sha256": "80c096eba780f39eabad47632cc9596b022b06988fc60266774d857215cff78b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218606/99680"
+    }
+  ],
+  "dockets": [
+    55745
+  ],
+  "document_id": 218606,
+  "filed_date": "2024-05-08",
+  "read": "2026-12-10"
+}

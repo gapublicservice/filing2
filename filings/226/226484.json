@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107797,
+      "bytes": 192443,
+      "fetched": "2026-12-10T05:17:41+00:00",
+      "name": "DN 9536 May 2026 Price Offer.pdf",
+      "sha256": "2c88fcc83178e010b93c8db6a4913b73a794ac0cb7521ac8d76c5794778a5280",
+      "text": "pdftotext",
+      "text_file": "text/226/226484/107797.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226484/107797"
+    }
+  ],
+  "dockets": [
+    9536
+  ],
+  "document_id": 226484,
+  "filed_date": "2026-05-05",
+  "read": "2026-12-10"
+}

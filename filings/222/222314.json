@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103509,
+      "bytes": 593158,
+      "fetched": "2026-12-10T06:47:51+00:00",
+      "name": "DN37085-222314 DL24-002 Summerville Operator Qual Insp Filed 4-17-2025.pdf",
+      "sha256": "007a013fb215b35b7c3f369024099f2a5434611b5cb22cd0df2ade8a5bba6403",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222314/103509"
+    }
+  ],
+  "dockets": [
+    37085
+  ],
+  "document_id": 222314,
+  "filed_date": "2025-04-17",
+  "read": "2026-12-10"
+}

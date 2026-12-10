@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109760,
+      "bytes": 266153,
+      "fetched": "2026-12-10T04:26:22+00:00",
+      "name": "55928 Letter Approval.pdf",
+      "sha256": "c8d74ed5421591e4ccbde33c6db2805e7a4fd5daf347746b5119f5b661189d58",
+      "text": "ocr (tesseract; 1 pages), after pdftotext found little text",
+      "text_file": "text/228/228848/109760.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228848/109760"
+    }
+  ],
+  "dockets": [
+    55928
+  ],
+  "document_id": 228848,
+  "filed_date": "2026-09-18",
+  "read": "2026-12-10"
+}

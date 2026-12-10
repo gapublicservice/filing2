@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101964,
+      "bytes": 77045,
+      "fetched": "2026-12-10T07:19:04+00:00",
+      "name": "ga_fireside_surrender.docx",
+      "sha256": "dff6092753861e1d19eaf3889d23c144addaf16330f3836fa2ce54112f654a4a",
+      "text": "docx",
+      "text_file": "text/220/220777/101964.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220777/101964"
+    }
+  ],
+  "dockets": [
+    25471
+  ],
+  "document_id": 220777,
+  "filed_date": "2024-12-20",
+  "read": "2026-12-10"
+}

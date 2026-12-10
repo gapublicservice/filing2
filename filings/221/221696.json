@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102860,
+      "bytes": 815552,
+      "fetched": "2026-12-10T07:00:14+00:00",
+      "name": "DN37101-221696 RS24-002 Winder 199 Insp Filed 3-5-2025.pdf",
+      "sha256": "df04ff9babf445d371b97ce0c0fde95f5924632de16c6b4b68959fe4811f98b8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221696/102860"
+    }
+  ],
+  "dockets": [
+    37101
+  ],
+  "document_id": 221696,
+  "filed_date": "2025-03-05",
+  "read": "2026-12-10"
+}

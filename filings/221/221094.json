@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102282,
+      "bytes": 208068,
+      "fetched": "2026-12-10T07:11:24+00:00",
+      "name": "22084 Windstream Communications LLC 1-23-25.docx",
+      "sha256": "c4f8c799e93cf6b738bc64ecae8e2e0be7fc3db9400a01e2ef8b2ddab738ac35",
+      "text": "docx",
+      "text_file": "text/221/221094/102282.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221094/102282"
+    },
+    {
+      "attachment_id": 102283,
+      "bytes": 331777,
+      "fetched": "2026-12-10T07:11:26+00:00",
+      "name": "221094.pdf",
+      "sha256": "fc70211b050b4cccabd1077eb6e9fe2d195d4d5d12cf8c66b251ad12dc39e5a3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221094/102283"
+    }
+  ],
+  "dockets": [
+    22084
+  ],
+  "document_id": 221094,
+  "filed_date": "2025-01-23",
+  "read": "2026-12-10"
+}

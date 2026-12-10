@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98361,
+      "bytes": 133960,
+      "fetched": "2026-12-10T08:41:38+00:00",
+      "name": "ga_amx_555_2023_e-filing_1_24_24.pdf",
+      "sha256": "e2e16986bbc0674bcf690c0416ca9433371c4a01e8e8af20c2136f2f9a2b5a9c",
+      "text": "pdftotext",
+      "text_file": "text/217/217163/98361.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217163/98361"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217163,
+  "filed_date": "2024-01-24",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103282,
+      "bytes": 200937,
+      "fetched": "2026-12-10T06:52:04+00:00",
+      "name": "correct_solutions_llc_-_ga_contact_information_update.pdf",
+      "sha256": "c239856f216c57d16da5de7c3a95068cf912d7933e913d37b3432b885adca547",
+      "text": "pdftotext",
+      "text_file": "text/222/222113/103282.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222113/103282"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222113,
+  "filed_date": "2025-03-31",
+  "read": "2026-12-10"
+}

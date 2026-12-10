@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105296,
+      "bytes": 151664,
+      "fetched": "2026-12-10T06:12:08+00:00",
+      "name": "docket_16682_annual_insterstate_capacity_09162025.zip",
+      "sha256": "87c827b566bda54510c719f2f8135acae801c54ccf98b5502ae5de009fced4ea",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/223/223982/105296.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223982/105296"
+    }
+  ],
+  "dockets": [
+    16682
+  ],
+  "document_id": 223982,
+  "filed_date": "2025-09-16",
+  "read": "2026-12-10"
+}

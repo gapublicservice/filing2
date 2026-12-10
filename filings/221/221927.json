@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103025,
+      "bytes": 40859,
+      "fetched": "2026-12-10T06:55:48+00:00",
+      "name": "14675 GNG 149th Set.docx",
+      "sha256": "eaaabd7c08f6244819109f2584708286b4269ee1bf69bd9d588d46f65bab1a70",
+      "text": "docx",
+      "text_file": "text/221/221927/103025.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221927/103025"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 221927,
+  "filed_date": "2025-03-20",
+  "read": "2026-12-10"
+}

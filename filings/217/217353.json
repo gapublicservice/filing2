@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98532,
+      "bytes": 213528,
+      "fetched": "2026-12-10T08:37:09+00:00",
+      "name": "Docket No. 42315 Order Approving AGL's Petition to Modifify GRAM Tariff.docx",
+      "sha256": "9b52d2c0b1baa2aaf955243b5c3cb84ecd902fe962b4c8770923e3e81df29d5c",
+      "text": "docx",
+      "text_file": "text/217/217353/98532.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217353/98532"
+    },
+    {
+      "attachment_id": 98533,
+      "bytes": 1215470,
+      "fetched": "2026-12-10T08:37:10+00:00",
+      "name": "217353.pdf",
+      "sha256": "5d147efc0387530574d88f835c3e2fdff7430cca5ebda3eb675fd735722dd0a1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217353/98533"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 217353,
+  "filed_date": "2024-02-06",
+  "read": "2026-12-10"
+}

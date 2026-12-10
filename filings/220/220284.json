@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101450,
+      "bytes": 198400,
+      "fetched": "2026-12-10T07:32:17+00:00",
+      "name": "commerce_pap.pdf",
+      "sha256": "579f3016b9840f9f648613c5f4e5db847e96d649effc257be056752c9a37e90d",
+      "text": "pdftotext",
+      "text_file": "text/220/220284/101450.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220284/101450"
+    }
+  ],
+  "dockets": [
+    37038
+  ],
+  "document_id": 220284,
+  "filed_date": "2024-10-28",
+  "read": "2026-12-10"
+}

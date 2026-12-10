@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101610,
+      "bytes": 123904,
+      "fetched": "2026-12-10T07:29:12+00:00",
+      "name": "DN 37369 Staff's 21st Set of DRs - 9-months ending September 2024 Colonial.doc",
+      "sha256": "43ad676a367b4e3c53ec7f44f13e76ee1eb37d200fda57fe6bd3418635743224",
+      "text": "doc (antiword)",
+      "text_file": "text/220/220427/101610.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220427/101610"
+    }
+  ],
+  "dockets": [
+    37369
+  ],
+  "document_id": 220427,
+  "filed_date": "2024-11-14",
+  "read": "2026-12-10"
+}

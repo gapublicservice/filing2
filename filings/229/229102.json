@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110039,
+      "bytes": 604204,
+      "fetched": "2026-12-10T04:16:08+00:00",
+      "name": "september_2026_sqm_-_pd.zip",
+      "sha256": "8bb4a87084d54593e39a61e7ae43299f2029c8e0961c40c6a5c781b94c9cb411",
+      "text": "zip (3 read)",
+      "text_file": "text/229/229102/110039.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229102/110039"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 229102,
+  "filed_date": "2026-10-13",
+  "read": "2026-12-10"
+}

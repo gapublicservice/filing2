@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98903,
+      "bytes": 2786075,
+      "fetched": "2026-12-10T08:27:43+00:00",
+      "name": "as_filed_complete_dfi_ga_clec_app_3_4_24.zip",
+      "sha256": "1236bde5334ffab895c949af9f3c0e4c184e6dbc9cf21bc37ba9a5dbab5b9dec",
+      "text": "zip (2 read)",
+      "text_file": "text/217/217827/98903.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217827/98903"
+    }
+  ],
+  "dockets": [
+    55636
+  ],
+  "document_id": 217827,
+  "filed_date": "2024-03-05",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,54 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108803,
+      "bytes": 146706,
+      "fetched": "2026-12-10T04:54:58+00:00",
+      "name": "mansfield_power_gas_llcs_july_2026_sqm_report.zip",
+      "sha256": "7ca872169fd160c382c69c5ea8f01a4879e6787457adf17ee578be2a64359b0d",
+      "text": "zip (1 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/227/227524/108803.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227524/108803"
+    },
+    {
+      "attachment_id": 108804,
+      "bytes": 1000293,
+      "fetched": "2026-12-10T04:55:00+00:00",
+      "name": "psc_compliance_report_15296-u_july_2026_pd.zip",
+      "sha256": "2cf2e73e3fb9e9b75707cdf91b80da21c7971428c7b0c9ebaced10734987fac3",
+      "text": "not read yet: zip (1 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/227/227524/108804.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227524/108804"
+    },
+    {
+      "attachment_id": 108814,
+      "bytes": 1000293,
+      "fetched": "2026-12-10T04:55:01+00:00",
+      "name": "psc_compliance_report_15296-u_july_2026_pd.zip",
+      "sha256": "2cf2e73e3fb9e9b75707cdf91b80da21c7971428c7b0c9ebaced10734987fac3",
+      "text": "not read yet: zip (1 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/227/227524/108814.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227524/108814"
+    },
+    {
+      "attachment_id": 108815,
+      "bytes": 230520,
+      "fetched": "2026-12-10T04:55:03+00:00",
+      "name": "Fuel Georgia SQM Compliance Report Transmittal July 2026.pdf",
+      "sha256": "a5a10850144327af4554c174f2b347bd597af2baf3443bf2557f8f7f4480c7f3",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/227/227524/108815.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227524/108815"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 227524,
+  "filed_date": "2026-08-07",
+  "read": "2026-12-10"
+}

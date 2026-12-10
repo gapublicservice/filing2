@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105600,
+      "bytes": 209616,
+      "fetched": "2026-12-10T06:05:05+00:00",
+      "name": "56582 Elise A.I. Technologies Corp 10-21-2025.docx",
+      "sha256": "4031974e1dab130718a7d4d7a8e0eab1772a576817c3d583e8348b2f8e53c671",
+      "text": "docx",
+      "text_file": "text/224/224317/105600.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224317/105600"
+    },
+    {
+      "attachment_id": 105601,
+      "bytes": 605847,
+      "fetched": "2026-12-10T06:05:06+00:00",
+      "name": "224317.pdf",
+      "sha256": "3f0cc2444c1514e52d16204816c51c44bd0aa4e7e0886e384044405ab1066065",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224317/105601"
+    }
+  ],
+  "dockets": [
+    56582
+  ],
+  "document_id": 224317,
+  "filed_date": "2025-10-22",
+  "read": "2026-12-10"
+}

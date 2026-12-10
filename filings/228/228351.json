@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109598,
+      "bytes": 177994,
+      "fetched": "2026-12-10T04:36:52+00:00",
+      "name": "DSI and DS3 services.pdf",
+      "sha256": "e1ea98ce0203697d6f43c217605cdec43d4110747203a8c94f397663287594a5",
+      "text": "ocr (tesseract; 1 pages), after pdftotext found little text",
+      "text_file": "text/228/228351/109598.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228351/109598"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 228351,
+  "filed_date": "2026-09-09",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109593,
+      "bytes": 93398,
+      "fetched": "2026-12-10T04:36:57+00:00",
+      "name": "point_broadband_fiber_holding_llc_-_2026_annual_high-cost_certification_and_affidavit.pdf",
+      "sha256": "4d2ea1613cebae18cd5b136ed73ed0c49b1033a62811cb4b939dbeb724f10db3",
+      "text": "ocr (tesseract; 4 pages), after pdftotext found little text",
+      "text_file": "text/228/228347/109593.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228347/109593"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 228347,
+  "filed_date": "2026-09-09",
+  "read": "2026-12-10"
+}

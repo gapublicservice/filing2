@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105463,
+      "bytes": 210234,
+      "fetched": "2026-12-10T06:08:26+00:00",
+      "name": "56354 Shentel Asset Entity I LLC 10-07-25.docx",
+      "sha256": "455514c3cea9c871a2e90a38218f6060ce851f46d5906b560624c11bffc8182b",
+      "text": "docx",
+      "text_file": "text/224/224171/105463.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224171/105463"
+    },
+    {
+      "attachment_id": 105464,
+      "bytes": 643552,
+      "fetched": "2026-12-10T06:08:28+00:00",
+      "name": "224171.pdf",
+      "sha256": "57f4f7ffa6d06ae4b8803904c33f01fc99b82cf5aa1e2fc7578861a22847d929",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224171/105464"
+    }
+  ],
+  "dockets": [
+    56354
+  ],
+  "document_id": 224171,
+  "filed_date": "2025-10-07",
+  "read": "2026-12-10"
+}

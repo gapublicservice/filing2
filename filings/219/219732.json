@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100841,
+      "bytes": 4491323,
+      "fetched": "2026-12-10T07:45:47+00:00",
+      "name": "dn_41159_application_for_meriwether_county_certificate_amendment_-_public_disclsoure.zip",
+      "sha256": "41182c2f6e430f3dc0d15e65f4649e5b4afbfccbc971894030f149add7b37f93",
+      "text": "zip (6 read; 2 trade-secret-marked files skipped)",
+      "text_file": "text/219/219732/100841.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219732/100841"
+    }
+  ],
+  "dockets": [
+    29309,
+    41159
+  ],
+  "document_id": 219732,
+  "filed_date": "2024-08-22",
+  "read": "2026-12-10"
+}

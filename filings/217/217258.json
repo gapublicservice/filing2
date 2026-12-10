@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98426,
+      "bytes": 231865,
+      "fetched": "2026-12-10T08:39:34+00:00",
+      "name": "GA NBG Data Increases Ltr 1123.pdf",
+      "sha256": "c8dc4091d51faefb90e1c01545db3b5c6e1fe0b12485f3c42e308c757ef0f8ab",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217258/98426"
+    },
+    {
+      "attachment_id": 98427,
+      "bytes": 936295,
+      "fetched": "2026-12-10T08:39:36+00:00",
+      "name": "GA NBG Data Increases Tariff 1123.pdf",
+      "sha256": "82608c0a6c28a39357c9bc116d7efe47eadf0d225ba06afa3ace6cfe6b3d128a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217258/98427"
+    }
+  ],
+  "dockets": [
+    55566
+  ],
+  "document_id": 217258,
+  "filed_date": "2023-11-16",
+  "read": "2026-12-10"
+}

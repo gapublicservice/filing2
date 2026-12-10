@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103893,
+      "bytes": 282279,
+      "fetched": "2026-12-10T06:39:23+00:00",
+      "name": "chickamauga_year_30.zip",
+      "sha256": "9fdca713410a15fa9882db2b82effcbdd199d11ccb7f647d0cadd77bde076ee1",
+      "text": "not read yet: zip (1 read; 3 not read: 3 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222710/103893.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222710/103893"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 222710,
+  "filed_date": "2025-05-19",
+  "read": "2026-12-10"
+}

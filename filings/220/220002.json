@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101154,
+      "bytes": 307063,
+      "fetched": "2026-12-10T07:38:50+00:00",
+      "name": "Final Order Approving Jackson Countty Project -Redstone Market 09.23.2024.docx",
+      "sha256": "c1cd3f1b9d3e0c304c9a88fd40d3eae2cbbc86ec961483a1d58b955f4791d7fc",
+      "text": "docx",
+      "text_file": "text/220/220002/101154.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220002/101154"
+    },
+    {
+      "attachment_id": 101155,
+      "bytes": 1854276,
+      "fetched": "2026-12-10T07:38:52+00:00",
+      "name": "220002.pdf",
+      "sha256": "06708d4bce947dd54254bf2dee18577fd2ea09088416dc332d9dacc6a3c5240c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220002/101155"
+    }
+  ],
+  "dockets": [
+    41559
+  ],
+  "document_id": 220002,
+  "filed_date": "2024-09-24",
+  "read": "2026-12-10"
+}

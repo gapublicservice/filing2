@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102890,
+      "bytes": 442092,
+      "fetched": "2026-12-10T06:58:57+00:00",
+      "name": "teliax_inc_-_ga_contact_and_escalation_information_update_clec-ilec.pdf",
+      "sha256": "2ac951ea72e36886c997ec62abe20e07ea258b7fba69045000d664a6f5a3a0d9",
+      "text": "pdftotext",
+      "text_file": "text/221/221763/102890.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221763/102890"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221763,
+  "filed_date": "2025-03-07",
+  "read": "2026-12-10"
+}

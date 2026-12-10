@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99894,
+      "bytes": 131587,
+      "fetched": "2026-12-10T08:06:47+00:00",
+      "name": "exhibit_a_to_georgia_powers_response_to_rgp_bowmans_petition.pdf",
+      "sha256": "14250ef845acc29e4818b06f75b313616ef1a2d1a3dfdc8d380e415eab7cd99c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218828/99894"
+    }
+  ],
+  "dockets": [
+    4822
+  ],
+  "document_id": 218828,
+  "filed_date": "2024-05-29",
+  "read": "2026-12-10"
+}

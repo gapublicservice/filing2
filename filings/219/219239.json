@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100299,
+      "bytes": 230313,
+      "fetched": "2026-12-10T07:57:41+00:00",
+      "name": "45045- Order Granting Oral Arguments.docx",
+      "sha256": "a2e637700ecaa2a51c7186d30605d3f0baadf2618acf8d120cd7e48deb622279",
+      "text": "docx",
+      "text_file": "text/219/219239/100299.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219239/100299"
+    },
+    {
+      "attachment_id": 100300,
+      "bytes": 714873,
+      "fetched": "2026-12-10T07:57:43+00:00",
+      "name": "219239.pdf",
+      "sha256": "deb5683b3792d91d898688c0a9d78c19ae2037dffbc381843eac49b9d442541b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219239/100300"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 219239,
+  "filed_date": "2024-07-03",
+  "read": "2026-12-10"
+}

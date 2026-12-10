@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102006,
+      "bytes": 160326,
+      "fetched": "2026-12-10T07:18:07+00:00",
+      "name": "ga_deltacom_llc_aos_withdrawal.pdf",
+      "sha256": "90a29c7259f9233eb72b10f6ea45f21149c6bedf7203f87cc4028852a235ea4e",
+      "text": "pdftotext",
+      "text_file": "text/220/220820/102006.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220820/102006"
+    }
+  ],
+  "dockets": [
+    6998
+  ],
+  "document_id": 220820,
+  "filed_date": "2025-01-03",
+  "read": "2026-12-10"
+}

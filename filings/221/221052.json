@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102230,
+      "bytes": 348926,
+      "fetched": "2026-12-10T07:12:35+00:00",
+      "name": "spectrotel_ga_family_violence_shelter_2025_notarized.pdf",
+      "sha256": "726a7ec87de8f1075f699e8c394e6dee1e9c50ba1beb8db983e8b872d87a98be",
+      "text": "pdftotext",
+      "text_file": "text/221/221052/102230.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221052/102230"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221052,
+  "filed_date": "2025-01-21",
+  "read": "2026-12-10"
+}

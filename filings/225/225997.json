@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107330,
+      "bytes": 5608085,
+      "fetched": "2026-12-10T05:27:24+00:00",
+      "name": "yates_8-10_pd_february_2026_msr_report.zip",
+      "sha256": "7291b338f841f5272c6b493ec58b96fe2ee09775e7eec2d32e6d230ffaa4a08b",
+      "text": "not read yet: zip (11 read; 1 not read: 1 scanned PDF, OCR time used up; 5 trade-secret-marked files skipped)",
+      "text_file": "text/225/225997/107330.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225997/107330"
+    }
+  ],
+  "dockets": [
+    55931
+  ],
+  "document_id": 225997,
+  "filed_date": "2026-03-24",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99155,
+      "bytes": 3086644,
+      "fetched": "2026-12-10T08:26:41+00:00",
+      "name": "TPA Strawberry Lakes Subdivision Pickle Simon Road Winder.pdf",
+      "sha256": "aff624fa2d0b2e316354b1b9e0a0e11a1038c6bece25599d3d89060afc6e4876",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/217/217869/99155.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217869/99155"
+    }
+  ],
+  "dockets": [
+    55667
+  ],
+  "document_id": 217869,
+  "filed_date": "2024-03-07",
+  "read": "2026-12-10"
+}

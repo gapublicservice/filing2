@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98479,
+      "bytes": 857385,
+      "fetched": "2026-12-10T08:38:03+00:00",
+      "name": "30-day_ga_initial_rc.pdf",
+      "sha256": "db0021ef4e34d451bff7066566dbaf0049ead3e525cd59e178fa5b821880592e",
+      "text": "pdftotext",
+      "text_file": "text/217/217319/98479.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217319/98479"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 217319,
+  "filed_date": "2024-02-05",
+  "read": "2026-12-10"
+}

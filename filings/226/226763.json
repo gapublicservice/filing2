@@ -1,0 +1,65 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108030,
+      "bytes": 196773,
+      "fetched": "2026-12-10T05:12:13+00:00",
+      "name": "CARES 2025 RFP Resource Ledger and Capacity Needs Chart Workpaper - PUBLIC DISCLOSURE.xlsx",
+      "sha256": "38a76faeefb67b443e49a9b6314ef71090fc58a985f77657ab3907ab118eb87d",
+      "text": "xlsx",
+      "text_file": "text/226/226763/108030.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226763/108030"
+    },
+    {
+      "attachment_id": 108031,
+      "bytes": 47742,
+      "fetched": "2026-12-10T05:12:14+00:00",
+      "name": "CARES 2025 US RFP Reserve List Certification Application Filing Letter.docx",
+      "sha256": "86144cdcd0806a2797acf0ce363bfde8a4803ef091558904f3efb40abcb4d4fd",
+      "text": "docx",
+      "text_file": "text/226/226763/108031.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226763/108031"
+    },
+    {
+      "attachment_id": 108032,
+      "bytes": 121185,
+      "fetched": "2026-12-10T05:12:15+00:00",
+      "name": "Certification Application for the 2025 CARES US PPAs - PUBLIC DISCLOSURE.docx",
+      "sha256": "fb3c1f844af5f3c6cf0b6d636908a1200009c81884d1f2c3314952727fdc3e5e",
+      "text": "docx",
+      "text_file": "text/226/226763/108032.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226763/108032"
+    },
+    {
+      "attachment_id": 108033,
+      "bytes": 4832077,
+      "fetched": "2026-12-10T05:12:17+00:00",
+      "name": "Certification Application for the 2025 CARES US PPAs - PUBLIC DISCLOSURE.pdf",
+      "sha256": "a8dec8831132a79eefadd76a3543fc8753fc2334a1c0eb7163e4e28534c2769c",
+      "text": "pdftotext",
+      "text_file": "text/226/226763/108033.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226763/108033"
+    },
+    {
+      "attachment_id": 108034,
+      "bytes": 112726,
+      "fetched": "2026-12-10T05:12:18+00:00",
+      "name": "CARES 2025 US RFP Reserve List Certification Application Filing Letter.pdf",
+      "sha256": "850ed7afb21c5623b55503184717493f2c2fde814198262984f57b10da307219",
+      "text": "pdftotext",
+      "text_file": "text/226/226763/108034.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226763/108034"
+    }
+  ],
+  "dockets": [
+    57154
+  ],
+  "document_id": 226763,
+  "filed_date": "2026-06-01",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107617,
+      "bytes": 1277531,
+      "fetched": "2026-12-10T05:20:33+00:00",
+      "name": "sallie_tanner_filing_ltr_-_application_and_petition_winder_oconee_county42226.zip",
+      "sha256": "0286bfcad28a82845b80201efde17c8eb2a9c5e34082e6b0cbd5e0f7955c30c6",
+      "text": "not read yet: zip (3 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/226/226341/107617.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226341/107617"
+    }
+  ],
+  "dockets": [
+    24714,
+    29335
+  ],
+  "document_id": 226341,
+  "filed_date": "2026-04-22",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100245,
+      "bytes": 7766181,
+      "fetched": "2026-12-10T07:59:02+00:00",
+      "name": "lw_ga_py25_fcc_481_compliance_efiled_062724.pdf",
+      "sha256": "1eed02d4bb3dc2949aff5e7af1d5f84e1507c1aa32d3b9ca63c76b666d6407eb",
+      "text": "pdftotext",
+      "text_file": "text/219/219182/100245.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219182/100245"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219182,
+  "filed_date": "2024-06-27",
+  "read": "2026-12-10"
+}

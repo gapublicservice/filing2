@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107948,
+      "bytes": 209598,
+      "fetched": "2026-12-10T05:14:14+00:00",
+      "name": "Docket No. 17655 Inmate Calling Solutions Order 5-14-26.docx",
+      "sha256": "a9d4f547e3df85ebdc8ee643b15f5c0e55c7d7c138f812e2a7d2c0892d750d5c",
+      "text": "docx",
+      "text_file": "text/226/226680/107948.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226680/107948"
+    },
+    {
+      "attachment_id": 107949,
+      "bytes": 976293,
+      "fetched": "2026-12-10T05:14:16+00:00",
+      "name": "226680.pdf",
+      "sha256": "8ea1b078bb6666c933e83addcfdd6f63e6f58f6a276a11383ec2c1d22ae5b1c1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226680/107949"
+    }
+  ],
+  "dockets": [
+    17655
+  ],
+  "document_id": 226680,
+  "filed_date": "2026-05-21",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103719,
+      "bytes": 76391,
+      "fetched": "2026-12-10T06:42:39+00:00",
+      "name": "public_disclosure_-_scana_-_dn_15296_-_sqm_-_april_report_-_dereg (1).zip",
+      "sha256": "bd435b6ea7a7543cc65c0ecd3a35a30200d22ae1b8c9555e3b920a1fc1e83831",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/222/222574/103719.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222574/103719"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 222574,
+  "filed_date": "2025-05-09",
+  "read": "2026-12-10"
+}

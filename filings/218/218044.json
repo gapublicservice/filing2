@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99132,
+      "bytes": 692783,
+      "fetched": "2026-12-10T08:23:14+00:00",
+      "name": "DN37079-218044 JS23-027 Royston ContViolRpt Filed 3-19-2024.pdf",
+      "sha256": "c6a736d901bb7b0d8f97999de5474c575ba3ad395c367f3d4736a9271ab0c688",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218044/99132"
+    }
+  ],
+  "dockets": [
+    37079
+  ],
+  "document_id": 218044,
+  "filed_date": "2024-03-19",
+  "read": "2026-12-10"
+}

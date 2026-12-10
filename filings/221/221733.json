@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102873,
+      "bytes": 85112,
+      "fetched": "2026-12-10T06:59:26+00:00",
+      "name": "operator_response_form_cochran_dl24-020_-_030525.pdf",
+      "sha256": "9f7e14e0687ede2f61264bbdd97d1d73b82e670aac2ab7dec19bd16e82d38fff",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221733/102873"
+    }
+  ],
+  "dockets": [
+    37036
+  ],
+  "document_id": 221733,
+  "filed_date": "2025-03-06",
+  "read": "2026-12-10"
+}

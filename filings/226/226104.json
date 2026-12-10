@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107440,
+      "bytes": 588004,
+      "fetched": "2026-12-10T05:25:18+00:00",
+      "name": "4_1_2026_-_modify_tariff_filing.zip",
+      "sha256": "c896bc430559af7e165d8fdb1d817408fa159fd5fbeb741f8403e85644286625",
+      "text": "zip (6 read)",
+      "text_file": "text/226/226104/107440.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226104/107440"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 226104,
+  "filed_date": "2026-04-02",
+  "read": "2026-12-10"
+}

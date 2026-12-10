@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100609,
+      "bytes": 944604,
+      "fetched": "2026-12-10T07:50:29+00:00",
+      "name": "tpa_cotton_preserve.pdf",
+      "sha256": "a13d5be871faffb0fd10eaf4a7b994a0e94e380b646c69e75e7a4c873f798418",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219548/100609"
+    }
+  ],
+  "dockets": [
+    55895
+  ],
+  "document_id": 219548,
+  "filed_date": "2024-08-05",
+  "read": "2026-12-10"
+}

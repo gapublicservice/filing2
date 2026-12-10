@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100242,
+      "bytes": 7872504,
+      "fetched": "2026-12-10T07:59:07+00:00",
+      "name": "all_companies_combined.pdf",
+      "sha256": "0e062c53a301b6d0e8532a9536b22c61fc21ab43d47eafa47691882e8db05be7",
+      "text": "pdftotext",
+      "text_file": "text/219/219179/100242.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219179/100242"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 219179,
+  "filed_date": "2024-06-27",
+  "read": "2026-12-10"
+}

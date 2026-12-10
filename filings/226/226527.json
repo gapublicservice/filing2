@@ -1,0 +1,51 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107821,
+      "bytes": 2508412,
+      "fetched": "2026-12-10T05:17:00+00:00",
+      "name": "3. March 2026 USF Bank Statement.pdf",
+      "sha256": "5d6418ad3f35e7e6cadbb91cf3904fe411e14d50227c96b232fd27f3c81576f0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226527/107821"
+    },
+    {
+      "attachment_id": 107822,
+      "bytes": 248798,
+      "fetched": "2026-12-10T05:17:01+00:00",
+      "name": "DN 15326 USF Bank Statement Filing - 1st Q 2026.PDF",
+      "sha256": "1b9a6209866a580c11446809a4dbcc37e8ada6b118ce696f6674092d11ba15c0",
+      "text": "pdftotext",
+      "text_file": "text/226/226527/107822.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226527/107822"
+    },
+    {
+      "attachment_id": 107823,
+      "bytes": 2541562,
+      "fetched": "2026-12-10T05:17:03+00:00",
+      "name": "1. January 2026 USF Bank Statement.pdf",
+      "sha256": "b5ce8c57cf7cc0c166728b6494d27dbb5feb4f785f048764afd3d30621d027ea",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226527/107823"
+    },
+    {
+      "attachment_id": 107824,
+      "bytes": 2435091,
+      "fetched": "2026-12-10T05:17:05+00:00",
+      "name": "2. February 2026 USF Bank Statement.pdf",
+      "sha256": "1f479e91e052080eb6a40b18688a1f365e46389f4d645cc1b7248ff93a1578b8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226527/107824"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 226527,
+  "filed_date": "2026-05-12",
+  "read": "2026-12-10"
+}

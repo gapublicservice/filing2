@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107353,
+      "bytes": 188806,
+      "fetched": "2026-12-10T05:27:00+00:00",
+      "name": "ga_contact_information_update_-_ixcospinmate.pdf",
+      "sha256": "a501b6f4d12341049e124cb3fbe02531eda80db6c1148928654403a6a9eb3b9a",
+      "text": "pdftotext",
+      "text_file": "text/226/226022/107353.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226022/107353"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 226022,
+  "filed_date": "2026-03-26",
+  "read": "2026-12-10"
+}

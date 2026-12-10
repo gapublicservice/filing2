@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105849,
+      "bytes": 5905416,
+      "fetched": "2026-12-10T05:58:37+00:00",
+      "name": "cares_2025_-_bid_refresh.zip",
+      "sha256": "4c726ab7b89ecf0dccc91045d6b8a05b675f4a098002bbe9e5d80e1a435397ce",
+      "text": "not read yet: zip (9 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/224/224590/105849.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224590/105849"
+    }
+  ],
+  "dockets": [
+    55952
+  ],
+  "document_id": 224590,
+  "filed_date": "2025-11-19",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102177,
+      "bytes": 33280,
+      "fetched": "2026-12-10T07:13:52+00:00",
+      "name": "im_telecom_llc_etc_carrier_lifeline_subscriber_count.xls",
+      "sha256": "fb941771b6edcf69d5609380d8807587b8c6b46ccbbefa4630b5360550f8753c",
+      "text": "not read: .xls",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220997/102177"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 220997,
+  "filed_date": "2025-01-15",
+  "read": "2026-12-10"
+}

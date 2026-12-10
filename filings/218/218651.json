@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99714,
+      "bytes": 142733,
+      "fetched": "2026-12-10T08:10:43+00:00",
+      "name": "dn_9574_-_southstar_gng_quarterly_slamming_1q_2024_pdd.zip",
+      "sha256": "f27d0291ab3727d454ade56a464adb8d2e105dc367dade89ea8cf0b38f0c411f",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/218/218651/99714.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218651/99714"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 218651,
+  "filed_date": "2024-05-10",
+  "read": "2026-12-10"
+}

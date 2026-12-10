@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98965,
+      "bytes": 1101751,
+      "fetched": "2026-12-10T08:28:34+00:00",
+      "name": "DN37038-217782 JS23-034 Commerce Viol(s) with Civil Penalty Filed 3-1-2024.pdf",
+      "sha256": "84182df8a16ff053336fc319e8799fff6c62c3016d6d24527be7f4cf3d92317e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217782/98965"
+    }
+  ],
+  "dockets": [
+    37038
+  ],
+  "document_id": 217782,
+  "filed_date": "2024-03-01",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99036,
+      "bytes": 35788,
+      "fetched": "2026-12-10T08:24:52+00:00",
+      "name": "DN 43820 Staff's 17th Set of DRs - ATA.docx",
+      "sha256": "c269082cdc20fb4141ae68dfa9e4c6005d38706569b44b5de1545a9a527ca04d",
+      "text": "docx",
+      "text_file": "text/217/217959/99036.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217959/99036"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 217959,
+  "filed_date": "2024-03-13",
+  "read": "2026-12-10"
+}

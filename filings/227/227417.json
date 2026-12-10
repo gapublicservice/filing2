@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108696,
+      "bytes": 4328466,
+      "fetched": "2026-12-10T04:57:47+00:00",
+      "name": "dn37093-227417 js26-001 tri-county follow up insp filed 7-30-2026.pdf",
+      "sha256": "5dd5c83370aaf978995fbbff2ed52e88fea46d616bc76c563129501f59f2f18b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227417/108696"
+    }
+  ],
+  "dockets": [
+    37093
+  ],
+  "document_id": 227417,
+  "filed_date": "2026-07-30",
+  "read": "2026-12-10"
+}

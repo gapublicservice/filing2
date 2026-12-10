@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106130,
+      "bytes": 409101,
+      "fetched": "2026-12-10T05:51:13+00:00",
+      "name": "pd_dn_41840_tsquare_response_22nd_drs.zip",
+      "sha256": "0921e6ffd6ec353488864ae4df8bf2638f125582ee57abb44268fefaf7be1c10",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/224/224901/106130.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224901/106130"
+    }
+  ],
+  "dockets": [
+    41840
+  ],
+  "document_id": 224901,
+  "filed_date": "2025-12-18",
+  "read": "2026-12-10"
+}

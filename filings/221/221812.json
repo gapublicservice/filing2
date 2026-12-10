@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102939,
+      "bytes": 197995,
+      "fetched": "2026-12-10T06:58:00+00:00",
+      "name": "inmate_calling_solutions_llc_-_ga_contact_and_escalation_information_update.pdf",
+      "sha256": "bcbb9ae1d3257d66b2b6d8ebceab48bae245bbfc5725584d75c20cd8e707cef8",
+      "text": "pdftotext",
+      "text_file": "text/221/221812/102939.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221812/102939"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221812,
+  "filed_date": "2025-03-14",
+  "read": "2026-12-10"
+}

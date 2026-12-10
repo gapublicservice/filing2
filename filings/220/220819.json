@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102005,
+      "bytes": 94644,
+      "fetched": "2026-12-10T07:18:09+00:00",
+      "name": "rates_to_psc_2025.zip",
+      "sha256": "d8b14f138306513a3085a16de815ae95b3e18a701f30b244aa24ccb45a74799c",
+      "text": "zip (9 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/220/220819/102005.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220819/102005"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 220819,
+  "filed_date": "2025-01-02",
+  "read": "2026-12-10"
+}

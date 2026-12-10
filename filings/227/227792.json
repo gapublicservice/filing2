@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109044,
+      "bytes": 232102,
+      "fetched": "2026-12-10T04:49:37+00:00",
+      "name": "Century.pdf",
+      "sha256": "32b8941bc8f1ed9c5e5ed7dedb23d9effd2fb86123f2026845757f76972b3076",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/227/227792/109044.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227792/109044"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 227792,
+  "filed_date": "2026-08-18",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103802,
+      "bytes": 582385,
+      "fetched": "2026-12-10T06:44:40+00:00",
+      "name": "DN37021-222475 DJ24-019 Americus Public Awareness Filed 5-1-2025.pdf",
+      "sha256": "4a4c8cf184d13555455d884efc23b589e507cdc5b509923c31c355c98130535e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222475/103802"
+    }
+  ],
+  "dockets": [
+    37021
+  ],
+  "document_id": 222475,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100029,
+      "bytes": 556388,
+      "fetched": "2026-12-10T08:03:18+00:00",
+      "name": "DN45146-218996 GUFPA PSC 24-26368 Georgia Windstream_2nd Req Motion Extension_ Filed 6-10-2024.pdf",
+      "sha256": "f5740ab350b0a4fd73f4512a0e288cc368528cad559f6d252bfcd9b328236da9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218996/100029"
+    },
+    {
+      "attachment_id": 100365,
+      "bytes": 550510,
+      "fetched": "2026-12-10T08:03:20+00:00",
+      "name": "DN45146-218996 GUFPA PSC 24-26368 Georgia Windstream_Revised_2nd Req Motion Extension_ Filed 6-10-2024.pdf",
+      "sha256": "925a98204281a752d4ce0affbe48ccb22a1c904418f41fdf1b0554c7f2309fd1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218996/100365"
+    }
+  ],
+  "dockets": [
+    45146
+  ],
+  "document_id": 218996,
+  "filed_date": "2024-06-10",
+  "read": "2026-12-10"
+}

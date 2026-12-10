@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103970,
+      "bytes": 85264,
+      "fetched": "2026-12-10T06:37:53+00:00",
+      "name": "42315_revised_gram_q2_2024.zip",
+      "sha256": "d8d2dfeb8fd5a459a3a17cc8045bfb644fd5f91408da7902affde8690f0abfab",
+      "text": "zip (2 read)",
+      "text_file": "text/222/222771/103970.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222771/103970"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 222771,
+  "filed_date": "2025-05-22",
+  "read": "2026-12-10"
+}

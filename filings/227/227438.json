@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108682,
+      "bytes": 476636,
+      "fetched": "2026-12-10T04:57:19+00:00",
+      "name": "operator_response-grantville.pdf",
+      "sha256": "8b528743cbf174e1280f0e616e18af4a8346edd2d474bf0e01fd647f5b8f7fbb",
+      "text": "pdftotext",
+      "text_file": "text/227/227438/108682.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227438/108682"
+    }
+  ],
+  "dockets": [
+    37055
+  ],
+  "document_id": 227438,
+  "filed_date": "2026-08-03",
+  "read": "2026-12-10"
+}

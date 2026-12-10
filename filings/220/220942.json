@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102122,
+      "bytes": 417083,
+      "fetched": "2026-12-10T07:15:06+00:00",
+      "name": "pcomm_fv_affidavit_2025.pdf",
+      "sha256": "ce01ce35c44b1665db6a4a4aceb9cd36d5ec81f8a4aa01483f21840a7d433a0d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220942/102122"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 220942,
+  "filed_date": "2025-01-10",
+  "read": "2026-12-10"
+}

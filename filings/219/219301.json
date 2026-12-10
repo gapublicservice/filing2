@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100359,
+      "bytes": 232839,
+      "fetched": "2026-12-10T07:56:08+00:00",
+      "name": "charter_fiberlink_-_georgia_llc_annual_etc_certification_docket_no__36946_07-9-2024.zip",
+      "sha256": "992c38a0a7168fa5df32cd9be31de8bd430b3ad8cffc6efd8d567b1c0c40de0d",
+      "text": "zip (2 read)",
+      "text_file": "text/219/219301/100359.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219301/100359"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219301,
+  "filed_date": "2024-07-09",
+  "read": "2026-12-10"
+}

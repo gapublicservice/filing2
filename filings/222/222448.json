@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103665,
+      "bytes": 566500,
+      "fetched": "2026-12-10T06:45:17+00:00",
+      "name": "DN37050-222448 JJ24-030 Edison DIMP Insp Filed 5-1-2025.pdf",
+      "sha256": "6eb7f01a7aa9d3c0c6bec795de1495161fd5261223ce37a3d2c544a99715d566",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222448/103665"
+    }
+  ],
+  "dockets": [
+    37050
+  ],
+  "document_id": 222448,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

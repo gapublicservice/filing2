@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107656,
+      "bytes": 1909351,
+      "fetched": "2026-12-10T05:20:52+00:00",
+      "name": "dn37036-226329 GM25-020 Cochran Training Insp Filed 4-22-2026.pdf",
+      "sha256": "208f02ae018423e7482bfb43745d66fc4ccede233e1bd8aed4de08905eb8a64f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226329/107656"
+    }
+  ],
+  "dockets": [
+    37036
+  ],
+  "document_id": 226329,
+  "filed_date": "2026-04-22",
+  "read": "2026-12-10"
+}

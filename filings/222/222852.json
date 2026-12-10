@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104074,
+      "bytes": 316048,
+      "fetched": "2026-12-10T06:36:14+00:00",
+      "name": "mgemc_rates.pdf",
+      "sha256": "055b1100baa2f9c07141ea0fce55d99570a3db763f867c51ab351e992451d6c9",
+      "text": "pdftotext",
+      "text_file": "text/222/222852/104074.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222852/104074"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 222852,
+  "filed_date": "2025-06-02",
+  "read": "2026-12-10"
+}

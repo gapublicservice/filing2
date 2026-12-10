@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109763,
+      "bytes": 477983,
+      "fetched": "2026-12-10T04:26:15+00:00",
+      "name": "green_mountain_energy_company_45199_response_to_11th_set_-_public.zip",
+      "sha256": "82c85cc3a873b9a65289e80fd046e0942943519d7f9810c09caf66faaf3ce061",
+      "text": "zip (2 read; 1 not read: 1 .pptx)",
+      "text_file": "text/228/228877/109763.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228877/109763"
+    },
+    {
+      "attachment_id": 109765,
+      "bytes": 60209,
+      "fetched": "2026-12-10T04:26:16+00:00",
+      "name": "1 - GME Cover Letter Data Request 45199.pdf",
+      "sha256": "4769f38bbd8df72537e16d6714176a44150e22500d493357c893e7b90e4a6463",
+      "text": "pdftotext",
+      "text_file": "text/228/228877/109765.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228877/109765"
+    }
+  ],
+  "dockets": [
+    45199
+  ],
+  "document_id": 228877,
+  "filed_date": "2026-09-18",
+  "read": "2026-12-10"
+}

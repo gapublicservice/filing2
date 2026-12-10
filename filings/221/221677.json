@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102800,
+      "bytes": 212561,
+      "fetched": "2026-12-10T07:00:47+00:00",
+      "name": "DN 42959 Liberty Order for Tariff Revision effective Mar 2025.docx",
+      "sha256": "ad6a46ca4022d01d8c36ef5b8c1db315c65d7f7b6a2205d2dbc555edc0202958",
+      "text": "docx",
+      "text_file": "text/221/221677/102800.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221677/102800"
+    },
+    {
+      "attachment_id": 102938,
+      "bytes": 2844746,
+      "fetched": "2026-12-10T07:00:48+00:00",
+      "name": "221677(f).pdf",
+      "sha256": "16ba285789aae1b25b9bf1b5914940cb2e34be30ead975dc4a91d5108b84cc03",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221677/102938"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 221677,
+  "filed_date": "2025-03-04",
+  "read": "2026-12-10"
+}

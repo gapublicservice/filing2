@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106077,
+      "bytes": 353685,
+      "fetched": "2026-12-10T05:52:22+00:00",
+      "name": "transfer_agreement_talley_meadows.zip",
+      "sha256": "ae77e3f457f6685c637f2627b988659f5f9984bc1d8da5ea269f8f641ade7003",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/224/224867/106077.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224867/106077"
+    }
+  ],
+  "dockets": [
+    56758
+  ],
+  "document_id": 224867,
+  "filed_date": "2025-12-16",
+  "read": "2026-12-10"
+}

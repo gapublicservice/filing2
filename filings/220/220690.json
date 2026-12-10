@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101863,
+      "bytes": 692474,
+      "fetched": "2026-12-10T07:21:27+00:00",
+      "name": "planters_rural_telephone-2024_uaf_application.zip",
+      "sha256": "d544bc93df04a5d832c64a624d99a171e01f702a865a5adb3564be730fc4c68c",
+      "text": "not read yet: zip (12 read; 2 not read: 1 .xls, 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/220/220690/101863.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220690/101863"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 220690,
+  "filed_date": "2024-12-13",
+  "read": "2026-12-10"
+}

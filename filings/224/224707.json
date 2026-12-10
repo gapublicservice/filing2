@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105944,
+      "bytes": 77312,
+      "fetched": "2026-12-10T05:56:00+00:00",
+      "name": "TRS Surcharge Change Order 12-2-2025.doc",
+      "sha256": "c3ca3f7f798c5ecee6c537a3469a700f80820cef137b4f76ba5076cff88bf88f",
+      "text": "doc (antiword)",
+      "text_file": "text/224/224707/105944.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224707/105944"
+    },
+    {
+      "attachment_id": 105945,
+      "bytes": 20587,
+      "fetched": "2026-12-10T05:56:01+00:00",
+      "name": "TRS contribution form12-2025.docx",
+      "sha256": "510ae74fbc9331e481f88e3afae5b2002fa9cd4cfa6b2e5c04256fa0c3a03dd5",
+      "text": "docx",
+      "text_file": "text/224/224707/105945.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224707/105945"
+    },
+    {
+      "attachment_id": 105946,
+      "bytes": 935030,
+      "fetched": "2026-12-10T05:56:03+00:00",
+      "name": "224707.pdf",
+      "sha256": "d56bf365ae17797b9680147bd6b8792e6747b8362fda259ee49da53770acd408",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224707/105946"
+    }
+  ],
+  "dockets": [
+    44669
+  ],
+  "document_id": 224707,
+  "filed_date": "2025-12-04",
+  "read": "2026-12-10"
+}

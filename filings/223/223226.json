@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104461,
+      "bytes": 193819,
+      "fetched": "2026-12-10T06:28:25+00:00",
+      "name": "pd_dn_14675_town_squares_responses_to_staffs_20th_set_of_drs.zip",
+      "sha256": "b44b0937b99d6c12c7e58d8c4db3cd31cae3cfd2752492b9f68fd2a4e719c798",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/223/223226/104461.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223226/104461"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 223226,
+  "filed_date": "2025-07-03",
+  "read": "2026-12-10"
+}

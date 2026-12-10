@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109077,
+      "bytes": 51476,
+      "fetched": "2026-12-10T04:48:42+00:00",
+      "name": "DN 15969 Staffs 78th Set of DRs - 6-months ending June 2026.docx",
+      "sha256": "3be5cf4152520fdc9826f43b1ec37a1810571184cdc93d5ca332eee24ede7c07",
+      "text": "docx",
+      "text_file": "text/227/227812/109077.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227812/109077"
+    },
+    {
+      "attachment_id": 109078,
+      "bytes": 201982,
+      "fetched": "2026-12-10T04:48:43+00:00",
+      "name": "DN 15969 Staffs 78th Set of DRs - 6-months ending June 2026.pdf",
+      "sha256": "e97160ea5562488f0bdc88e7b6e1aa0ba63b67acc7345806cea014d2aeff5d54",
+      "text": "pdftotext",
+      "text_file": "text/227/227812/109078.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227812/109078"
+    }
+  ],
+  "dockets": [
+    15969
+  ],
+  "document_id": 227812,
+  "filed_date": "2026-08-19",
+  "read": "2026-12-10"
+}

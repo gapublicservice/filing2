@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98840,
+      "bytes": 336372,
+      "fetched": "2026-12-10T08:29:58+00:00",
+      "name": "boomerang_-_georgia_-_notice_-_acp_replacement_plan_-_ll_free_bundled_broadband_plan.pdf",
+      "sha256": "d80a39b8b82b39cb1d481f9acff73befa7eea33bbe2a8ec3e4146ac8bb8f476e",
+      "text": "pdftotext",
+      "text_file": "text/217/217722/98840.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217722/98840"
+    }
+  ],
+  "dockets": [
+    35701
+  ],
+  "document_id": 217722,
+  "filed_date": "2024-02-27",
+  "read": "2026-12-10"
+}

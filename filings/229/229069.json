@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110128,
+      "bytes": 575606,
+      "fetched": "2026-12-10T04:18:05+00:00",
+      "name": "DN-37057-229069 DJ25-057 Hartwell Public Awareness Insp filed 10-9-2026.pdf",
+      "sha256": "121765846e1e07761053baa6f3127fd2d47c788d75ec836763f5be41225d13f7",
+      "text": "ocr (tesseract; 10 pages)",
+      "text_file": "text/229/229069/110128.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229069/110128"
+    }
+  ],
+  "dockets": [
+    37057
+  ],
+  "document_id": 229069,
+  "filed_date": "2026-10-09",
+  "read": "2026-12-10"
+}

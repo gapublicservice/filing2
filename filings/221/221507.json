@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102627,
+      "bytes": 211255,
+      "fetched": "2026-12-10T07:04:31+00:00",
+      "name": "42959 Liberty Utilities Notice of Scheduled Special Administrative Session. 02.17.2025.docx",
+      "sha256": "0e28ac4ea8eebb7c2e9fb0c5a2e3b0a114a08752c78f595405e938d430e86bb3",
+      "text": "docx",
+      "text_file": "text/221/221507/102627.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221507/102627"
+    },
+    {
+      "attachment_id": 102628,
+      "bytes": 301579,
+      "fetched": "2026-12-10T07:04:32+00:00",
+      "name": "221507.pdf",
+      "sha256": "7dfdb94905db145cf33181b8721f9d20b1b2ced929d7900c27264c063c6355d7",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221507/102628"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 221507,
+  "filed_date": "2025-02-18",
+  "read": "2026-12-10"
+}

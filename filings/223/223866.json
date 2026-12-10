@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105183,
+      "bytes": 207928,
+      "fetched": "2026-12-10T06:14:40+00:00",
+      "name": "55621 PRESTO WIRELESS CORP 09-04-2025.docx",
+      "sha256": "72e172a0d96b3e3ddb0d67331d779290eb46e70fba044c0a4892a5a17f436707",
+      "text": "docx",
+      "text_file": "text/223/223866/105183.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223866/105183"
+    },
+    {
+      "attachment_id": 105184,
+      "bytes": 321814,
+      "fetched": "2026-12-10T06:14:41+00:00",
+      "name": "223866.pdf",
+      "sha256": "3a445cf701eadc3c01a9bb8a59db3155605db729ea0c339a545ea34f014ec878",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223866/105184"
+    }
+  ],
+  "dockets": [
+    55621
+  ],
+  "document_id": 223866,
+  "filed_date": "2025-09-04",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101508,
+      "bytes": 1971108,
+      "fetched": "2026-12-10T07:31:15+00:00",
+      "name": "dkt_44160_int_hydrogen_microgrid_report_q3_2024_pd.zip",
+      "sha256": "2bcf1c9bb5447d5eeacbd95276fd71da7d2abd2c718dead3c137669bde8fcdf9",
+      "text": "zip (3 read; 2 trade-secret-marked files skipped)",
+      "text_file": "text/220/220326/101508.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220326/101508"
+    }
+  ],
+  "dockets": [
+    44160,
+    44161
+  ],
+  "document_id": 220326,
+  "filed_date": "2024-11-04",
+  "read": "2026-12-10"
+}

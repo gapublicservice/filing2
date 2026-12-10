@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98639,
+      "bytes": 488035,
+      "fetched": "2026-12-10T08:34:49+00:00",
+      "name": "DN37049-217469 RS23-032 Eatonton NoViol Filed 2-13-2024.pdf",
+      "sha256": "d482d75bade0ae95a63fd65988f644eb572c1495090935c35805a850f2da3a11",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217469/98639"
+    }
+  ],
+  "dockets": [
+    37049
+  ],
+  "document_id": 217469,
+  "filed_date": "2024-02-13",
+  "read": "2026-12-10"
+}

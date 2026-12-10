@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102504,
+      "bytes": 386686,
+      "fetched": "2026-12-10T07:07:09+00:00",
+      "name": "2025_submission_all_georgia_revised.pdf",
+      "sha256": "b97461000b7026e0304910d1703bbb7bf8f30435880ae68b8132d46aa3a5d45c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221380/102504"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221380,
+  "filed_date": "2025-02-11",
+  "read": "2026-12-10"
+}

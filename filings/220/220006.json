@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101170,
+      "bytes": 5996852,
+      "fetched": "2026-12-10T07:38:43+00:00",
+      "name": "tpa_4650_lake_oconee_pkwy_greensboro.pdf",
+      "sha256": "7366cd33928136a44967f61fcee341326f03c23b3ba77b3c7aba0830407655f9",
+      "text": "pdftotext",
+      "text_file": "text/220/220006/101170.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220006/101170"
+    }
+  ],
+  "dockets": [
+    55950
+  ],
+  "document_id": 220006,
+  "filed_date": "2024-09-24",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103249,
+      "bytes": 381365,
+      "fetched": "2026-12-10T06:52:54+00:00",
+      "name": "us_lec_of_georgia_llc_2025_dkt_u-14232_annual_customer_service_escalation_contact_update.pdf",
+      "sha256": "f5a86042e1ad410783392aaecc1ca18aef127bac591a1f040f91aaeba88b4ee9",
+      "text": "pdftotext",
+      "text_file": "text/222/222089/103249.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222089/103249"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222089,
+  "filed_date": "2025-03-31",
+  "read": "2026-12-10"
+}

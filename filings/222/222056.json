@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103216,
+      "bytes": 1506836,
+      "fetched": "2026-12-10T06:53:41+00:00",
+      "name": "gme_carbon_offset_report_cy2024_-_public_disclosure_executed.zip",
+      "sha256": "cb8b2dbd1d9c52414084e5fdfbc6a4b1734c15495cf92493d54358a8133b8dcf",
+      "text": "not read yet: zip (3 read; 2 not read: 1 .pptx, 1 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222056/103216.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222056/103216"
+    }
+  ],
+  "dockets": [
+    45199
+  ],
+  "document_id": 222056,
+  "filed_date": "2025-03-28",
+  "read": "2026-12-10"
+}

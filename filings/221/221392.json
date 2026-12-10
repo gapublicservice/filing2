@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102519,
+      "bytes": 463905,
+      "fetched": "2026-12-10T07:06:52+00:00",
+      "name": "DN37028-221392 DJ24-039_Bowman_199 Insp_Filed 2-11-2025.pdf",
+      "sha256": "c213e09e2164a1251a1e91ce4b94c84dee014e63918abfed7acffb2be247788c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221392/102519"
+    }
+  ],
+  "dockets": [
+    37028
+  ],
+  "document_id": 221392,
+  "filed_date": "2025-02-11",
+  "read": "2026-12-10"
+}

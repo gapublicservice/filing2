@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98486,
+      "bytes": 15743071,
+      "fetched": "2026-12-10T08:37:56+00:00",
+      "name": "trenton-level_3_ica_2_5_2024.pdf",
+      "sha256": "7842823fea73c6c6c73bb6a6e9466ea0eb3de0488592b38dcf3d480565c8a533",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/217/217328/98486.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217328/98486"
+    }
+  ],
+  "dockets": [
+    55576
+  ],
+  "document_id": 217328,
+  "filed_date": "2024-02-05",
+  "read": "2026-12-10"
+}

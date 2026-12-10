@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106684,
+      "bytes": 358396,
+      "fetched": "2026-12-10T05:40:03+00:00",
+      "name": "docket_16193_sharing_mechanism_report_02132026.zip",
+      "sha256": "c0a117dfc2225fdaa3267481024450c5299d4c9e56cd538ffb1314a9bcb69558",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225408/106684.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225408/106684"
+    }
+  ],
+  "dockets": [
+    16193
+  ],
+  "document_id": 225408,
+  "filed_date": "2026-02-13",
+  "read": "2026-12-10"
+}

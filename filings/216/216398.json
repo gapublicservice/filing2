@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97603,
+      "bytes": 164707,
+      "fetched": "2026-12-10T09:00:18+00:00",
+      "name": "gngs_3q2023_slamming_report_pdd.zip",
+      "sha256": "01cbc9b510f8403ad1ee8fa66834196377e4571a62061ed4f90600bede495bd0",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/216/216398/97603.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216398/97603"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 216398,
+  "filed_date": "2023-11-15",
+  "read": "2026-12-10"
+}

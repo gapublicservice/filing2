@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103181,
+      "bytes": 80078,
+      "fetched": "2026-12-10T06:54:16+00:00",
+      "name": "2025_-_town_square_carbon_offset_report.zip",
+      "sha256": "67432eceb0b8c6d0aad777ff18eb21cd57325502ce82c91042995ba3a44ad3c9",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222026/103181.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222026/103181"
+    }
+  ],
+  "dockets": [
+    41840,
+    45199
+  ],
+  "document_id": 222026,
+  "filed_date": "2025-03-26",
+  "read": "2026-12-10"
+}

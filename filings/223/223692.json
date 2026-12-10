@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104975,
+      "bytes": 517076,
+      "fetched": "2026-12-10T06:18:53+00:00",
+      "name": "Docket 4167 Annual ERC Report 08152025.pdf",
+      "sha256": "2ea517ef20201c27e436b1563805c0deae0be4fa6f567c22a264f590d04f0f29",
+      "text": "pdftotext",
+      "text_file": "text/223/223692/104975.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223692/104975"
+    }
+  ],
+  "dockets": [
+    4167
+  ],
+  "document_id": 223692,
+  "filed_date": "2025-08-15",
+  "read": "2026-12-10"
+}

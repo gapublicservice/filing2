@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106517,
+      "bytes": 570916,
+      "fetched": "2026-12-10T05:43:07+00:00",
+      "name": "form_556_decatur_carter_1_plus_acceptance.pdf",
+      "sha256": "d4681131f4209cf9c046d05516edcc52290243a40079b451b11d1920a0ca61f0",
+      "text": "pdftotext",
+      "text_file": "text/225/225251/106517.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225251/106517"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 225251,
+  "filed_date": "2026-01-29",
+  "read": "2026-12-10"
+}

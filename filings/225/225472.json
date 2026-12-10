@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106750,
+      "bytes": 209351,
+      "fetched": "2026-12-10T05:38:33+00:00",
+      "name": "Docket No. 3 Darien Order 2-18-26.docx",
+      "sha256": "01e64e31e677529f91745e576489009e333aab4c8fe61ff3b5b5e69f6400b7a5",
+      "text": "docx",
+      "text_file": "text/225/225472/106750.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225472/106750"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 225472,
+  "filed_date": "2026-02-18",
+  "read": "2026-12-10"
+}

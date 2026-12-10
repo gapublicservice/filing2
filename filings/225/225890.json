@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107175,
+      "bytes": 210174,
+      "fetched": "2026-12-10T05:29:35+00:00",
+      "name": "56906 LTS Telecommunications Services Inc 03-17-2026.docx",
+      "sha256": "7b57b6f9ba0ee1e9f9af599aadd38ae48f384ff3cdef70a998d5ad0fe3b2d5a6",
+      "text": "docx",
+      "text_file": "text/225/225890/107175.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225890/107175"
+    },
+    {
+      "attachment_id": 107176,
+      "bytes": 660429,
+      "fetched": "2026-12-10T05:29:37+00:00",
+      "name": "225890.pdf",
+      "sha256": "f7c0b7dbc5b45bf9e8785652455ffc67edc47bac98ea2cbecb4930372c02da85",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225890/107176"
+    }
+  ],
+  "dockets": [
+    56906
+  ],
+  "document_id": 225890,
+  "filed_date": "2026-03-17",
+  "read": "2026-12-10"
+}

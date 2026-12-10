@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109700,
+      "bytes": 55808,
+      "fetched": "2026-12-10T04:27:10+00:00",
+      "name": "30_day_voip_submission_ga_lyon_cobbb.doc",
+      "sha256": "2deb261fe9592853522786e19b37fa676744270ada39e5204a05e623b3ab7235",
+      "text": "doc (antiword)",
+      "text_file": "text/228/228431/109700.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228431/109700"
+    },
+    {
+      "attachment_id": 109702,
+      "bytes": 66106,
+      "fetched": "2026-12-10T04:27:12+00:00",
+      "name": "30_day_voip_submission_ga_lyon_cobbb.pdf",
+      "sha256": "569ff8b89887a1527cbffdef47445f8f54a07fa5e79b610c96bd75dd5c2bc9e0",
+      "text": "pdftotext",
+      "text_file": "text/228/228431/109702.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228431/109702"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 228431,
+  "filed_date": "2026-09-15",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107795,
+      "bytes": 68685,
+      "fetched": "2026-12-10T05:17:33+00:00",
+      "name": "Gas South Pricing Form -May 2026.docx",
+      "sha256": "2950de3c90ea284a421d7a22d116b9ac44c3071159bc5a335a18484cf9ff1ca9",
+      "text": "docx",
+      "text_file": "text/226/226489/107795.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226489/107795"
+    },
+    {
+      "attachment_id": 107796,
+      "bytes": 627093,
+      "fetched": "2026-12-10T05:17:35+00:00",
+      "name": "Letter May 2026 Pricing.docx",
+      "sha256": "d135cda8cfba0f24ab82a0db61c83b6ed76b80adb4a580cde5c7a0c0337ce845",
+      "text": "docx",
+      "text_file": "text/226/226489/107796.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226489/107796"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 226489,
+  "filed_date": "2026-05-05",
+  "read": "2026-12-10"
+}

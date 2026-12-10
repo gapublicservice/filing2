@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105533,
+      "bytes": 647064,
+      "fetched": "2026-12-10T06:06:56+00:00",
+      "name": "axpo_u_s__llc_-_testimony_of_peter_davies_and_kamal_khoury_before_the_georgia_psc.zip",
+      "sha256": "7e868a44cbd1d122d77fcf9f914978270f0dc75dba5b525df0aef24ee59027b2",
+      "text": "zip (2 read)",
+      "text_file": "text/224/224226/105533.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224226/105533"
+    }
+  ],
+  "dockets": [
+    56293
+  ],
+  "document_id": 224226,
+  "filed_date": "2025-10-14",
+  "read": "2026-12-10"
+}

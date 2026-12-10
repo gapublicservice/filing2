@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109707,
+      "bytes": 101531,
+      "fetched": "2026-12-10T04:27:01+00:00",
+      "name": "public_disclosure_-_scana_-_dn_55356_-_p_18_2_-_2026_july_report.zip",
+      "sha256": "ab4fee5ea9108de995d1984fe9f1d5a59b427cf765fe4579e222fcc6bec0176b",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/228/228435/109707.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228435/109707"
+    },
+    {
+      "attachment_id": 109709,
+      "bytes": 43959,
+      "fetched": "2026-12-10T04:27:02+00:00",
+      "name": "Filing Letter - SCANA - DN 55356 - P 18.2 - July 2026 Report.pdf",
+      "sha256": "c13d897e9384c4490067bd96b973a3dfa3c94054906da661512c6bfc55897944",
+      "text": "pdftotext",
+      "text_file": "text/228/228435/109709.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228435/109709"
+    }
+  ],
+  "dockets": [
+    55356
+  ],
+  "document_id": 228435,
+  "filed_date": "2026-09-15",
+  "read": "2026-12-10"
+}

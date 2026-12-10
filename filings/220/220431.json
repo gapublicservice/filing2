@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101614,
+      "bytes": 169541,
+      "fetched": "2026-12-10T07:29:06+00:00",
+      "name": "dkt_43107_q3_2024_redi_csii_report.zip",
+      "sha256": "6b5d454f2c802927cd03f1144744549ae8df8247cc387bc8784d8ddb02cb7f8a",
+      "text": "zip (3 read)",
+      "text_file": "text/220/220431/101614.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220431/101614"
+    }
+  ],
+  "dockets": [
+    43107
+  ],
+  "document_id": 220431,
+  "filed_date": "2024-11-15",
+  "read": "2026-12-10"
+}

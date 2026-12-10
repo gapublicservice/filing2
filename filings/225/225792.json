@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107260,
+      "bytes": 959168,
+      "fetched": "2026-12-10T05:31:57+00:00",
+      "name": "DN37099-225792 JS25-035 Comp Insp with_written rept_Waynesboro Insp Rept Filed 3-12-2026.pdf",
+      "sha256": "fcabc300df2d8d3ee4d1ebe62ceb99e8df41cbe167c6eb080b0b0a2512f63184",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225792/107260"
+    }
+  ],
+  "dockets": [
+    37099
+  ],
+  "document_id": 225792,
+  "filed_date": "2026-03-12",
+  "read": "2026-12-10"
+}

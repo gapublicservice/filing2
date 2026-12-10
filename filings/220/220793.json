@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101979,
+      "bytes": 881467,
+      "fetched": "2026-12-10T07:18:43+00:00",
+      "name": "dn_42959_supplemental_tariff_filing_-_curtailment_plan_pdfs.zip",
+      "sha256": "44e47deadf7c8c351878f9d7a431f3587e58e1e41b5eb7041ec16727b2301801",
+      "text": "zip (4 read)",
+      "text_file": "text/220/220793/101979.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220793/101979"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 220793,
+  "filed_date": "2024-12-23",
+  "read": "2026-12-10"
+}

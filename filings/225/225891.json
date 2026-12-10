@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107177,
+      "bytes": 208414,
+      "fetched": "2026-12-10T05:29:34+00:00",
+      "name": "inteletel_llc_ga_contact_and_escalation_information_update_clec_ilec.pdf",
+      "sha256": "90206c142971615aaa2fc9cd849287e2d434cee52ee7bd4737a6b10e78e6ec40",
+      "text": "pdftotext",
+      "text_file": "text/225/225891/107177.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225891/107177"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225891,
+  "filed_date": "2026-03-17",
+  "read": "2026-12-10"
+}

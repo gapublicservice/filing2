@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101000,
+      "bytes": 23471,
+      "fetched": "2026-12-10T07:42:51+00:00",
+      "name": "dn15296_gngs_withdrawal_of_its_request_for_oral_argument.docx",
+      "sha256": "664bbf68ef03a15f3e7df642084d2c1cb6db9be2ddf9f954f600972186f1b288",
+      "text": "docx",
+      "text_file": "text/219/219837/101000.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219837/101000"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 219837,
+  "filed_date": "2024-09-05",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102087,
+      "bytes": 3402373,
+      "fetched": "2026-12-10T07:16:07+00:00",
+      "name": "agls_revised_2025_annual_gram_filing_update_-_attachment_a_3.zip",
+      "sha256": "f576ecda18a92c83cffc043477acc53ed3a44b1393ad01a2a8001bef41351788",
+      "text": "zip (3 read)",
+      "text_file": "text/220/220906/102087.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220906/102087"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 220906,
+  "filed_date": "2025-01-09",
+  "read": "2026-12-10"
+}

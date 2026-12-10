@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104424,
+      "bytes": 601232,
+      "fetched": "2026-12-10T06:30:24+00:00",
+      "name": "DN37070-223138 RS23-035 Monroe Insp Rpt Filed 6-26-2025.pdf",
+      "sha256": "7d7ac5ad5ccba5bccf590d518453a093ad994023f62223a059e257c8998057f6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223138/104424"
+    }
+  ],
+  "dockets": [
+    37070
+  ],
+  "document_id": 223138,
+  "filed_date": "2025-06-26",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108522,
+      "bytes": 1230265,
+      "fetched": "2026-12-10T05:00:15+00:00",
+      "name": "clec_l-0289_cancellation_request.pdf",
+      "sha256": "31372fa848eb2d7d9c45661990d56d8d99726e0b4758d513f9b9d7e03bacf321",
+      "text": "pdftotext",
+      "text_file": "text/227/227282/108522.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227282/108522"
+    }
+  ],
+  "dockets": [
+    14804
+  ],
+  "document_id": 227282,
+  "filed_date": "2026-07-17",
+  "read": "2026-12-10"
+}

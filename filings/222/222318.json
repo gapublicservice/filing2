@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103519,
+      "bytes": 945283,
+      "fetched": "2026-12-10T06:47:45+00:00",
+      "name": "DN37077-222318 JS24-009 Quitman Follow-Up Filed 4-17-2025.pdf",
+      "sha256": "3f0b04a64eef0a3c763bef8390e0d314be6c4e0b3c23f2f63afe8c8e399a560f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222318/103519"
+    }
+  ],
+  "dockets": [
+    37077
+  ],
+  "document_id": 222318,
+  "filed_date": "2025-04-17",
+  "read": "2026-12-10"
+}

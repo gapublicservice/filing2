@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105218,
+      "bytes": 1094497,
+      "fetched": "2026-12-10T06:13:55+00:00",
+      "name": "iq_fiber_ga_llc_georgia_corporate_restructuring_notice.pdf",
+      "sha256": "763fadf6c2f49d8865bd2cbc3cbb5389c6cad283652dbf9c0210dddae7cd62a6",
+      "text": "pdftotext",
+      "text_file": "text/223/223897/105218.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223897/105218"
+    }
+  ],
+  "dockets": [
+    55770,
+    55771
+  ],
+  "document_id": 223897,
+  "filed_date": "2025-09-08",
+  "read": "2026-12-10"
+}

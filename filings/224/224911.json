@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106147,
+      "bytes": 12078783,
+      "fetched": "2026-12-10T05:50:48+00:00",
+      "name": "pd_gasauthority_peach_certificate_amend_2025_v3_11_30_25_002.zip",
+      "sha256": "e21130244cd609932f2dc47462f1a106300dac0d8490b743ae01f0e3664a66e4",
+      "text": "not read yet: zip (4 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/224/224911/106147.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224911/106147"
+    }
+  ],
+  "dockets": [
+    29313,
+    30339
+  ],
+  "document_id": 224911,
+  "filed_date": "2025-12-18",
+  "read": "2026-12-10"
+}

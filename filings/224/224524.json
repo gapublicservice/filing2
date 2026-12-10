@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105781,
+      "bytes": 88566,
+      "fetched": "2026-12-10T06:00:20+00:00",
+      "name": "request_for_trasfer_matthews_road (1).pdf",
+      "sha256": "2be9e109a42e87ff2c0e221bc226bff83d1f1388fb39c633da59ff8a933ace52",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224524/105781"
+    }
+  ],
+  "dockets": [
+    56670
+  ],
+  "document_id": 224524,
+  "filed_date": "2025-11-14",
+  "read": "2026-12-10"
+}

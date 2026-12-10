@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102011,
+      "bytes": 163153,
+      "fetched": "2026-12-10T07:18:00+00:00",
+      "name": "ga_windstream_nuvox_llc_aos_withdrawal.pdf",
+      "sha256": "660efc8693f0eba4f06167a3e6a3d55bea86fddb86712b599abec567b90b57a3",
+      "text": "pdftotext",
+      "text_file": "text/220/220825/102011.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220825/102011"
+    }
+  ],
+  "dockets": [
+    19922
+  ],
+  "document_id": 220825,
+  "filed_date": "2025-01-03",
+  "read": "2026-12-10"
+}

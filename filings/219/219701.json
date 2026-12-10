@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100776,
+      "bytes": 440290,
+      "fetched": "2026-12-10T07:46:48+00:00",
+      "name": "sumter_emc_filing_cover_letter.pdf",
+      "sha256": "ff2e8a05dd5646f192ef3255fc8663428440b66dcb8411b5aacf7e1d1e4e0ce7",
+      "text": "pdftotext",
+      "text_file": "text/219/219701/100776.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219701/100776"
+    }
+  ],
+  "dockets": [
+    55930
+  ],
+  "document_id": 219701,
+  "filed_date": "2024-08-16",
+  "read": "2026-12-10"
+}

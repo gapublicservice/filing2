@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109542,
+      "bytes": 126396,
+      "fetched": "2026-12-10T04:38:10+00:00",
+      "name": "agl_price_filing_9_01_26_-_9_30_26.zip",
+      "sha256": "1dc94364315bdcac8cf3447812431eda2dab8d08ecc7a9ecedcd1892346ab086",
+      "text": "zip (2 read)",
+      "text_file": "text/228/228318/109542.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228318/109542"
+    },
+    {
+      "attachment_id": 109556,
+      "bytes": 34423,
+      "fetched": "2026-12-10T04:38:12+00:00",
+      "name": "Constellation - AGL Filing 9.01.26 - 9.30.26 _ 9.03.26 (002).docx",
+      "sha256": "617a4baa17a13f9ca0467407023d9b8d1d82d0012ec01f9a06666a2b38c48953",
+      "text": "docx",
+      "text_file": "text/228/228318/109556.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228318/109556"
+    },
+    {
+      "attachment_id": 109557,
+      "bytes": 44088,
+      "fetched": "2026-12-10T04:38:13+00:00",
+      "name": "Constellation - AGL Filing 9.01.26 - 9.30.26 _ 9.03.26 (002).pdf",
+      "sha256": "f1d53e07d23f70aef96aa5a564dafeefec2a1da17cdda03e413f73595a9437ad",
+      "text": "pdftotext",
+      "text_file": "text/228/228318/109557.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228318/109557"
+    }
+  ],
+  "dockets": [
+    25425
+  ],
+  "document_id": 228318,
+  "filed_date": "2026-09-08",
+  "read": "2026-12-10"
+}

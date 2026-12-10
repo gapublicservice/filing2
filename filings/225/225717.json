@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106998,
+      "bytes": 596838,
+      "fetched": "2026-12-10T05:33:33+00:00",
+      "name": "ncic_contact_and_escalation_information_update.pdf",
+      "sha256": "e1974799f43185582c057a29706db806c09d1b176ba39f05035ed391cceed59b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225717/106998"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225717,
+  "filed_date": "2026-03-06",
+  "read": "2026-12-10"
+}

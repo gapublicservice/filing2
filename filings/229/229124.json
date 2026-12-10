@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110045,
+      "bytes": 251510,
+      "fetched": "2026-12-10T04:15:54+00:00",
+      "name": "STF-PIA-2.DR-56818 & 56819.docx",
+      "sha256": "91a46b8a4ce0d10e89dfd004efbe6a919809c406e5fb49298954c02cae5d82a2",
+      "text": "docx",
+      "text_file": "text/229/229124/110045.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229124/110045"
+    }
+  ],
+  "dockets": [
+    56818,
+    56819
+  ],
+  "document_id": 229124,
+  "filed_date": "2026-10-14",
+  "read": "2026-12-10"
+}

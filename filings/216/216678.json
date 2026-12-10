@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97886,
+      "bytes": 137895,
+      "fetched": "2026-12-10T08:52:28+00:00",
+      "name": "QF19-361 Bibb Jones Solar FINAL.pdf",
+      "sha256": "ff7f6bd2cad7fa9dcacee8a187870a3dd289ecc0bea484a3496317f666873565",
+      "text": "pdftotext",
+      "text_file": "text/216/216678/97886.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216678/97886"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216678,
+  "filed_date": "2023-12-08",
+  "read": "2026-12-10"
+}

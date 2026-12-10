@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102907,
+      "bytes": 229073,
+      "fetched": "2026-12-10T06:58:41+00:00",
+      "name": "operator_response_form_-_dj24-037_bowman_030725.pdf",
+      "sha256": "c439f93922f139ccf5e58e2f57fa5c44062c23e89c4b6d1fe333a86df40a6ef2",
+      "text": "pdftotext",
+      "text_file": "text/221/221781/102907.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221781/102907"
+    }
+  ],
+  "dockets": [
+    37028
+  ],
+  "document_id": 221781,
+  "filed_date": "2025-03-11",
+  "read": "2026-12-10"
+}

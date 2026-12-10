@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98351,
+      "bytes": 178126,
+      "fetched": "2026-12-10T08:41:51+00:00",
+      "name": "32235_filing_letter-012324.pdf",
+      "sha256": "7b6df6cfc3a9c9f2ffde679151b17331c05426af537e0b593e60bf29d7797a29",
+      "text": "pdftotext",
+      "text_file": "text/217/217154/98351.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217154/98351"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 217154,
+  "filed_date": "2024-01-23",
+  "read": "2026-12-10"
+}

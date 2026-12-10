@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100960,
+      "bytes": 172446,
+      "fetched": "2026-12-10T07:43:54+00:00",
+      "name": "all_source_capacity_rfp_-_eval_team_list_11_revision.zip",
+      "sha256": "4f6ba6be4cb8464ecb31fdf7d831391c2795b1abf356b31f9ea4c125e851cdb7",
+      "text": "zip (4 read)",
+      "text_file": "text/219/219805/100960.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219805/100960"
+    }
+  ],
+  "dockets": [
+    55268
+  ],
+  "document_id": 219805,
+  "filed_date": "2024-09-03",
+  "read": "2026-12-10"
+}

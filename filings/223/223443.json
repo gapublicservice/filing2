@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104656,
+      "bytes": 1169507,
+      "fetched": "2026-12-10T06:24:06+00:00",
+      "name": "dn_56178_liberty_gsp_2025-2026_testimony_and_petition_update.zip",
+      "sha256": "8ea06c0184e63df1c0797814d8a598fff4aab988776e9783da733831830f5508",
+      "text": "zip (8 read)",
+      "text_file": "text/223/223443/104656.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223443/104656"
+    }
+  ],
+  "dockets": [
+    56178
+  ],
+  "document_id": 223443,
+  "filed_date": "2025-07-22",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99253,
+      "bytes": 161530,
+      "fetched": "2026-12-10T08:19:54+00:00",
+      "name": "operator_response_form-dl23-021-hawkinsville-oq.pdf",
+      "sha256": "3f62968e64e07a604b218feaf324292ee7665d3fb87e2a56b71898ca78419555",
+      "text": "pdftotext",
+      "text_file": "text/218/218231/99253.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218231/99253"
+    }
+  ],
+  "dockets": [
+    37058
+  ],
+  "document_id": 218231,
+  "filed_date": "2024-04-03",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104986,
+      "bytes": 680610,
+      "fetched": "2026-12-10T06:18:34+00:00",
+      "name": "etc_annual_certification_2025.pdf",
+      "sha256": "9640eee32fe110b0e2278b13d10dbdad15a39f710697f4e4a7294a88fc60e407",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223706/104986"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 223706,
+  "filed_date": "2025-08-15",
+  "read": "2026-12-10"
+}

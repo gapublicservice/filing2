@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103506,
+      "bytes": 1025903,
+      "fetched": "2026-12-10T06:48:03+00:00",
+      "name": "DN37048-222306 JS24-005 Dublin DIMP Insp Filed 4-17-2025.pdf",
+      "sha256": "a14159ded176c8c09376644c52f1b662908feb9bad511035f17885bd55db2a53",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222306/103506"
+    }
+  ],
+  "dockets": [
+    37048
+  ],
+  "document_id": 222306,
+  "filed_date": "2025-04-17",
+  "read": "2026-12-10"
+}

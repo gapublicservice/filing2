@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107369,
+      "bytes": 232774,
+      "fetched": "2026-12-10T05:26:48+00:00",
+      "name": "public_filing_for_application_of_liveoak_fiber_llc_-_georgia_psc_onlinefiling_03272026.pdf",
+      "sha256": "1073d8f24c8d11cd4afc73d1ccffd600ddd3cb3de284b091c47e651a1e82a898",
+      "text": "pdftotext",
+      "text_file": "text/226/226036/107369.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226036/107369"
+    }
+  ],
+  "dockets": [
+    45085
+  ],
+  "document_id": 226036,
+  "filed_date": "2026-03-30",
+  "read": "2026-12-10"
+}

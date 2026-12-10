@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105632,
+      "bytes": 343626,
+      "fetched": "2026-12-10T06:04:21+00:00",
+      "name": "snapping_shoals_emc_financing_cfc_oct_2025.pdf",
+      "sha256": "2312fac769465ecb537df3c474b3490d62200da8e703e3130390a2bc2947fdd0",
+      "text": "pdftotext",
+      "text_file": "text/224/224340/105632.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224340/105632"
+    }
+  ],
+  "dockets": [
+    56663
+  ],
+  "document_id": 224340,
+  "filed_date": "2025-10-27",
+  "read": "2026-12-10"
+}

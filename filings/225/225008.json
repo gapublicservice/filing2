@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106276,
+      "bytes": 210235,
+      "fetched": "2026-12-10T05:48:03+00:00",
+      "name": "56676 Clearly IP Inc 01-06-2026.docx",
+      "sha256": "ae98a41133ef89202e179947e6fac0605f6295db2be2854f9aaf36e4299cf86a",
+      "text": "docx",
+      "text_file": "text/225/225008/106276.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225008/106276"
+    },
+    {
+      "attachment_id": 106277,
+      "bytes": 659161,
+      "fetched": "2026-12-10T05:48:05+00:00",
+      "name": "225008.pdf",
+      "sha256": "e13368602c09cdf3ea3bbff8c5d60e692e530cc25209ba80d684a32127f195d2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225008/106277"
+    }
+  ],
+  "dockets": [
+    56676
+  ],
+  "document_id": 225008,
+  "filed_date": "2026-01-06",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105563,
+      "bytes": 2540424,
+      "fetched": "2026-12-10T06:05:44+00:00",
+      "name": "jemc_transfer_trinity_station_signed_sdh_002_ga_power_signed.pdf",
+      "sha256": "18591f24d0dc8590649c82f52a6af9a63fdff691594ed398cd8a962ca7ca753d",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/224/224280/105563.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224280/105563"
+    }
+  ],
+  "dockets": [
+    56648
+  ],
+  "document_id": 224280,
+  "filed_date": "2025-10-16",
+  "read": "2026-12-10"
+}

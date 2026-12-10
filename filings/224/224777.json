@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106015,
+      "bytes": 25160777,
+      "fetched": "2026-12-10T05:54:37+00:00",
+      "name": "comsouth_and_bandwidth_-_gpsc_ica_filing_-_2025-12-10 (1).pdf",
+      "sha256": "374140392b25bbbf1f8ef2a8395a817acae88ed38382686e399c05c94b79f705",
+      "text": "pdftotext",
+      "text_file": "text/224/224777/106015.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224777/106015"
+    }
+  ],
+  "dockets": [
+    56724
+  ],
+  "document_id": 224777,
+  "filed_date": "2025-12-10",
+  "read": "2026-12-10"
+}

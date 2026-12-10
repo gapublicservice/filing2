@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103481,
+      "bytes": 690838,
+      "fetched": "2026-12-10T06:47:28+00:00",
+      "name": "ga_psc_dba_notice_e-filing_4_17_25.pdf",
+      "sha256": "9b2fa62adab46c6c9265f1a483b2f5d9e007625bb319820cd8aef3c5b99d42cc",
+      "text": "pdftotext",
+      "text_file": "text/222/222328/103481.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222328/103481"
+    }
+  ],
+  "dockets": [
+    26978
+  ],
+  "document_id": 222328,
+  "filed_date": "2025-04-17",
+  "read": "2026-12-10"
+}

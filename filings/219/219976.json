@@ -1,0 +1,23 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101093,
+      "bytes": 143479,
+      "fetched": "2026-12-10T07:39:38+00:00",
+      "name": "grantville_pet_to_intervene_meriwether_cwsp_dep_09_17_24.zip",
+      "sha256": "60b207343658f1e13fac98cf763aeae3c3229a17106a2a6e90a38d478c1814bb",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/219/219976/101093.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219976/101093"
+    }
+  ],
+  "dockets": [
+    29309,
+    30300,
+    41159
+  ],
+  "document_id": 219976,
+  "filed_date": "2024-09-17",
+  "read": "2026-12-10"
+}

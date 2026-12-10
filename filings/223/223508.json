@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104733,
+      "bytes": 1485835,
+      "fetched": "2026-12-10T06:22:27+00:00",
+      "name": "responses_to_17th_drs.zip",
+      "sha256": "5c0794e1bb02649de0f73d5f1bd8d8610c796e66f7c7672c5dc3a83d57dcd966",
+      "text": "zip (3 read)",
+      "text_file": "text/223/223508/104733.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223508/104733"
+    },
+    {
+      "attachment_id": 104735,
+      "bytes": 2775869,
+      "fetched": "2026-12-10T06:22:28+00:00",
+      "name": "222286.pdf",
+      "sha256": "811d8a9fac66eb17570e5758747f2bc667ac34e2ba0d60837271345ae868aa79",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223508/104735"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 223508,
+  "filed_date": "2025-08-01",
+  "read": "2026-12-10"
+}

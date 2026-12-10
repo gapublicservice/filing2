@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110232,
+      "bytes": 208866,
+      "fetched": "2026-12-10T04:06:09+00:00",
+      "name": "57408 Carroll EMC Order.docx",
+      "sha256": "ce7350e9fc0142fe6eb87315856cd03adbe106ea258d012f2987385278d0b6f2",
+      "text": "docx",
+      "text_file": "text/229/229364/110232.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229364/110232"
+    }
+  ],
+  "dockets": [
+    57408
+  ],
+  "document_id": 229364,
+  "filed_date": "2026-11-06",
+  "read": "2026-12-10"
+}

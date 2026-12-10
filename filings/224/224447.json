@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105734,
+      "bytes": 269030,
+      "fetched": "2026-12-10T06:01:39+00:00",
+      "name": "ga36946assurancesemiannuallifelinerpt110725.pdf",
+      "sha256": "8985a683917eee4d69d8aeccae7833d73f33431b319518f01520c93ee2b623f7",
+      "text": "pdftotext",
+      "text_file": "text/224/224447/105734.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224447/105734"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 224447,
+  "filed_date": "2025-11-07",
+  "read": "2026-12-10"
+}

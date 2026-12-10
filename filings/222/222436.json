@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103693,
+      "bytes": 428926,
+      "fetched": "2026-12-10T06:45:34+00:00",
+      "name": "DN39513-222436 JH24-016 Tenaska Public Awareness Insp Filed 5-1-2025.pdf",
+      "sha256": "36b7b47f89224c8091b49a08659e3bccc2530f732efd7057b1f639da6ad4713b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222436/103693"
+    }
+  ],
+  "dockets": [
+    39513
+  ],
+  "document_id": 222436,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

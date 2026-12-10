@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100831,
+      "bytes": 228484,
+      "fetched": "2026-12-10T07:46:04+00:00",
+      "name": "Final 45084 55268 Order Approving SELC Motion for Reconsideration _jk JB (002).docx",
+      "sha256": "bbc3b645133109d69ef1b6ff8752ddc191599108d08546137784115665cab3a8",
+      "text": "docx",
+      "text_file": "text/219/219724/100831.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219724/100831"
+    },
+    {
+      "attachment_id": 100832,
+      "bytes": 1472415,
+      "fetched": "2026-12-10T07:46:06+00:00",
+      "name": "219724.pdf",
+      "sha256": "9a69522b53e2fa8fc8d330308f4373eca2f413704ed609dca213d6440e75dbd3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219724/100832"
+    }
+  ],
+  "dockets": [
+    45084,
+    55268
+  ],
+  "document_id": 219724,
+  "filed_date": "2024-08-21",
+  "read": "2026-12-10"
+}

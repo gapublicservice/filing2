@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102097,
+      "bytes": 40479,
+      "fetched": "2026-12-10T07:15:47+00:00",
+      "name": "progressive_rural_form_555_certification.pdf",
+      "sha256": "76a699b9d79e9ab620b792a309d1bb87d425b41c173fa095db9370216eb51c40",
+      "text": "pdftotext",
+      "text_file": "text/220/220916/102097.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220916/102097"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 220916,
+  "filed_date": "2025-01-09",
+  "read": "2026-12-10"
+}

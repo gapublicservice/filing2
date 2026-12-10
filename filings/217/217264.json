@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98434,
+      "bytes": 161572,
+      "fetched": "2026-12-10T08:39:23+00:00",
+      "name": "fcc_form_555_camden_telephone_telegraph_company_inc.pdf",
+      "sha256": "d1856ec73ddde966cdd76242492c3518aac0b4999113b237f85a74b207b27eac",
+      "text": "pdftotext",
+      "text_file": "text/217/217264/98434.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217264/98434"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217264,
+  "filed_date": "2024-01-31",
+  "read": "2026-12-10"
+}

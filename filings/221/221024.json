@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102206,
+      "bytes": 33280,
+      "fetched": "2026-12-10T07:13:10+00:00",
+      "name": "tempo_telecom_llc_etc_carrier_lifeline_subscriber_count_-12_2024.xls",
+      "sha256": "20fd5945bbc905eec0e2d1bc1106f28eb32416ae6d665e3609bdab3b0b9bc109",
+      "text": "not read: .xls",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221024/102206"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 221024,
+  "filed_date": "2025-01-16",
+  "read": "2026-12-10"
+}

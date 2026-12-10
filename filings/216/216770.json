@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97982,
+      "bytes": 2359550,
+      "fetched": "2026-12-10T08:50:21+00:00",
+      "name": "public_-_camden_telephone_and_telegraph_co_2023_uaf_filing_docket_no_32235.zip",
+      "sha256": "46a98495876dc4042435c203642760f81d91e37410de847e5ee1a207f042c691",
+      "text": "not read yet: zip (9 read; 2 not read: 2 scanned PDF, OCR time used up; 7 trade-secret-marked files skipped)",
+      "text_file": "text/216/216770/97982.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216770/97982"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 216770,
+  "filed_date": "2023-12-15",
+  "read": "2026-12-10"
+}

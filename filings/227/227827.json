@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109105,
+      "bytes": 167265,
+      "fetched": "2026-12-10T04:48:06+00:00",
+      "name": "cogen_spp_jul_2026.zip",
+      "sha256": "6bd590b28213aa7b94fdc8ca0843e73388d123341639058d962b2f59a32c77c1",
+      "text": "zip (3 read)",
+      "text_file": "text/227/227827/109105.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227827/109105"
+    },
+    {
+      "attachment_id": 109106,
+      "bytes": 33618,
+      "fetched": "2026-12-10T04:48:07+00:00",
+      "name": "Cogen Cover Ltr.docx",
+      "sha256": "6cd0858adc00d17858b7967b8368bfa6648d9127f4f62c83c6d50c060fd1346c",
+      "text": "docx",
+      "text_file": "text/227/227827/109106.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227827/109106"
+    },
+    {
+      "attachment_id": 109107,
+      "bytes": 35051,
+      "fetched": "2026-12-10T04:48:09+00:00",
+      "name": "Cogen Cover Ltr.pdf",
+      "sha256": "34303c375da7c7a0ff43beaa917e200781e2e4acdd6997b8873675567ddcdf86",
+      "text": "pdftotext",
+      "text_file": "text/227/227827/109107.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227827/109107"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 227827,
+  "filed_date": "2026-08-19",
+  "read": "2026-12-10"
+}

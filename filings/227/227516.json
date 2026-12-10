@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108782,
+      "bytes": 118625,
+      "fetched": "2026-12-10T04:55:28+00:00",
+      "name": "ga-20_post-closing_notice.zip",
+      "sha256": "802d4238513cf7cd1223f453602c32d27d8b439804ce3d7ad7845ec77443e91d",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/227/227516/108782.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227516/108782"
+    },
+    {
+      "attachment_id": 108789,
+      "bytes": 52235,
+      "fetched": "2026-12-10T04:55:29+00:00",
+      "name": "GA - 20 post-closing Notice (1).pdf",
+      "sha256": "656f3a525db5052dad6b3d889b1e6d4c14aecafbee2775d418a566d531365b79",
+      "text": "pdftotext",
+      "text_file": "text/227/227516/108789.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227516/108789"
+    },
+    {
+      "attachment_id": 108790,
+      "bytes": 31008,
+      "fetched": "2026-12-10T04:55:31+00:00",
+      "name": "GA - 20 post-closing Notice (1).docx",
+      "sha256": "dc67aca4897ca64f299e60057c952ead2ee903c5d4680a9baa0152ac1d42133e",
+      "text": "docx",
+      "text_file": "text/227/227516/108790.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227516/108790"
+    }
+  ],
+  "dockets": [
+    12815
+  ],
+  "document_id": 227516,
+  "filed_date": "2026-08-06",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101696,
+      "bytes": 490888,
+      "fetched": "2026-12-10T07:25:32+00:00",
+      "name": "tpa_holly_oaks_subdivision_cawana_rd_statesboro.pdf",
+      "sha256": "5ca28f7128f22f374264c76cdf9ff2ad7580dc33b828666ec5b11aca9be9bc89",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/220/220507/101696.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220507/101696"
+    }
+  ],
+  "dockets": [
+    56010
+  ],
+  "document_id": 220507,
+  "filed_date": "2024-11-22",
+  "read": "2026-12-10"
+}

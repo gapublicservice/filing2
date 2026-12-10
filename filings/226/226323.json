@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107671,
+      "bytes": 568415,
+      "fetched": "2026-12-10T05:21:01+00:00",
+      "name": "dn37026-226323 JJ25-020 Bainbridge OQ Protocol 9 Insp Rept Filed 4-22-2026.pdf",
+      "sha256": "a663f987cc7abe7de1e97e9e4a9335a77cc92ac029967cd18fa0a191aa33fce2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226323/107671"
+    }
+  ],
+  "dockets": [
+    37026
+  ],
+  "document_id": 226323,
+  "filed_date": "2026-04-22",
+  "read": "2026-12-10"
+}

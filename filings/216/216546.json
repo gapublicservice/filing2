@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97776,
+      "bytes": 102171,
+      "fetched": "2026-12-10T08:56:58+00:00",
+      "name": "comsouth_-_docket_32235_hb_168_local_rate_increase_compliance_filing_12-1-23.zip",
+      "sha256": "7fbf7333a2c49396af275d6f1991b7cb7c2c9896077e4f8284e9f84282684104",
+      "text": "zip (2 read)",
+      "text_file": "text/216/216546/97776.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216546/97776"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 216546,
+  "filed_date": "2023-12-01",
+  "read": "2026-12-10"
+}

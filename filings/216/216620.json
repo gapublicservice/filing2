@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97829,
+      "bytes": 206771,
+      "fetched": "2026-12-10T08:55:15+00:00",
+      "name": "Docket 55434 Hart Tariff ORDER 12-5-23.docx",
+      "sha256": "6f4900903ceb969c7b66e56531249d2b77ef27bc8e29addf18e867a82d392c00",
+      "text": "docx",
+      "text_file": "text/216/216620/97829.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216620/97829"
+    },
+    {
+      "attachment_id": 97830,
+      "bytes": 348039,
+      "fetched": "2026-12-10T08:55:16+00:00",
+      "name": "216620.pdf",
+      "sha256": "098dce3f66e2d47e87426dab2172c799877595ef35699434bb4694e5150fb8ae",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216620/97830"
+    }
+  ],
+  "dockets": [
+    55434
+  ],
+  "document_id": 216620,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104931,
+      "bytes": 218710,
+      "fetched": "2026-12-10T06:19:49+00:00",
+      "name": "56181 Stipulation Cover Letter.docx",
+      "sha256": "7a1269d3f0df2b6790956c0a523fb465fd17e30e35fb8963ca015e3dd2f6075a",
+      "text": "docx",
+      "text_file": "text/223/223636/104931.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223636/104931"
+    },
+    {
+      "attachment_id": 104932,
+      "bytes": 947451,
+      "fetched": "2026-12-10T06:19:50+00:00",
+      "name": "56181 CARES 2023 Certification Stipulation - Final - Fully Executed.pdf",
+      "sha256": "3540b12fabce6e3cf773181d9d8dd21a34d0210c5a74916fc387400c062023b8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223636/104932"
+    }
+  ],
+  "dockets": [
+    56181
+  ],
+  "document_id": 223636,
+  "filed_date": "2025-08-12",
+  "read": "2026-12-10"
+}

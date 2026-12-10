@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98843,
+      "bytes": 1415437,
+      "fetched": "2026-12-10T08:29:54+00:00",
+      "name": "walton_emc_natural_gas_-_docket_no__43820_-_application_for_leave_to_intervene.docx",
+      "sha256": "09df3df13f0e7e9ed9a2c4dbf5d3ea7a97aaac0536631fad9e38714c84416d34",
+      "text": "docx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217725/98843"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 217725,
+  "filed_date": "2024-02-27",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104443,
+      "bytes": 14658,
+      "fetched": "2026-12-10T06:28:48+00:00",
+      "name": "2025_ll_subcriber_report1.docx",
+      "sha256": "829a82f45e32a3fd3608d34ddedd83c7541f2d9a1486206c9a7b8306966db166",
+      "text": "docx",
+      "text_file": "text/223/223203/104443.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223203/104443"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 223203,
+  "filed_date": "2025-07-02",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98762,
+      "bytes": 137285,
+      "fetched": "2026-12-10T08:32:13+00:00",
+      "name": "QF19-116 Oil Dri Solar Final.pdf",
+      "sha256": "8ebfc24436cfdd1781093fbc1c08c30756d8c58a0c918c02eef2df07644bfa67",
+      "text": "pdftotext",
+      "text_file": "text/217/217625/98762.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217625/98762"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 217625,
+  "filed_date": "2024-02-19",
+  "read": "2026-12-10"
+}

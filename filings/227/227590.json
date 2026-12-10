@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108896,
+      "bytes": 316414,
+      "fetched": "2026-12-10T04:53:16+00:00",
+      "name": "Hypercube Networks.pdf",
+      "sha256": "9fa78c077226884ade4096e3ce66f78c14dc47b8460b5cbdaedde018dbd44d19",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/227/227590/108896.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227590/108896"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 227590,
+  "filed_date": "2026-08-13",
+  "read": "2026-12-10"
+}

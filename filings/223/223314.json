@@ -1,0 +1,27 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104541,
+      "bytes": 151836,
+      "fetched": "2026-12-10T06:26:59+00:00",
+      "name": "us_lec_of_georgia_llc_address_update.pdf",
+      "sha256": "5a03bd1e92ddf7228a091a010b2e07084a892972c872ea9dfd9def368befed84",
+      "text": "pdftotext",
+      "text_file": "text/223/223314/104541.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223314/104541"
+    }
+  ],
+  "dockets": [
+    7539,
+    7540,
+    10994,
+    11811,
+    16120,
+    16186,
+    23503
+  ],
+  "document_id": 223314,
+  "filed_date": "2025-07-10",
+  "read": "2026-12-10"
+}

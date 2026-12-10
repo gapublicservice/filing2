@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107438,
+      "bytes": 342744,
+      "fetched": "2026-12-10T05:25:21+00:00",
+      "name": "2025_planttel_ga_psc_filing.pdf",
+      "sha256": "2bc1f9a6d34cef79175e7b7e55b2007397e906ca74b9f3d7b721a6f277543aff",
+      "text": "pdftotext",
+      "text_file": "text/226/226102/107438.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226102/107438"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 226102,
+  "filed_date": "2026-04-01",
+  "read": "2026-12-10"
+}

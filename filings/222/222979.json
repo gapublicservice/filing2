@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104201,
+      "bytes": 818699,
+      "fetched": "2026-12-10T06:33:43+00:00",
+      "name": "psc_compliance_report_15296-u_may_2025_pd.zip",
+      "sha256": "60d9ce0b918ab1ea355ffbfc34105c68828c8a8cec87e530c330e81312a36727",
+      "text": "zip (3 read)",
+      "text_file": "text/222/222979/104201.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222979/104201"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 222979,
+  "filed_date": "2025-06-12",
+  "read": "2026-12-10"
+}

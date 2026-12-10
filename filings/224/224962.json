@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106217,
+      "bytes": 3464769,
+      "fetched": "2026-12-10T05:49:25+00:00",
+      "name": "semc_filing_of_tariffs_and_service_rules_regulations_-_jan__2026.zip",
+      "sha256": "1d038364f58b801994928f99456f8767365638f41b3888b459a2b76452ac4c4b",
+      "text": "zip (2 read)",
+      "text_file": "text/224/224962/106217.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224962/106217"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 224962,
+  "filed_date": "2025-12-31",
+  "read": "2026-12-10"
+}

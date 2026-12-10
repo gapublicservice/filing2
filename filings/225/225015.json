@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106290,
+      "bytes": 245872,
+      "fetched": "2026-12-10T05:47:53+00:00",
+      "name": "hart_form_555_filing.pdf",
+      "sha256": "7505c0b5e5cca7940fb0994a430e8b7cfca8318990e588827b799dc093f96e9c",
+      "text": "pdftotext",
+      "text_file": "text/225/225015/106290.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225015/106290"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225015,
+  "filed_date": "2026-01-07",
+  "read": "2026-12-10"
+}

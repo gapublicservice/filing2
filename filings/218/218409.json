@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99498,
+      "bytes": 50848,
+      "fetched": "2026-12-10T08:15:48+00:00",
+      "name": "georgia_contact_info_-_zayo_group_llc.docx",
+      "sha256": "906cd12885d0d585260e0a4477661bb49afb17e70548fd07eed7d28c2d07fad3",
+      "text": "docx",
+      "text_file": "text/218/218409/99498.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218409/99498"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 218409,
+  "filed_date": "2024-04-18",
+  "read": "2026-12-10"
+}

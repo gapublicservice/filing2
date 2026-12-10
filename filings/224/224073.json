@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105389,
+      "bytes": 140515,
+      "fetched": "2026-12-10T06:10:28+00:00",
+      "name": "ga_res_svcs_tariff_cover_letter_and_tariff_09262025a.pdf",
+      "sha256": "d4f3723de0cc94e7dd80c6ac97df4daf163947e51f2e52f5b9e0a3ac2ce18210",
+      "text": "pdftotext",
+      "text_file": "text/224/224073/105389.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224073/105389"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 224073,
+  "filed_date": "2025-09-26",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104574,
+      "bytes": 202682,
+      "fetched": "2026-12-10T06:26:12+00:00",
+      "name": "etc_quarterly_lifeline_non-usage_report_-_2025.pdf",
+      "sha256": "b03321bde52d35faeef1b8eb984abffda430314921a90f145488f040604aa539",
+      "text": "pdftotext",
+      "text_file": "text/223/223345/104574.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223345/104574"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 223345,
+  "filed_date": "2025-07-14",
+  "read": "2026-12-10"
+}

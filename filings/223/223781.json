@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105066,
+      "bytes": 642393,
+      "fetched": "2026-12-10T06:16:45+00:00",
+      "name": "letter_to_change_address_for_docket_21109.docx",
+      "sha256": "3b343fd15df3a883e6ea76e905bb744c0bcf72ac05c2035723fe38ed5d05dbe8",
+      "text": "docx",
+      "text_file": "text/223/223781/105066.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223781/105066"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 223781,
+  "filed_date": "2025-08-21",
+  "read": "2026-12-10"
+}

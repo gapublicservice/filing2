@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110079,
+      "bytes": 2252079,
+      "fetched": "2026-12-10T04:15:08+00:00",
+      "name": "cobb_emc_service_transfer_oct_2026.pdf",
+      "sha256": "99bfa136074adcb525d58008fc3884f2be759d2a4fbf532cd919c7070281e96a",
+      "text": "ocr (tesseract; 5 pages)",
+      "text_file": "text/229/229164/110079.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229164/110079"
+    }
+  ],
+  "dockets": [
+    57414
+  ],
+  "document_id": 229164,
+  "filed_date": "2026-10-16",
+  "read": "2026-12-10"
+}

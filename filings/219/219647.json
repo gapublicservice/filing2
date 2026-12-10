@@ -1,0 +1,64 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100711,
+      "bytes": 1279066,
+      "fetched": "2026-12-10T07:48:06+00:00",
+      "name": "44880-Staff Testimony & Exhibits-PD.pdf",
+      "sha256": "cc2e54378469c69d99e95062309cee26d46d403f01a0e95c1cec56eb0969816a",
+      "text": "pdftotext",
+      "text_file": "text/219/219647/100711.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219647/100711"
+    },
+    {
+      "attachment_id": 100712,
+      "bytes": 381774,
+      "fetched": "2026-12-10T07:48:08+00:00",
+      "name": "44880.COS.pdf",
+      "sha256": "ec999bef0c4944d2a7c20024416fac84a3fc5da5bd83609fea84934ba7d0a55c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219647/100712"
+    },
+    {
+      "attachment_id": 100713,
+      "bytes": 49096,
+      "fetched": "2026-12-10T07:48:09+00:00",
+      "name": "44880.Staff Biomass Certification Testimony- PD.docx",
+      "sha256": "210534b01628ee47fcd9844c1afe432276c62e6de71dfd0b52e695967e2c50d1",
+      "text": "docx",
+      "text_file": "text/219/219647/100713.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219647/100713"
+    },
+    {
+      "attachment_id": 100714,
+      "bytes": 37888,
+      "fetched": "2026-12-10T07:48:10+00:00",
+      "name": "44880.Staff Exhibit_BK-1.doc",
+      "sha256": "cc809409b50fe71a740949da9f74b7c671354cd2e962e0fc5764964bf15ade6a",
+      "text": "doc (antiword)",
+      "text_file": "text/219/219647/100714.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219647/100714"
+    },
+    {
+      "attachment_id": 100715,
+      "bytes": 16679,
+      "fetched": "2026-12-10T07:48:12+00:00",
+      "name": "44880.Staff Exhibit_BK-2.docx",
+      "sha256": "e908588d0bb1b3ad962a20e34f184d2a67d78d36095e191f7981f367be3088ad",
+      "text": "docx",
+      "text_file": "text/219/219647/100715.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219647/100715"
+    }
+  ],
+  "dockets": [
+    44880
+  ],
+  "document_id": 219647,
+  "filed_date": "2024-08-13",
+  "read": "2026-12-10"
+}

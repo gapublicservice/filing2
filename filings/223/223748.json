@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105028,
+      "bytes": 341616,
+      "fetched": "2026-12-10T06:17:36+00:00",
+      "name": "flint_emc_financing_cfc_aug_2025.pdf",
+      "sha256": "b3c5e4949a9e3bb713680bb8dd63d158cda23b680d6cefec636aafb127fe29d4",
+      "text": "pdftotext",
+      "text_file": "text/223/223748/105028.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223748/105028"
+    }
+  ],
+  "dockets": [
+    56386
+  ],
+  "document_id": 223748,
+  "filed_date": "2025-08-19",
+  "read": "2026-12-10"
+}

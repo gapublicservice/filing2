@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102798,
+      "bytes": 860431,
+      "fetched": "2026-12-10T07:02:13+00:00",
+      "name": "DN37103-221616 DL24-027 Wrens DIMP Filed 2-27-2025.pdf",
+      "sha256": "d5a9f2f5dd6607fe7360f08b8ebb57c077092b23bc74259294a6e71565749545",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221616/102798"
+    }
+  ],
+  "dockets": [
+    37103
+  ],
+  "document_id": 221616,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102170,
+      "bytes": 451417,
+      "fetched": "2026-12-10T07:14:03+00:00",
+      "name": "docket_12898_seasonal_rate_design_01152025.zip",
+      "sha256": "0a42ba13a08b97d8c530be717b23c56e015fd172cdcba8bccc42c2ab7cb47a59",
+      "text": "zip (3 read)",
+      "text_file": "text/220/220990/102170.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220990/102170"
+    }
+  ],
+  "dockets": [
+    12898
+  ],
+  "document_id": 220990,
+  "filed_date": "2025-01-15",
+  "read": "2026-12-10"
+}

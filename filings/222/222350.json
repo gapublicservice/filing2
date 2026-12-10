@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103501,
+      "bytes": 1132985,
+      "fetched": "2026-12-10T06:47:00+00:00",
+      "name": "att_northside_hospital_saftey_valve_042225 (1).zip",
+      "sha256": "80a57020a45cc70ae087370deb63598369332a0a15e64372147234d98ceaefd4",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222350/103501.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222350/103501"
+    }
+  ],
+  "dockets": [
+    56196
+  ],
+  "document_id": 222350,
+  "filed_date": "2025-04-22",
+  "read": "2026-12-10"
+}

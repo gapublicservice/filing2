@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106292,
+      "bytes": 3346244,
+      "fetched": "2026-12-10T05:47:55+00:00",
+      "name": "Docket 42315 AGL Tariff 01-01-26.zip",
+      "sha256": "e25797b3ae200c2b06b060a92dc11e27368ae876189d7ff78f31ed0ce7253f37",
+      "text": "zip (3 read)",
+      "text_file": "text/225/225014/106292.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225014/106292"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 225014,
+  "filed_date": "2026-01-07",
+  "read": "2026-12-10"
+}

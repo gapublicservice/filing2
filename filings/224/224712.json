@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106415,
+      "bytes": 210544,
+      "fetched": "2026-12-10T05:55:52+00:00",
+      "name": "2025 Order Approving Financing Authority 56343 - Corrected.docx",
+      "sha256": "807569bb33a219f50796ffebcbb20add583b3bcdfcc571bbcd549975dee1b1e8",
+      "text": "docx",
+      "text_file": "text/224/224712/106415.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224712/106415"
+    },
+    {
+      "attachment_id": 106429,
+      "bytes": 1079499,
+      "fetched": "2026-12-10T05:55:54+00:00",
+      "name": "224712(F).pdf",
+      "sha256": "d89c1f97ec48b72ee72f0eb307c8b0fc313cf06bff42432d23b58185d941c004",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224712/106429"
+    }
+  ],
+  "dockets": [
+    56343
+  ],
+  "document_id": 224712,
+  "filed_date": "2025-12-04",
+  "read": "2026-12-10"
+}

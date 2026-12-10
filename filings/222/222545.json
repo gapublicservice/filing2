@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103699,
+      "bytes": 224703,
+      "fetched": "2026-12-10T06:43:23+00:00",
+      "name": "nopr 56199_X (payphone service providers).docx",
+      "sha256": "098976a55f8c922d075d4b5bec4c17812b1a5e1aa0a113dba71f742a9cfd33bb",
+      "text": "docx",
+      "text_file": "text/222/222545/103699.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222545/103699"
+    },
+    {
+      "attachment_id": 103700,
+      "bytes": 3047896,
+      "fetched": "2026-12-10T06:43:25+00:00",
+      "name": "222545.pdf",
+      "sha256": "0ffe5d7208d5ed0dbc5dee2e7e7d5ec0242fd6d182b18ac56c218ac7a79e6624",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222545/103700"
+    }
+  ],
+  "dockets": [
+    56199
+  ],
+  "document_id": 222545,
+  "filed_date": "2025-05-07",
+  "read": "2026-12-10"
+}

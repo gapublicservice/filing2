@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102863,
+      "bytes": 898010,
+      "fetched": "2026-12-10T07:00:06+00:00",
+      "name": "DN37037-221701 JJ24-043 DIMP Insp Filed 3-5-2025.pdf",
+      "sha256": "fb907c09f55b2849fecbf8b4fd04ec9002b3801b0dccd0e8336a284b6c1c19cc",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221701/102863"
+    }
+  ],
+  "dockets": [
+    37037
+  ],
+  "document_id": 221701,
+  "filed_date": "2025-03-05",
+  "read": "2026-12-10"
+}

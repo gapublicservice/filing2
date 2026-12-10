@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101451,
+      "bytes": 107137,
+      "fetched": "2026-12-10T07:32:15+00:00",
+      "name": "acn_-_notice_address_change.pdf",
+      "sha256": "7da1ec83a68396c686e1c9235c61023443e026b5dad465c945b1f68e500b6ae2",
+      "text": "pdftotext",
+      "text_file": "text/220/220285/101451.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220285/101451"
+    }
+  ],
+  "dockets": [
+    11770,
+    16303
+  ],
+  "document_id": 220285,
+  "filed_date": "2024-10-28",
+  "read": "2026-12-10"
+}

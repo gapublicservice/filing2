@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102804,
+      "bytes": 1563312,
+      "fetched": "2026-12-10T07:02:16+00:00",
+      "name": "DN37024-221614 JB24-009 AGL DIMP Filed 2-27-2025.pdf",
+      "sha256": "e5c3fe4ecb925ae9102326d93234db678ce3721f0fd8a06bad75260db8dab024",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221614/102804"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 221614,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

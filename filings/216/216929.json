@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98147,
+      "bytes": 854549,
+      "fetched": "2026-12-10T08:46:23+00:00",
+      "name": "30-day_ga_growth_update.pdf",
+      "sha256": "754e30cdb15762ea9988c81988e052801130bd7cb5bfcc6312deef3fee8c8144",
+      "text": "pdftotext",
+      "text_file": "text/216/216929/98147.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216929/98147"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 216929,
+  "filed_date": "2024-01-03",
+  "read": "2026-12-10"
+}

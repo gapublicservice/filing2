@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107659,
+      "bytes": 632275,
+      "fetched": "2026-12-10T05:21:16+00:00",
+      "name": "dn37035-226313 JS25-033 Claxton DIMP Insp Filed 4-22-2026.pdf",
+      "sha256": "22467f62f806ed7bf2de0b9f018137a1ef8e2c8e124243c26c98d9b9aa8f43b3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226313/107659"
+    }
+  ],
+  "dockets": [
+    37035
+  ],
+  "document_id": 226313,
+  "filed_date": "2026-04-22",
+  "read": "2026-12-10"
+}

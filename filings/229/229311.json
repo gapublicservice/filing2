@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110189,
+      "bytes": 461532,
+      "fetched": "2026-12-10T04:07:38+00:00",
+      "name": "coastal_emc_rus_financing_oct_2026.pdf",
+      "sha256": "58943f5af68db90f8519496715a3fd982d67c6baa62635e0d1c4249ed7eb369d",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "text/229/229311/110189.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229311/110189"
+    }
+  ],
+  "dockets": [
+    57451
+  ],
+  "document_id": 229311,
+  "filed_date": "2026-10-30",
+  "read": "2026-12-10"
+}

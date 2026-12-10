@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100352,
+      "bytes": 189865,
+      "fetched": "2026-12-10T07:56:11+00:00",
+      "name": "brantley_semi-annual_lifeline_subscriber_report_july_2024.zip",
+      "sha256": "33ed789b24fe15d6c6bc6dbdffc34bb0ce140a83191cc048cc854df00462b315",
+      "text": "zip (2 read)",
+      "text_file": "text/219/219299/100352.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219299/100352"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219299,
+  "filed_date": "2024-07-08",
+  "read": "2026-12-10"
+}

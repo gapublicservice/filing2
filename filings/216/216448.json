@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97669,
+      "bytes": 958902,
+      "fetched": "2026-12-10T08:58:54+00:00",
+      "name": "errata_to_exhibit_3_to_gary_hunters_pre-filed_responsive_testimony_w__cover_and_att__1-7_to_file.pdf",
+      "sha256": "933a38f16cd555f26ef766a19b05a8872cda0cd4e587614d9bf0c39d3354bdf5",
+      "text": "pdftotext",
+      "text_file": "text/216/216448/97669.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216448/97669"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 216448,
+  "filed_date": "2023-11-21",
+  "read": "2026-12-10"
+}

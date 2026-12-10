@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109684,
+      "bytes": 77254,
+      "fetched": "2026-12-10T04:28:55+00:00",
+      "name": "august_2026_heat_psc_report.zip",
+      "sha256": "4e106b4700de6f3837b4577b23e128b027ac05e24e1f511b03f5861de8f5200b",
+      "text": "zip (3 read)",
+      "text_file": "text/228/228420/109684.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228420/109684"
+    },
+    {
+      "attachment_id": 109685,
+      "bytes": 55195,
+      "fetched": "2026-12-10T04:28:57+00:00",
+      "name": "August 2026 PSC Cover Sheet.pdf",
+      "sha256": "f363acaa9048ec81cc1207882669fcd7fca2e14c62f30734da63566e0273aa36",
+      "text": "pdftotext",
+      "text_file": "text/228/228420/109685.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228420/109685"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 228420,
+  "filed_date": "2026-09-14",
+  "read": "2026-12-10"
+}

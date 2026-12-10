@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99366,
+      "bytes": 534117,
+      "fetched": "2026-12-10T08:18:26+00:00",
+      "name": "supplement_to_cablevision_lightpath_3-28-2024_applications.pdf",
+      "sha256": "5cbb37577c6164906478f2bcb60d8efa66b4e38796946b399ff2c05964a6027e",
+      "text": "pdftotext",
+      "text_file": "text/218/218308/99366.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218308/99366"
+    }
+  ],
+  "dockets": [
+    55725
+  ],
+  "document_id": 218308,
+  "filed_date": "2024-04-09",
+  "read": "2026-12-10"
+}

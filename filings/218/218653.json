@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99716,
+      "bytes": 1966887,
+      "fetched": "2026-12-10T08:10:39+00:00",
+      "name": "dkt_55338_financing_authority.zip",
+      "sha256": "464da4da44892db155dffb093a276fe4d4aa53b04c69f1d8c0b01e053b99210f",
+      "text": "zip (1 read)",
+      "text_file": "text/218/218653/99716.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218653/99716"
+    },
+    {
+      "attachment_id": 101588,
+      "bytes": 36248,
+      "fetched": "2026-12-10T08:10:40+00:00",
+      "name": "Docket 55338_Exhibit A - 03-2024 Summary.xlsx",
+      "sha256": "3d67976fde11cb1059e48adcf2ada7b9062304d6727a9ecc5410a3049713abcc",
+      "text": "xlsx",
+      "text_file": "text/218/218653/101588.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218653/101588"
+    }
+  ],
+  "dockets": [
+    55338
+  ],
+  "document_id": 218653,
+  "filed_date": "2024-05-13",
+  "read": "2026-12-10"
+}

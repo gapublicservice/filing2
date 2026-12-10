@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104178,
+      "bytes": 143630,
+      "fetched": "2026-12-10T06:34:23+00:00",
+      "name": "ellijay_-_local_tariff_lifeline_revision_-_sec_d_sheet_11.zip",
+      "sha256": "8eb10b05ba591b62193b7ffe8a3d120361216f58029cd1c5d46d49e7e6b8dc5e",
+      "text": "zip (2 read)",
+      "text_file": "text/222/222939/104178.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222939/104178"
+    }
+  ],
+  "dockets": [
+    56259
+  ],
+  "document_id": 222939,
+  "filed_date": "2025-06-06",
+  "read": "2026-12-10"
+}

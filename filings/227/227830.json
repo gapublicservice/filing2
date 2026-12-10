@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109110,
+      "bytes": 51055,
+      "fetched": "2026-12-10T04:48:00+00:00",
+      "name": "DN 25425 Staffs 28th Set of DRs - 6-months ending June 2026 CNEG.docx",
+      "sha256": "5bccbfc224376ac451d8622a0db21adf4b88f9724bb6a44776d4c68206ae53d6",
+      "text": "docx",
+      "text_file": "text/227/227830/109110.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227830/109110"
+    },
+    {
+      "attachment_id": 109111,
+      "bytes": 194421,
+      "fetched": "2026-12-10T04:48:01+00:00",
+      "name": "DN 25425 Staffs 28th Set of DRs - 6-months ending June 2026 CNEG.pdf",
+      "sha256": "1b9b9b422fe063a3d25b4b9f09b7958742c02dbc8ce394f08def681c98fcb91a",
+      "text": "pdftotext",
+      "text_file": "text/227/227830/109111.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227830/109111"
+    }
+  ],
+  "dockets": [
+    25425
+  ],
+  "document_id": 227830,
+  "filed_date": "2026-08-20",
+  "read": "2026-12-10"
+}

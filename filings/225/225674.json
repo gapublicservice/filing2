@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106921,
+      "bytes": 339248,
+      "fetched": "2026-12-10T05:34:26+00:00",
+      "name": "docket_43820_responses_to_staffs_23rd_set_of_drs_03032026.zip",
+      "sha256": "ef832a6e3c3651b16ae2e0bc7e2b2eff9104236b8867e3a48fb007c4f32abdab",
+      "text": "zip (4 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225674/106921.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225674/106921"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 225674,
+  "filed_date": "2026-03-03",
+  "read": "2026-12-10"
+}

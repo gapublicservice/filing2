@@ -1,0 +1,54 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109514,
+      "bytes": 55758,
+      "fetched": "2026-12-10T04:38:32+00:00",
+      "name": "green_mountain_energy_companys_sqm_-_2026_public_disclosure (6).zip",
+      "sha256": "4033777dae7b426555c5d2ec8a0fec5e4faaa74a85bbc06a3bc2dcdab326437e",
+      "text": "zip (2 read)",
+      "text_file": "text/228/228303/109514.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228303/109514"
+    },
+    {
+      "attachment_id": 109517,
+      "bytes": 45257,
+      "fetched": "2026-12-10T04:38:34+00:00",
+      "name": "GME GA SQM Cover Ltr..docx",
+      "sha256": "6815d44c684b211a25c2583afdcd2df659bf66d31e750438cc9c4287c14e634b",
+      "text": "docx",
+      "text_file": "text/228/228303/109517.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228303/109517"
+    },
+    {
+      "attachment_id": 109518,
+      "bytes": 43742,
+      "fetched": "2026-12-10T04:38:35+00:00",
+      "name": "GME GA SQM Cover Ltr..pdf",
+      "sha256": "6c1bfe4b5aac99361a14cdf469d9a19d7b4e7fba289f3d4840fdf335c2b00bee",
+      "text": "pdftotext",
+      "text_file": "text/228/228303/109518.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228303/109518"
+    },
+    {
+      "attachment_id": 109524,
+      "bytes": 43739,
+      "fetched": "2026-12-10T04:38:37+00:00",
+      "name": "GME GA SQM Cover Ltr..pdf",
+      "sha256": "08348f7217b832c0d689122e70dad1f5238e183a70f10c7340d4b625625da115",
+      "text": "pdftotext",
+      "text_file": "text/228/228303/109524.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228303/109524"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 228303,
+  "filed_date": "2026-09-04",
+  "read": "2026-12-10"
+}

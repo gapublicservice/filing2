@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97624,
+      "bytes": 290281,
+      "fetched": "2026-12-10T09:00:04+00:00",
+      "name": "14733 Intrado Comm LLC 11-16-2023.pdf",
+      "sha256": "ac8abe2a726ac6c5a84bb75b0e9bf27188ca71f83a355d064020d73155720961",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216408/97624"
+    }
+  ],
+  "dockets": [
+    14733
+  ],
+  "document_id": 216408,
+  "filed_date": "2023-11-16",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99093,
+      "bytes": 279564,
+      "fetched": "2026-12-10T08:22:55+00:00",
+      "name": "nelson_ball_ground_commlettbundlesproject030124.pdf",
+      "sha256": "309e7cf046ddbb1f83bd274f3ca81b5b2de3f7b320c6703fc1b9e5c00f56bc9b",
+      "text": "pdftotext",
+      "text_file": "text/218/218056/99093.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218056/99093"
+    }
+  ],
+  "dockets": [
+    55699
+  ],
+  "document_id": 218056,
+  "filed_date": "2024-03-01",
+  "read": "2026-12-10"
+}

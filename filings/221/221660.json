@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102766,
+      "bytes": 2025911,
+      "fetched": "2026-12-10T07:01:15+00:00",
+      "name": "docket_42315_annual_rtu_report_03032025.zip",
+      "sha256": "8906c873a7c5ab1e2b753ccd5420d53de9443486819003659c353431a9b58c41",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/221/221660/102766.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221660/102766"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 221660,
+  "filed_date": "2025-03-03",
+  "read": "2026-12-10"
+}

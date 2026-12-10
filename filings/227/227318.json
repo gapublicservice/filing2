@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108555,
+      "bytes": 21899604,
+      "fetched": "2026-12-10T04:59:38+00:00",
+      "name": "2026_psc_filing_300_policies.pdf",
+      "sha256": "3af9410504a34065d87dd74be74cbc2f1a074a7b8844d65f714f0e8aa1b097af",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227318/108555"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 227318,
+  "filed_date": "2026-07-23",
+  "read": "2026-12-10"
+}

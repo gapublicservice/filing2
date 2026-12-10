@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103272,
+      "bytes": 218733,
+      "fetched": "2026-12-10T06:52:09+00:00",
+      "name": "Docket 56008 - NOPR Filing Requirements.docx",
+      "sha256": "d2b3701266411ba54eda64642d5583fad81a054c2e95c26809414298c7c55904",
+      "text": "docx",
+      "text_file": "text/222/222110/103272.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222110/103272"
+    },
+    {
+      "attachment_id": 103275,
+      "bytes": 1744283,
+      "fetched": "2026-12-10T06:52:10+00:00",
+      "name": "222110.pdf",
+      "sha256": "bc35d08a4121875c5096ab2ace5068793a65894aaf688d1029789e9e28ca367e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222110/103275"
+    }
+  ],
+  "dockets": [
+    56008
+  ],
+  "document_id": 222110,
+  "filed_date": "2025-03-31",
+  "read": "2026-12-10"
+}

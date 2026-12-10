@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98153,
+      "bytes": 207728,
+      "fetched": "2026-12-10T08:46:12+00:00",
+      "name": "43206 GigaMonster Networks LLC 01-02-2024.docx",
+      "sha256": "44f416de79da0b23160d58b4fa71f35ae49223ecdf5f358e5b639eded56c5096",
+      "text": "docx",
+      "text_file": "text/216/216933/98153.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216933/98153"
+    },
+    {
+      "attachment_id": 98154,
+      "bytes": 329801,
+      "fetched": "2026-12-10T08:46:14+00:00",
+      "name": "216933_0001.pdf",
+      "sha256": "fb9df46fea9300760c818f2c16f7a7b554286b3d6d2966098d5eaaeb646f337e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216933/98154"
+    }
+  ],
+  "dockets": [
+    43206
+  ],
+  "document_id": 216933,
+  "filed_date": "2024-01-03",
+  "read": "2026-12-10"
+}

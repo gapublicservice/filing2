@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109095,
+      "bytes": 897910,
+      "fetched": "2026-12-10T04:48:21+00:00",
+      "name": "restructuring_and_redomiciling.zip",
+      "sha256": "120653c36d99a6d609334d37042484b6cb32ed9bd9ed20355203963fe11da0b1",
+      "text": "zip (3 read; 1 not read: 1 .pptx)",
+      "text_file": "text/227/227821/109095.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227821/109095"
+    },
+    {
+      "attachment_id": 109096,
+      "bytes": 174423,
+      "fetched": "2026-12-10T04:48:22+00:00",
+      "name": "2026-08-19 Cover Letter - Notice of Corporate Restructuring.docx",
+      "sha256": "745819b46236de760c8aa62c5e26eaaec8eb0242257492779925e71b2a04e2b8",
+      "text": "docx",
+      "text_file": "text/227/227821/109096.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227821/109096"
+    },
+    {
+      "attachment_id": 109097,
+      "bytes": 198985,
+      "fetched": "2026-12-10T04:48:24+00:00",
+      "name": "2026-08-19 Cover Letter - Notice of Corporate Restructuring.pdf",
+      "sha256": "391fa0036beb26302719b54ccfeb56e478471f6f587fba1d0b7b11223d622cde",
+      "text": "pdftotext",
+      "text_file": "text/227/227821/109097.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227821/109097"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 227821,
+  "filed_date": "2026-08-19",
+  "read": "2026-12-10"
+}

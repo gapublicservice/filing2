@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102957,
+      "bytes": 447566,
+      "fetched": "2026-12-10T06:57:36+00:00",
+      "name": "velocity_a_managed_services_company_inc_contact_and_escalation_information_update-clec_ilec.pdf",
+      "sha256": "2b5dea75b845f655b775ea389c658311ec334a6b5218e46b7a09701a7db4f433",
+      "text": "pdftotext",
+      "text_file": "text/221/221830/102957.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221830/102957"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221830,
+  "filed_date": "2025-03-14",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101969,
+      "bytes": 1112874,
+      "fetched": "2026-12-10T07:18:57+00:00",
+      "name": "tpa_ledgestone_subdivision_lebanon_rd_lawrenceville.pdf",
+      "sha256": "727ea3b79ea3c006f289c1d044065af8f6ecde686f16cb0cba84abce6834bbda",
+      "text": "pdftotext",
+      "text_file": "text/220/220782/101969.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220782/101969"
+    }
+  ],
+  "dockets": [
+    56032
+  ],
+  "document_id": 220782,
+  "filed_date": "2024-12-23",
+  "read": "2026-12-10"
+}

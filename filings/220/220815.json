@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102002,
+      "bytes": 1300351,
+      "fetched": "2026-12-10T07:18:14+00:00",
+      "name": "docket_42315_revised_agl_tariff_12312024.zip",
+      "sha256": "f41434f0c6643a4b115417e1342a6ad22d9e58db30f6be300ccefbf0703043cd",
+      "text": "zip (3 read)",
+      "text_file": "text/220/220815/102002.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220815/102002"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 220815,
+  "filed_date": "2024-12-31",
+  "read": "2026-12-10"
+}

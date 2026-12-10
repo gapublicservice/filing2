@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102748,
+      "bytes": 548505,
+      "fetched": "2026-12-10T07:01:34+00:00",
+      "name": "public_-_sqf_llc_georgia_financing_application.pdf",
+      "review": "trade-secret brackets in text",
+      "sha256": "d4259c45bdb8ca124e15f7c0b82c9bf05bc7cfd5dd4c636d891034e2ee8e3575",
+      "text": "pdftotext",
+      "text_file": "text/221/221642/102748.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221642/102748"
+    }
+  ],
+  "dockets": [
+    39976
+  ],
+  "document_id": 221642,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

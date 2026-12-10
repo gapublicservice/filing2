@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106510,
+      "bytes": 40960,
+      "fetched": "2026-12-10T05:43:17+00:00",
+      "name": "psc_form_5322_-_wilkes_telephone_electric_011426-1.xls",
+      "sha256": "80e3399713778fb45002b56b94f43895ad5db7a65bc18d39deade46e20ce72c4",
+      "text": "not read: .xls",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225244/106510"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 225244,
+  "filed_date": "2026-01-28",
+  "read": "2026-12-10"
+}

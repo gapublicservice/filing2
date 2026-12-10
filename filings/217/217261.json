@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98431,
+      "bytes": 509323,
+      "fetched": "2026-12-10T08:39:28+00:00",
+      "name": "pd_pinegate_claxton_emer_pet_ica_final.zip",
+      "sha256": "a00fc10e3c4cb7783647aa0d8d585fa6e94d6f7bb0fccef4ab6b4a20a2f8d3c9",
+      "text": "not read yet: zip (3 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/217/217261/98431.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217261/98431"
+    }
+  ],
+  "dockets": [
+    4822
+  ],
+  "document_id": 217261,
+  "filed_date": "2024-01-30",
+  "read": "2026-12-10"
+}

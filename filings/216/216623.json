@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97832,
+      "bytes": 173554,
+      "fetched": "2026-12-10T08:55:12+00:00",
+      "name": "petition_to_intervene_by_gpc.pdf",
+      "sha256": "1e9174e9b0951b1c54c8fdb52b225aa742d5c68704839c1f549caaaa69db5376",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216623/97832"
+    }
+  ],
+  "dockets": [
+    45051
+  ],
+  "document_id": 216623,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

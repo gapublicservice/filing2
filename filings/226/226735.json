@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107989,
+      "bytes": 684757,
+      "fetched": "2026-12-10T05:12:52+00:00",
+      "name": "public_service_year_31_final_public_and_affidavit.pdf",
+      "sha256": "79badbbeb81705ddcb3359c387619200bceccff233dd56da528b6a694d7dcba1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226735/107989"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 226735,
+  "filed_date": "2026-05-27",
+  "read": "2026-12-10"
+}

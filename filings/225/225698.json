@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106971,
+      "bytes": 13982,
+      "fetched": "2026-12-10T05:33:57+00:00",
+      "name": "requesting_part4_extension_augusta-ga.docx",
+      "sha256": "0dba8d452e8ffd69a812aa2956c174c4c8775e6834a422bd3fb118fbf2a3c97a",
+      "text": "docx",
+      "text_file": "text/225/225698/106971.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225698/106971"
+    }
+  ],
+  "dockets": [
+    56949
+  ],
+  "document_id": 225698,
+  "filed_date": "2026-03-05",
+  "read": "2026-12-10"
+}

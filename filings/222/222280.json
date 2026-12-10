@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103448,
+      "bytes": 3348947,
+      "fetched": "2026-12-10T06:48:46+00:00",
+      "name": "ferc_form_1_2024.zip",
+      "sha256": "abf008e55b21b827fc8afd5432de0f80d134e0a615534464a5591dbb74175d20",
+      "text": "not read yet: zip (2 read; 2 not read: 1 .html, 1 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222280/103448.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222280/103448"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 222280,
+  "filed_date": "2025-04-15",
+  "read": "2026-12-10"
+}

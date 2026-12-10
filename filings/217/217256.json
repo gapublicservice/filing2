@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98422,
+      "bytes": 229808,
+      "fetched": "2026-12-10T08:39:40+00:00",
+      "name": "GA Blue Ridge Data Increases Ltr 1123.pdf",
+      "sha256": "e0a810050fb867c7c5c1bb03220f2e1127f2987cfb286a011b6d659098ff0eb9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217256/98422"
+    },
+    {
+      "attachment_id": 98423,
+      "bytes": 915721,
+      "fetched": "2026-12-10T08:39:42+00:00",
+      "name": "GA Blue Ridge Data Increases Tariff 1123.pdf",
+      "sha256": "d26ada6c44af67c16afcccc1bd0c75c67beb0f1062dee3653a4909661355858d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217256/98423"
+    }
+  ],
+  "dockets": [
+    55564
+  ],
+  "document_id": 217256,
+  "filed_date": "2023-11-16",
+  "read": "2026-12-10"
+}

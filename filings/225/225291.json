@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106575,
+      "bytes": 231419,
+      "fetched": "2026-12-10T05:42:12+00:00",
+      "name": "darien_fcc_form_555_-_ga_filing.pdf",
+      "sha256": "46062acc035ea9dc4d8a9613e12e0c93747784211f252e43509e74b576bfb8a0",
+      "text": "pdftotext",
+      "text_file": "text/225/225291/106575.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225291/106575"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225291,
+  "filed_date": "2026-02-02",
+  "read": "2026-12-10"
+}

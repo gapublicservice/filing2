@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107684,
+      "bytes": 592338,
+      "fetched": "2026-12-10T05:20:53+00:00",
+      "name": "dn37020-226328 CW25-055 Albany Abandonment Insp Rept Filed 4-22-2026.pdf",
+      "sha256": "7600df78c79871d50718f0d4c5d12db989406710847981e8818b08b5c078a167",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226328/107684"
+    }
+  ],
+  "dockets": [
+    37020
+  ],
+  "document_id": 226328,
+  "filed_date": "2026-04-22",
+  "read": "2026-12-10"
+}

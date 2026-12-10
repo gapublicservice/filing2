@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103659,
+      "bytes": 581775,
+      "fetched": "2026-12-10T06:45:58+00:00",
+      "name": "DN37024-222415 JH24-043 AGL Construction Insp Filed 5-1-2025.pdf",
+      "sha256": "b078d19d98e086aa42d84b65f5c4ebca9e66c26ee52ffb690c736067e79d013b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222415/103659"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 222415,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

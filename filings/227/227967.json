@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109185,
+      "bytes": 934972,
+      "fetched": "2026-12-10T04:46:25+00:00",
+      "name": "55640 Order - Amendment.pdf",
+      "sha256": "ae0773686bcf28e5c20ad2b492eed7bc26ac72435879103ee1dd3f5705a1aae4",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/227/227967/109185.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227967/109185"
+    }
+  ],
+  "dockets": [
+    55640
+  ],
+  "document_id": 227967,
+  "filed_date": "2026-08-24",
+  "read": "2026-12-10"
+}

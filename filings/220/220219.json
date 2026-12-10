@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101398,
+      "bytes": 675277,
+      "fetched": "2026-12-10T07:33:43+00:00",
+      "name": "docket_36946_frontier_ga_arc_certification_filing_10_2024.pdf",
+      "sha256": "aa9fe0817822875e4018d48fa84bd66ab17a3798d99eeac1dc056d932fd06d7e",
+      "text": "pdftotext",
+      "text_file": "text/220/220219/101398.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220219/101398"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 220219,
+  "filed_date": "2024-10-22",
+  "read": "2026-12-10"
+}

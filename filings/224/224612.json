@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105870,
+      "bytes": 118597,
+      "fetched": "2026-12-10T05:58:07+00:00",
+      "name": "dkt_9355_notice_of_affiliate_transaction_lamp_to_mpc.zip",
+      "sha256": "9c893990803313b03c120b8483cfd2b7a848fcde22456bbca246b4bddcfba11a",
+      "text": "zip (2 read)",
+      "text_file": "text/224/224612/105870.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224612/105870"
+    }
+  ],
+  "dockets": [
+    9355
+  ],
+  "document_id": 224612,
+  "filed_date": "2025-11-21",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104324,
+      "bytes": 420433,
+      "fetched": "2026-12-10T06:31:52+00:00",
+      "name": "2025-06_20_prefiled_rebuttal_testimony_of_stephen_mullen.pdf",
+      "sha256": "ea42764ca48202628e92e68f8e204b1ef84168db80e0b7608efd9ec4d3b3f718",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223066/104324"
+    }
+  ],
+  "dockets": [
+    55973
+  ],
+  "document_id": 223066,
+  "filed_date": "2025-06-20",
+  "read": "2026-12-10"
+}

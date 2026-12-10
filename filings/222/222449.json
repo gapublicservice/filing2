@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103695,
+      "bytes": 435932,
+      "fetched": "2026-12-10T06:45:16+00:00",
+      "name": "DN37071-222449 DJ24-022 Monticello DIMP Insp Filed 5-1-2025.pdf",
+      "sha256": "277d4dd828f9b6811ed6bca3e79e61a396edbc53b37c63ab7180d0e08333bbfe",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222449/103695"
+    }
+  ],
+  "dockets": [
+    37071
+  ],
+  "document_id": 222449,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

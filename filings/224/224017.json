@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105336,
+      "bytes": 41349,
+      "fetched": "2026-12-10T06:11:22+00:00",
+      "name": "14675 GNG 151st Set.docx",
+      "sha256": "25bf8f181f39e197be4d9c7bf6f98e8e7e2140e748ef7d09447025f58c5bd7d7",
+      "text": "docx",
+      "text_file": "text/224/224017/105336.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224017/105336"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 224017,
+  "filed_date": "2025-09-19",
+  "read": "2026-12-10"
+}

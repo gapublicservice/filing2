@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100255,
+      "bytes": 247626,
+      "fetched": "2026-12-10T07:58:47+00:00",
+      "name": "planters_-_intrastate_access_service_tariff_-_filed_6-28-2024.zip",
+      "sha256": "f25ff4ebe036fdb4108bcec8e37902ee5d172287279d20dda3a34fcca6f4ba78",
+      "text": "zip (2 read)",
+      "text_file": "text/219/219196/100255.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219196/100255"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 219196,
+  "filed_date": "2024-06-28",
+  "read": "2026-12-10"
+}

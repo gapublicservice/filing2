@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103814,
+      "bytes": 522812,
+      "fetched": "2026-12-10T06:44:53+00:00",
+      "name": "DN37024-222466 JB24-004 AGL Incident Insp Filed 5-1-2025.pdf",
+      "sha256": "b94dacc7d2c651a3a69aa8b25a3247383d058e32f7a46b978bfa8cdc02c3f4ac",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222466/103814"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 222466,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

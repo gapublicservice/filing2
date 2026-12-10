@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102597,
+      "bytes": 418454,
+      "fetched": "2026-12-10T07:05:04+00:00",
+      "name": "executed_kddi_ga_affidavit_cy25.pdf",
+      "sha256": "b802b64a1873056c14c0c8de8b902831ac7098b3de094b18a6069ab7fa485be3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221484/102597"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221484,
+  "filed_date": "2025-02-17",
+  "read": "2026-12-10"
+}

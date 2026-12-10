@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104141,
+      "bytes": 40450,
+      "fetched": "2026-12-10T06:34:48+00:00",
+      "name": "14675 Fuel Georgia 19th Set.docx",
+      "sha256": "88a0360198c2b04b844a0494fff4faf96a2e39a9e0c0f7accd5937ab3ebf7552",
+      "text": "docx",
+      "text_file": "text/222/222919/104141.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222919/104141"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 222919,
+  "filed_date": "2025-06-06",
+  "read": "2026-12-10"
+}

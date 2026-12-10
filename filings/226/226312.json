@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107697,
+      "bytes": 576274,
+      "fetched": "2026-12-10T05:21:17+00:00",
+      "name": "dn37021-226312 JS25-017 Americus DIMP Insp Rept Filed 4-21-2026.pdf",
+      "sha256": "d039b0eb56e83197eb9727f78a10954a016e0d1507c40dd63d03dc069eea3bd5",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226312/107697"
+    }
+  ],
+  "dockets": [
+    37021
+  ],
+  "document_id": 226312,
+  "filed_date": "2026-04-21",
+  "read": "2026-12-10"
+}

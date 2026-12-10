@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100178,
+      "bytes": 976987,
+      "fetched": "2026-12-10T08:00:36+00:00",
+      "name": "amended_app_ltr_tariff_06_20_24.pdf",
+      "sha256": "6a572c78cd5ca65da9c95c56ea14bcc3c50ea74cc0a50d8acd52fd1c2c2195c9",
+      "text": "pdftotext",
+      "text_file": "text/219/219118/100178.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219118/100178"
+    }
+  ],
+  "dockets": [
+    55775
+  ],
+  "document_id": 219118,
+  "filed_date": "2024-06-20",
+  "read": "2026-12-10"
+}

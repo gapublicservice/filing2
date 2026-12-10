@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105191,
+      "bytes": 12508981,
+      "fetched": "2026-12-10T06:14:33+00:00",
+      "name": "gasauthority_mse_monroe_app_amend.zip",
+      "sha256": "516b11594f1786cfd0596d463a3ec91934214c57ebc23044f1285d09378c0dfb",
+      "text": "not read yet: zip (3 read; 5 not read: 5 scanned PDF, OCR time used up)",
+      "text_file": "text/223/223871/105191.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223871/105191"
+    }
+  ],
+  "dockets": [
+    43840,
+    43841
+  ],
+  "document_id": 223871,
+  "filed_date": "2025-09-05",
+  "read": "2026-12-10"
+}

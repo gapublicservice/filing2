@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106268,
+      "bytes": 71168,
+      "fetched": "2026-12-10T05:48:17+00:00",
+      "name": "56711 GW Operating LLC 01-06-2026.doc",
+      "sha256": "23e6abd050cc93af8fcdd94f03204d96c38322c9f89de327f2e24bb94f9150d3",
+      "text": "doc (antiword)",
+      "text_file": "text/225/225003/106268.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225003/106268"
+    },
+    {
+      "attachment_id": 106269,
+      "bytes": 1635240,
+      "fetched": "2026-12-10T05:48:19+00:00",
+      "name": "225003.pdf",
+      "sha256": "6b40c6f3db6793791b963b906f527677ea00a8eee731fb3842d26e0661c98157",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225003/106269"
+    }
+  ],
+  "dockets": [
+    56711
+  ],
+  "document_id": 225003,
+  "filed_date": "2026-01-06",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106843,
+      "bytes": 978539,
+      "fetched": "2026-12-10T05:36:30+00:00",
+      "name": "comsouth_yr_31_uaf_staffs_first_set_of_data_req_pd (1).zip",
+      "sha256": "2065d0d7c9c06844c12f47819e0f23cfa041f31fe640116984647438101358e4",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225579/106843.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225579/106843"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 225579,
+  "filed_date": "2026-02-25",
+  "read": "2026-12-10"
+}

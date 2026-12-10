@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106594,
+      "bytes": 219116,
+      "fetched": "2026-12-10T05:41:47+00:00",
+      "name": "DN 15326 Final Order AGL 2026 Rule Waiver Petition. 02.03.2026.docx",
+      "sha256": "41f73ae36c1adb8e7842b7d5538f8c313da12c0c84d57772a548d7c4e13d003d",
+      "text": "docx",
+      "text_file": "text/225/225316/106594.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225316/106594"
+    },
+    {
+      "attachment_id": 106595,
+      "bytes": 1077319,
+      "fetched": "2026-12-10T05:41:49+00:00",
+      "name": "225316.pdf",
+      "sha256": "6152d28f7c663a67c6e6a4522673f080a53dda3d489eebc101bd50cb9dec1373",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225316/106595"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 225316,
+  "filed_date": "2026-02-03",
+  "read": "2026-12-10"
+}

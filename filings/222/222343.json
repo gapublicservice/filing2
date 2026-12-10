@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103493,
+      "bytes": 211238,
+      "fetched": "2026-12-10T06:47:10+00:00",
+      "name": "56163 Greystone Power Order.docx",
+      "sha256": "cb4072f248f5b3eeabe2cf16335a66bfa1b7cb0ef0552cccc416e31ec38741bc",
+      "text": "docx",
+      "text_file": "text/222/222343/103493.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222343/103493"
+    },
+    {
+      "attachment_id": 103494,
+      "bytes": 770385,
+      "fetched": "2026-12-10T06:47:12+00:00",
+      "name": "222343.pdf",
+      "sha256": "b29c0be0eeaac3bf1bdef7b5f9ed85e7da11da765638dcc28174789f7876cce4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222343/103494"
+    }
+  ],
+  "dockets": [
+    56163
+  ],
+  "document_id": 222343,
+  "filed_date": "2025-04-22",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102322,
+      "bytes": 211183,
+      "fetched": "2026-12-10T07:10:32+00:00",
+      "name": "56033 Coweta-Fayette EMC Order.docx",
+      "sha256": "49224b20e38a3bd0ee65c0dd9720d7f913d1e5c1a9bd0a6a0a8f77d55f17db49",
+      "text": "docx",
+      "text_file": "text/221/221154/102322.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221154/102322"
+    }
+  ],
+  "dockets": [
+    56033
+  ],
+  "document_id": 221154,
+  "filed_date": "2025-01-28",
+  "read": "2026-12-10"
+}

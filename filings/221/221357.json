@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102490,
+      "bytes": 162700,
+      "fetched": "2026-12-10T07:07:26+00:00",
+      "name": "psc_renewal_letter_jan_2025_revised_final.pdf",
+      "sha256": "8bb9655d11426cfd3d14a2abb5b246e7e7d8ff67356c0df04f8ae9956b84bc3c",
+      "text": "pdftotext",
+      "text_file": "text/221/221357/102490.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221357/102490"
+    }
+  ],
+  "dockets": [
+    44669
+  ],
+  "document_id": 221357,
+  "filed_date": "2025-02-06",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100249,
+      "bytes": 226393,
+      "fetched": "2026-12-10T07:58:56+00:00",
+      "name": "DN 42959 - 2023 RTU Statement of Confirmation - 6-27-2024 final.docx",
+      "sha256": "fdf5d8df2462bc597b83e2ca5923c417a67184c52e82745302ca2fc58b21c585",
+      "text": "docx",
+      "text_file": "text/219/219189/100249.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219189/100249"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 219189,
+  "filed_date": "2024-06-27",
+  "read": "2026-12-10"
+}

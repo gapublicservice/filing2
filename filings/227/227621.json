@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108943,
+      "bytes": 929271,
+      "fetched": "2026-12-10T04:51:52+00:00",
+      "name": "att_ga_and_airus_filed.pdf",
+      "sha256": "885d40c11a7413b1f43fb86cd3ff68142c06c8e6525bc09ada4384c146df95d5",
+      "text": "pdftotext",
+      "text_file": "text/227/227621/108943.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227621/108943"
+    }
+  ],
+  "dockets": [
+    41271
+  ],
+  "document_id": 227621,
+  "filed_date": "2026-08-14",
+  "read": "2026-12-10"
+}

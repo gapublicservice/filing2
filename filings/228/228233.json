@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109369,
+      "bytes": 40781,
+      "fetched": "2026-12-10T04:42:33+00:00",
+      "name": "14675 Town Square 25th Set.docx",
+      "sha256": "8228f85653cdd6c95893f946be67015d16b5f6c31e1c5286da47217ff14dcdab",
+      "text": "docx",
+      "text_file": "text/228/228233/109369.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228233/109369"
+    },
+    {
+      "attachment_id": 109380,
+      "bytes": 118579,
+      "fetched": "2026-12-10T04:42:34+00:00",
+      "name": "14675 Town Square 25th Set.pdf",
+      "sha256": "241cf1c5c28393adea3bdbe1fe3bca8c8383c3bab604bb31a6cc602ce3b082ca",
+      "text": "pdftotext",
+      "text_file": "text/228/228233/109380.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228233/109380"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 228233,
+  "filed_date": "2026-08-28",
+  "read": "2026-12-10"
+}

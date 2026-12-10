@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98627,
+      "bytes": 879016,
+      "fetched": "2026-12-10T08:34:31+00:00",
+      "name": "DN37018-217482 DC23-034 Adairsville Clear_Cont Viol Filed 2-13-2024.pdf",
+      "sha256": "fcfd42b98d4f7d237f25948e636838d5e7d9e778ca7fed8ae01bd5abb1a8ee10",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217482/98627"
+    }
+  ],
+  "dockets": [
+    37018
+  ],
+  "document_id": 217482,
+  "filed_date": "2024-02-13",
+  "read": "2026-12-10"
+}

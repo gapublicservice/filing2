@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102995,
+      "bytes": 209429,
+      "fetched": "2026-12-10T06:57:03+00:00",
+      "name": "6215 Global Crossing Telecommunications Inc 03-18-25.docx",
+      "sha256": "a1e85c9e2c430a03b57e1ef0bc0dc3790392e9e59d21027f062af2c31ae4b508",
+      "text": "docx",
+      "text_file": "text/221/221870/102995.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221870/102995"
+    },
+    {
+      "attachment_id": 102996,
+      "bytes": 323146,
+      "fetched": "2026-12-10T06:57:05+00:00",
+      "name": "221870.pdf",
+      "sha256": "f91d96025dd94cfd5aea8ec7a742ee1c002c456d274cb988251e519330e336cd",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221870/102996"
+    }
+  ],
+  "dockets": [
+    6215
+  ],
+  "document_id": 221870,
+  "filed_date": "2025-03-19",
+  "read": "2026-12-10"
+}

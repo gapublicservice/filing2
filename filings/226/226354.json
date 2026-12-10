@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107632,
+      "bytes": 26480482,
+      "fetched": "2026-12-10T05:20:15+00:00",
+      "name": "dkt_56181_cares_supp_app_pd.zip",
+      "sha256": "45db653444c38cf6000eddafbc0fb515fa7adc4241de5f1b1f57d0541c29c4cd",
+      "text": "zip (3 read)",
+      "text_file": "text/226/226354/107632.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226354/107632"
+    }
+  ],
+  "dockets": [
+    56181
+  ],
+  "document_id": 226354,
+  "filed_date": "2026-04-23",
+  "read": "2026-12-10"
+}

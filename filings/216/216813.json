@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98039,
+      "bytes": 220548,
+      "fetched": "2026-12-10T08:49:09+00:00",
+      "name": "29301 30331 Order Approving Elbert CWSP and Certificate Amendment.docx",
+      "sha256": "0c7b5ce7e10ed7e27f8a7013b4a3033530973ee7ec9ddf51d9d6a7d73e9876b5",
+      "text": "docx",
+      "text_file": "text/216/216813/98039.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216813/98039"
+    },
+    {
+      "attachment_id": 98482,
+      "bytes": 10017192,
+      "fetched": "2026-12-10T08:49:11+00:00",
+      "name": "216813(f).pdf",
+      "sha256": "d8ac0d32f69aa642fef2d304998b518ae17bc38ea0ad68b6e110edb30a728239",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216813/98482"
+    }
+  ],
+  "dockets": [
+    29301,
+    30331
+  ],
+  "document_id": 216813,
+  "filed_date": "2023-12-19",
+  "read": "2026-12-10"
+}

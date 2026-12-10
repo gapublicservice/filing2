@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102866,
+      "bytes": 7478100,
+      "fetched": "2026-12-10T07:00:20+00:00",
+      "name": "DN37080-221692 JJ24-021 Shellman Follow Up Insp Filed3-5-2025.pdf",
+      "sha256": "5222df6f0c5aa1544e0f33607317ab28ff01a882e0d8372f913dfb3d67100e9e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221692/102866"
+    }
+  ],
+  "dockets": [
+    37080
+  ],
+  "document_id": 221692,
+  "filed_date": "2025-03-05",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108481,
+      "bytes": 155779,
+      "fetched": "2026-12-10T05:01:15+00:00",
+      "name": "velocity_-_georgia_ga_consummation_notice_7-14-2026.pdf",
+      "sha256": "7a08a2b1802ce145fa9144c267991fc85a6537f02fad700a202f18cf51949263",
+      "text": "pdftotext",
+      "text_file": "text/227/227229/108481.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227229/108481"
+    }
+  ],
+  "dockets": [
+    41725,
+    44336
+  ],
+  "document_id": 227229,
+  "filed_date": "2026-07-14",
+  "read": "2026-12-10"
+}

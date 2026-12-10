@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106977,
+      "bytes": 382403,
+      "fetched": "2026-12-10T05:34:41+00:00",
+      "name": "DN38046-225662 JB25-045 Buford Housing Auth Insp Rept Filed 3-3-2026.pdf",
+      "sha256": "fefbd9ce3754388e6da3abd6b930bc74fc8d2df8c3e196ada4455b6250574c79",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225662/106977"
+    }
+  ],
+  "dockets": [
+    38046
+  ],
+  "document_id": 225662,
+  "filed_date": "2026-03-03",
+  "read": "2026-12-10"
+}

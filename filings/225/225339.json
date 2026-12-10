@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106618,
+      "bytes": 612668,
+      "fetched": "2026-12-10T05:41:18+00:00",
+      "name": "constellation_dr_108_docket_14675_responses_public_disclosure_as_efiled.pdf",
+      "sha256": "2faea8c8aa1e18391a2100cb2f21c539c863cde590fc825ee5016d794ada8d20",
+      "text": "pdftotext",
+      "text_file": "text/225/225339/106618.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225339/106618"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 225339,
+  "filed_date": "2026-02-05",
+  "read": "2026-12-10"
+}

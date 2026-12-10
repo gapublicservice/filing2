@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108230,
+      "bytes": 1748792,
+      "fetched": "2026-12-10T05:09:17+00:00",
+      "name": "waverly_hall_caf_icc_2026.zip",
+      "sha256": "2013e8b5a07f7bfcc4b063092ce14aa706dc8b0c7fbd3124acdfc91439d20a4b",
+      "text": "zip (3 read; 2 trade-secret-marked files skipped)",
+      "text_file": "text/226/226887/108230.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226887/108230"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 226887,
+  "filed_date": "2026-06-16",
+  "read": "2026-12-10"
+}

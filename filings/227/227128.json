@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108418,
+      "bytes": 326113,
+      "fetched": "2026-12-10T05:03:21+00:00",
+      "name": "hart_ga_semi-annual_lifeline_subscriber_report_jul_2026.zip",
+      "sha256": "c9ad91489788346ee38b753b23aa4a079ce7284438b1a4023fe7078ae3413533",
+      "text": "zip (2 read)",
+      "text_file": "text/227/227128/108418.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227128/108418"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 227128,
+  "filed_date": "2026-07-07",
+  "read": "2026-12-10"
+}

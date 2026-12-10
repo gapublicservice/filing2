@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104338,
+      "bytes": 166780,
+      "fetched": "2026-12-10T06:31:35+00:00",
+      "name": "DN 42959 Staff Recommendations on 2024 RTU Filing- Final.pdf",
+      "sha256": "9ebfcfe5d601047c9b1c47432b6c28fdc0eb5c2d3b527ea8dad8bf8311dfe4bb",
+      "text": "pdftotext",
+      "text_file": "text/223/223081/104338.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223081/104338"
+    },
+    {
+      "attachment_id": 104339,
+      "bytes": 51089,
+      "fetched": "2026-12-10T06:31:37+00:00",
+      "name": "DN 42959 Staff Recommendations on 2024 RTU Filing- Final.docx",
+      "sha256": "66a15c2efb54b1de88b945a133cb8c132b6740f221e058f358953483b361912f",
+      "text": "docx",
+      "text_file": "text/223/223081/104339.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223081/104339"
+    },
+    {
+      "attachment_id": 104340,
+      "bytes": 30039,
+      "fetched": "2026-12-10T06:31:38+00:00",
+      "name": "Staff-Attachment-1.xlsx",
+      "sha256": "a4f8c8fc20a37de039a84f1bdfb569f5a58942a4974f3b2a0759a5c05cf76393",
+      "text": "xlsx",
+      "text_file": "text/223/223081/104340.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223081/104340"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 223081,
+  "filed_date": "2025-06-23",
+  "read": "2026-12-10"
+}

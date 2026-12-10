@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107158,
+      "bytes": 306506,
+      "fetched": "2026-12-10T05:30:00+00:00",
+      "name": "nes_georgia_cy_2025_carbon_offset_georgia_report.pdf",
+      "sha256": "ba6dcad6c940166f189b4f0ec3717e0ef9ada7408894613631dfda1e79f1f6c2",
+      "text": "pdftotext",
+      "text_file": "text/225/225879/107158.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225879/107158"
+    }
+  ],
+  "dockets": [
+    55516
+  ],
+  "document_id": 225879,
+  "filed_date": "2026-03-17",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105616,
+      "bytes": 213945,
+      "fetched": "2026-12-10T06:04:41+00:00",
+      "name": "order 32235_X_reinhardtregulatory.docx",
+      "sha256": "ff9a5c5426e3e53b22d3cbac550da773fbcb076eed29943dac96d7135483dd2b",
+      "text": "docx",
+      "text_file": "text/224/224327/105616.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224327/105616"
+    },
+    {
+      "attachment_id": 105617,
+      "bytes": 665402,
+      "fetched": "2026-12-10T06:04:42+00:00",
+      "name": "224327.pdf",
+      "sha256": "e3e585536e1ed2cf6b29a2f464b02a1ab2365d1a64c7fb4fc09a02f5f818d1b9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224327/105617"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 224327,
+  "filed_date": "2025-10-22",
+  "read": "2026-12-10"
+}

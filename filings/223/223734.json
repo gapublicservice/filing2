@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105015,
+      "bytes": 1265394,
+      "fetched": "2026-12-10T06:17:54+00:00",
+      "name": "heelstone_all_source_withdrawal_req.zip",
+      "sha256": "4175133504404a3c066f0fe94eb193b035f68e656d78bc6384cb3e9880e6d12e",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/223/223734/105015.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223734/105015"
+    }
+  ],
+  "dockets": [
+    55268
+  ],
+  "document_id": 223734,
+  "filed_date": "2025-08-18",
+  "read": "2026-12-10"
+}

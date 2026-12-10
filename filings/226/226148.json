@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107478,
+      "bytes": 71680,
+      "fetched": "2026-12-10T05:24:29+00:00",
+      "name": "56927 Velocity IG Operations LLC 04-07-2026.doc",
+      "sha256": "0c20fab71363d5d6820c946f813ed1fcfa694a7119b1eee292a1e7dd14685d6c",
+      "text": "doc (antiword)",
+      "text_file": "text/226/226148/107478.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226148/107478"
+    },
+    {
+      "attachment_id": 107479,
+      "bytes": 1633364,
+      "fetched": "2026-12-10T05:24:31+00:00",
+      "name": "226148.pdf",
+      "sha256": "bc6064d2c6bb8690efc3c2139b7b5f7a410df6000950a394d67b836b6a869ab1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226148/107479"
+    }
+  ],
+  "dockets": [
+    56927
+  ],
+  "document_id": 226148,
+  "filed_date": "2026-04-07",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101634,
+      "bytes": 6025097,
+      "fetched": "2026-12-10T07:28:36+00:00",
+      "name": "tpa_magnolia_landing_lot_7_1010_e_pine_street_vienna.pdf",
+      "sha256": "6cd34170566b90fbc1a1cd14e8d61de46efdf3ea8023ea13141ebe11c07fdc40",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/220/220451/101634.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220451/101634"
+    }
+  ],
+  "dockets": [
+    56005
+  ],
+  "document_id": 220451,
+  "filed_date": "2024-11-15",
+  "read": "2026-12-10"
+}

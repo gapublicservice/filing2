@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99579,
+      "bytes": 437727,
+      "fetched": "2026-12-10T08:14:22+00:00",
+      "name": "PD Bowman.Interconnection.Petition.zip",
+      "sha256": "cf459e496762435465e3577662886797daf1c66267a4e106b7a206b29f16350f",
+      "text": "not read yet: zip (3 read; 2 not read: 2 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/218/218487/99579.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218487/99579"
+    }
+  ],
+  "dockets": [
+    4822
+  ],
+  "document_id": 218487,
+  "filed_date": "2024-04-26",
+  "read": "2026-12-10"
+}

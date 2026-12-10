@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97636,
+      "bytes": 369839,
+      "fetched": "2026-12-10T08:59:33+00:00",
+      "name": "dkt_42310_stf-pia-25_pd.zip",
+      "sha256": "fc6354bc16d74f01fa88cea1e1bd37708399c3b16c2ffd7372294aadd4e9f1d5",
+      "text": "not read yet: zip (13 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/216/216431/97636.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216431/97636"
+    }
+  ],
+  "dockets": [
+    42310,
+    42311
+  ],
+  "document_id": 216431,
+  "filed_date": "2023-11-20",
+  "read": "2026-12-10"
+}

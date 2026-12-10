@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109307,
+      "bytes": 66323,
+      "fetched": "2026-12-10T04:47:13+00:00",
+      "name": "57157 Irwin EMC Order.pdf",
+      "sha256": "a8de73a78256198cff48740a8697c9a99d20b1995402e8be0b5cd913a5ee092e",
+      "text": "pdftotext",
+      "text_file": "text/227/227956/109307.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227956/109307"
+    },
+    {
+      "attachment_id": 109308,
+      "bytes": 713606,
+      "fetched": "2026-12-10T04:47:15+00:00",
+      "name": "227956.pdf",
+      "sha256": "b56870d0e2ef56986afc9679db5342370196bb1fe5414ea3902b17c5fb430ad5",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227956/109308"
+    }
+  ],
+  "dockets": [
+    57157
+  ],
+  "document_id": 227956,
+  "filed_date": "2026-08-21",
+  "read": "2026-12-10"
+}

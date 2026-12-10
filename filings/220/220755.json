@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101938,
+      "bytes": 56320,
+      "fetched": "2026-12-10T07:19:37+00:00",
+      "name": "55973 ORDER OF ASSIGNMENT TO HEARING OFFICER.doc",
+      "sha256": "24606c9ae663a37c3a66566d232784418556b86a7b27bf4154d7c7258e628550",
+      "text": "doc (antiword)",
+      "text_file": "text/220/220755/101938.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220755/101938"
+    },
+    {
+      "attachment_id": 101939,
+      "bytes": 338402,
+      "fetched": "2026-12-10T07:19:39+00:00",
+      "name": "220755.pdf",
+      "sha256": "c94acad78ea37a78fb750127cd268c02592d888cb07237dea9734b2f25f08839",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220755/101939"
+    }
+  ],
+  "dockets": [
+    55973
+  ],
+  "document_id": 220755,
+  "filed_date": "2024-12-18",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,24 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102163,
+      "bytes": 139066,
+      "fetched": "2026-12-10T07:14:14+00:00",
+      "name": "boomerang_ga_4q24_etc_compliance_efiled_011525.pdf",
+      "sha256": "6abaaf2ba5addfeb7dfac9f19e43c43fc18fb1734b20915960266e1a50eb9436",
+      "text": "pdftotext",
+      "text_file": "text/220/220983/102163.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220983/102163"
+    }
+  ],
+  "dockets": [
+    20728,
+    32948,
+    35701,
+    36946
+  ],
+  "document_id": 220983,
+  "filed_date": "2025-01-15",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103420,
+      "bytes": 180349,
+      "fetched": "2026-12-10T06:49:16+00:00",
+      "name": "petition_for_waiver_-_albany_green_energy_llc_-_executed.pdf",
+      "sha256": "103ddce4491aa4e1f98311bff6f5cd61babeeed8ccf93b4f799f5667b7fffa8d",
+      "text": "pdftotext",
+      "text_file": "text/222/222247/103420.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222247/103420"
+    }
+  ],
+  "dockets": [
+    55268
+  ],
+  "document_id": 222247,
+  "filed_date": "2025-04-11",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105693,
+      "bytes": 211355,
+      "fetched": "2026-12-10T06:02:38+00:00",
+      "name": "GUFPA- 20251112- Order Substituting Hearing Officer(f).docx",
+      "sha256": "bf99cf2ecc4fbe2760fba3c8fea40ef39f2593d585ec413abffe3bbf9d1c5d9b",
+      "text": "docx",
+      "text_file": "text/224/224411/105693.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224411/105693"
+    },
+    {
+      "attachment_id": 105694,
+      "bytes": 415487,
+      "fetched": "2026-12-10T06:02:39+00:00",
+      "name": "224411(f).pdf",
+      "sha256": "da744eaf4091ee751a6a1c60bebdd07a0314fd17e33a6fb0bf61a36c4b2c047e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224411/105694"
+    }
+  ],
+  "dockets": [
+    55674,
+    55759,
+    55888,
+    55921,
+    55966,
+    55979,
+    56051,
+    56061,
+    56064,
+    56124,
+    56126,
+    56212
+  ],
+  "document_id": 224411,
+  "filed_date": "2025-11-04",
+  "read": "2026-12-10"
+}

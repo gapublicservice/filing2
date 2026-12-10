@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99675,
+      "bytes": 70656,
+      "fetched": "2026-12-10T08:11:45+00:00",
+      "name": "55723 NextCity Networks GA LLC 5-7-24.doc",
+      "sha256": "4a8deff5fe44d9c35c465c5ec2bd85277c779778c7a222cba61b88e72b725dfc",
+      "text": "doc (antiword)",
+      "text_file": "text/218/218604/99675.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218604/99675"
+    },
+    {
+      "attachment_id": 99676,
+      "bytes": 1600723,
+      "fetched": "2026-12-10T08:11:46+00:00",
+      "name": "218604.pdf",
+      "sha256": "a764719ac4e6900583385f7b910a53a16ff2c4d7252d9e2194f969799e51e57d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218604/99676"
+    }
+  ],
+  "dockets": [
+    55723
+  ],
+  "document_id": 218604,
+  "filed_date": "2024-05-08",
+  "read": "2026-12-10"
+}

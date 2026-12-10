@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101116,
+      "bytes": 219620,
+      "fetched": "2026-12-10T07:39:02+00:00",
+      "name": "44880 BIOMASS CERTIFICATION ORDER 92024.docx",
+      "sha256": "b6629a19a0f20e51efb321e0adeff6546b15290984e0414377352793d4c9e555",
+      "text": "docx",
+      "text_file": "text/219/219995/101116.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219995/101116"
+    },
+    {
+      "attachment_id": 101117,
+      "bytes": 2301132,
+      "fetched": "2026-12-10T07:39:04+00:00",
+      "name": "219995.pdf",
+      "sha256": "6d104dfa28fec7e0090742a76b34de2adb1bade6b76eb5d38652853457aca3a8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219995/101117"
+    }
+  ],
+  "dockets": [
+    44880
+  ],
+  "document_id": 219995,
+  "filed_date": "2024-09-20",
+  "read": "2026-12-10"
+}

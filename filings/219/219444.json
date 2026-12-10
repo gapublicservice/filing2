@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100513,
+      "bytes": 250587,
+      "fetched": "2026-12-10T07:52:56+00:00",
+      "name": "upson_emc_financing_cover_letter_cfc_loc_aug_2024.pdf",
+      "sha256": "f617cac86d00c55e14c5eb7d65409236a30a5d7da04b07c508dc5b307bf96c43",
+      "text": "pdftotext",
+      "text_file": "text/219/219444/100513.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219444/100513"
+    }
+  ],
+  "dockets": [
+    55864
+  ],
+  "document_id": 219444,
+  "filed_date": "2024-07-23",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105798,
+      "bytes": 144107,
+      "fetched": "2026-12-10T06:00:05+00:00",
+      "name": "docket_27738_marta_annual_report_11142025.zip",
+      "sha256": "69755f662213e1e9fb3863ef25010f9aceaff69dc70e5842e5a6c824cced34a9",
+      "text": "zip (2 read)",
+      "text_file": "text/224/224538/105798.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224538/105798"
+    }
+  ],
+  "dockets": [
+    27738
+  ],
+  "document_id": 224538,
+  "filed_date": "2025-11-14",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99512,
+      "bytes": 361203,
+      "fetched": "2026-12-10T08:15:13+00:00",
+      "name": "4_19_2024_calhouns_response_to_ngemcs_request_for_commission_review.zip",
+      "sha256": "0d12e2a4f9512a17ee4b42cd654a43bf79441a132391999fa3b96f747cd980ae",
+      "text": "zip (2 read)",
+      "text_file": "text/218/218431/99512.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218431/99512"
+    }
+  ],
+  "dockets": [
+    55200
+  ],
+  "document_id": 218431,
+  "filed_date": "2024-04-19",
+  "read": "2026-12-10"
+}

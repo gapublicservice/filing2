@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109547,
+      "bytes": 29317,
+      "fetched": "2026-12-10T04:37:54+00:00",
+      "name": "fuel_georgia_monthly_marketer_pricing_form_-_september_2026.docx",
+      "sha256": "a172851370ff65b77c2adddf01da83df18cfb3079c6fd8688c9b18599d657ae1",
+      "text": "docx",
+      "text_file": "text/228/228323/109547.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228323/109547"
+    },
+    {
+      "attachment_id": 109559,
+      "bytes": 44423,
+      "fetched": "2026-12-10T04:37:55+00:00",
+      "name": "fuel_georgia_monthly_marketer_pricing_form_-_september_2026.pdf",
+      "sha256": "23d1633b8061e7e9a7ac6651ad84622af84be29f94ca0ac5b4707948bf777ff8",
+      "text": "pdftotext",
+      "text_file": "text/228/228323/109559.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228323/109559"
+    }
+  ],
+  "dockets": [
+    42953
+  ],
+  "document_id": 228323,
+  "filed_date": "2026-09-08",
+  "read": "2026-12-10"
+}

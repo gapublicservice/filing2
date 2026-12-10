@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108627,
+      "bytes": 2095560,
+      "fetched": "2026-12-10T04:59:18+00:00",
+      "name": "lyina_lec_llc_georgia_clec_application_-_final_w_public_attachments.pdf",
+      "sha256": "a0ec006c9a264bab637ab25f8f0ef7ccad4d5ebedc05fd0975f02eb8836322c9",
+      "text": "pdftotext",
+      "text_file": "text/227/227340/108627.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227340/108627"
+    }
+  ],
+  "dockets": [
+    57271
+  ],
+  "document_id": 227340,
+  "filed_date": "2026-07-27",
+  "read": "2026-12-10"
+}

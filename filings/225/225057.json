@@ -1,0 +1,33 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106336,
+      "bytes": 207579,
+      "fetched": "2026-12-10T05:46:53+00:00",
+      "name": "Reschule Admin for Jan. 21, 2026.docx",
+      "sha256": "3f8216f1255ee40438dda150893fcba7738481c6b27f00b402f931cd342c428b",
+      "text": "docx",
+      "text_file": "text/225/225057/106336.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225057/106336"
+    },
+    {
+      "attachment_id": 106337,
+      "bytes": 260383,
+      "fetched": "2026-12-10T05:46:55+00:00",
+      "name": "225057.pdf",
+      "sha256": "82fd78cf07b6a13b0ce08c1f10d3caf28fed53f55270a0ef1be757a12344adbf",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225057/106337"
+    }
+  ],
+  "dockets": [
+    1,
+    2,
+    3
+  ],
+  "document_id": 225057,
+  "filed_date": "2026-01-12",
+  "read": "2026-12-10"
+}

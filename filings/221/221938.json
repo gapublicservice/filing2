@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103036,
+      "bytes": 41674,
+      "fetched": "2026-12-10T06:55:30+00:00",
+      "name": "14675 Stream 83rd Set.docx",
+      "sha256": "332d9de19d7a725adc441b43de34c91cc62bc208220e72ef466fb3d59376669e",
+      "text": "docx",
+      "text_file": "text/221/221938/103036.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221938/103036"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 221938,
+  "filed_date": "2025-03-20",
+  "read": "2026-12-10"
+}

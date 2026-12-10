@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107380,
+      "bytes": 212268,
+      "fetched": "2026-12-10T05:26:36+00:00",
+      "name": "stream_georgia_gas_spe_llc_dkt_no__14675_87th_set_drs_q4_2025_-_public_disclosure.zip",
+      "sha256": "45fb8b11559a4fb9c89249bcddaa35dc311f4521dd7e60ab49c1d74db2261665",
+      "text": "zip (2 read)",
+      "text_file": "text/226/226046/107380.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226046/107380"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 226046,
+  "filed_date": "2026-03-30",
+  "read": "2026-12-10"
+}

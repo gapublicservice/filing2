@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98081,
+      "bytes": 57557,
+      "fetched": "2026-12-10T08:48:01+00:00",
+      "name": "mpg_2023_annual_unclaimed_deposit_report_public_disclosure.pdf",
+      "sha256": "b7d5b31550d4c5dd33e9d16fd9cd82ab3a255ad9db73d5dc80c127d4bddfe7a8",
+      "text": "pdftotext",
+      "text_file": "text/216/216859/98081.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216859/98081"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 216859,
+  "filed_date": "2023-12-21",
+  "read": "2026-12-10"
+}

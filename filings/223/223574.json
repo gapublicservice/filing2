@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104838,
+      "bytes": 210202,
+      "fetched": "2026-12-10T06:21:01+00:00",
+      "name": "56176 IPC Systems Inc 8-5-25.docx",
+      "sha256": "4f671ecbf788e0f64da1d309859ed4409073ef3fd6379e1fc22198fc9e9d743f",
+      "text": "docx",
+      "text_file": "text/223/223574/104838.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223574/104838"
+    },
+    {
+      "attachment_id": 104839,
+      "bytes": 654011,
+      "fetched": "2026-12-10T06:21:02+00:00",
+      "name": "223574.pdf",
+      "sha256": "de9650b72c6432ba096b139147001187b96633b1a7cfe345d33c859cf94e85f9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223574/104839"
+    }
+  ],
+  "dockets": [
+    56176
+  ],
+  "document_id": 223574,
+  "filed_date": "2025-08-06",
+  "read": "2026-12-10"
+}

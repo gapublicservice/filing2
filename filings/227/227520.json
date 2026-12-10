@@ -1,0 +1,54 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108793,
+      "bytes": 48204,
+      "fetched": "2026-12-10T04:55:11+00:00",
+      "name": "202607_Service Quality Metric_Cover Letter.pdf",
+      "sha256": "a7235c55a3bd3c0f45b47cb7a8a292ce7c203af397184b6583041b72d95dd4ae",
+      "text": "pdftotext",
+      "text_file": "text/227/227520/108793.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227520/108793"
+    },
+    {
+      "attachment_id": 108794,
+      "bytes": 146706,
+      "fetched": "2026-12-10T04:55:13+00:00",
+      "name": "mansfield_power_gas_llcs_july_2026_sqm_report.zip",
+      "sha256": "7ca872169fd160c382c69c5ea8f01a4879e6787457adf17ee578be2a64359b0d",
+      "text": "zip (1 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/227/227520/108794.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227520/108794"
+    },
+    {
+      "attachment_id": 108795,
+      "bytes": 146706,
+      "fetched": "2026-12-10T04:55:14+00:00",
+      "name": "mansfield_power_gas_llcs_july_2026_sqm_report.zip",
+      "sha256": "7ca872169fd160c382c69c5ea8f01a4879e6787457adf17ee578be2a64359b0d",
+      "text": "zip (1 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/227/227520/108795.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227520/108795"
+    },
+    {
+      "attachment_id": 108796,
+      "bytes": 57655,
+      "fetched": "2026-12-10T04:55:16+00:00",
+      "name": "202607_Service Quality Metric_Cover Letter.docx",
+      "sha256": "2cc3c0e6ed3c63afa287161a09269b2ac4537a3e1984dcf56f78032ee6d79358",
+      "text": "docx",
+      "text_file": "text/227/227520/108796.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227520/108796"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 227520,
+  "filed_date": "2026-08-06",
+  "read": "2026-12-10"
+}

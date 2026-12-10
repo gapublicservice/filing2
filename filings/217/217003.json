@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98224,
+      "bytes": 1147616,
+      "fetched": "2026-12-10T08:44:20+00:00",
+      "name": "tpa_445_hurricane_trl_dacula.pdf",
+      "sha256": "6cae9fd5bbc59e07ca4c7015867bc5a182fe4d9d770edd1fe862e33c9bfd5ba5",
+      "text": "pdftotext",
+      "text_file": "text/217/217003/98224.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217003/98224"
+    }
+  ],
+  "dockets": [
+    55501
+  ],
+  "document_id": 217003,
+  "filed_date": "2024-01-10",
+  "read": "2026-12-10"
+}

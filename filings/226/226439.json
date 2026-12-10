@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107728,
+      "bytes": 297659,
+      "fetched": "2026-12-10T05:18:39+00:00",
+      "name": "quincy_form_m_-_public.zip",
+      "sha256": "1b7c8cd9a41d7e5b42a8ae9a38cd2e2c1ed4161875a1f119b7ef6298cbcb2577",
+      "text": "zip (4 read)",
+      "text_file": "text/226/226439/107728.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226439/107728"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 226439,
+  "filed_date": "2026-04-30",
+  "read": "2026-12-10"
+}

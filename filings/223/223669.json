@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104951,
+      "bytes": 214245,
+      "fetched": "2026-12-10T06:19:28+00:00",
+      "name": "sawnee_emc_financing_cfc_aug__2025.pdf",
+      "sha256": "0aac3ed7eee67cd94ff0703a4dd678a720dbaa8c3e60c47f8c25ed9b09adc129",
+      "text": "pdftotext",
+      "text_file": "text/223/223669/104951.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223669/104951"
+    }
+  ],
+  "dockets": [
+    56376
+  ],
+  "document_id": 223669,
+  "filed_date": "2025-08-14",
+  "read": "2026-12-10"
+}

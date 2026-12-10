@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98573,
+      "bytes": 528147,
+      "fetched": "2026-12-10T08:36:04+00:00",
+      "name": "comsouth_telecommunications_response_-_staffs_first_set_of_data_requests_docket_32235_year_29_public_disclosure.zip",
+      "sha256": "d402372b88464227546b1a22228378687415d8483009405441ce2e4682d6c04e",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/217/217401/98573.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217401/98573"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 217401,
+  "filed_date": "2024-02-09",
+  "read": "2026-12-10"
+}

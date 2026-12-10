@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108719,
+      "bytes": 208075,
+      "fetched": "2026-12-10T04:56:54+00:00",
+      "name": "14804 City of Cairo 08-04-2026.docx",
+      "sha256": "0c75de18b8a2d6ef0c2e3735ad352286423f6db014e1bec628dd2cab12613cef",
+      "text": "docx",
+      "text_file": "text/227/227453/108719.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227453/108719"
+    },
+    {
+      "attachment_id": 108720,
+      "bytes": 320098,
+      "fetched": "2026-12-10T04:56:56+00:00",
+      "name": "227453.pdf",
+      "sha256": "bd6b361cae535c3cab403527a44409bf5f21e60e8c491cba5b0c4af415bcd0b5",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227453/108720"
+    }
+  ],
+  "dockets": [
+    14804
+  ],
+  "document_id": 227453,
+  "filed_date": "2026-08-04",
+  "read": "2026-12-10"
+}

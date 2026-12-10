@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100521,
+      "bytes": 768649,
+      "fetched": "2026-12-10T07:52:47+00:00",
+      "name": "coastal_usf_certification_july2024.pdf",
+      "sha256": "1fa3d6054da0ce0e969e3819651d712e6cb4af8aa72be01855d450a71ae511c6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219449/100521"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219449,
+  "filed_date": "2024-07-23",
+  "read": "2026-12-10"
+}

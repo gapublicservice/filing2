@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109796,
+      "bytes": 245616,
+      "fetched": "2026-12-10T04:25:28+00:00",
+      "name": "nes_ga_1st_q_2026_docket_55516_-10th_set_dr_public_2026-06.xlsx",
+      "sha256": "0aad6e06504e5dbaa8d97fb853ebacd2dc6735946b5c4595436a4681dcc9eda8",
+      "text": "xlsx",
+      "text_file": "text/228/228905/109796.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228905/109796"
+    }
+  ],
+  "dockets": [
+    55516
+  ],
+  "document_id": 228905,
+  "filed_date": "2026-09-21",
+  "read": "2026-12-10"
+}

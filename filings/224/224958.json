@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106193,
+      "bytes": 159235,
+      "fetched": "2026-12-10T05:49:30+00:00",
+      "name": "Flint River I Diagram.pdf",
+      "sha256": "c01cbdaef66880c00015f12be259f23d9ed40a789ea4b121820325da4959d418",
+      "text": "pdftotext",
+      "text_file": "text/224/224958/106193.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224958/106193"
+    },
+    {
+      "attachment_id": 106194,
+      "bytes": 1837940,
+      "fetched": "2026-12-10T05:49:34+00:00",
+      "name": "2025-11-24 Flint River I 556.pdf",
+      "sha256": "17f3cd9719992cd8d7edf48ed33c3216e6ccc9d77a3222b6d803348826bded69",
+      "text": "pdftotext",
+      "text_file": "text/224/224958/106194.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224958/106194"
+    },
+    {
+      "attachment_id": 106195,
+      "bytes": 1782405,
+      "fetched": "2026-12-10T05:49:37+00:00",
+      "name": "2025-11-24 Flint River II 556.pdf",
+      "sha256": "7c0cbda376a9384f064919a6749ee4a6af012a41247ccc34a8152b75cf49a2a0",
+      "text": "pdftotext",
+      "text_file": "text/224/224958/106195.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224958/106195"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 224958,
+  "filed_date": "2025-12-30",
+  "read": "2026-12-10"
+}

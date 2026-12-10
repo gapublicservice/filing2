@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103460,
+      "bytes": 1006764,
+      "fetched": "2026-12-10T06:48:26+00:00",
+      "name": "DN 41559 AGL ECON-1 HALL COUNTY - FLOWERY BRANCH ORDER.docx",
+      "sha256": "9e396a46761a5964fcb680051e22f499b992db5bd25e2a40b275589970f1cf16",
+      "text": "docx",
+      "text_file": "text/222/222290/103460.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222290/103460"
+    },
+    {
+      "attachment_id": 103461,
+      "bytes": 2066711,
+      "fetched": "2026-12-10T06:48:27+00:00",
+      "name": "222290.pdf",
+      "sha256": "63f72fc2d57b13f5620720dc333ae6d7a042b4a4e39461b96a9fff02d8b10a15",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222290/103461"
+    }
+  ],
+  "dockets": [
+    41559
+  ],
+  "document_id": 222290,
+  "filed_date": "2025-04-15",
+  "read": "2026-12-10"
+}

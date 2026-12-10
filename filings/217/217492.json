@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98648,
+      "bytes": 635517,
+      "fetched": "2026-12-10T08:34:19+00:00",
+      "name": "knology_of_the_valley_-_level_3_ica_-_ga_psc_filing_02_14_24.pdf",
+      "sha256": "007cc27cf309a01830d769dc763a965210c736d70ab109c8c3b6c50fb7035ec5",
+      "text": "pdftotext",
+      "text_file": "text/217/217492/98648.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217492/98648"
+    }
+  ],
+  "dockets": [
+    55592
+  ],
+  "document_id": 217492,
+  "filed_date": "2024-02-14",
+  "read": "2026-12-10"
+}

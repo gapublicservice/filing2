@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99128,
+      "bytes": 420924,
+      "fetched": "2026-12-10T08:23:08+00:00",
+      "name": "DN37042-218048 JS23-022 Dalton ClearEnfLt Filed 3-19-2024.pdf",
+      "sha256": "429a83474147de42f62380fcf4c36146cd3bcb7b1f9e1f08faf034cdcda94428",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218048/99128"
+    }
+  ],
+  "dockets": [
+    37042
+  ],
+  "document_id": 218048,
+  "filed_date": "2024-03-19",
+  "read": "2026-12-10"
+}

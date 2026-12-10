@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109753,
+      "bytes": 671255,
+      "fetched": "2026-12-10T04:26:22+00:00",
+      "name": "docket_10473_market_share_report_09102026.zip",
+      "sha256": "0ec2be3991959436287cf94336f8b238d7f92c55e77421496ac5a241defbe2bb",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/228/228816/109753.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228816/109753"
+    },
+    {
+      "attachment_id": 109754,
+      "bytes": 93450,
+      "fetched": "2026-12-10T04:26:24+00:00",
+      "name": "Cover Letter.pdf",
+      "sha256": "86fc2bf747580d969b83298ae3bc2ac19a51e42a8254e14493d3b88ce5611054",
+      "text": "pdftotext",
+      "text_file": "text/228/228816/109754.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228816/109754"
+    }
+  ],
+  "dockets": [
+    10473
+  ],
+  "document_id": 228816,
+  "filed_date": "2026-09-10",
+  "read": "2026-12-10"
+}

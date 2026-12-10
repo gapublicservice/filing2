@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106012,
+      "bytes": 172223,
+      "fetched": "2026-12-10T05:54:39+00:00",
+      "name": "pd_town_square_sqm_report_-_november_2025.zip",
+      "sha256": "1f1b56ee3d0c048cb24a270f68528e23249b0a63f923dadb2950dbdb490a3f7b",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/224/224775/106012.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224775/106012"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 224775,
+  "filed_date": "2025-12-10",
+  "read": "2026-12-10"
+}

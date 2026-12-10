@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98157,
+      "bytes": 1383120,
+      "fetched": "2026-12-10T08:46:08+00:00",
+      "name": "tpa_510_harrell_mill_rd_climax.pdf",
+      "sha256": "97c2e3ee9626fee06950abf1d6c726e1abf3e17d22e3fc9c0579b7bffe98db3b",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/216/216936/98157.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216936/98157"
+    }
+  ],
+  "dockets": [
+    55488
+  ],
+  "document_id": 216936,
+  "filed_date": "2024-01-03",
+  "read": "2026-12-10"
+}

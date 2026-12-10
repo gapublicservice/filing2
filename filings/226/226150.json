@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107482,
+      "bytes": 59392,
+      "fetched": "2026-12-10T05:24:23+00:00",
+      "name": "15184 Custom Teleconnect Inc 04-07-2026.doc",
+      "sha256": "90cf05994a1e73bb050ea207c12fa6524d1b3110db7c8972bccb8057449f559c",
+      "text": "doc (antiword)",
+      "text_file": "text/226/226150/107482.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226150/107482"
+    },
+    {
+      "attachment_id": 107483,
+      "bytes": 315079,
+      "fetched": "2026-12-10T05:24:25+00:00",
+      "name": "226150.pdf",
+      "sha256": "8b06708270dad1a77d56b39d27069a9ce1bf588516b7b33680b4ecda5a241de5",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226150/107483"
+    }
+  ],
+  "dockets": [
+    15184
+  ],
+  "document_id": 226150,
+  "filed_date": "2026-04-07",
+  "read": "2026-12-10"
+}

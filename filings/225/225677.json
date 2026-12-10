@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106980,
+      "bytes": 3538509,
+      "fetched": "2026-12-10T05:34:22+00:00",
+      "name": "DN37024-225677 JB25-007 AGL Insp Rept with pics_Filed 3-3-2026.pdf",
+      "sha256": "a8710d7257fdbc5e3b6726642ab6f82d1c49649145a31cdd93649c169162943a",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/225/225677/106980.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225677/106980"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 225677,
+  "filed_date": "2026-03-03",
+  "read": "2026-12-10"
+}

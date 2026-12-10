@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102877,
+      "bytes": 445047,
+      "fetched": "2026-12-10T06:59:20+00:00",
+      "name": "fusion_cloud_services_contact_and_escalation_information_update-clecilec.pdf",
+      "sha256": "c94d0de879521515f55c5709363da04fbc1af4ff9563d58c873538fda237faa2",
+      "text": "pdftotext",
+      "text_file": "text/221/221737/102877.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221737/102877"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221737,
+  "filed_date": "2025-03-06",
+  "read": "2026-12-10"
+}

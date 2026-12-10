@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102238,
+      "bytes": 310033,
+      "fetched": "2026-12-10T07:12:23+00:00",
+      "name": "dkt_3382_fcr_over_under_dec_2024_pd.zip",
+      "sha256": "73f7348a9bf504d3195230717c9d57896e157780e3de0e6c48f65ca1c42378a7",
+      "text": "not read yet: zip (3 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/221/221060/102238.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221060/102238"
+    }
+  ],
+  "dockets": [
+    3382
+  ],
+  "document_id": 221060,
+  "filed_date": "2025-01-21",
+  "read": "2026-12-10"
+}

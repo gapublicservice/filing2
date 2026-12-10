@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107074,
+      "bytes": 425581,
+      "fetched": "2026-12-10T05:32:27+00:00",
+      "name": "dukenet_communications_llc_-_ga_contact_and_escalation_information_update.pdf",
+      "sha256": "c43e504dcdef63b273e07442e2d68b8239bb94196c53708520d91baec17c9145",
+      "text": "pdftotext",
+      "text_file": "text/225/225770/107074.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225770/107074"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225770,
+  "filed_date": "2026-03-12",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98075,
+      "bytes": 857891,
+      "fetched": "2026-12-10T08:50:41+00:00",
+      "name": "Hart Telephone Company - 2023 UAF Application.zip",
+      "sha256": "edbf67a963a8c54932f3c2e063008a2657361ac1cfc5400030e14a0b944d6faa",
+      "text": "not read yet: zip (6 read; 2 not read: 1 scanned PDF, OCR time used up, 1 .xls; 7 trade-secret-marked files skipped)",
+      "text_file": "text/216/216756/98075.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216756/98075"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 216756,
+  "filed_date": "2023-12-15",
+  "read": "2026-12-10"
+}

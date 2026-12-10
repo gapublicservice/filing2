@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99809,
+      "bytes": 227658,
+      "fetched": "2026-12-10T08:08:24+00:00",
+      "name": "ga_5_2024_letter_of_intention.pdf",
+      "sha256": "6db07df1bd8bb91099de49bc605c449bd64608f82bff9dab9869d3462f7ffca0",
+      "text": "pdftotext",
+      "text_file": "text/218/218745/99809.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218745/99809"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 218745,
+  "filed_date": "2024-05-16",
+  "read": "2026-12-10"
+}

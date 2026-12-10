@@ -1,0 +1,29 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104539,
+      "bytes": 150636,
+      "fetched": "2026-12-10T06:27:02+00:00",
+      "name": "deltacom_llc_address_update.pdf",
+      "sha256": "958e7e8ae54ef9ec7d6a7ba051bfc343226acee5600b9a59ee4633fa2c15772c",
+      "text": "pdftotext",
+      "text_file": "text/223/223312/104539.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223312/104539"
+    }
+  ],
+  "dockets": [
+    6937,
+    10854,
+    12659,
+    13371,
+    14248,
+    14615,
+    32088,
+    34737,
+    43730
+  ],
+  "document_id": 223312,
+  "filed_date": "2025-07-10",
+  "read": "2026-12-10"
+}

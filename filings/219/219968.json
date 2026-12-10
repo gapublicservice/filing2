@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101163,
+      "bytes": 2068505,
+      "fetched": "2026-12-10T07:39:53+00:00",
+      "name": "DN37085-219968 DL24-001 Summerville Follow Up Inspection Filed 9-17-2024.pdf",
+      "sha256": "0329db35fc8ee92973bb722f0f6e84738f5b35b1ca61c999af9da79b0339a215",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219968/101163"
+    }
+  ],
+  "dockets": [
+    37085
+  ],
+  "document_id": 219968,
+  "filed_date": "2024-09-17",
+  "read": "2026-12-10"
+}

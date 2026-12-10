@@ -1,0 +1,23 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106784,
+      "bytes": 360012,
+      "fetched": "2026-12-10T05:38:06+00:00",
+      "name": "LOA 43116 14865 56771 02-19-2026.pdf",
+      "sha256": "51fc0e1f4c1d07456066a0db1a8fdfcdf27477db46345d34835a4c0745835729",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225489/106784"
+    }
+  ],
+  "dockets": [
+    14865,
+    43116,
+    56710,
+    56771
+  ],
+  "document_id": 225489,
+  "filed_date": "2026-02-19",
+  "read": "2026-12-10"
+}

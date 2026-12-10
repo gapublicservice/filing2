@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102530,
+      "bytes": 531987,
+      "fetched": "2026-12-10T07:06:57+00:00",
+      "name": "DN37032-221389 JS24-028_Cartersville_199 Insp_Filed 2-11-2025.pdf",
+      "sha256": "b364e14d3b98d7fe219ac8d9d5688a987ee484104f84df58fbf0b20b9fed0194",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221389/102530"
+    }
+  ],
+  "dockets": [
+    37032
+  ],
+  "document_id": 221389,
+  "filed_date": "2025-02-11",
+  "read": "2026-12-10"
+}

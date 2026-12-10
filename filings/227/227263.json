@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108505,
+      "bytes": 48181,
+      "fetched": "2026-12-10T05:00:42+00:00",
+      "name": "CARES 2025 US RFP - Transmittal Letter of Seventh Revised Bid Team List Filing.docx",
+      "sha256": "1de0b611922d5bafe7ef1e1df9726ad8d2c4b3bc38b1c454590b61813ecd49fc",
+      "text": "docx",
+      "text_file": "text/227/227263/108505.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227263/108505"
+    },
+    {
+      "attachment_id": 108506,
+      "bytes": 312844,
+      "fetched": "2026-12-10T05:00:43+00:00",
+      "name": "CARES 2025 US RFP - Transmittal Letter of Seventh Revised Bid Team List Filing.pdf",
+      "sha256": "31ecfc8d4d540b7901bfc5ec3a82788cf8cc16ddccad03a9bb56a1246a431ef6",
+      "text": "pdftotext",
+      "text_file": "text/227/227263/108506.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227263/108506"
+    }
+  ],
+  "dockets": [
+    55952
+  ],
+  "document_id": 227263,
+  "filed_date": "2026-07-15",
+  "read": "2026-12-10"
+}

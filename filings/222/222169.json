@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103341,
+      "bytes": 874053,
+      "fetched": "2026-12-10T06:50:55+00:00",
+      "name": "dn_14675_fuel_georgia_response_to_staffs_18th_set_of_dr.zip",
+      "sha256": "01e79918e43417556e60ef2c02426cebc96af2d363800991646a6de6bd8ad2ad",
+      "text": "zip (3 read)",
+      "text_file": "text/222/222169/103341.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222169/103341"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 222169,
+  "filed_date": "2025-04-04",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107227,
+      "bytes": 529414,
+      "fetched": "2026-12-10T05:31:51+00:00",
+      "name": "DN37099-225796 JS25-002 Waynesboro Insp Rept Filed 3-12-2026.pdf",
+      "sha256": "96b0d6f3a8ae64ebf397701306faed6063c7912a59b8b7ce68e7670ebdfa2cca",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225796/107227"
+    }
+  ],
+  "dockets": [
+    37099
+  ],
+  "document_id": 225796,
+  "filed_date": "2026-03-12",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103040,
+      "bytes": 137228,
+      "fetched": "2026-12-10T06:55:27+00:00",
+      "name": "blue_ridge_commlettbusvoicebundlepromo040125.pdf",
+      "sha256": "3dabf31e29223f0da8b302421402954b65d1428811adb81d8c4e848dd3a95253",
+      "text": "pdftotext",
+      "text_file": "text/221/221942/103040.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221942/103040"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 221942,
+  "filed_date": "2025-03-21",
+  "read": "2026-12-10"
+}

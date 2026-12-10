@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105017,
+      "bytes": 156349,
+      "fetched": "2026-12-10T06:17:51+00:00",
+      "name": "cogen_spp_jul_2025.zip",
+      "sha256": "bf1a797f894f5d61766beaaa9d09f1f10bfc72621bc283c8818829c6bb08e804",
+      "text": "zip (3 read)",
+      "text_file": "text/223/223736/105017.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223736/105017"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 223736,
+  "filed_date": "2025-08-19",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104409,
+      "bytes": 74417,
+      "fetched": "2026-12-10T06:29:30+00:00",
+      "name": "southern_telecom_inc__-_notification_of_address_change.pdf",
+      "sha256": "238a52f88d3dbdb94105c2f5ca470dfbf6ad0feb3134d1fd5bacbeb12aa84189",
+      "text": "pdftotext",
+      "text_file": "text/223/223184/104409.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223184/104409"
+    }
+  ],
+  "dockets": [
+    12247
+  ],
+  "document_id": 223184,
+  "filed_date": "2025-07-01",
+  "read": "2026-12-10"
+}

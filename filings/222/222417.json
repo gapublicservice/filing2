@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103692,
+      "bytes": 432416,
+      "fetched": "2026-12-10T06:45:55+00:00",
+      "name": "DN39513-222417 JH24-017 Tenaska IMP Protocol A Insp Filed 5-1-2025.pdf",
+      "sha256": "21cd7a0b38bc1090577a859d41a0fa7d4f95977b8153275e15a14d547a37d25d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222417/103692"
+    }
+  ],
+  "dockets": [
+    39513
+  ],
+  "document_id": 222417,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

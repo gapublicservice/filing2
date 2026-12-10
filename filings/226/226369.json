@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107646,
+      "bytes": 848859,
+      "fetched": "2026-12-10T05:19:57+00:00",
+      "name": "att_ga_and_parker_fibernet_filed.pdf",
+      "sha256": "7b168592e9c2c3d1cac8ed5117db7c7e7ca9d54aa9dd314ebecc5e8510ba02f2",
+      "text": "pdftotext",
+      "text_file": "text/226/226369/107646.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226369/107646"
+    }
+  ],
+  "dockets": [
+    40590
+  ],
+  "document_id": 226369,
+  "filed_date": "2026-04-24",
+  "read": "2026-12-10"
+}

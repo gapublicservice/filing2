@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107726,
+      "bytes": 613524,
+      "fetched": "2026-12-10T05:18:42+00:00",
+      "name": "camden_telephone_telegraph_form_m_-_public.zip",
+      "sha256": "0bca51e100741c2542fd1395422584ee377f62e04b1159092b6ac21f97048db3",
+      "text": "zip (3 read; 2 trade-secret-marked files skipped)",
+      "text_file": "text/226/226437/107726.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226437/107726"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 226437,
+  "filed_date": "2026-04-30",
+  "read": "2026-12-10"
+}

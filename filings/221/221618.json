@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102795,
+      "bytes": 2027207,
+      "fetched": "2026-12-10T07:02:10+00:00",
+      "name": "DN37067-221618 JJ24-041 Madison DIMP Insp Filed 2-27-2025.pdf",
+      "sha256": "eda589c62ac107763ccc86b47268069e7467bcae7c16451ddec40c831619de27",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221618/102795"
+    }
+  ],
+  "dockets": [
+    37067
+  ],
+  "document_id": 221618,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

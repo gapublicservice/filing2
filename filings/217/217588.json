@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98727,
+      "bytes": 206429,
+      "fetched": "2026-12-10T08:32:58+00:00",
+      "name": "docket_43510_wheeler_county_alamo_noc_02162024.zip",
+      "sha256": "beaeb24dc22371878625fa438280a814c575883c3c5835a8a4bd45e85cfd2a1d",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/217/217588/98727.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217588/98727"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 217588,
+  "filed_date": "2024-02-16",
+  "read": "2026-12-10"
+}

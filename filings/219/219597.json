@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100654,
+      "bytes": 637551,
+      "fetched": "2026-12-10T07:49:18+00:00",
+      "name": "washington_emc_filing_cover_letter_usda_rus_work_plan_loan_august_2024.pdf",
+      "sha256": "6058612833de9c5ca175298ef14c5cb8983d5a8847b714ffcea03c2c14c7786a",
+      "text": "pdftotext",
+      "text_file": "text/219/219597/100654.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219597/100654"
+    }
+  ],
+  "dockets": [
+    55898
+  ],
+  "document_id": 219597,
+  "filed_date": "2024-08-07",
+  "read": "2026-12-10"
+}

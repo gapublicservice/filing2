@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109587,
+      "bytes": 277241,
+      "fetched": "2026-12-10T04:37:10+00:00",
+      "name": "Notice of Additional Venue for the September 15 2026 Administrative Session.pdf",
+      "sha256": "c852d72b0ff4976956e61e062e87cecc2bd262d3a066f31a232e7f3ce57f2e83",
+      "text": "ocr (tesseract; 1 pages), after pdftotext found little text",
+      "text_file": "text/228/228343/109587.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228343/109587"
+    }
+  ],
+  "dockets": [
+    2
+  ],
+  "document_id": 228343,
+  "filed_date": "2026-09-09",
+  "read": "2026-12-10"
+}

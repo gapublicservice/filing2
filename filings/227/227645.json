@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109001,
+      "bytes": 290515,
+      "fetched": "2026-12-10T04:50:30+00:00",
+      "name": "net_sales_jul_2026_pd.zip",
+      "sha256": "651213adeb483e6d7c80d4db42dc75473388fa89bdbeffdb2650f58cf3fb96de",
+      "text": "zip (4 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/227/227645/109001.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227645/109001"
+    },
+    {
+      "attachment_id": 109006,
+      "bytes": 33646,
+      "fetched": "2026-12-10T04:50:31+00:00",
+      "name": "Net Sales Cover PD (stamp).docx",
+      "sha256": "1b0a27eab434040a6a2a9cd0fbb88e10f4b416bca2cb98856bf8c7e4de19b1d3",
+      "text": "docx",
+      "text_file": "text/227/227645/109006.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227645/109006"
+    },
+    {
+      "attachment_id": 109008,
+      "bytes": 50363,
+      "fetched": "2026-12-10T04:50:33+00:00",
+      "name": "Net Sales Cover PD (stamp).pdf",
+      "sha256": "8f1740bfaf6d1a4b0bc176fa3d63520ffd96d34d7696ce9842ee48d673caec33",
+      "text": "pdftotext",
+      "text_file": "text/227/227645/109008.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227645/109008"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 227645,
+  "filed_date": "2026-08-17",
+  "read": "2026-12-10"
+}

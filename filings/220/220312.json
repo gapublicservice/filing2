@@ -1,0 +1,24 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101493,
+      "bytes": 466026,
+      "fetched": "2026-12-10T07:31:36+00:00",
+      "name": "dhs-dfcs_psc_invoice_period_ffy2024_updated_apr_may_june_july.pdf",
+      "sha256": "9c94dde4e4f45683c2218caee20683eb26090d4f2076f982536d19f605dae489",
+      "text": "pdftotext",
+      "text_file": "text/220/220312/101493.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220312/101493"
+    }
+  ],
+  "dockets": [
+    28320,
+    34432,
+    38703,
+    55356
+  ],
+  "document_id": 220312,
+  "filed_date": "2024-10-31",
+  "read": "2026-12-10"
+}

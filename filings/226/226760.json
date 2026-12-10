@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108026,
+      "bytes": 84289,
+      "fetched": "2026-12-10T05:12:23+00:00",
+      "name": "twelfth_revised_evaluation_team_list.zip",
+      "sha256": "5d2a3bfca88bc517147bd90ff8efe44d6c3f08e3558c5e8650f1873fd0fe651a",
+      "text": "zip (2 read)",
+      "text_file": "text/226/226760/108026.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226760/108026"
+    }
+  ],
+  "dockets": [
+    56139
+  ],
+  "document_id": 226760,
+  "filed_date": "2026-06-01",
+  "read": "2026-12-10"
+}

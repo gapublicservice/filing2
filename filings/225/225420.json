@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106696,
+      "bytes": 1790414,
+      "fetched": "2026-12-10T05:39:44+00:00",
+      "name": "2026_usf_-_gilmer_and_coweta_amendment.zip",
+      "sha256": "0706baf693971b117459c1c6e01f70013f9359859a3e1a73bb19ba01d8f4fa2b",
+      "text": "zip (13 read)",
+      "text_file": "text/225/225420/106696.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225420/106696"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 225420,
+  "filed_date": "2026-02-13",
+  "read": "2026-12-10"
+}

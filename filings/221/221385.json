@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102520,
+      "bytes": 682356,
+      "fetched": "2026-12-10T07:07:03+00:00",
+      "name": "DN37028-221385 DJ24-037_Bowman_Follow Up Insp_Filed 2-11-2025.pdf",
+      "sha256": "1fd293a29d6f5b4e1c14201c0fe345ec1337a24fc5dbb75da5b8e82d79c94806",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221385/102520"
+    }
+  ],
+  "dockets": [
+    37028
+  ],
+  "document_id": 221385,
+  "filed_date": "2025-02-11",
+  "read": "2026-12-10"
+}

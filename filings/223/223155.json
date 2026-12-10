@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104419,
+      "bytes": 1019302,
+      "fetched": "2026-12-10T06:29:59+00:00",
+      "name": "DN37034-223155 JH24-012 Sylvester Comp Insp Filed 6-26-2025.pdf",
+      "sha256": "5d793d2dcf2ec120f8cf6af76d627ebc02698139af0b50089af945a7f83f6aa7",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223155/104419"
+    }
+  ],
+  "dockets": [
+    37034
+  ],
+  "document_id": 223155,
+  "filed_date": "2025-06-26",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104687,
+      "bytes": 6763750,
+      "fetched": "2026-12-10T06:23:23+00:00",
+      "name": "sggsa_toc_dkt__41953.zip",
+      "sha256": "9dc91ced1eef41af72d595239f7c5a7730eb1859ec4862827650a2b186a24861",
+      "text": "not read yet: zip (3 read; 9 not read: 9 scanned PDF, OCR time used up)",
+      "text_file": "text/223/223468/104687.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223468/104687"
+    }
+  ],
+  "dockets": [
+    7074,
+    14803,
+    14804,
+    14805,
+    41953
+  ],
+  "document_id": 223468,
+  "filed_date": "2025-07-25",
+  "read": "2026-12-10"
+}

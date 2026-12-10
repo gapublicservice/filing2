@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109002,
+      "bytes": 2744868,
+      "fetched": "2026-12-10T04:50:27+00:00",
+      "name": "pbr_oct_25_-_sept_26_redacted_-_2026-08-15.zip",
+      "sha256": "e0ac9bc9e003c9f04ffbb91a4b6e3e4cd7861a96393ff7c9586994bc27dd690b",
+      "text": "zip (5 read; 4 trade-secret-marked files skipped)",
+      "text_file": "text/227/227674/109002.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227674/109002"
+    },
+    {
+      "attachment_id": 109011,
+      "bytes": 2027638,
+      "fetched": "2026-12-10T04:50:29+00:00",
+      "name": "Transmittal Letter PBR Filing - Public Disclosure.pdf",
+      "sha256": "e2c1f49993ec74f5885c677c096bca57caccee081f5791211e0bc04c259ddd81",
+      "text": "pdftotext",
+      "text_file": "text/227/227674/109011.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227674/109011"
+    }
+  ],
+  "dockets": [
+    56178
+  ],
+  "document_id": 227674,
+  "filed_date": "2026-08-17",
+  "read": "2026-12-10"
+}

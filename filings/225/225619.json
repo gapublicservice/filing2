@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106876,
+      "bytes": 215531,
+      "fetched": "2026-12-10T05:35:41+00:00",
+      "name": "55973 Order Sub Hearing Officer.docx",
+      "sha256": "67ae7c662f980e91128302655b4e2b7bd1e04bdebc984b3c6b01c7161cb30d2a",
+      "text": "docx",
+      "text_file": "text/225/225619/106876.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225619/106876"
+    },
+    {
+      "attachment_id": 106877,
+      "bytes": 482898,
+      "fetched": "2026-12-10T05:35:42+00:00",
+      "name": "225619.pdf",
+      "sha256": "86b8bb923e16b3c4a29eb4a84ca7cda5cdbc60bca6ef38e6cd4b7796a7a75ef4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225619/106877"
+    }
+  ],
+  "dockets": [
+    55973
+  ],
+  "document_id": 225619,
+  "filed_date": "2026-02-27",
+  "read": "2026-12-10"
+}

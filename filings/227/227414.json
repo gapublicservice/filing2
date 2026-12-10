@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108693,
+      "bytes": 6205569,
+      "fetched": "2026-12-10T04:57:51+00:00",
+      "name": "dn37090-227414 js25-026 thomson follow up insp filed 7-30-2026.pdf",
+      "sha256": "ce756180f40225d271a469071cbb441d254b57fd635fbba8bb4f1a469de05a3f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227414/108693"
+    }
+  ],
+  "dockets": [
+    37090
+  ],
+  "document_id": 227414,
+  "filed_date": "2026-07-30",
+  "read": "2026-12-10"
+}

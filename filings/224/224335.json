@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105627,
+      "bytes": 172650,
+      "fetched": "2026-12-10T06:04:27+00:00",
+      "name": "gpc_requests_to_consent_to_ppa_assignments.docx",
+      "sha256": "d05a552631b6e11e26f76d08319bf17fff719c5fcc2e9c9c5ebfe8b4993b3264",
+      "text": "docx",
+      "text_file": "text/224/224335/105627.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224335/105627"
+    }
+  ],
+  "dockets": [
+    27488,
+    44880
+  ],
+  "document_id": 224335,
+  "filed_date": "2025-10-24",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,282 @@
+===== DKT 44160 & 44161 STF-PIA-10 PD/STF-PIA-10-2 PUBLIC DISCLOSURE.docx =====
+STF-PIA-10-2
+
+Question: 
+
+When hydrogen is produced at the facility:
+a. How will actual energy consumption be tracked and reported?
+b. Will there be monthly or quarterly reporting of kWh/kgH2 and total hydrogen produced?
+c. Are there backup systems in place in case of power outages or system failures?
+d. What is the expected cost per kg of hydrogen produced, and how does it compare to market benchmarks?
+e. What emergency response protocols are in place or will be put in place once hydrogen is produced onsite?
+f. Will hydrogen production be load-shifted to avoid peak demand periods?
+g. Will the hydrogen usage, production and performance data be available to the public or reported only to the Commission?
+h. What data validation and quality assurance procedures will be used to ensure measurement accuracy.
+i. Will the data on hydrogen purity, flow and energy consumption be audited or verified by a third party? If so, how often?
+
+Response:
+
+a. Actual energy consumption will be tracked for the overall system based on metered power usage.  Additionally, the Nel C-30 electrolyzer has the ability for installing hydrogen flow meters and monitoring power consumption within the electrolysis system itself. 
+
+b.  Demonstrating the system efficiency is an important part of this project and results will be included in quarterly reports. 
+
+c.  Backup systems to supply power to the electrolyzer are not included in this project, as demonstrating hydrogen’s usefulness as an energy storage medium (including in the event of power failures) is a key objective of this project.  The stored hydrogen would be useful to ensure continued power for the site and for the fast charger.  However, in the event of equipment failures, the site could receive delivered hydrogen to ensure supply for the vehicles. 
+
+d. The estimated cost incurred for this hydrogen is around REDACTED based on the vendor estimated system efficiency and assuming an average power cost of $0.10/kWh.  This does not include the cost of capital, but if it is assumed that the capital equipment lasts 10 years without major maintenance (such as electrolyzer stack replacement), then the overnight capital cost contribution could be about REDACTED, based on this project’s costs to the Company for the electrolyzer, electrolyzer building, and storage system. This would give an estimated total cost of REDACTED.  The company’s delivered compressed hydrogen on long-term contracts for generator cooling ranges from about REDACTED REDACTED.  (see also item (f))
+
+e. The project team will work with the Cobb County Fire Marshall (authority having jurisdiction) to ensure that appropriate and sufficient emergency procedures are in place, including any instructions for the fire operations crew.  Emergencies will be minimized through appropriate site and building design including, following NFPA guidelines on building location, use of Class I Div 2 rated electrical equipment within 15’ of any hydrogen-containing equipment, and hydrogen detection devices.  Personnel will be required to wear hydrogen monitors when working in the vicinity as well as appropriate personal protective equipment (PPE) including flame resistant (FR) clothing. In the event of a fire, early detection will be provided by optical flame sensing devices. The project site is located more than 100’ from the nearest building at Plant McDonough, providing substantial buffer zone in case of a major emergency.  Finally, this project is expected to work with the DOE National Labs Hydrogen Safety Panel to provide independent review of the design from a safety standpoint. 
+
+f.  Yes, demonstrating the load shifting capabilities of the hydrogen generation system is an important objective of this project, including demonstration of hydrogen production varying in response to real-time and time-of-use price signals.  This project will provide the Company and customers with a physical demonstration of how to optimize these tariff structures for hydrogen production. 
+
+g.  Data and reports from this project are available to the Commission through the quarterly updates and to the public through quarterly reports provided to DOE.  These reports to DOE are provided by General Motors LLC, which is the Prime Contractor for this project, but the portions of those reports relevant to Southern are substantially like the reports provided by SCS to the Commission. The project team is open to any suggestions on more useful reporting approaches to either the public or the Commission. 
+
+h.  When hydrogen is produced at the facility, multiple measurement points will ensure that accuracy of measurement and inform about potential unexpected losses. Multiple measurements will ensure the electrolyzer accuracy, and flow will be measured out of the dispenser.  The temperature and pressure of the storage system will provide a real-time measurement of the hydrogen quantity which can be used to verify the material balance.  
+
+i. There are no plans for third-party audit of hydrogen measurement accuracy, energy consumption, or purity measurement. 
+
+===== DKT 44160 & 44161 STF-PIA-10 PD/STF-PIA-10-5.docx =====
+STF-PIA-10-5
+
+Question: 
+
+What is the expected load profile of the electrolyzer on the local grid?
+
+Response:
+
+The electrolyzer would be considered an interruptible load because there is hydrogen storage to ensure availability for fueling.  Demonstrating the capability of the electrolyzer to respond to price signals and other optimization criteria is a key objective of this project.  Electrolysis is a resource which may enhance the performance of the local grid by providing a flexible load. By demonstrating at the pilot-scale of (~360 kW) ensures that the actual effects on the local grid are negligible while these characteristics and capabilities are studied. 
+
+
+===== DKT 44160 & 44161 STF-PIA-10 PD/STF-PIA-10-7.docx =====
+STF-PIA-10-7
+
+Question: 
+
+With this being a First of a Kind (FOAK) project, how were the FOAK risks quantified in the original budget?
+a. Were these costs underestimated or overestimated?
+b. If they have been underestimated, what are the 3 primary drivers that led to the project being underestimated?
+c. What lessons have been learned from the FOAK design and procurement process that will inform future hydrogen or microgrid projects?
+
+Response:
+
+Realization of first of a kind (“FOAK”) project design maturity - the project was originally estimated based on a pre-conceptual, FOAK design, which inherently has a large range of uncertainty.  As the project design has matured, uncertainty has been reduced; however, actual manufacturer quotes have shown to be higher than originally estimated and design has revealed requirements not originally contemplated.
+Cost escalation from original 2022 budget - labor and materials costs have significantly increased over the last few years mainly due to COVID-19, electronic chip shortages, oversee wars, tariffs, and typical inflation.
+As stated in (b), the FOAK design and cost estimates have been challenged by some unique circumstances such as COVID-19, electronic chip shortages, oversee wars, tariffs, and typical inflation. In addition,  FOAK cost estimates are inherently challenged due to the level of design maturity.  Finally, DOE projects go through a lengthy solicitation, proposal, negotiation, and award cycle which essentially sets the original, Generally these budgets are proposed with only basic conceptual design, with the early project phase(s) dedicated to more detailed design and engineering.  However, based on DOE project rules, the budget is not changed.  . Non-DOE projects follow a more conventional path in which cost estimates are generated based on basic conceptual design, and if feasible, then some investment is made in more detailed engineering, and successive refinement of the cost estimates are made based on successively more design detail and project execution timelines. One lessons from this project is that the refined designs developed will inform future microgrid projects.  Another lesson learned especially for a FOAK DOE project, is to intentionally apply the uncertainties relative to the maturity of the design with the estimation process.
+
+===== DKT 44160 & 44161 STF-PIA-10 PD/STF-PIA-10-4.docx =====
+STF-PIA-10-4
+
+Question: 
+
+Pertaining to 44160-STF-PIA-9-2, what mechanisms are in place to ensure that actual costs do not exceed Commission-approved cost?
+
+Response:
+
+The Hydrogen Microgrid Project was approved in the 2022 IRP and the Company has continued to report upon the project quarterly including updates to project costs. In addition to quarterly reporting on the spending on the project and providing justifications to the Commission on the same in each report, standard Project Management principals are employed to monitor and control schedule and cost performance. These principals integrate established federal-complaint processes such as budgeting, accounting, contract compliance, and supply-chain/procurement to monitor and control project spending. 
+
+
+===== DKT 44160 & 44161 STF-PIA-10 PD/STF-PIA-10-8 PUBLIC DISCLOSURE.docx =====
+STF-PIA-10-8
+
+Question: 
+
+What are the total capital expenditures incurred for this project as of September 30, 2025? Over what time period will the capital expenditures be amortized?
+
+Response:
+
+All the Company expenditures for this project are charged to GPC CORP O&M. The table below contains actuals through September 2025 and forecast for the remainder.  The budgeted cost is based on the current understanding of the project.  Additional refinements are expected as the project matures. 
+
+Year 
+2023 
+2024 
+2025 
+2026 
+2027 
+Total 
+Federal Cost ($) 
+$14,062 
+$153,131
+REDACTED
+REDACTED
+REDACTED
+REDACTED
+Company Cost ($) 
+$27,298 
+$297,109
+REDACTED
+REDACTED
+REDACTED
+REDACTED
+Total Cost ($) 
+$41,360 
+$450,240
+REDACTED
+REDACTED
+REDACTED
+REDACTED
+
+
+ 
+
+
+===== DKT 44160 & 44161 STF-PIA-10 PD/DRSUM_44160_44161_STF-PIA-10 (stamp).docx =====
+GEORGIA POWER COMPANY
+
+SUMMARY DATA REQUEST RESPONSE TRANSMITTAL
+
+                                  DATE:    November 10, 2025
+
+DOCKET
+SET NUMBER
+RESPONSE NUMBER
+STATUS
+COMMENTS
+44160 & 44161
+STF-PIA-10
+1
+COMPLETE
+NONE
+44160 & 44161
+STF-PIA-10
+2
+COMPLETE
+TRADE SECRET
+44160 & 44161
+STF-PIA-10
+3
+COMPLETE
+TRADE SECRET
+44160 & 44161
+STF-PIA-10
+4
+COMPLETE
+NONE
+44160 & 44161
+STF-PIA-10
+5
+COMPLETE
+NONE
+44160 & 44161
+STF-PIA-10
+6
+COMPLETE
+NONE
+44160 & 44161
+STF-PIA-10
+7
+COMPLETE
+NONE
+44160 & 44161
+STF-PIA-10
+8
+COMPLETE
+TRADE SECRET
+44160 & 44161
+STF-PIA-10
+9
+COMPLETE
+NONE
+
+
+===== DKT 44160 & 44161 STF-PIA-10 PD/STF-PIA-10-9.docx =====
+STF-PIA-10-9
+
+Question: 
+
+What is the total O&M incurred for this project as of September 30, 2025? Has the O&M been deferred as a regulatory asset or expensed in the period incurred?
+
+Response:
+
+Total O&M spending through September 30, 2025 is $780,176 for the Integrated Hydrogen Microgrid project. To date, all O&M spending has been expensed in the period incurred. 
+
+
+===== DKT 44160 & 44161 STF-PIA-10 PD/STF-PIA-10-6.docx =====
+STF-PIA-10-6
+
+Question: 
+
+Pertaining to STF-PIA-9-3:
+a. Has the FCEV been delivered to the Sands Place facility? If not, what is the new timeline and what assurances exist that this timeline will be met?
+
+Response:
+
+a. No, the FCEV has not been delivered to the Sands Place facility.  It was planned for delivery on October 27, following the successful completion of the Pre Startup Safety Review (PSSR) for the refueling station in early October. However, on Friday, October 10, GM executives announced that GM “will stop work on next-generation hydrogen fuel cell development through its HYDROTEC brand. Production of hydrogen fuel cells for data center and power generation through Fuel Cell System Manufacturing LLC, a GM joint venture with Honda, will continue.”  The FCEV used current-generation HYDROTEC brand fuel cell but most of the trucks planned in this project would have used the next-generation hydrogen fuel cell that was under development, and many of the GM staff resources were removed from the project. The project’s Principal Investigator at GM has indicated that they will continue to move forward with delivery of one or two FCEV trucks, but the timeline is unclear. 
+
+===== DKT 44160 & 44161 STF-PIA-10 PD/STF-PIA-10-3.docx =====
+STF-PIA-10-3
+
+Question: 
+
+Pulling from STF-PIA-9-1 Risk informed Contingency:
+a. What specific risks does the contingency account for (e.g., supply chain delays, technology performance, permitting)?
+b. How was the contingency amount calculated (i.e. quantitative risk assessment or industry benchmarks); if an industry benchmark was used, provide a copy of that benchmark and if a risk assessment was performed provide this in an Excel spreadsheet.
+c. Is the contingency allocated to specific budget categories (e.g., capital, O&M, labor), or is it held in reserve?
+
+Response:
+
+The project contingency was based on risks associated with EPC costs, not on technology performance risks.  The technology performance will affect O&M costs, which are informally captured via estimates of power usage and other budget items throughout the project, rather than the formal process of calculating EPC costs, including EPC contingency which is described in section (b). 
+
+Contingency dollars for the SuperTruck project were determined through a process used by SCS Technical Shared Services for calculating estimate uncertainty contingency on projects.  This process involves ranking different categories of the project’s cost estimate on a numerical scale of 0 to 5.  A ranking of 0 indicates no uncertainty while a ranking of 5 indicates an extremely high uncertainty.  The estimate uncertainty categories of the cost estimate include quantity, labor productivity, material pricing, and subcontractor unit pricing.  Each category is ranked individually by a code which is a division of the cost estimate by a commodity rollup referred to as CPT (Construction Productivity Tracking). 
+
+The combination of rankings by category and code (CPT) is entered into an TSS Estimate Uncertainty Assessment Model which outputs the recommended estimate uncertainty contingency (dollars and percentage) for a range of confidence or probability levels.   The model calculates contingency from a Monte Carlo simulation using @RISK Excel Add-In software.  A confidence level of “P50”, which means there is an equal probability of the total project costs falling above or below the cost estimate, is generally used as the recommended probability for estimate uncertainty contingency.  
+
+Rankings were determined for each category and code (CPT) in an estimate uncertainty assessment meeting with project team members.  Every group providing inputs into the estimate was represented to discuss the certainty and/or uncertainty around their inputs.  After discussion, the team arrived at a consensus and assigned a ranking for each category, quantity, labor productivity, material pricing, and subcontractor unit pricing.
+
+See STF-PIA-10-3 Attachment.xlsx
+
+The contingency is held in reserve.
+
+
+===== DKT 44160 & 44161 STF-PIA-10 PD/STF-PIA-10-1.docx =====
+STF-PIA-10-1
+
+Question: 
+
+Per 44160/44161 Georgia Power Company’s 2022 IRP and 2022 DSM Application STF-PIA-7, the Company states that “…delivered hydrogen will be available to vehicle through the temporary refueling station.”
+a. How is delivered hydrogen being sourced and transported?
+b. What are the storage capacities and refueling rates at the Air Liquide temporary station?
+c. Are there backup supply plans in case of delivery disruption (e.g. Air Liquide needing service), what are these plans and its dispatch capability?
+d. Will hydrogen production and usage be monitored and reported regularly?
+e. What instrumentation and data logging systems are installed on the Air Liquide refueler to monitor hydrogen pressure, purity, and flow?
+f. Under what budget will the delivered hydrogen be counted?
+g. What is the expected hydrogen delivery schedule in terms of frequency and quantity per delivery?
+h. What will be the turn-around time to resume operations in the event of disruption in supply?
+
+Response:
+
+a. The delivered hydrogen is purchased by GM through a third-party chemical supplier.  It is being purchased from Airgas and is typically sourced from their facility in Ringgold, GA. It is being transported via tube trailer. 
+
+b.  The storage capacity of the Air Liquide temporary station is 90 kg hydrogen at 900 bar pressure. The refueling rate depends on several factors but can achieve about 1.5 kg/minute under ideal conditions, principally that the 90 kg of storage capacity is full.  
+
+c. Airgas has multiple hydrogen sources in the event of a supply disruption.  Beyond their industrial gas supply, there are no backup supply plans.  
+
+d. Hydrogen usage will be monitored and reported regularly. When on-site hydrogen production begins, that data will also be shared. 
+e. The Air Liquide refueler has an industry standard controls system that monitors and controls refueler operations, including hydrogen pressure and flow. Hydrogen purity is monitored by Airgas and certified by them to GM.  The compressed gas is loaded from a cryogenic liquid hydrogen source in Ringgold, which are very pure owing to the extremely low temperature freezing out every contaminant.  The hydrogen purity is not measured in the Air Liquide refueler itself.
+
+f. The delivered hydrogen is procured directly by GM under their contract with DOE, and delivered to the site at no cost to GPC or SCS.
+
+g. Hydrogen delivery is on an as-needed basis due to the intermittency of testing the vehicles. It is expected that hydrogen be delivered weekly, at most.  
+
+h.  Disruptions in supply will not cause any additional disruptions in the Air Liquide refueler operation, once the supply is restored. The 90 kg hydrogen available is enough to fill the truck about six times.  
+
+===== DKT 44160 & 44161 STF-PIA-10 PD/STF-PIA-10-3 Attachment PD.xlsx =====
+----- sheet: Values -----
+PUBLIC DISCLOSURE
+Business Unit                50/50  90/10
+Base Cost  REDACTED  REDACTED
+Contingency  REDACTED  REDACTED
+Total Cost  REDACTED  REDACTED
+PLANT:  Input Plant
+PROJECT:  24-087 H2 Super Truck Feas. Est. - W-O Elect Material (4 - Risk)            Cont. %  REDACTED  REDACTED
+DATE:  FEB 2025
+BASE COST:  REDACTED            To go from 50% CL to 90% CL, add:    REDACTED
+Confidence Level  0.10  0.20  0.30  0.40  0.50  0.60  0.70  0.80  0.90
+Contingency  REDACTED  REDACTED  REDACTED  REDACTED  REDACTED  REDACTED  REDACTED  REDACTED  REDACTED
+Total Cost  REDACTED  REDACTED  REDACTED  REDACTED  REDACTED  REDACTED  REDACTED  REDACTED  REDACTED
+Change    REDACTED  REDACTED  REDACTED  REDACTED  REDACTED  REDACTED  REDACTED  REDACTED
+Cont. %  REDACTED  REDACTED  REDACTED  REDACTED  REDACTED  REDACTED  REDACTED  REDACTED  REDACTED
+Print selected within gray box
+Legal Paper
+Landscape
+
+===== files in this zip not read =====
+DKT 44160 & 44161 STF-PIA-10 PD/PIA-10 Verification (Grubb).pdf (not read yet: scanned PDF, OCR time for this run used up)

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98626,
+      "bytes": 419012,
+      "fetched": "2026-12-10T08:35:10+00:00",
+      "name": "DN37018-217455 DC23-040 Adairsville InfConf Filed 2-13-2024.pdf",
+      "sha256": "e77c038384fe5ecf75a9c5eff484174423cf3b60f2accef9841eed9b61a77a9a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217455/98626"
+    }
+  ],
+  "dockets": [
+    37018
+  ],
+  "document_id": 217455,
+  "filed_date": "2024-02-13",
+  "read": "2026-12-10"
+}

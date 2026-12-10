@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106898,
+      "bytes": 438894,
+      "fetched": "2026-12-10T05:35:16+00:00",
+      "name": "fusion_llc_contact_and_escalation_information_update.pdf",
+      "sha256": "2816284490c507bd424ee975c21c7991026234ed422a6f80a3500f186297ed08",
+      "text": "pdftotext",
+      "text_file": "text/225/225638/106898.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225638/106898"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225638,
+  "filed_date": "2026-03-02",
+  "read": "2026-12-10"
+}

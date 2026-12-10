@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105157,
+      "bytes": 3827581,
+      "fetched": "2026-12-10T06:15:15+00:00",
+      "name": "2026_annual_dot_rider.zip",
+      "sha256": "c7f399788d9e600a3bc9b498c19720354bee3d0bea55332b9685b1c61162704e",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/223/223848/105157.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223848/105157"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 223848,
+  "filed_date": "2025-09-02",
+  "read": "2026-12-10"
+}

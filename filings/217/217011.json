@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98233,
+      "bytes": 114320,
+      "fetched": "2026-12-10T08:44:12+00:00",
+      "name": "integricom_ga_psc_withdrawal.pdf",
+      "sha256": "99e7ffcd318d2da243234236dff37079708c27be5f1943602fb0594fb9168655",
+      "text": "pdftotext",
+      "text_file": "text/217/217011/98233.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217011/98233"
+    }
+  ],
+  "dockets": [
+    41669,
+    41670
+  ],
+  "document_id": 217011,
+  "filed_date": "2024-01-10",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104528,
+      "bytes": 94401,
+      "fetched": "2026-12-10T06:27:13+00:00",
+      "name": "town_square_energy_price_report_-_july_2025_-_with_cover_letter.pdf",
+      "sha256": "061d4f1ae57d54fd8bf5b22da78e64c76fa8575dc631743b2dad39e4c38e7ba6",
+      "text": "pdftotext",
+      "text_file": "text/223/223298/104528.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223298/104528"
+    }
+  ],
+  "dockets": [
+    41840
+  ],
+  "document_id": 223298,
+  "filed_date": "2025-07-09",
+  "read": "2026-12-10"
+}

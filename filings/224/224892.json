@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106114,
+      "bytes": 220173,
+      "fetched": "2026-12-10T05:51:36+00:00",
+      "name": "55952 - CARES 2025 RFP - CIR Addendum Order.docx",
+      "sha256": "3f6cf4f13ad64568b2f4acf7392228f3db36d0794d776f50cf55cb3196bb0cf3",
+      "text": "docx",
+      "text_file": "text/224/224892/106114.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224892/106114"
+    },
+    {
+      "attachment_id": 106115,
+      "bytes": 915751,
+      "fetched": "2026-12-10T05:51:37+00:00",
+      "name": "224892_0001.pdf",
+      "sha256": "b2c857acce25a3a1f96b7183b360ee9beb48e60ef0497be317931bcaa3ce998b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224892/106115"
+    }
+  ],
+  "dockets": [
+    55952
+  ],
+  "document_id": 224892,
+  "filed_date": "2025-12-18",
+  "read": "2026-12-10"
+}

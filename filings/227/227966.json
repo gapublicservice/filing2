@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109184,
+      "bytes": 722624,
+      "fetched": "2026-12-10T04:46:27+00:00",
+      "name": "55636 Order Amendment to CLEC.pdf",
+      "sha256": "62c584dad1b2be7e65e603fe288e3271f5f766d6caf505fa67962f3c2f5c66a5",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/227/227966/109184.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227966/109184"
+    }
+  ],
+  "dockets": [
+    55636
+  ],
+  "document_id": 227966,
+  "filed_date": "2026-08-24",
+  "read": "2026-12-10"
+}

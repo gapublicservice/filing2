@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101658,
+      "bytes": 232357,
+      "fetched": "2026-12-10T07:26:21+00:00",
+      "name": "DN 43820 Final Order Approving 2025 DOT Rider.docx",
+      "sha256": "23787a0bc2130559de9e3f22ffccc37fd1da308c94d785166aed078dfa96352e",
+      "text": "docx",
+      "text_file": "text/220/220478/101658.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220478/101658"
+    },
+    {
+      "attachment_id": 101659,
+      "bytes": 1563868,
+      "fetched": "2026-12-10T07:26:23+00:00",
+      "name": "220478.pdf",
+      "sha256": "f16c15b2b156778b7ebca32fdc2f9c40281d823851f9c56bfbaf16ac6d57fc66",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220478/101659"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 220478,
+  "filed_date": "2024-11-20",
+  "read": "2026-12-10"
+}

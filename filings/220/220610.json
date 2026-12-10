@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101792,
+      "bytes": 20409,
+      "fetched": "2026-12-10T07:23:19+00:00",
+      "name": "regulatory_contact_change_letter.docx",
+      "sha256": "3bedc00fae25e9ce4271d16829b3f1492b5af81ba33efad973345b00b680f2b3",
+      "text": "docx",
+      "text_file": "text/220/220610/101792.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220610/101792"
+    }
+  ],
+  "dockets": [
+    37735
+  ],
+  "document_id": 220610,
+  "filed_date": "2024-12-03",
+  "read": "2026-12-10"
+}

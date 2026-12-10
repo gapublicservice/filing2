@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97538,
+      "bytes": 173154,
+      "fetched": "2026-12-10T09:01:39+00:00",
+      "name": "rayle_emc_-_cfc_cover_letter_-_november_2023.pdf",
+      "sha256": "ed2c16c69da51bdfdcc00ee3b546619cb5cb2701e62b03e84aa83d11a4c00636",
+      "text": "pdftotext",
+      "text_file": "text/216/216340/97538.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216340/97538"
+    }
+  ],
+  "dockets": [
+    55450
+  ],
+  "document_id": 216340,
+  "filed_date": "2023-11-13",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,23 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108376,
+      "bytes": 48299,
+      "fetched": "2026-12-10T05:04:20+00:00",
+      "name": "tpx-georgia_-_word.docx",
+      "sha256": "3cf7451600699b08601893655319bb48e4bfced334249460f6d5d4cf811e54a7",
+      "text": "docx",
+      "text_file": "text/227/227093/108376.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227093/108376"
+    }
+  ],
+  "dockets": [
+    28153,
+    28154,
+    56142
+  ],
+  "document_id": 227093,
+  "filed_date": "2026-07-06",
+  "read": "2026-12-10"
+}

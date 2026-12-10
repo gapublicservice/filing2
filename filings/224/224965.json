@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106226,
+      "bytes": 77834,
+      "fetched": "2026-12-10T05:49:20+00:00",
+      "name": "ga_lifeline_subscribers_as_of_12_31_25.pdf",
+      "sha256": "2fcbe4d227d1a53f0b9f1f19e4bd893836f3bcea181a08f239b1e6be25300996",
+      "text": "pdftotext",
+      "text_file": "text/224/224965/106226.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224965/106226"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 224965,
+  "filed_date": "2026-01-02",
+  "read": "2026-12-10"
+}

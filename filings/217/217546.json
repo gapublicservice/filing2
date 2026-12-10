@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98687,
+      "bytes": 161978,
+      "fetched": "2026-12-10T08:33:21+00:00",
+      "name": "ga_iwi_555_2023_e-filing_2_15_24.pdf",
+      "sha256": "e7a691a37b5347adc13c31d50cfba69248681f1446f0ef0217df18b400581e80",
+      "text": "pdftotext",
+      "text_file": "text/217/217546/98687.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217546/98687"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217546,
+  "filed_date": "2024-02-15",
+  "read": "2026-12-10"
+}

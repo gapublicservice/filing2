@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101268,
+      "bytes": 1829260,
+      "fetched": "2026-12-10T07:36:08+00:00",
+      "name": "agls_responses_to_staffs_49th_set_of_data_requests.pdf",
+      "sha256": "0a8893c0bf9804bca44a48612a9c18bdf7ec975e167d3504503b886318a21dfb",
+      "text": "pdftotext",
+      "text_file": "text/220/220097/101268.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220097/101268"
+    },
+    {
+      "attachment_id": 101288,
+      "bytes": 8872787,
+      "fetched": "2026-12-10T07:36:19+00:00",
+      "name": "AGL filing.zip",
+      "sha256": "8c3808e1ddae2e970c910ba3bea1fd7d55dd44ef835b8117cce3270fb4949a5d",
+      "text": "zip (7 read)",
+      "text_file": "text/220/220097/101288.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220097/101288"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 220097,
+  "filed_date": "2024-10-04",
+  "read": "2026-12-10"
+}

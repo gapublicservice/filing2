@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107947,
+      "bytes": 1974535,
+      "fetched": "2026-12-10T05:14:17+00:00",
+      "name": "dn37020_operator_response_form_albany_jj25-070_jj25-071_cw25-055.zip",
+      "sha256": "2bfb8effe09c7dcd397e6c236ed053c44e3b60bc4527bc759842b7d7eca4417c",
+      "text": "zip (3 read)",
+      "text_file": "text/226/226679/107947.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226679/107947"
+    }
+  ],
+  "dockets": [
+    37020
+  ],
+  "document_id": 226679,
+  "filed_date": "2026-05-21",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109937,
+      "bytes": 111907,
+      "fetched": "2026-12-10T04:20:43+00:00",
+      "name": "docket_15527_lost_gas_report_10052026.zip",
+      "sha256": "dced7dc8233466ac21e9425e65c05980a28b1844f22df9d59c24de5c81af43af",
+      "text": "zip (4 read)",
+      "text_file": "text/229/229017/109937.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229017/109937"
+    }
+  ],
+  "dockets": [
+    15527
+  ],
+  "document_id": 229017,
+  "filed_date": "2026-10-05",
+  "read": "2026-12-10"
+}

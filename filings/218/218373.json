@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99424,
+      "bytes": 616301,
+      "fetched": "2026-12-10T08:16:56+00:00",
+      "name": "gas_souths_annual_carbon_offset_report_2024.zip",
+      "sha256": "d448b9acf2bef9dac447c78c0abbead6563c45aaa1d642f9f30658980346c952",
+      "text": "not read yet: zip (2 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/218/218373/99424.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218373/99424"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 218373,
+  "filed_date": "2024-04-16",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103857,
+      "bytes": 243591,
+      "fetched": "2026-12-10T06:40:11+00:00",
+      "name": "summerville_dn37085_operator_response_at24-008_dimp_051525 (1).zip",
+      "sha256": "39fefcebff78d9be2932e9890b3941de38230811870dcf109ad773f50b391528",
+      "text": "zip (2 read)",
+      "text_file": "text/222/222684/103857.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222684/103857"
+    }
+  ],
+  "dockets": [
+    37085
+  ],
+  "document_id": 222684,
+  "filed_date": "2025-05-16",
+  "read": "2026-12-10"
+}

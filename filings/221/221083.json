@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102267,
+      "bytes": 208027,
+      "fetched": "2026-12-10T07:11:47+00:00",
+      "name": "19922 Windstream NuVox LLC 1-23-25.docx",
+      "sha256": "c116ef6feef7e80783bc36b000e1458b497d7d3da8cb6eb6fd4c068b2087d687",
+      "text": "docx",
+      "text_file": "text/221/221083/102267.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221083/102267"
+    },
+    {
+      "attachment_id": 102268,
+      "bytes": 330044,
+      "fetched": "2026-12-10T07:11:48+00:00",
+      "name": "221083.pdf",
+      "sha256": "386f09f226182f24c5a731d13cb54f3b43718eb9e85c1e3f95ca72986acbf6ab",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221083/102268"
+    }
+  ],
+  "dockets": [
+    19922
+  ],
+  "document_id": 221083,
+  "filed_date": "2025-01-23",
+  "read": "2026-12-10"
+}

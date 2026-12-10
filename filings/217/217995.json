@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99048,
+      "bytes": 54584,
+      "fetched": "2026-12-10T08:24:16+00:00",
+      "name": "2024_escalation_list.pdf",
+      "sha256": "b764f308ed659a43299943ab319432d5f8813aa5ca2ca12f8f0d614f9a7a4189",
+      "text": "pdftotext",
+      "text_file": "text/217/217995/99048.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217995/99048"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 217995,
+  "filed_date": "2024-03-15",
+  "read": "2026-12-10"
+}

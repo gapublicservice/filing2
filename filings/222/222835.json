@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104029,
+      "bytes": 128675,
+      "fetched": "2026-12-10T06:36:32+00:00",
+      "name": "hogansville_dn37059_operator_response_form_js24-034_2 (1).zip",
+      "sha256": "622cc172a8928933d41a36fd86851e9cd551a91f0aecfa806ace8a98ec362dd2",
+      "text": "zip (2 read)",
+      "text_file": "text/222/222835/104029.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222835/104029"
+    }
+  ],
+  "dockets": [
+    37059
+  ],
+  "document_id": 222835,
+  "filed_date": "2025-05-29",
+  "read": "2026-12-10"
+}

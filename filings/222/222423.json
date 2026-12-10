@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103687,
+      "bytes": 575510,
+      "fetched": "2026-12-10T06:45:46+00:00",
+      "name": "DN37091-222423 DJ24-010 Tifton Operator Qualification Insp Filed 5-1-2025.pdf",
+      "sha256": "0dec95e0e695dc20466b1e8e65d31c149e8dd61b58fac6ec7dc10d10cca43e6c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222423/103687"
+    }
+  ],
+  "dockets": [
+    37091
+  ],
+  "document_id": 222423,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

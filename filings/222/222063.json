@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103223,
+      "bytes": 394878,
+      "fetched": "2026-12-10T06:53:33+00:00",
+      "name": "insp_jj24-047.pdf",
+      "sha256": "9c5a1142b0a9da639501faf7c21e6315e37bafb2ccea217873ddb6b51c52e61e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222063/103223"
+    }
+  ],
+  "dockets": [
+    37081
+  ],
+  "document_id": 222063,
+  "filed_date": "2025-03-28",
+  "read": "2026-12-10"
+}

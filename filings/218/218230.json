@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99252,
+      "bytes": 162682,
+      "fetched": "2026-12-10T08:19:56+00:00",
+      "name": "green_mountain_energy_annual_carbon_offsets_report_cy_2023.pdf",
+      "sha256": "130a435561bfdf195a612727138a51bcc73e210d12c62d128f22bd4615b53921",
+      "text": "pdftotext",
+      "text_file": "text/218/218230/99252.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218230/99252"
+    }
+  ],
+  "dockets": [
+    45199
+  ],
+  "document_id": 218230,
+  "filed_date": "2024-04-03",
+  "read": "2026-12-10"
+}

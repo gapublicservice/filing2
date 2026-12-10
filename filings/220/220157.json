@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101306,
+      "bytes": 85109,
+      "fetched": "2026-12-10T07:35:08+00:00",
+      "name": "docket_41559_43510_jackson_county_noc_10102024.zip",
+      "sha256": "479e195573342872645338275db62a0b858d36a158b65e9113607c2006c45563",
+      "text": "zip (1 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/220/220157/101306.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220157/101306"
+    }
+  ],
+  "dockets": [
+    41559,
+    43510
+  ],
+  "document_id": 220157,
+  "filed_date": "2024-10-10",
+  "read": "2026-12-10"
+}

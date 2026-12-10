@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99388,
+      "bytes": 539057,
+      "fetched": "2026-12-10T08:17:45+00:00",
+      "name": "DN45140-218337 GUFPA 24-26350_24-26360 Comcast Extension of Time Filed 4-11-2024.pdf",
+      "sha256": "f0eab1198c6bde8d7fbe2f07027f5b8803122e13a1914d3550b0c2083e90127a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218337/99388"
+    }
+  ],
+  "dockets": [
+    45140
+  ],
+  "document_id": 218337,
+  "filed_date": "2024-04-11",
+  "read": "2026-12-10"
+}

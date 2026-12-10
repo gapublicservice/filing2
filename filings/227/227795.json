@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109046,
+      "bytes": 164774,
+      "fetched": "2026-12-10T04:49:34+00:00",
+      "name": "Mediacom.pdf",
+      "sha256": "5c6f8c56b2259dab170eb01e8d421a271e019fa281bc2e671cb5bf8800215015",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/227/227795/109046.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227795/109046"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 227795,
+  "filed_date": "2026-08-18",
+  "read": "2026-12-10"
+}

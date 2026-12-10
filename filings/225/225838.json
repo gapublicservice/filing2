@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107118,
+      "bytes": 722054,
+      "fetched": "2026-12-10T05:30:51+00:00",
+      "name": "hypercube_contact_information_update_-_ixc_osp_inmate.pdf",
+      "sha256": "89cff26fcd23cfea9586c74106009e6b2a8d58d39aba92f92a6b83ac9be7695b",
+      "text": "pdftotext",
+      "text_file": "text/225/225838/107118.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225838/107118"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225838,
+  "filed_date": "2026-03-13",
+  "read": "2026-12-10"
+}

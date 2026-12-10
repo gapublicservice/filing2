@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107119,
+      "bytes": 438269,
+      "fetched": "2026-12-10T05:30:50+00:00",
+      "name": "hypercube_contact_and_escalation_information_update_-_clec_ilec.pdf",
+      "sha256": "02e0fb7676a1100abdad2f5799ab796303f5e50fcb8f1fefd9aa408c57be7598",
+      "text": "pdftotext",
+      "text_file": "text/225/225839/107119.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225839/107119"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225839,
+  "filed_date": "2026-03-13",
+  "read": "2026-12-10"
+}

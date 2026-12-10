@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98114,
+      "bytes": 258092,
+      "fetched": "2026-12-10T08:47:05+00:00",
+      "name": "43510 USF 2024 Plan Final Order.docx",
+      "sha256": "77b81fb7b12443b46cafd9dcfd56359909349df7f000da24f3d19a8622bcf5bf",
+      "text": "docx",
+      "text_file": "text/216/216892/98114.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216892/98114"
+    },
+    {
+      "attachment_id": 98169,
+      "bytes": 8876702,
+      "fetched": "2026-12-10T08:47:07+00:00",
+      "name": "216892.pdf",
+      "sha256": "1f380ed01c58a3036e9cd42d2fe8b7619f7a4ea661c75186f82a708751ece7ab",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216892/98169"
+    }
+  ],
+  "dockets": [
+    41559,
+    43510
+  ],
+  "document_id": 216892,
+  "filed_date": "2023-12-27",
+  "read": "2026-12-10"
+}

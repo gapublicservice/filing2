@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104435,
+      "bytes": 579193,
+      "fetched": "2026-12-10T06:29:57+00:00",
+      "name": "dn37073-223156 DJ24-014 Nashville Comp Insp Filed 6-26-2025.pdf",
+      "sha256": "f1e055b4b0dd530dda1509c21fe5414165e97f137a36646937f8278e922a7085",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223156/104435"
+    }
+  ],
+  "dockets": [
+    37073
+  ],
+  "document_id": 223156,
+  "filed_date": "2025-06-26",
+  "read": "2026-12-10"
+}

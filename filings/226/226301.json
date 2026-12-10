@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107688,
+      "bytes": 667944,
+      "fetched": "2026-12-10T05:21:32+00:00",
+      "name": "dn37018-226285 EA25-028 Adairsville Public Awareness Insp Filed 4-21-2026.pdf",
+      "sha256": "f752fb2a135d0042853c2cf5fbd588fd4aad876de75815a76e5cb20eec1f5d6a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226301/107688"
+    }
+  ],
+  "dockets": [
+    37018
+  ],
+  "document_id": 226301,
+  "filed_date": "2026-04-21",
+  "read": "2026-12-10"
+}

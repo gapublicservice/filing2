@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109590,
+      "bytes": 291287,
+      "fetched": "2026-12-10T04:36:59+00:00",
+      "name": "ess_rfp_20th_revised_evaluation_team_list.zip",
+      "sha256": "6ce40efaad410e5679a11db5c47b2fa61b574330d39dfcc00d6e535cfb81d80e",
+      "text": "zip (2 read)",
+      "text_file": "text/228/228345/109590.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228345/109590"
+    },
+    {
+      "attachment_id": 109591,
+      "bytes": 119510,
+      "fetched": "2026-12-10T04:37:00+00:00",
+      "name": "ESS 500 RFP 20th Revised Eval Team List - Transmittal.pdf",
+      "sha256": "a158a2b356e874503f19da3071a10c841ee862e871b97b87832065352fba8c92",
+      "text": "pdftotext",
+      "text_file": "text/228/228345/109591.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228345/109591"
+    }
+  ],
+  "dockets": [
+    56139
+  ],
+  "document_id": 228345,
+  "filed_date": "2026-09-09",
+  "read": "2026-12-10"
+}

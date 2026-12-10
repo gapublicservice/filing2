@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102799,
+      "bytes": 824533,
+      "fetched": "2026-12-10T07:02:04+00:00",
+      "name": "DN37103-221622 DL24-028 Wrens 199 Insp Filed 2-27-2025.pdf",
+      "sha256": "5ddcb37e78e2078776544f07b38e29f371fd7a37f2f613aa215be3101eefa417",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221622/102799"
+    }
+  ],
+  "dockets": [
+    37103
+  ],
+  "document_id": 221622,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

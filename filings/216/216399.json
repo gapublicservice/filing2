@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97604,
+      "bytes": 516287,
+      "fetched": "2026-12-10T09:00:16+00:00",
+      "name": "at_t_ga_and_dukenet_communications_llc-amendment.pdf",
+      "sha256": "b37f873193f064282eac952b1e28bf722fca6cb0c3bd233de4581f35aa475d2a",
+      "text": "pdftotext",
+      "text_file": "text/216/216399/97604.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216399/97604"
+    }
+  ],
+  "dockets": [
+    35704
+  ],
+  "document_id": 216399,
+  "filed_date": "2023-11-15",
+  "read": "2026-12-10"
+}

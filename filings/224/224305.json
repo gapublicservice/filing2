@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105584,
+      "bytes": 14388,
+      "fetched": "2026-12-10T06:05:26+00:00",
+      "name": "2509_3_att_ii_analysis.xlsx",
+      "sha256": "49b6569d8fba2b9d8701dacb5345c4782c1a7953779286d22c3200a67bf1ac1b",
+      "text": "xlsx",
+      "text_file": "text/224/224305/105584.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224305/105584"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 224305,
+  "filed_date": "2025-10-21",
+  "read": "2026-12-10"
+}

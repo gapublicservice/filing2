@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109750,
+      "bytes": 238078,
+      "fetched": "2026-12-10T04:26:28+00:00",
+      "name": "blue_ridge_commlettrresdataincrease111626.pdf",
+      "sha256": "108684234604d33ef802a6ba84540c5cf94fe1e51471ff154c6d243e2cdd6bc5",
+      "text": "pdftotext",
+      "text_file": "text/228/228813/109750.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228813/109750"
+    }
+  ],
+  "dockets": [
+    75083
+  ],
+  "document_id": 228813,
+  "filed_date": "2026-09-17",
+  "read": "2026-12-10"
+}

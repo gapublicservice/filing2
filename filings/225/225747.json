@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107064,
+      "bytes": 1200837,
+      "fetched": "2026-12-10T05:32:59+00:00",
+      "name": "lumos_fiber_of_georgia_llc_pro_forma_restrucuring_notice.pdf",
+      "sha256": "931736a61c8bc4ca5ec9edc2dd8d9962964a38382471ab660d0825937c05be17",
+      "text": "pdftotext",
+      "text_file": "text/225/225747/107064.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225747/107064"
+    }
+  ],
+  "dockets": [
+    55857
+  ],
+  "document_id": 225747,
+  "filed_date": "2026-03-11",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106496,
+      "bytes": 953128,
+      "fetched": "2026-12-10T05:43:32+00:00",
+      "name": "2026_dtc_loan_app_public_copy.pdf",
+      "sha256": "0a5abf1f7a56d4a2b6982241a9cc44ac5159e4302b5737557d0a8317b8cca820",
+      "text": "pdftotext",
+      "text_file": "text/225/225217/106496.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225217/106496"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 225217,
+  "filed_date": "2026-01-27",
+  "read": "2026-12-10"
+}

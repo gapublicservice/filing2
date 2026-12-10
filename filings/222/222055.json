@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103215,
+      "bytes": 476625,
+      "fetched": "2026-12-10T06:53:42+00:00",
+      "name": "wide_voice_llc_-_contact_and_escalation_information_update.pdf",
+      "sha256": "6fd6c05b84090e9927eceff6d716978c1b77993f8df57dfed5c02e47d555b5fc",
+      "text": "pdftotext",
+      "text_file": "text/222/222055/103215.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222055/103215"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222055,
+  "filed_date": "2025-03-28",
+  "read": "2026-12-10"
+}

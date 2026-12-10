@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100428,
+      "bytes": 1230883,
+      "fetched": "2026-12-10T07:54:45+00:00",
+      "name": "ga_iwi_481_2024_e-filing_7_15_24.pdf",
+      "sha256": "70017beab327072af80bcd97eed875146b7ae7f616f1076936426529e6903610",
+      "text": "pdftotext",
+      "text_file": "text/219/219370/100428.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219370/100428"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219370,
+  "filed_date": "2024-07-15",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107776,
+      "bytes": 573721,
+      "fetched": "2026-12-10T05:19:07+00:00",
+      "name": "dn37041-226411 jj25-009 cuthbert oq protocol 9 inspection filed 4-28-2026.pdf",
+      "sha256": "4727d14f81fac9fe2f2f0d7a74d6200360406727ea0bcec1d438198bb3bb635b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226411/107776"
+    }
+  ],
+  "dockets": [
+    37041
+  ],
+  "document_id": 226411,
+  "filed_date": "2026-04-28",
+  "read": "2026-12-10"
+}

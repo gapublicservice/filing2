@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103252,
+      "bytes": 381527,
+      "fetched": "2026-12-10T06:52:49+00:00",
+      "name": "win_fibernet_2025_dkt_u-14232_annual_customer_service_escalation_contact_update.pdf",
+      "sha256": "413e80b2417b37bee61120559c796231b8bd80111a0c173ddcbd810cc8ed7e83",
+      "text": "pdftotext",
+      "text_file": "text/222/222092/103252.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222092/103252"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222092,
+  "filed_date": "2025-03-31",
+  "read": "2026-12-10"
+}

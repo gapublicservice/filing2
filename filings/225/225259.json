@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106526,
+      "bytes": 1627562,
+      "fetched": "2026-12-10T05:42:58+00:00",
+      "name": "lifewireless_ga_py25_fcc_555_efiled_012926.pdf",
+      "sha256": "97f9c69236badd18b4eb6252f636e5b156baa47978957ef765b20e3e70f97314",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225259/106526"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225259,
+  "filed_date": "2026-01-29",
+  "read": "2026-12-10"
+}

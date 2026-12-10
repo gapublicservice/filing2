@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109003,
+      "bytes": 273558,
+      "fetched": "2026-12-10T04:50:22+00:00",
+      "name": "billed_fcr_july_2026_pd.zip",
+      "sha256": "cd03de1581a544b0f72539dcfd441175ffb7da124a9f951904853a5febc761de",
+      "text": "zip (4 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/227/227685/109003.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227685/109003"
+    },
+    {
+      "attachment_id": 109012,
+      "bytes": 33586,
+      "fetched": "2026-12-10T04:50:24+00:00",
+      "name": "Billed FCR Ltrh PD (stamp).docx",
+      "sha256": "850ee0e4494199ee5c1473ad0abe4641597a375661eab98a0cedc12a9cc34b13",
+      "text": "docx",
+      "text_file": "text/227/227685/109012.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227685/109012"
+    },
+    {
+      "attachment_id": 109014,
+      "bytes": 41952,
+      "fetched": "2026-12-10T04:50:25+00:00",
+      "name": "Billed FCR Ltrh PD (stamp).pdf",
+      "sha256": "ed031cadbbc4686db562fcf3523a9277f4054d1e5d26b00149c3104b7342cebc",
+      "text": "pdftotext",
+      "text_file": "text/227/227685/109014.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227685/109014"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 227685,
+  "filed_date": "2026-08-17",
+  "read": "2026-12-10"
+}

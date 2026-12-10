@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102891,
+      "bytes": 2997411,
+      "fetched": "2026-12-10T06:58:56+00:00",
+      "name": "u_s__telepacific_ga_clec_full_file_03072025.pdf",
+      "sha256": "18f0082bc5b9b3b792cd74df28023b55b45c51177d3268859044cd33dcf0ecd1",
+      "text": "pdftotext",
+      "text_file": "text/221/221764/102891.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221764/102891"
+    }
+  ],
+  "dockets": [
+    56142
+  ],
+  "document_id": 221764,
+  "filed_date": "2025-03-10",
+  "read": "2026-12-10"
+}

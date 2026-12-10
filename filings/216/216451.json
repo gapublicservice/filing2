@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97673,
+      "bytes": 221406,
+      "fetched": "2026-12-10T08:58:44+00:00",
+      "name": "DN 12897 - USF Grant Program To Assist Low Income Senior Citzens and Other.11.21.2023.docx",
+      "sha256": "748cc3fb4312c9506725fa9576bc93532d937ea51d1a8564ebaf1f8151788a04",
+      "text": "docx",
+      "text_file": "text/216/216451/97673.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216451/97673"
+    },
+    {
+      "attachment_id": 97674,
+      "bytes": 3174140,
+      "fetched": "2026-12-10T08:58:46+00:00",
+      "name": "216451.pdf",
+      "sha256": "56f7029371bdd8fa5b2e99e41b231dace1a3babf4012f4076375400a6b115f4b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216451/97674"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 216451,
+  "filed_date": "2023-11-21",
+  "read": "2026-12-10"
+}

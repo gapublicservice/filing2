@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102460,
+      "bytes": 921341,
+      "fetched": "2026-12-10T07:08:25+00:00",
+      "name": "ga_fvscp_aff_signed.pdf",
+      "sha256": "ad23580b03b349deb07f52c0861c9961e259b2b4beb27bb205157be91d0ef7ec",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221294/102460"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221294,
+  "filed_date": "2025-02-04",
+  "read": "2026-12-10"
+}

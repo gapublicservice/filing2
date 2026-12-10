@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98527,
+      "bytes": 207744,
+      "fetched": "2026-12-10T08:37:15+00:00",
+      "name": "41362 Voice Ring Inc 02-06-24.docx",
+      "sha256": "8f5943cab4a1b71404571545cf8fed0223c0f3d31cf1ccbf826504f433944f8e",
+      "text": "docx",
+      "text_file": "text/217/217351/98527.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217351/98527"
+    },
+    {
+      "attachment_id": 98528,
+      "bytes": 336319,
+      "fetched": "2026-12-10T08:37:16+00:00",
+      "name": "217951.pdf",
+      "sha256": "3a2fc44d913e03ba17bb90625e04d67b1834bac75cbec8776d4c0591bcaf29c2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217351/98528"
+    }
+  ],
+  "dockets": [
+    41362
+  ],
+  "document_id": 217351,
+  "filed_date": "2024-02-06",
+  "read": "2026-12-10"
+}

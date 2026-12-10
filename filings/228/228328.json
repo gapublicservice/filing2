@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109560,
+      "bytes": 2510072,
+      "fetched": "2026-12-10T04:37:40+00:00",
+      "name": "epson_09082026064929.pdf",
+      "sha256": "fcd916545a4201c74ea32860e59beaa8fb2ce19337025138a820950af84fbf08",
+      "text": "ocr (tesseract; 2 pages), after pdftotext found little text",
+      "text_file": "text/228/228328/109560.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228328/109560"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 228328,
+  "filed_date": "2026-09-08",
+  "read": "2026-12-10"
+}

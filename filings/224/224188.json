@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105494,
+      "bytes": 12548918,
+      "fetched": "2026-12-10T06:07:48+00:00",
+      "name": "application_mse_crawford_county (1).zip",
+      "sha256": "9b6399b9b42d3c62ebd7c2694bf87cbb4224beb6e43b183ef3627bbe7601cb40",
+      "text": "not read yet: zip (3 read; 5 not read: 5 scanned PDF, OCR time used up)",
+      "text_file": "text/224/224188/105494.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224188/105494"
+    }
+  ],
+  "dockets": [
+    56627
+  ],
+  "document_id": 224188,
+  "filed_date": "2025-10-09",
+  "read": "2026-12-10"
+}

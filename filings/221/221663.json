@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102772,
+      "bytes": 438105,
+      "fetched": "2026-12-10T07:01:08+00:00",
+      "name": "public_psc_file_sumteremc_rates_03_03_25.zip",
+      "sha256": "175779cc046f5b9252af7de522f279ee0ca53f3c5981c02d55861b3b283c0180",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/221/221663/102772.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221663/102772"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 221663,
+  "filed_date": "2025-03-03",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98912,
+      "bytes": 207743,
+      "fetched": "2026-12-10T08:27:29+00:00",
+      "name": "43914 Starlink Services LLC 03-05-2024.docx",
+      "sha256": "d0022f3348d4712f2f5ee495fd26fe8743be7a87d285983a9a6a90d705e0138e",
+      "text": "docx",
+      "text_file": "text/217/217837/98912.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217837/98912"
+    },
+    {
+      "attachment_id": 98913,
+      "bytes": 344452,
+      "fetched": "2026-12-10T08:27:31+00:00",
+      "name": "217837.pdf",
+      "sha256": "68d78813d08e07bc3d8d2aba9bf09bbf158cb65f312fe8cb1cd3bb2b2578f9ec",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217837/98913"
+    }
+  ],
+  "dockets": [
+    43914
+  ],
+  "document_id": 217837,
+  "filed_date": "2024-03-05",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107408,
+      "bytes": 455183,
+      "fetched": "2026-12-10T05:25:57+00:00",
+      "name": "win_kdl_2026_dkt_u-14232_customer_service_escalation_contact_update.pdf",
+      "sha256": "9c47790b11025a20f935494e8675c5e32c6ac096f6921979e4a68c4e181595ea",
+      "text": "pdftotext",
+      "text_file": "text/226/226073/107408.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226073/107408"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 226073,
+  "filed_date": "2026-03-31",
+  "read": "2026-12-10"
+}

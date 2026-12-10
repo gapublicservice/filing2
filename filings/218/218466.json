@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99564,
+      "bytes": 537413,
+      "fetched": "2026-12-10T08:14:39+00:00",
+      "name": "docket_42315_revised_affiliate_transaction_report_04252024.zip",
+      "sha256": "569f64e3686e0527b975290843bf6118c7681a20a9068c484e7414d1eeed5ea7",
+      "text": "zip (7 read; 1 not read: 1 .db; 1 trade-secret-marked files skipped)",
+      "text_file": "text/218/218466/99564.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218466/99564"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 218466,
+  "filed_date": "2024-04-25",
+  "read": "2026-12-10"
+}

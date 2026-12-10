@@ -1,0 +1,28 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101500,
+      "bytes": 195989,
+      "fetched": "2026-12-10T07:31:27+00:00",
+      "name": "project_laser_-_georgia_consummation_notice_-_11_1_2024.pdf",
+      "sha256": "3d7cd22a4f8915548b9e74661a76444539260f1265a345b72821cd743505d10e",
+      "text": "pdftotext",
+      "text_file": "text/220/220318/101500.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220318/101500"
+    }
+  ],
+  "dockets": [
+    6215,
+    6543,
+    7511,
+    8180,
+    8558,
+    10049,
+    10466,
+    12978
+  ],
+  "document_id": 220318,
+  "filed_date": "2024-11-01",
+  "read": "2026-12-10"
+}

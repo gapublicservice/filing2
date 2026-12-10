@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98122,
+      "bytes": 1351961,
+      "fetched": "2026-12-10T08:46:57+00:00",
+      "name": "southern_fiber_worx_clec_application_e_file.zip",
+      "sha256": "abec4be8ff80f42e2209dcd848d6bd88eeaa472fa9c344f5be3c4d2d3df87aea",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/216/216901/98122.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216901/98122"
+    }
+  ],
+  "dockets": [
+    55486
+  ],
+  "document_id": 216901,
+  "filed_date": "2023-12-28",
+  "read": "2026-12-10"
+}

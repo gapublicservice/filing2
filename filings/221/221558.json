@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102691,
+      "bytes": 1661328,
+      "fetched": "2026-12-10T07:03:34+00:00",
+      "name": "tpa_21865_hwy_301_n_statesboro.pdf",
+      "sha256": "4a4dcba7103da5e88993aaeb6e3f205f9166073c7d7e9f4aaf04a42624a2cc46",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/221/221558/102691.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221558/102691"
+    }
+  ],
+  "dockets": [
+    56133
+  ],
+  "document_id": 221558,
+  "filed_date": "2025-02-25",
+  "read": "2026-12-10"
+}

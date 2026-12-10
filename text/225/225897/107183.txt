@@ -1,0 +1,100 @@
+===== DKT 42310 STF-BESS-3 PD/STF-BESS-3-7 Attachment B PUBLIC DISCLOSURE.docx =====
+STF-BESS-3-7 Attachment B has been redacted in its entirety.
+
+
+===== DKT 42310 STF-BESS-3 PD/STF-BESS-3-7.docx =====
+STF-BESS-3-7
+
+Question: 
+
+Please provide the hourly charging/discharging MW and system lambda for Mossy Branch for the dates January 15 – 31, 2026 in an Excel spreadsheet. Please also provide a .pdf file showing the data in a graph like those shown to Staff in the January 26, 2026, meeting with the Company.
+
+Response:
+
+Please see STF-BESS-3-7 Attachment A TRADE SECRET and STF-BESS-3-7 Attachment B TRADE SECRET for hourly data from January 15-31, 2026.
+
+
+===== DKT 42310 STF-BESS-3 PD/STF-BESS-3-6.docx =====
+STF-BESS-3-6
+
+Question: 
+
+Which use case delivers greater customer value, frequency regulation (revenue basis) or energy arbitrage (cost reduction basis)? Please provide supporting data.
+
+Response:
+
+The Company is unable to assign a specific value to frequency regulation. Both frequency regulation and energy arbitrage are operational use cases implemented several times each day. Mossy Branch BESS efficiently manages multiple use cases simultaneously, adapting operations according to current system requirements. This approach maximizes customer value by effectively addressing energy needs to provide reliable and economic service to customers .
+
+===== DKT 42310 STF-BESS-3 PD/STF-BESS-3-3.docx =====
+STF-BESS-3-3
+
+Question: 
+
+Please provide a simple customer cost-benefit summary for Mossy Branch BESS showing:
+a. Total annual customer costs (capital recovery, O&M, software, financing).
+b. Total annual customer savings (energy cost reduction, fuel savings, reliability value).
+c. Net annual customer benefit or cost.
+d. Projected break-even year when cumulative customer benefits exceed cumulative costs.
+
+Response:
+
+The Company does not have a cost benefit summary for Mossy Branch BESS. No cost-benefit analysis was required for Mossy Branch BESS because it was approved by the Commission as a demonstration project. Additionally, the Company does not undertake cost-benefit analysis  for resources like Mossy Branch BESS that are already in service and are not facing incremental resource decisions such as retirement. 
+
+===== DKT 42310 STF-BESS-3 PD/STF-BESS-3-5.docx =====
+STF-BESS-3-5
+
+Question: 
+
+Does Mossy Branch generate market revenues (energy sales, capacity payments, ancillary services)?
+a. If yes, please provide total revenues by source for October 2024- December 2025.
+b. Are these revenues credited to customers? If so, please show the rate mechanism. If not, please explain why customers pay for an asset generating revenues they don't receive.
+
+Response:
+
+No. Mossy Branch BESS does not generate market revenues as that is not a function or the Company’s market structure. This project delivers value to customers by providing reliable service and energy value and all benefits are provided to customers.
+
+===== DKT 42310 STF-BESS-3 PD/STF-BESS-3-2.docx =====
+STF-BESS-3-2
+
+Question: 
+
+BESS software materials warn that 'many battery cycles performed by AGC, blindly following such plans without considering changing conditions, result in charging at high system marginal cost and discharging at a lower one.'
+a. Does the software prevent Mossy Branch BESS from executing these economically inefficient cycles that would increase customer costs?
+b. Please quantify the customer cost savings from the software preventing inefficient cycles.
+
+Response:
+
+Yes, the software prevents economically inefficient cycles that would increase customer costs. The software does not blindly set Mossy Branch to charge and discharge on a firm schedule. Rather, it produces projections based on forecasts and adjusts the projections in real time as system conditions change.
+
+The Company is unable to quantify the customer cost savings from the software’s operations because the Company does not have data from a worst-case scenario for comparison.
+
+===== DKT 42310 STF-BESS-3 PD/STF-BESS-3-1 PUBLIC DISCLOSURE.docx =====
+
+Question: 
+
+BESS software materials state the software enables 'a massive increase in energy arbitrage' and helps 'reduce energy costs, reduce emissions, and improve reliability.'
+a. Please provide the annual customer energy cost savings from Mossy Branch BESS energy arbitrage for October 2024- December 2025.
+b. Please provide the annual customer fuel cost savings from Mossy Branch BESS displacing fossil generation for October 2024- December 2025.
+c. During a meeting with Staff on January 26, 2026, the Company stated it 'does not track emissions benefits or fuel savings benefits yet.' When will the Company begin tracking these customer benefits?
+
+Response:
+
+a. The customer energy cost savings from Mossy Branch BESS energy arbitrage for October 2024 – December 2025 is REDACTED.
+
+b. The Company does not track fuel cost savings from the operation of Mossy Branch BESS.
+
+c. The Company has no current plans to track emissions benefits or fuel savings benefits.
+
+===== DKT 42310 STF-BESS-3 PD/STF-BESS-3-4.docx =====
+STF-BESS-3-4
+
+Question: 
+
+During the January 26, 2026 meeting with Staff, the Company also stated that the BESS software receives '4-day Lambda forecasts' and 'co- optimizes regulation and energy arbitrage opportunities based on the system Lambda - which seeks to minimize the overall system costs.'
+a. Is the software's optimization objective to minimize customer energy costs or to maximize battery revenues?
+b. Please provide the software's objective function showing how customer costs are weighted in dispatch decisions.
+
+Response:
+
+a. The objective function of the software is to optimize economic dispatch and minimize marginal energy costs for the system with Automatic Generation Control (“AGC”)-controllable units. Batteries aid in this optimization by shifting energy from periods with low marginal cost to periods of high marginal cost, taking into consideration the efficiency losses in cycling a battery.   
+b. The objective function of the software is to optimize economic dispatch and minimize marginal energy costs for the system with AGC-controllable units. This objective function helps reduce customer costs.

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99029,
+      "bytes": 146226,
+      "fetched": "2026-12-10T08:25:02+00:00",
+      "name": "04_12_24_ga_fairmount_filing.pdf",
+      "sha256": "1f01c0ee65efcf641364949794266a9f3bba988a488f3a66109c4d97035886c7",
+      "text": "pdftotext",
+      "text_file": "text/217/217953/99029.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217953/99029"
+    }
+  ],
+  "dockets": [
+    55688
+  ],
+  "document_id": 217953,
+  "filed_date": "2024-03-13",
+  "read": "2026-12-10"
+}

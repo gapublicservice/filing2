@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101432,
+      "bytes": 268213,
+      "fetched": "2026-12-10T07:32:32+00:00",
+      "name": "241022-georgia_force_majeure_lift_work_stoppage.pdf",
+      "sha256": "d7992ae4e4332348aadc03a2710a58bd7b082c050248319df29b32960d64c35b",
+      "text": "pdftotext",
+      "text_file": "text/220/220266/101432.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220266/101432"
+    }
+  ],
+  "dockets": [
+    7892
+  ],
+  "document_id": 220266,
+  "filed_date": "2024-10-23",
+  "read": "2026-12-10"
+}

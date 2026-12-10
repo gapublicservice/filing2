@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99968,
+      "bytes": 484365,
+      "fetched": "2026-12-10T08:05:19+00:00",
+      "name": "DN37097-218907 JJ23-027 Vienna Operator Qualification Inspect Filed 6-3-2024.pdf",
+      "sha256": "71ddab19d7c5b468a362f7263edac99aa3140b7f5263c27f37b62cbb22960ff9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218907/99968"
+    }
+  ],
+  "dockets": [
+    37097
+  ],
+  "document_id": 218907,
+  "filed_date": "2024-06-03",
+  "read": "2026-12-10"
+}

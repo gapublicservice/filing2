@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102816,
+      "bytes": 806093,
+      "fetched": "2026-12-10T07:02:17+00:00",
+      "name": "DN37020-221613 DJ24-024 Albany DIMP Insp Filed 2-27-2025.pdf",
+      "sha256": "72f8dbae7c5359fd7741b5251a801005ca1a79c6eb7f6b3d8c843143057f3ee8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221613/102816"
+    }
+  ],
+  "dockets": [
+    37020
+  ],
+  "document_id": 221613,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

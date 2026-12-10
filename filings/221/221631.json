@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102742,
+      "bytes": 469584,
+      "fetched": "2026-12-10T07:01:50+00:00",
+      "name": "250227_ga_gc_filing_letter.pdf",
+      "sha256": "e2434e9bed5d64b7143ff870153eba16322ea349752b4348a14a475262fd92ae",
+      "text": "pdftotext",
+      "text_file": "text/221/221631/102742.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221631/102742"
+    }
+  ],
+  "dockets": [
+    6215,
+    8180
+  ],
+  "document_id": 221631,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

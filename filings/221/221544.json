@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102681,
+      "bytes": 5601614,
+      "fetched": "2026-12-10T07:03:53+00:00",
+      "name": "dn_42959_-_2025_annual_gram_joint_stipulation_agreement.zip",
+      "sha256": "88cc72e3ce50b60176f9ff84757c870471fed68a8964e57e62c7da2e5589c960",
+      "text": "zip (6 read)",
+      "text_file": "text/221/221544/102681.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221544/102681"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 221544,
+  "filed_date": "2025-02-21",
+  "read": "2026-12-10"
+}

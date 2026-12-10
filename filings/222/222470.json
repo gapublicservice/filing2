@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103803,
+      "bytes": 844778,
+      "fetched": "2026-12-10T06:44:48+00:00",
+      "name": "DN37038-222470 JS24-018 Commerce Follow Up Insp Filed 5-1-2025.pdf",
+      "sha256": "b3df75c5e19945af30d6791d99c07b2d1bb66d5d8c1293565e839bbccbdd44ee",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222470/103803"
+    }
+  ],
+  "dockets": [
+    37038
+  ],
+  "document_id": 222470,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

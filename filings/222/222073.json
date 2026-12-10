@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103233,
+      "bytes": 770947,
+      "fetched": "2026-12-10T06:53:18+00:00",
+      "name": "stratus_psc_family_violence_shelter_affidavit_2025_signed.pdf",
+      "sha256": "689ea99503ff6fc0625ca2ee3b247fe88cd18c07ae4fee0012fd987b13dd644a",
+      "text": "pdftotext",
+      "text_file": "text/222/222073/103233.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222073/103233"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 222073,
+  "filed_date": "2025-03-31",
+  "read": "2026-12-10"
+}

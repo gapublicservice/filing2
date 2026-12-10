@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104017,
+      "bytes": 211415,
+      "fetched": "2026-12-10T06:36:46+00:00",
+      "name": "56197 Teleport Communication of GA LLC 05-20-25.docx",
+      "sha256": "188f038655a18f0d0a6c1ed3080d38722821c3b49ab33677271183d417bf0475",
+      "text": "docx",
+      "text_file": "text/222/222823/104017.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222823/104017"
+    },
+    {
+      "attachment_id": 104018,
+      "bytes": 387521,
+      "fetched": "2026-12-10T06:36:47+00:00",
+      "name": "222823.pdf",
+      "sha256": "1ab12d297299493f99ea397924bc27035e544e774fd04707cbc050e3aca5963c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222823/104018"
+    }
+  ],
+  "dockets": [
+    56197
+  ],
+  "document_id": 222823,
+  "filed_date": "2025-05-27",
+  "read": "2026-12-10"
+}

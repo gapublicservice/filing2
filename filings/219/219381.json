@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100438,
+      "bytes": 6311190,
+      "fetched": "2026-12-10T07:54:31+00:00",
+      "name": "ezee_ga_ixc_archive.zip",
+      "sha256": "1820d8b2f905a240b89402d7579105515367782b22415400b945981cd30d7460",
+      "text": "not read yet: zip (3 read; 3 not read: 3 scanned PDF, OCR time used up)",
+      "text_file": "text/219/219381/100438.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219381/100438"
+    }
+  ],
+  "dockets": [
+    55856
+  ],
+  "document_id": 219381,
+  "filed_date": "2024-07-16",
+  "read": "2026-12-10"
+}

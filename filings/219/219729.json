@@ -1,0 +1,23 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100838,
+      "bytes": 653365,
+      "fetched": "2026-12-10T07:45:51+00:00",
+      "name": "bibb_county_map_-_public_disclosure.zip",
+      "sha256": "72b0d88d54ed1f7c4f2665b2acd4eccb0e557212c3bcf8d4cad1a58536a7e845",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/219/219729/100838.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219729/100838"
+    }
+  ],
+  "dockets": [
+    29323,
+    30333,
+    30701
+  ],
+  "document_id": 219729,
+  "filed_date": "2024-08-21",
+  "read": "2026-12-10"
+}

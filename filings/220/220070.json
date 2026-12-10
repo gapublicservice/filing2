@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101250,
+      "bytes": 662608,
+      "fetched": "2026-12-10T07:36:57+00:00",
+      "name": "hogansville.zip",
+      "sha256": "59a1f44329c618bf61655a6e26f2c8fb425fd03e6c5a1cdeea286b545351a3d0",
+      "text": "zip (4 read)",
+      "text_file": "text/220/220070/101250.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220070/101250"
+    }
+  ],
+  "dockets": [
+    29309,
+    30300
+  ],
+  "document_id": 220070,
+  "filed_date": "2024-10-02",
+  "read": "2026-12-10"
+}

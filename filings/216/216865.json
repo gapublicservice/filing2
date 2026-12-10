@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98087,
+      "bytes": 208005,
+      "fetched": "2026-12-10T08:47:55+00:00",
+      "name": "55455 Rayle EMC Order.docx",
+      "sha256": "b139ce0dbeaa77626d1f86001ccbf3fbf60bd918acc7e8dd917048fe0e243207",
+      "text": "docx",
+      "text_file": "text/216/216865/98087.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216865/98087"
+    },
+    {
+      "attachment_id": 98088,
+      "bytes": 780348,
+      "fetched": "2026-12-10T08:47:57+00:00",
+      "name": "216865.pdf",
+      "sha256": "32ba72ec241513a6aa1d293b2880971a5cf25294333f55002b10089b7728d6eb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216865/98088"
+    }
+  ],
+  "dockets": [
+    55455
+  ],
+  "document_id": 216865,
+  "filed_date": "2023-12-21",
+  "read": "2026-12-10"
+}

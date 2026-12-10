@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106770,
+      "bytes": 13936700,
+      "fetched": "2026-12-10T05:38:06+00:00",
+      "name": "ringgold_telephone_company_staffs_first_set_of_data_requests_year_31_docket_32235.zip",
+      "sha256": "ef79e074bedf3b6aef4b3964a4a633f2ba7aee967bee7155b6fe7a99700ec8b2",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up; 3 trade-secret-marked files skipped)",
+      "text_file": "text/225/225492/106770.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225492/106770"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 225492,
+  "filed_date": "2026-02-19",
+  "read": "2026-12-10"
+}

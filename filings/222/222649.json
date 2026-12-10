@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103826,
+      "bytes": 2360554,
+      "fetched": "2026-12-10T06:41:09+00:00",
+      "name": "dkt_44161_dsm_q1_2025.zip",
+      "sha256": "37bef385dda04ee2a223d91a9944e7a688e68de186ff397a2f72365609eaeb1b",
+      "text": "zip (4 read)",
+      "text_file": "text/222/222649/103826.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222649/103826"
+    }
+  ],
+  "dockets": [
+    44161
+  ],
+  "document_id": 222649,
+  "filed_date": "2025-05-15",
+  "read": "2026-12-10"
+}

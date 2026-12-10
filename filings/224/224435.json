@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105719,
+      "bytes": 6129583,
+      "fetched": "2026-12-10T06:02:00+00:00",
+      "name": "ga_adad_renewal_application_insureme_11052025-1.pdf",
+      "sha256": "8e778b3fd8d6fdd889181163c8f192512ceb59af250985d737ac14e21eac6d34",
+      "text": "pdftotext",
+      "text_file": "text/224/224435/105719.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224435/105719"
+    }
+  ],
+  "dockets": [
+    55400
+  ],
+  "document_id": 224435,
+  "filed_date": "2025-11-06",
+  "read": "2026-12-10"
+}

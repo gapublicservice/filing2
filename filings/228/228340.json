@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109584,
+      "bytes": 277919,
+      "fetched": "2026-12-10T04:37:14+00:00",
+      "name": "Notice of Special Public Hearing Savannah 9-15-2026.pdf",
+      "sha256": "0aaf21e9d110fd33c216ba07f43e13882bfb6d35e7b60645a590c9d225d2906a",
+      "text": "ocr (tesseract; 1 pages), after pdftotext found little text",
+      "text_file": "text/228/228340/109584.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228340/109584"
+    }
+  ],
+  "dockets": [
+    2
+  ],
+  "document_id": 228340,
+  "filed_date": "2026-09-09",
+  "read": "2026-12-10"
+}

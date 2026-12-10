@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108679,
+      "bytes": 3167184,
+      "fetched": "2026-12-10T04:58:09+00:00",
+      "name": "dn37071-227402 js26-004 monticello 199 inspection filed 7-30-2026.pdf",
+      "sha256": "c7a361caaf2580e705fb5302d5db422519c0269499bd451ca3b1bd3a4b346b02",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227402/108679"
+    }
+  ],
+  "dockets": [
+    37071
+  ],
+  "document_id": 227402,
+  "filed_date": "2026-07-30",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99170,
+      "bytes": 290083,
+      "fetched": "2026-12-10T08:21:13+00:00",
+      "name": "win_accucomm_2024_dkt_u-14232_annual_customer_service_escalation_contact_update.pdf",
+      "sha256": "890836647e14e8b6217472d625f1f54fc6aeab0b20606428828f73152c08fd0a",
+      "text": "pdftotext",
+      "text_file": "text/218/218156/99170.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218156/99170"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 218156,
+  "filed_date": "2024-03-28",
+  "read": "2026-12-10"
+}

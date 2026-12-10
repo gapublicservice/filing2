@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97950,
+      "bytes": 796625,
+      "fetched": "2026-12-10T08:51:05+00:00",
+      "name": "Camden Cover Letter.pdf",
+      "sha256": "d3eb6fc847df5a699c88285e07b9e820371d3a6b903f2601a21a0a1eb0027ff3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216740/97950"
+    },
+    {
+      "attachment_id": 97951,
+      "bytes": 14986640,
+      "fetched": "2026-12-10T08:51:07+00:00",
+      "name": "Camden Final.pdf",
+      "sha256": "bf7690c6add2eb23a3950fe3f8ec84bae51b6787fd0ce40d699429284ddd1117",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216740/97951"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 216740,
+  "filed_date": "2023-12-14",
+  "read": "2026-12-10"
+}

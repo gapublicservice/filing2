@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108460,
+      "bytes": 1029600,
+      "fetched": "2026-12-10T05:01:44+00:00",
+      "name": "velocity_fiber_notice_2026_0710.pdf",
+      "sha256": "d9598c0bcfce73b0b60212a617a8d5e61757bae80cf3d8723dd7d86b38020577",
+      "text": "pdftotext",
+      "text_file": "text/227/227203/108460.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227203/108460"
+    }
+  ],
+  "dockets": [
+    57251
+  ],
+  "document_id": 227203,
+  "filed_date": "2026-07-10",
+  "read": "2026-12-10"
+}

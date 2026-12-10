@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108643,
+      "bytes": 339223,
+      "fetched": "2026-12-10T04:58:57+00:00",
+      "name": "consent_to_age_change_of_control_and_delegation_of_operational_responsibility.zip",
+      "sha256": "a8945f57ff02660ec596ce223882138b42b07a03ec7f98171f081c40f62fbfb6",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/227/227361/108643.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227361/108643"
+    }
+  ],
+  "dockets": [
+    44880
+  ],
+  "document_id": 227361,
+  "filed_date": "2026-07-29",
+  "read": "2026-12-10"
+}

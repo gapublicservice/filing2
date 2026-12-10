@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98994,
+      "bytes": 614421,
+      "fetched": "2026-12-10T08:26:20+00:00",
+      "name": "DN30724-217891 24-26340 AGL GUFPA_NOPV Filed March 11, 2024.pdf",
+      "sha256": "67736ede61305f18e556989d06bc2c258fe00a9b3d8df6eb17ea5b6d27f69b95",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217891/98994"
+    }
+  ],
+  "dockets": [
+    30724
+  ],
+  "document_id": 217891,
+  "filed_date": "2024-03-11",
+  "read": "2026-12-10"
+}

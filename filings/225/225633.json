@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106892,
+      "bytes": 1960353,
+      "fetched": "2026-12-10T05:35:25+00:00",
+      "name": "tpa_134_marketplace_way_final_signed.pdf",
+      "sha256": "89df27f9a572791d39e0a990f697c4a392e422453736046d7541dc89079e5335",
+      "text": "pdftotext",
+      "text_file": "text/225/225633/106892.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225633/106892"
+    }
+  ],
+  "dockets": [
+    56941
+  ],
+  "document_id": 225633,
+  "filed_date": "2026-03-02",
+  "read": "2026-12-10"
+}

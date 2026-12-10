@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104903,
+      "bytes": 126124,
+      "fetched": "2026-12-10T06:20:38+00:00",
+      "name": "washington_emc_letter_of_withdrawal_of_petition_-_docket_56348.pdf",
+      "sha256": "f3a41e128e3a8b13721444e4624a22aa1207a392405b28695db69178885ec128",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223594/104903"
+    }
+  ],
+  "dockets": [
+    56348
+  ],
+  "document_id": 223594,
+  "filed_date": "2025-08-08",
+  "read": "2026-12-10"
+}

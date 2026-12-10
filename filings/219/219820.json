@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100982,
+      "bytes": 70144,
+      "fetched": "2026-12-10T07:43:13+00:00",
+      "name": "55857 Lumos Fiber of GA LLC 9-4-24.doc",
+      "sha256": "f457a6295e1b1e3c85f0d31ebf7049186b2df379b4780130463df54cc151d11b",
+      "text": "doc (antiword)",
+      "text_file": "text/219/219820/100982.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219820/100982"
+    },
+    {
+      "attachment_id": 100983,
+      "bytes": 1448356,
+      "fetched": "2026-12-10T07:43:15+00:00",
+      "name": "219820.pdf",
+      "sha256": "45f193ea95b960d0cf95225754c1bb12135d9ca5198c16a093c501634e37cd47",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219820/100983"
+    }
+  ],
+  "dockets": [
+    55857
+  ],
+  "document_id": 219820,
+  "filed_date": "2024-09-04",
+  "read": "2026-12-10"
+}

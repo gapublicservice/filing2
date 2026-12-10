@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100195,
+      "bytes": 1567398,
+      "fetched": "2026-12-10T08:00:14+00:00",
+      "name": "2024_06_21_45084_55268_selc_mot__for_reconsideration.zip",
+      "sha256": "53cd30a7dd94d81e6a12e4ea238222168ead8e46ddc72227cd1e11e55dbd4959",
+      "text": "zip (2 read)",
+      "text_file": "text/219/219137/100195.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219137/100195"
+    }
+  ],
+  "dockets": [
+    45084,
+    55268
+  ],
+  "document_id": 219137,
+  "filed_date": "2024-06-21",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109680,
+      "bytes": 322006,
+      "fetched": "2026-12-10T04:29:10+00:00",
+      "name": "dkt_11949_plant_perf_-_july_2026.zip",
+      "sha256": "3d134df0d31fd3dddf51b059a0f902845004f75d0d4754df0038d2f87d9b2ef5",
+      "text": "zip (3 read)",
+      "text_file": "text/228/228418/109680.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228418/109680"
+    },
+    {
+      "attachment_id": 109681,
+      "bytes": 47382,
+      "fetched": "2026-12-10T04:29:11+00:00",
+      "name": "Plt Perf cover ltrh.pdf",
+      "sha256": "191ab080f78c61469987a550160df449bb94fe2046085d0615c82e36ace4d303",
+      "text": "pdftotext",
+      "text_file": "text/228/228418/109681.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228418/109681"
+    }
+  ],
+  "dockets": [
+    11949
+  ],
+  "document_id": 228418,
+  "filed_date": "2026-09-14",
+  "read": "2026-12-10"
+}

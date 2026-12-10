@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107540,
+      "bytes": 292637,
+      "fetched": "2026-12-10T05:23:16+00:00",
+      "name": "1st_qtr_2026_gpsc_trs_contribution_forms.pdf",
+      "sha256": "abb4fe75a5ac9c0959219aa95a32dde75652bf92d4236f0c82e703e8ff30b5e5",
+      "text": "pdftotext",
+      "text_file": "text/226/226222/107540.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226222/107540"
+    }
+  ],
+  "dockets": [
+    44669
+  ],
+  "document_id": 226222,
+  "filed_date": "2026-04-15",
+  "read": "2026-12-10"
+}

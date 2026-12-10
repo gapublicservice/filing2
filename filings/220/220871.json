@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102052,
+      "bytes": 41729,
+      "fetched": "2026-12-10T07:16:58+00:00",
+      "name": "14675 Stream 82nd Set.docx",
+      "sha256": "57c40b697cfe75a35b2e0665df6228643a5de4fd211e6cdbec5a9ebc6696f6d3",
+      "text": "docx",
+      "text_file": "text/220/220871/102052.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220871/102052"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 220871,
+  "filed_date": "2025-01-07",
+  "read": "2026-12-10"
+}

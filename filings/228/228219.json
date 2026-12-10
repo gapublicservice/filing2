@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109358,
+      "bytes": 882082,
+      "fetched": "2026-12-10T04:42:54+00:00",
+      "name": "57111 Final Order- Case Closed.pdf",
+      "sha256": "9cc83e2999cf6e6d7bd8f8587748c43eb820fa245682c9655f4c4518eda3d4fb",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/228/228219/109358.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228219/109358"
+    },
+    {
+      "attachment_id": 110523,
+      "bytes": 1168641,
+      "fetched": "2026-12-10T04:42:55+00:00",
+      "name": "228219 - 57111.pdf",
+      "sha256": "5c8ec2970e0d363f21d37a58f0b31aab89d4767c2d76359f10d7968d00a2d605",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228219/110523"
+    }
+  ],
+  "dockets": [
+    57111
+  ],
+  "document_id": 228219,
+  "filed_date": "2026-08-28",
+  "read": "2026-12-10"
+}

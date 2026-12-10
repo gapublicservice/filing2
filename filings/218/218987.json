@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100015,
+      "bytes": 713854,
+      "fetched": "2026-12-10T08:03:35+00:00",
+      "name": "Commission Resolution Requesting Re-Hearin on FERC Order No. 1920.pdf",
+      "sha256": "e620be35e542a79d044506a281d97064cc47c70de7edc5e6f951314ad958a113",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218987/100015"
+    },
+    {
+      "attachment_id": 100016,
+      "bytes": 224565,
+      "fetched": "2026-12-10T08:03:36+00:00",
+      "name": "Commission Resolution Requesting Re-Hearing on FERC Order No. 1920.docx",
+      "sha256": "e9e2c06524c6545169181c4e467e0ac9288b85a9bfcd71ee25b783484b0f5103",
+      "text": "docx",
+      "text_file": "text/218/218987/100016.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218987/100016"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 218987,
+  "filed_date": "2024-06-07",
+  "read": "2026-12-10"
+}

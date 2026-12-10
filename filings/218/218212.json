@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99237,
+      "bytes": 237923,
+      "fetched": "2026-12-10T08:20:14+00:00",
+      "name": "29338 Order Approving Walton CWSP and Certificate Amendments April 2 2024.docx",
+      "sha256": "ce7df69f120d63bd4331dbd18ab3c09b9d759378c1d2b5c685e4c846df45b738",
+      "text": "docx",
+      "text_file": "text/218/218212/99237.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218212/99237"
+    },
+    {
+      "attachment_id": 99813,
+      "bytes": 3815336,
+      "fetched": "2026-12-10T08:20:16+00:00",
+      "name": "Exhibit Walton.pdf",
+      "sha256": "3ddee80be132538bf3289b99c3a14a53b17623204e556744870605ccdd9634c0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218212/99813"
+    }
+  ],
+  "dockets": [
+    24713,
+    24964,
+    29338,
+    30688,
+    30689,
+    30690,
+    30775
+  ],
+  "document_id": 218212,
+  "filed_date": "2024-04-02",
+  "read": "2026-12-10"
+}

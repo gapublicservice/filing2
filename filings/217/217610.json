@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98747,
+      "bytes": 137657,
+      "fetched": "2026-12-10T08:32:36+00:00",
+      "name": "QF19-61 Columbia Bryson Final.pdf",
+      "sha256": "4b0b908774a46899094970b0fae5f8d44cb7bb4831e8a5c7033862352afd471c",
+      "text": "pdftotext",
+      "text_file": "text/217/217610/98747.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217610/98747"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 217610,
+  "filed_date": "2024-02-19",
+  "read": "2026-12-10"
+}

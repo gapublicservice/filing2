@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99398,
+      "bytes": 455589,
+      "fetched": "2026-12-10T08:17:30+00:00",
+      "name": "georgia_asset_black_merger_application_4_15_24.pdf",
+      "sha256": "df34251bc4b5e7b8f5350690f259b35ae42c074545596eca65b860fca38abe94",
+      "text": "pdftotext",
+      "text_file": "text/218/218352/99398.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218352/99398"
+    }
+  ],
+  "dockets": [
+    44437
+  ],
+  "document_id": 218352,
+  "filed_date": "2024-04-15",
+  "read": "2026-12-10"
+}

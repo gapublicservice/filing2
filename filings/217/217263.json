@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98433,
+      "bytes": 161585,
+      "fetched": "2026-12-10T08:39:25+00:00",
+      "name": "fcc_form_555_blue_ridge_telephone_company.pdf",
+      "sha256": "fdc5fa4d3b411e036da740716dd557537b4af941aa4df3c43ae3c7062031998d",
+      "text": "pdftotext",
+      "text_file": "text/217/217263/98433.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217263/98433"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217263,
+  "filed_date": "2024-01-31",
+  "read": "2026-12-10"
+}

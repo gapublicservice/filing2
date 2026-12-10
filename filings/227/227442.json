@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108701,
+      "bytes": 422509,
+      "fetched": "2026-12-10T04:57:17+00:00",
+      "name": "pd_-_gas_authority_winder_application_certificate_gwinnett.zip",
+      "sha256": "6cb55631107e6aad0be9773fdb74271196576ddc3e95b8022d762634638dc109",
+      "text": "not read yet: zip (2 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/227/227442/108701.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227442/108701"
+    }
+  ],
+  "dockets": [
+    57308
+  ],
+  "document_id": 227442,
+  "filed_date": "2026-08-04",
+  "read": "2026-12-10"
+}

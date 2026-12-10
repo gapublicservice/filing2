@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97651,
+      "bytes": 2945694,
+      "fetched": "2026-12-10T08:58:58+00:00",
+      "name": "ga_powers_evaluation_team_list.zip",
+      "sha256": "37757daef578b6f4f0b7bc2929cbe8127961473ebd526aec5f3cf002a68c864f",
+      "text": "zip (3 read)",
+      "text_file": "text/216/216445/97651.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216445/97651"
+    }
+  ],
+  "dockets": [
+    44880
+  ],
+  "document_id": 216445,
+  "filed_date": "2023-11-21",
+  "read": "2026-12-10"
+}

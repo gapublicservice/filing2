@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109367,
+      "bytes": 41517,
+      "fetched": "2026-12-10T04:42:39+00:00",
+      "name": "14675 Fuel Georgia 24th Set.docx",
+      "sha256": "261cbe76a235266cd756a4ba05cbb617c5160840ed3d6a7cf9d57afc99b3c6a9",
+      "text": "docx",
+      "text_file": "text/228/228230/109367.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228230/109367"
+    },
+    {
+      "attachment_id": 109385,
+      "bytes": 99324,
+      "fetched": "2026-12-10T04:42:40+00:00",
+      "name": "14675 Fuel Georgia 24th Set.pdf",
+      "sha256": "424bb0b2f38426a8bfdd89cca7a761dcd7fd6bb00fd554f36902e5509ec150d7",
+      "text": "pdftotext",
+      "text_file": "text/228/228230/109385.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228230/109385"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 228230,
+  "filed_date": "2026-08-28",
+  "read": "2026-12-10"
+}

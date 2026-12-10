@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97803,
+      "bytes": 183234,
+      "fetched": "2026-12-10T08:55:54+00:00",
+      "name": "xoom_ga_usf_annual_report_public_disclosure_2023.zip",
+      "sha256": "c247bfb3b11a1046e56020f9a11105543648aa69f9c0c0817feaeb5915c68d6c",
+      "text": "zip (2 read)",
+      "text_file": "text/216/216597/97803.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216597/97803"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 216597,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

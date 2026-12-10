@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108687,
+      "bytes": 2121336,
+      "fetched": "2026-12-10T04:58:00+00:00",
+      "name": "dn37086-227408 js25-040 sylvania informal conf filed 7-30-2026.pdf",
+      "sha256": "118a6942a536a88a73aa4ee4ae9cf574ced6924fe50776c275a2b467d846d325",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227408/108687"
+    }
+  ],
+  "dockets": [
+    37086
+  ],
+  "document_id": 227408,
+  "filed_date": "2026-07-30",
+  "read": "2026-12-10"
+}

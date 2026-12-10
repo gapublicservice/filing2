@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101240,
+      "bytes": 28403,
+      "fetched": "2026-12-10T07:37:12+00:00",
+      "name": "georgia_30_day_notice_iron_city.pdf",
+      "sha256": "0ca54e60336b326c0669ab6855af8bd3f5465662bcf98d2c108cc5a387605a17",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220061/101240"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 220061,
+  "filed_date": "2024-10-02",
+  "read": "2026-12-10"
+}

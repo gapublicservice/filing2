@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107327,
+      "bytes": 221938,
+      "fetched": "2026-12-10T05:27:28+00:00",
+      "name": "ga_reg_contact_update_intelletrace_inc.pdf",
+      "sha256": "74e685bc2cb038dac70025048e547c5ba9fb486d295fd71529452ce6d344acfd",
+      "text": "pdftotext",
+      "text_file": "text/225/225994/107327.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225994/107327"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225994,
+  "filed_date": "2026-03-24",
+  "read": "2026-12-10"
+}

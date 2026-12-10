@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98357,
+      "bytes": 212773,
+      "fetched": "2026-12-10T08:41:44+00:00",
+      "name": "DN 43510 - DN 41559 Final Order on Joint Motion 01.19.2024.docx",
+      "sha256": "ee9f99629c87cbb55416ab0eb714c23bc0fbece5d649f1510db1efee2e6afb29",
+      "text": "docx",
+      "text_file": "text/217/217160/98357.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217160/98357"
+    },
+    {
+      "attachment_id": 98358,
+      "bytes": 1154983,
+      "fetched": "2026-12-10T08:41:45+00:00",
+      "name": "217160.pdf",
+      "sha256": "5976fe701cf974d7d99c264975fb3def1a2e67664aebe160fffad2fa62d7b76c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217160/98358"
+    }
+  ],
+  "dockets": [
+    41559,
+    43510
+  ],
+  "document_id": 217160,
+  "filed_date": "2024-01-24",
+  "read": "2026-12-10"
+}

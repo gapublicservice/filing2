@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97814,
+      "bytes": 102886,
+      "fetched": "2026-12-10T08:55:37+00:00",
+      "name": "QF23-106 REDI3 Gordon Thompson FINAL.pdf",
+      "sha256": "49b985d36d3722fb0505aff242190ae30fe04a56f8f13f994f84cd4a505bec50",
+      "text": "pdftotext",
+      "text_file": "text/216/216608/97814.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216608/97814"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216608,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

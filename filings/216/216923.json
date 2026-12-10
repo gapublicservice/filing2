@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98141,
+      "bytes": 661232,
+      "fetched": "2026-12-10T08:46:27+00:00",
+      "name": "gas_south_2023_annual_unclaimed_deposit_report_-_pd.zip",
+      "sha256": "0528ec12b360cfefa1e5d8a694c18bddd820e1398bb7ea24477c7606760aa192",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/216/216923/98141.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216923/98141"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 216923,
+  "filed_date": "2024-01-02",
+  "read": "2026-12-10"
+}

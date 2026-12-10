@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102919,
+      "bytes": 211087,
+      "fetched": "2026-12-10T06:58:21+00:00",
+      "name": "56081 Blue Ridge Mountain EMC Order.docx",
+      "sha256": "d34f2f0a88cbc8691554a131f94db6b137ee698f23d3f2e484c21ac3ae700ec1",
+      "text": "docx",
+      "text_file": "text/221/221794/102919.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221794/102919"
+    },
+    {
+      "attachment_id": 102920,
+      "bytes": 765037,
+      "fetched": "2026-12-10T06:58:23+00:00",
+      "name": "221794.pdf",
+      "sha256": "992141152be50572a0fdfe59f319dbcfe6864f517fd827459095edd8a050d3b8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221794/102920"
+    }
+  ],
+  "dockets": [
+    56081
+  ],
+  "document_id": 221794,
+  "filed_date": "2025-03-11",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106280,
+      "bytes": 165729,
+      "fetched": "2026-12-10T05:56:40+00:00",
+      "name": "Waverly Hall- Docket 32235-HB 165-local rate increase filing.zip",
+      "sha256": "f941870ed0cfc333a3353980a97aaeaaf65a69f6917e5c974dc367befaeb3c8f",
+      "text": "zip (3 read; 4 not read: 3 BadZipFile, 1 unknown type)",
+      "text_file": "text/224/224675/106280.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224675/106280"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 224675,
+  "filed_date": "2025-12-01",
+  "read": "2026-12-10"
+}

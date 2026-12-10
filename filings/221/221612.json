@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102810,
+      "bytes": 934216,
+      "fetched": "2026-12-10T07:02:19+00:00",
+      "name": "dn37081-221612 JJ24-049 Social Circle DIMP Insp Filed 2-27-2025.pdf",
+      "sha256": "f5b970816f9025e2333cde7dc51131f986cc3333db7361a761c68ef4c701bd54",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221612/102810"
+    }
+  ],
+  "dockets": [
+    37081
+  ],
+  "document_id": 221612,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

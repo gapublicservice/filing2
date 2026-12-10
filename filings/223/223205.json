@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104445,
+      "bytes": 48205,
+      "fetched": "2026-12-10T06:28:42+00:00",
+      "name": "2025 ESS Resources RFP - Docket 56139 - Transmittal Letter of Initial Bid Team List.docx",
+      "sha256": "e6462b42cef7b1692a23a04a026c912dc0103ebd940b373c324319747212d4e5",
+      "text": "docx",
+      "text_file": "text/223/223205/104445.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223205/104445"
+    },
+    {
+      "attachment_id": 104446,
+      "bytes": 304415,
+      "fetched": "2026-12-10T06:28:44+00:00",
+      "name": "2025 ESS Resources RFP - Docket 56139 - Transmittal Letter of Initial Bid Team List.pdf",
+      "sha256": "aa88efa73a2c532f81ee48cd44c4238c4ebef7f425e84f3735ae68529b4644a6",
+      "text": "pdftotext",
+      "text_file": "text/223/223205/104446.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223205/104446"
+    },
+    {
+      "attachment_id": 104447,
+      "bytes": 48205,
+      "fetched": "2026-12-10T06:28:46+00:00",
+      "name": "2025 ESS Resources RFP - Docket 56139 - Transmittal Letter of Initial Bid Team List1.docx",
+      "sha256": "e6462b42cef7b1692a23a04a026c912dc0103ebd940b373c324319747212d4e5",
+      "text": "docx",
+      "text_file": "text/223/223205/104447.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223205/104447"
+    }
+  ],
+  "dockets": [
+    56139
+  ],
+  "document_id": 223205,
+  "filed_date": "2025-07-02",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98411,
+      "bytes": 172336,
+      "fetched": "2026-12-10T08:40:02+00:00",
+      "name": "ga_psc_cover_ltr_and_form_555_-_tri-county_service_center_-_29_jan__2024.pdf",
+      "sha256": "a72c802ea2511f4d3a4d938469f2c8c821f28b89797f448023481bcbc09cffca",
+      "text": "pdftotext",
+      "text_file": "text/217/217241/98411.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217241/98411"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217241,
+  "filed_date": "2024-01-29",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98885,
+      "bytes": 854862,
+      "fetched": "2026-12-10T08:28:50+00:00",
+      "name": "psc_public_file_-_eemc_rate_schedule_effective_feb_15_2024.docx",
+      "sha256": "81d6f04b9fc7acf57a6af928d9e1cc9800bbae52020e80c60549267305955266",
+      "text": "docx",
+      "text_file": "text/217/217770/98885.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217770/98885"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 217770,
+  "filed_date": "2024-03-01",
+  "read": "2026-12-10"
+}

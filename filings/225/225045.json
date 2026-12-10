@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106324,
+      "bytes": 13578823,
+      "fetched": "2026-12-10T05:47:10+00:00",
+      "name": "clearwave_georgia_clec_application_1-9-2026.zip",
+      "sha256": "7a551ac285545c5f4e66f76a13a394f5f90f118abe72e4b5089aabac740dea67",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225045/106324.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225045/106324"
+    }
+  ],
+  "dockets": [
+    56771
+  ],
+  "document_id": 225045,
+  "filed_date": "2026-01-12",
+  "read": "2026-12-10"
+}

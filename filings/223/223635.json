@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104928,
+      "bytes": 218654,
+      "fetched": "2026-12-10T06:19:52+00:00",
+      "name": "56258 Stipulation Cover Letter.docx",
+      "sha256": "f1a157292a9a855ac7e10a53cfa99a2007df95012a11845e8180cceeb2cbc209",
+      "text": "docx",
+      "text_file": "text/223/223635/104928.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223635/104928"
+    },
+    {
+      "attachment_id": 104929,
+      "bytes": 1181309,
+      "fetched": "2026-12-10T06:19:53+00:00",
+      "name": "56258 Stipulation Final PD - Fully Executed.pdf",
+      "sha256": "86488eb76ca9a3d7e46c6c5872c1cc4a5e47d806f2de30acc947cdd9c12fb744",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223635/104929"
+    },
+    {
+      "attachment_id": 104930,
+      "bytes": 40272,
+      "fetched": "2026-12-10T06:19:54+00:00",
+      "name": "56258-Ser.List (signed).docx",
+      "sha256": "708798a0837c12609092db5a065575fb4469b78887676d69fc23bdf408dd34f7",
+      "text": "docx",
+      "text_file": "text/223/223635/104930.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223635/104930"
+    }
+  ],
+  "dockets": [
+    56258
+  ],
+  "document_id": 223635,
+  "filed_date": "2025-08-11",
+  "read": "2026-12-10"
+}

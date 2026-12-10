@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98516,
+      "bytes": 606024,
+      "fetched": "2026-12-10T08:38:21+00:00",
+      "name": "DN37042-217308 AT23-032 Dalton NOA Filed 2-2-2024.pdf",
+      "sha256": "b41a2849b595e7b015a2b236705e1bed7db496a96cd24e3d27931f37f3961d78",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217308/98516"
+    }
+  ],
+  "dockets": [
+    37042
+  ],
+  "document_id": 217308,
+  "filed_date": "2024-02-02",
+  "read": "2026-12-10"
+}

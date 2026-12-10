@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100873,
+      "bytes": 4555995,
+      "fetched": "2026-12-10T07:45:17+00:00",
+      "name": "compliance_filing_for_the_cares_2023_us_rfp_docket_no__45084.zip",
+      "sha256": "30452af9e2d0982849ee4c0c55c4c3094c8726d006dfcf8d766c2fec7b526ba7",
+      "text": "not read yet: zip (5 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/219/219758/100873.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219758/100873"
+    }
+  ],
+  "dockets": [
+    45084
+  ],
+  "document_id": 219758,
+  "filed_date": "2024-08-23",
+  "read": "2026-12-10"
+}

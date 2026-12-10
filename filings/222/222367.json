@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103540,
+      "bytes": 583435,
+      "fetched": "2026-12-10T06:46:44+00:00",
+      "name": "att_dispvisp_safety_valve_042425.zip",
+      "sha256": "68d7afce00ac83ff333b900fe85f66732be3049abdfc5bd02756835f80e606b6",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222367/103540.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222367/103540"
+    }
+  ],
+  "dockets": [
+    56197
+  ],
+  "document_id": 222367,
+  "filed_date": "2025-04-24",
+  "read": "2026-12-10"
+}

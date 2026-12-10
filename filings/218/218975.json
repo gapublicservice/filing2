@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100000,
+      "bytes": 209201,
+      "fetched": "2026-12-10T08:03:53+00:00",
+      "name": "55340 Benchmark Comm LLC 6-6-24.docx",
+      "sha256": "da0c3d0e0270a2be790802b19f14fb877537d0527dfc018c58f8970d313b8dc8",
+      "text": "docx",
+      "text_file": "text/218/218975/100000.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218975/100000"
+    },
+    {
+      "attachment_id": 100001,
+      "bytes": 324509,
+      "fetched": "2026-12-10T08:03:55+00:00",
+      "name": "218975.pdf",
+      "sha256": "c23edbdd675d24531e3c33900a918018ab79942bb6dbe13fc5bb3fba53f1db39",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218975/100001"
+    }
+  ],
+  "dockets": [
+    55340
+  ],
+  "document_id": 218975,
+  "filed_date": "2024-06-06",
+  "read": "2026-12-10"
+}

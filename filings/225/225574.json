@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106838,
+      "bytes": 780963,
+      "fetched": "2026-12-10T05:36:37+00:00",
+      "name": "plant_yr_31_uaf_staffs_1st_set_of_data_req_pd.zip",
+      "sha256": "418c58cf2f39b3abd2e4233b304f3c656724f5978ab1774882b8ff2c7073788d",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225574/106838.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225574/106838"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 225574,
+  "filed_date": "2026-02-25",
+  "read": "2026-12-10"
+}

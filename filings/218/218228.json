@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99250,
+      "bytes": 163903,
+      "fetched": "2026-12-10T08:19:59+00:00",
+      "name": "xoom_energy_georgia_annual_carbon_offsets_report_cy_2023.pdf",
+      "sha256": "1cf12c20cc5a8684bd246e820d9aa37ab833ecb05cc3358d36a1f26745ebbf01",
+      "text": "pdftotext",
+      "text_file": "text/218/218228/99250.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218228/99250"
+    }
+  ],
+  "dockets": [
+    40797
+  ],
+  "document_id": 218228,
+  "filed_date": "2024-04-03",
+  "read": "2026-12-10"
+}

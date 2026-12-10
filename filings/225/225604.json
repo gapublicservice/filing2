@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106870,
+      "bytes": 984808,
+      "fetched": "2026-12-10T05:36:04+00:00",
+      "name": "gas_south_reporting_on_docket_12897_pd.zip",
+      "sha256": "f048394f01cb77a40ae247c653f412be2644c1ea4eba409cc1c7dc43682077f6",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225604/106870.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225604/106870"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 225604,
+  "filed_date": "2026-02-27",
+  "read": "2026-12-10"
+}

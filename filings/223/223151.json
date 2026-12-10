@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104432,
+      "bytes": 459015,
+      "fetched": "2026-12-10T06:30:05+00:00",
+      "name": "DN37019-223151 JJ25-003 Adel Public Awareness Insp Filed 6-26-2025.pdf",
+      "sha256": "93186ba60a9a510a26741a9ced949dd63f2c37e6ecbc661c84ec037f05869574",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223151/104432"
+    }
+  ],
+  "dockets": [
+    37019
+  ],
+  "document_id": 223151,
+  "filed_date": "2025-06-26",
+  "read": "2026-12-10"
+}

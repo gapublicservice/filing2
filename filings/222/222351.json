@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103502,
+      "bytes": 7929,
+      "fetched": "2026-12-10T06:46:57+00:00",
+      "name": "DN 15326 USF Bank Statement Filings - 1st Q 2025.pdf",
+      "sha256": "5fdbf8bf5192de37faa522ab988c16cb5f2234cb7fd96018e1378cb8283b8292",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222351/103502"
+    },
+    {
+      "attachment_id": 103503,
+      "bytes": 6830613,
+      "fetched": "2026-12-10T06:46:59+00:00",
+      "name": "1st Q 2025 USF Bank Statements.zip",
+      "sha256": "ab48585aa92315e8a8d00275a3ab0fa4ca2e301df2a76c624ba5e513a70e4430",
+      "text": "not read yet: zip (0 read; 3 not read: 3 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222351/103503.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222351/103503"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 222351,
+  "filed_date": "2025-04-22",
+  "read": "2026-12-10"
+}

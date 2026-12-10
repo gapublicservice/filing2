@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101570,
+      "bytes": 193671,
+      "fetched": "2026-12-10T07:30:03+00:00",
+      "name": "georgia_powers_response_and_answer_to_city_of_cartersvilles_petition.zip",
+      "sha256": "838240ba55b23f983bea5ff24c97525e5528eaa93602ce343ae08d759f4f8487",
+      "text": "zip (2 read)",
+      "text_file": "text/220/220382/101570.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220382/101570"
+    }
+  ],
+  "dockets": [
+    55973
+  ],
+  "document_id": 220382,
+  "filed_date": "2024-11-12",
+  "read": "2026-12-10"
+}

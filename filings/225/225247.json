@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106513,
+      "bytes": 372621,
+      "fetched": "2026-12-10T05:43:13+00:00",
+      "name": "form_556_appling_oxendine_3_plus_acceptance.pdf",
+      "sha256": "08dd6ef9c91cdf5544524f0cb7657ad3be781670ffe271df39e56a83aa0046fa",
+      "text": "pdftotext",
+      "text_file": "text/225/225247/106513.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225247/106513"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 225247,
+  "filed_date": "2026-01-28",
+  "read": "2026-12-10"
+}

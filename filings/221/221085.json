@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102269,
+      "bytes": 207994,
+      "fetched": "2026-12-10T07:11:44+00:00",
+      "name": "8328 US LEC of GA LLC 1-23-25.docx",
+      "sha256": "7dd6ea5a1612957170fd61fc4d64f249f4d2f875754cd71865fe5375a3a64bfa",
+      "text": "docx",
+      "text_file": "text/221/221085/102269.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221085/102269"
+    },
+    {
+      "attachment_id": 102270,
+      "bytes": 329501,
+      "fetched": "2026-12-10T07:11:45+00:00",
+      "name": "221085.pdf",
+      "sha256": "0efc0ea6d407c153e9165bd46a0134c057caf291cb7904a6599d50728254ec14",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221085/102270"
+    }
+  ],
+  "dockets": [
+    8328
+  ],
+  "document_id": 221085,
+  "filed_date": "2025-01-23",
+  "read": "2026-12-10"
+}

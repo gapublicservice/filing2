@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103452,
+      "bytes": 202725,
+      "fetched": "2026-12-10T06:48:39+00:00",
+      "name": "terracom_inc_etc_quarterly_lifeline_non-usage_report.pdf",
+      "sha256": "79d0e0def6e0a393884c65ef4fe3681519d58f7e022c603230076b1c688913a7",
+      "text": "pdftotext",
+      "text_file": "text/222/222283/103452.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222283/103452"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 222283,
+  "filed_date": "2025-04-15",
+  "read": "2026-12-10"
+}

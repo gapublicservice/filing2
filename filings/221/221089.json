@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102276,
+      "bytes": 208098,
+      "fetched": "2026-12-10T07:11:33+00:00",
+      "name": "4517 Windstream Fibernet LLC 1-23-25.docx",
+      "sha256": "974104cbd24dd7f9707cf866de4d2f66fe537f5000aabb24143e392638559f0c",
+      "text": "docx",
+      "text_file": "text/221/221089/102276.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221089/102276"
+    },
+    {
+      "attachment_id": 102277,
+      "bytes": 327457,
+      "fetched": "2026-12-10T07:11:35+00:00",
+      "name": "221089.pdf",
+      "sha256": "235122f2211faf3b10ded58eda07b0db5c41ad03c45551ed125e1b7622b7a921",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221089/102277"
+    }
+  ],
+  "dockets": [
+    4517
+  ],
+  "document_id": 221089,
+  "filed_date": "2025-01-23",
+  "read": "2026-12-10"
+}

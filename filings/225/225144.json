@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106443,
+      "bytes": 12078,
+      "fetched": "2026-12-10T05:44:53+00:00",
+      "name": "progressive_rural_telephone_cooperative_inc__fcc_form_555_2025.pdf",
+      "sha256": "df17a2b9d382ee4c3d6d145912b75ec8de364baf6c6cff912b676469564ed1fd",
+      "text": "pdftotext",
+      "text_file": "text/225/225144/106443.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225144/106443"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225144,
+  "filed_date": "2026-01-20",
+  "read": "2026-12-10"
+}

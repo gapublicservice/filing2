@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105469,
+      "bytes": 209065,
+      "fetched": "2026-12-10T06:08:17+00:00",
+      "name": "56507 Three Notch EMC Order.docx",
+      "sha256": "f46c90cecaaa54544bd53a0fe68f22d2262f24a1d17bfff1fdb1b7f0c90b55bc",
+      "text": "docx",
+      "text_file": "text/224/224174/105469.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224174/105469"
+    },
+    {
+      "attachment_id": 105470,
+      "bytes": 750065,
+      "fetched": "2026-12-10T06:08:19+00:00",
+      "name": "224174.pdf",
+      "sha256": "8cfceea62336e5b80d37a25f7ba344297aa0250d9cbb14e2bc783673f9a54d82",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224174/105470"
+    }
+  ],
+  "dockets": [
+    56507
+  ],
+  "document_id": 224174,
+  "filed_date": "2025-10-08",
+  "read": "2026-12-10"
+}

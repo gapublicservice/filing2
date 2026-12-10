@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107873,
+      "bytes": 3362946,
+      "fetched": "2026-12-10T05:15:47+00:00",
+      "name": "public_disclosure_-_econ-1_quarterly_report.zip",
+      "sha256": "4da0ad7fd637dee998a03ac032535df96c18dd588f525a4fc5a8c9aee510bdd1",
+      "text": "zip (3 read; 2 trade-secret-marked files skipped)",
+      "text_file": "text/226/226608/107873.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226608/107873"
+    }
+  ],
+  "dockets": [
+    41559
+  ],
+  "document_id": 226608,
+  "filed_date": "2026-05-15",
+  "read": "2026-12-10"
+}

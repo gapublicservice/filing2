@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101442,
+      "bytes": 84043,
+      "fetched": "2026-12-10T07:32:27+00:00",
+      "name": "dn_41559_43510_jackson_usf_noc_heroes_elementary_10242024.zip",
+      "sha256": "9a5e3f67633b2939f69a3dea6cc76c3108e3e1ae7f3dd8c80be734e4afa0b2ce",
+      "text": "zip (2 read)",
+      "text_file": "text/220/220274/101442.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220274/101442"
+    }
+  ],
+  "dockets": [
+    41559,
+    43510
+  ],
+  "document_id": 220274,
+  "filed_date": "2024-10-24",
+  "read": "2026-12-10"
+}

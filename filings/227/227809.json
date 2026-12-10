@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109069,
+      "bytes": 51431,
+      "fetched": "2026-12-10T04:48:51+00:00",
+      "name": "DN 45199 Staffs 11th Set of DRs -6- Months Ending June 2026 2nd Q 2026 - NRG Business.docx",
+      "sha256": "113c04e12cfd07353f25c34eff1dea026c8753bf48705c7d3a3c24b17d9a8b4d",
+      "text": "docx",
+      "text_file": "text/227/227809/109069.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227809/109069"
+    },
+    {
+      "attachment_id": 109070,
+      "bytes": 202560,
+      "fetched": "2026-12-10T04:48:52+00:00",
+      "name": "DN 45199 Staffs 11th Set of DRs -6- Months Ending June 2026 2nd Q 2026 - NRG Business.pdf",
+      "sha256": "58acb27adcd537ae3298e96204e123a6c036b23f428be5628c64b89336676a9a",
+      "text": "pdftotext",
+      "text_file": "text/227/227809/109070.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227809/109070"
+    }
+  ],
+  "dockets": [
+    45199
+  ],
+  "document_id": 227809,
+  "filed_date": "2026-08-19",
+  "read": "2026-12-10"
+}

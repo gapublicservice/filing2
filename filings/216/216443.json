@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97649,
+      "bytes": 739114,
+      "fetched": "2026-12-10T08:59:00+00:00",
+      "name": "2024_usf_amendments.zip",
+      "sha256": "2c17ba363b3013189f8fca4056d76ae626bde6cbcf8d319821f5b7cf2df3e074",
+      "text": "zip (8 read; 1 not read: 1 BadZipFile)",
+      "text_file": "text/216/216443/97649.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216443/97649"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 216443,
+  "filed_date": "2023-11-21",
+  "read": "2026-12-10"
+}

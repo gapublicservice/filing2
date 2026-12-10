@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105881,
+      "bytes": 513521,
+      "fetched": "2026-12-10T05:57:49+00:00",
+      "name": "gas_south_intervention_for_axpo_certification.zip",
+      "sha256": "86ccd1f48709bc1f42f333a4d639d5c572b1dd63c42eb64527e198961a521332",
+      "text": "zip (2 read)",
+      "text_file": "text/224/224622/105881.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224622/105881"
+    }
+  ],
+  "dockets": [
+    56293
+  ],
+  "document_id": 224622,
+  "filed_date": "2025-11-24",
+  "read": "2026-12-10"
+}

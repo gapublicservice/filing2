@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100450,
+      "bytes": 644664,
+      "fetched": "2026-12-10T07:54:12+00:00",
+      "name": "gomdusallcetcpetionga07072024efile_1.pdf",
+      "sha256": "187573e209bbd2d32513fbb82fd8957b40738a3c1d0eb68c10f9f57527cfc7f8",
+      "text": "pdftotext",
+      "text_file": "text/219/219397/100450.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219397/100450"
+    }
+  ],
+  "dockets": [
+    45095
+  ],
+  "document_id": 219397,
+  "filed_date": "2024-07-17",
+  "read": "2026-12-10"
+}

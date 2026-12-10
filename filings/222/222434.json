@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103689,
+      "bytes": 758994,
+      "fetched": "2026-12-10T06:45:35+00:00",
+      "name": "dn37094-222434 JS24-021 Trion Follow Up File 5-1-2025.pdf",
+      "sha256": "902f43497cff684fe93b711bfe62431254d4e0fbbe2494e04c63db951598036c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222434/103689"
+    }
+  ],
+  "dockets": [
+    37094
+  ],
+  "document_id": 222434,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

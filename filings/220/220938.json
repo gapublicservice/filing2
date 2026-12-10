@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102118,
+      "bytes": 295977,
+      "fetched": "2026-12-10T07:15:12+00:00",
+      "name": "mansfield_power_and_gas_llcs_response_to_staffs_22nd_data_request.zip",
+      "sha256": "10bf4de4bcf1fe5c3d41e2c889a6065d69bea6f07f0d5a9b8227eb25048b25bf",
+      "text": "zip (2 read)",
+      "text_file": "text/220/220938/102118.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220938/102118"
+    }
+  ],
+  "dockets": [
+    37735
+  ],
+  "document_id": 220938,
+  "filed_date": "2025-01-10",
+  "read": "2026-12-10"
+}

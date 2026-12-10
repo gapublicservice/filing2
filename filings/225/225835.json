@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107115,
+      "bytes": 725159,
+      "fetched": "2026-12-10T05:30:56+00:00",
+      "name": "amerimex_contact_information_update_-_ixc_osp_inmate.pdf",
+      "sha256": "afcdeb0286c9f20cfb256ef19f31904f35131dad91294025d102a2947c03eb81",
+      "text": "pdftotext",
+      "text_file": "text/225/225835/107115.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225835/107115"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225835,
+  "filed_date": "2026-03-13",
+  "read": "2026-12-10"
+}

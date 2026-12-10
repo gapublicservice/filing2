@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98449,
+      "bytes": 5323714,
+      "fetched": "2026-12-10T08:38:53+00:00",
+      "name": "29849 Prudence Order(ff).docx",
+      "sha256": "1220879fa1379f4398e7e25dae3cbb87a210b2544fd4b3370db4fb7129756fb8",
+      "text": "docx",
+      "text_file": "text/217/217284/98449.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217284/98449"
+    },
+    {
+      "attachment_id": 98450,
+      "bytes": 10575923,
+      "fetched": "2026-12-10T08:38:55+00:00",
+      "name": "217284.pdf",
+      "sha256": "7bafe43fb9321c0d012b3d323beaabab6d59528277c549548296f2e2e7fe62b9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217284/98450"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 217284,
+  "filed_date": "2024-01-31",
+  "read": "2026-12-10"
+}

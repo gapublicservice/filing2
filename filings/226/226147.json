@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107477,
+      "bytes": 617660,
+      "fetched": "2026-12-10T05:24:33+00:00",
+      "name": "gas_south_q1_slamming_report_pd.zip",
+      "sha256": "b001ad5af79ed4c0c6cc71a38df332db07469eaf8acbfcb33b26e116679fd0d8",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/226/226147/107477.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226147/107477"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 226147,
+  "filed_date": "2026-04-07",
+  "read": "2026-12-10"
+}

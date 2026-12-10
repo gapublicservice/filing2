@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109545,
+      "bytes": 261487,
+      "fetched": "2026-12-10T04:37:58+00:00",
+      "name": "september_2026_gng_pricing_documents.zip",
+      "sha256": "3705673fda8eb576fa664ea2bf708cb3d6408e8270017fc2f9e5ec8739dfb46f",
+      "text": "zip (2 read)",
+      "text_file": "text/228/228321/109545.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228321/109545"
+    },
+    {
+      "attachment_id": 109561,
+      "bytes": 245309,
+      "fetched": "2026-12-10T04:38:00+00:00",
+      "name": "September 2026 Pricing Cover Letter.docx",
+      "sha256": "21ccd0eed8294042117d7c778995b6aab1c724bbece4b1029b996ec49650fba3",
+      "text": "docx",
+      "text_file": "text/228/228321/109561.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228321/109561"
+    },
+    {
+      "attachment_id": 109562,
+      "bytes": 159181,
+      "fetched": "2026-12-10T04:38:01+00:00",
+      "name": "September 2026 Pricing Cover Letter.pdf",
+      "sha256": "ec027683a57f9604ad787501986c2dac72ab2a55c0d0a715f9b38e214f289d5c",
+      "text": "pdftotext",
+      "text_file": "text/228/228321/109562.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228321/109562"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 228321,
+  "filed_date": "2026-09-08",
+  "read": "2026-12-10"
+}

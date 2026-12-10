@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104023,
+      "bytes": 155635,
+      "fetched": "2026-12-10T06:36:38+00:00",
+      "name": "greensky_servicing_llc_georgia_telephone_service_observing_equipment_license_contact_person_notification_letter_5_23_25.pdf",
+      "sha256": "4d9d6db5a5943fd2fd75ce950b933020a987b257d507090c810ae9fe2c2452fe",
+      "text": "pdftotext",
+      "text_file": "text/222/222828/104023.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222828/104023"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222828,
+  "filed_date": "2025-05-28",
+  "read": "2026-12-10"
+}

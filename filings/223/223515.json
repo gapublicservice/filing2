@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104741,
+      "bytes": 219239,
+      "fetched": "2026-12-10T06:22:14+00:00",
+      "name": "carroll_emc_psc_cover_letter_5.pdf",
+      "sha256": "b93beedded6d08717a3c93e0afbe54f299506e2488a9081a102a56daab7f0268",
+      "text": "pdftotext",
+      "text_file": "text/223/223515/104741.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223515/104741"
+    }
+  ],
+  "dockets": [
+    56344
+  ],
+  "document_id": 223515,
+  "filed_date": "2025-08-04",
+  "read": "2026-12-10"
+}

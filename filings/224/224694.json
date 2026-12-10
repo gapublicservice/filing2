@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105932,
+      "bytes": 280123,
+      "fetched": "2026-12-10T05:56:18+00:00",
+      "name": "nelsonballgroundcommlettaccessreform-local_benchmark_1225.pdf",
+      "sha256": "140b8a0d5b11ec9440af58f73acd9fb49754d3fedf9b717501fd93776c49ae70",
+      "text": "pdftotext",
+      "text_file": "text/224/224694/105932.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224694/105932"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 224694,
+  "filed_date": "2025-12-02",
+  "read": "2026-12-10"
+}

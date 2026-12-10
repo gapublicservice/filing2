@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103880,
+      "bytes": 231834,
+      "fetched": "2026-12-10T06:39:38+00:00",
+      "name": "DN 42315 2024 RTU Statement of Confirmation 5-15-20252.docx",
+      "sha256": "6849a7d08a5edf0ef7bae6d5e2e95edb42de5c5865fc9bd6f8b166e04db79da8",
+      "text": "docx",
+      "text_file": "text/222/222702/103880.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222702/103880"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 222702,
+  "filed_date": "2025-05-19",
+  "read": "2026-12-10"
+}

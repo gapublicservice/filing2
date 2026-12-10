@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106760,
+      "bytes": 70144,
+      "fetched": "2026-12-10T05:38:18+00:00",
+      "name": "56773 Clearwave Gerogia Asset Entity LLC 02-18-2026.doc",
+      "sha256": "8000a72bd4913da0440aa6214a7a27d48db573c04455fa8b3e2773e23270ffad",
+      "text": "doc (antiword)",
+      "text_file": "text/225/225478/106760.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225478/106760"
+    },
+    {
+      "attachment_id": 106761,
+      "bytes": 1605445,
+      "fetched": "2026-12-10T05:38:20+00:00",
+      "name": "225478.pdf",
+      "sha256": "d4b4b75dd6f996d5c653e9ed5d53e64ec994ef7ff603e1d9d184fdc228640573",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225478/106761"
+    }
+  ],
+  "dockets": [
+    56773
+  ],
+  "document_id": 225478,
+  "filed_date": "2026-02-18",
+  "read": "2026-12-10"
+}

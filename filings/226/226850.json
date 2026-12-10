@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108192,
+      "bytes": 433822,
+      "fetched": "2026-12-10T05:10:12+00:00",
+      "name": "cneg_ga_may_26_monthly_as_efiled_public.pdf",
+      "sha256": "2328e2e224e71508652cd5b3fd78b6a1b3feebd6eed13c2e4bf024408d02ddd2",
+      "text": "pdftotext",
+      "text_file": "text/226/226850/108192.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226850/108192"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 226850,
+  "filed_date": "2026-06-12",
+  "read": "2026-12-10"
+}

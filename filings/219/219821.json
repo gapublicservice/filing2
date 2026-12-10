@@ -1,0 +1,33 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100984,
+      "bytes": 227469,
+      "fetched": "2026-12-10T07:43:11+00:00",
+      "name": "29323_30701_30333 Bibb CWSP Certs 80ft Waiver Order_09.04.2024.docx",
+      "sha256": "f108a535af23bfab9a4ed3d11402b17f8c919e32f7c058844f9f48253ab4d825",
+      "text": "docx",
+      "text_file": "text/219/219821/100984.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219821/100984"
+    },
+    {
+      "attachment_id": 100985,
+      "bytes": 2044785,
+      "fetched": "2026-12-10T07:43:12+00:00",
+      "name": "219821.pdf",
+      "sha256": "4ed876361dbef8f0d518bbcdaa93fa4d6ae2d5d7aba56bc318056c041fb2486c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219821/100985"
+    }
+  ],
+  "dockets": [
+    29323,
+    30333,
+    30701
+  ],
+  "document_id": 219821,
+  "filed_date": "2024-09-04",
+  "read": "2026-12-10"
+}

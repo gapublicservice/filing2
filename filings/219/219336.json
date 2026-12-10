@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100390,
+      "bytes": 374589,
+      "fetched": "2026-12-10T07:55:29+00:00",
+      "name": "071024-att_comm_att_corp_joint_application-final.pdf",
+      "sha256": "f457e0e1c7b2e1a5fe819d71ddad1f5c32107ae9d2e737b939bad7189c94d42a",
+      "text": "pdftotext",
+      "text_file": "text/219/219336/100390.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219336/100390"
+    }
+  ],
+  "dockets": [
+    36074
+  ],
+  "document_id": 219336,
+  "filed_date": "2024-07-11",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106586,
+      "bytes": 245144,
+      "fetched": "2026-12-10T05:42:00+00:00",
+      "name": "pineland_comm_form_555.pdf",
+      "sha256": "6e5f9e0d5b73fc8cb002a79e211445a368c5da1b1540c5deea56928f8d0a8034",
+      "text": "pdftotext",
+      "text_file": "text/225/225310/106586.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225310/106586"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 225310,
+  "filed_date": "2026-02-03",
+  "read": "2026-12-10"
+}

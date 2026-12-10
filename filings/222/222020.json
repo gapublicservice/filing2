@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103175,
+      "bytes": 12226,
+      "fetched": "2026-12-10T06:54:30+00:00",
+      "name": "pay_tel_communications_inc_ga_contact_information_update_-_ixc_osp_cocot_inmate.pdf",
+      "sha256": "6f0bd02aef99f42f1d9a53a485f36a697727bc2f17536585ae5e497fd90c141d",
+      "text": "pdftotext",
+      "text_file": "text/222/222020/103175.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222020/103175"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222020,
+  "filed_date": "2025-03-26",
+  "read": "2026-12-10"
+}

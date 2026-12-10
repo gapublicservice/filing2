@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102180,
+      "bytes": 168155,
+      "fetched": "2026-12-10T07:13:48+00:00",
+      "name": "docket_19553_frontier_family_violence_affidavit_011525.pdf",
+      "sha256": "5063f2a0623d244a20f689d8ec45c0951eebfa4cccc493cb82c8931b6e270e81",
+      "text": "pdftotext",
+      "text_file": "text/221/221000/102180.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221000/102180"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221000,
+  "filed_date": "2025-01-15",
+  "read": "2026-12-10"
+}

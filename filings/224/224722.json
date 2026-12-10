@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105970,
+      "bytes": 322511,
+      "fetched": "2026-12-10T05:55:28+00:00",
+      "name": "cneg_2025_ga_unclaimed_deposits_report_as_efiled_-_public.pdf",
+      "sha256": "fbafac8157c60d1c2a175d66d1f5b23b722e6942ca494c9b8d46b2d8cf9f9681",
+      "text": "pdftotext",
+      "text_file": "text/224/224722/105970.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224722/105970"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 224722,
+  "filed_date": "2025-12-05",
+  "read": "2026-12-10"
+}

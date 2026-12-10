@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106891,
+      "bytes": 210035,
+      "fetched": "2026-12-10T05:35:26+00:00",
+      "name": "ans_connect_inc__contact_and_escalaltion_information_update_clec_ilec.pdf",
+      "sha256": "9cd5de132f057070342a177ef4a53dab3f10e295a5903c9e26f8f024510b5b85",
+      "text": "pdftotext",
+      "text_file": "text/225/225632/106891.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225632/106891"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225632,
+  "filed_date": "2026-03-02",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100027,
+      "bytes": 550860,
+      "fetched": "2026-12-10T08:03:14+00:00",
+      "name": "DN45141-218998 GUFPA PSC 24-26358 GA Pwr Co_2nd Req Extension of time_Filed 6-10-2024.pdf",
+      "sha256": "49067762b509b8b11c5a6b3e33e3d5f35e01d922b474533ddecc0ed22fb06e0a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218998/100027"
+    },
+    {
+      "attachment_id": 100368,
+      "bytes": 552486,
+      "fetched": "2026-12-10T08:03:15+00:00",
+      "name": "DN45141-218998 GUFPA PSC 24-26358 GA Pwr Co_Revised_2nd Req Extension of time_Filed 6-10-2024.pdf",
+      "sha256": "c57301515e0aae8c542fa8a4b0a63e59325ca29b320f62f091df7e33e09e7cb6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218998/100368"
+    }
+  ],
+  "dockets": [
+    45141
+  ],
+  "document_id": 218998,
+  "filed_date": "2024-06-10",
+  "read": "2026-12-10"
+}

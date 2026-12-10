@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97711,
+      "bytes": 179777,
+      "fetched": "2026-12-10T08:57:51+00:00",
+      "name": "ringgold_-_docket_32235_hb168_local_rate_increase_compliance_filing_12-1-23.zip",
+      "sha256": "489e3784fd2ef6350db53c22bd378f75a6da646c16fb6453c7af3521b90fa994",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/216/216509/97711.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216509/97711"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 216509,
+  "filed_date": "2023-11-28",
+  "read": "2026-12-10"
+}

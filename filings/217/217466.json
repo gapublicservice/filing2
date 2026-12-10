@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98637,
+      "bytes": 495128,
+      "fetched": "2026-12-10T08:34:54+00:00",
+      "name": "DN37048-217466 DC23-035 Dublin NoViol Filed 2-13-2024.pdf",
+      "sha256": "4de18833980237813b8661e07d97354388abda11c0d1919552c1fabab062c995",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217466/98637"
+    }
+  ],
+  "dockets": [
+    37048
+  ],
+  "document_id": 217466,
+  "filed_date": "2024-02-13",
+  "read": "2026-12-10"
+}

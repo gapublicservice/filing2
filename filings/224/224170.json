@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105461,
+      "bytes": 218964,
+      "fetched": "2026-12-10T06:08:29+00:00",
+      "name": "56345 City of Colquitt, Georgia 10-07-25.docx",
+      "sha256": "af3318262ad7a179bb7a8d6fde18660727caa3fe6073a95306164c346107ea26",
+      "text": "docx",
+      "text_file": "text/224/224170/105461.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224170/105461"
+    },
+    {
+      "attachment_id": 105462,
+      "bytes": 2248030,
+      "fetched": "2026-12-10T06:08:31+00:00",
+      "name": "224170.pdf",
+      "sha256": "b2293904da10ba9fbc4474a67ea6b95b5435a2c484eac973b04b025d10e982c5",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224170/105462"
+    }
+  ],
+  "dockets": [
+    56345
+  ],
+  "document_id": 224170,
+  "filed_date": "2025-10-07",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,63 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104666,
+      "bytes": 248083,
+      "fetched": "2026-12-10T06:23:46+00:00",
+      "name": "56181 CARES 2023 - PIA Staff Testimony - filing letter.pdf",
+      "sha256": "0f80fa7b4feda89404efc63659ada185c2e94c1bd1f22e5f1eda6039c72369d6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223450/104666"
+    },
+    {
+      "attachment_id": 104667,
+      "bytes": 52408,
+      "fetched": "2026-12-10T06:23:47+00:00",
+      "name": "56181 PIA Staff CARES 2023 Certification Testimony - FINAL.docx",
+      "sha256": "69a62b777b35457de828eb6ba932ed34e97c43815ee3559d7f2b463577ccf607",
+      "text": "docx",
+      "text_file": "text/223/223450/104667.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223450/104667"
+    },
+    {
+      "attachment_id": 104668,
+      "bytes": 17154,
+      "fetched": "2026-12-10T06:23:49+00:00",
+      "name": "56181 PIA Staff Exhibit_KI-1.docx",
+      "sha256": "f39f8f2477e0c0b388aa158792c878e09498fecd079149a4424b4d844a74d211",
+      "text": "docx",
+      "text_file": "text/223/223450/104668.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223450/104668"
+    },
+    {
+      "attachment_id": 104669,
+      "bytes": 17566,
+      "fetched": "2026-12-10T06:23:50+00:00",
+      "name": "56181 PIA Staff Exhibit_KI-2.docx",
+      "sha256": "9805ec00bd801f850bf8015ac8c097c7b1a5a65f7eec4bf1bff96cda139c968c",
+      "text": "docx",
+      "text_file": "text/223/223450/104669.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223450/104669"
+    },
+    {
+      "attachment_id": 104670,
+      "bytes": 236921,
+      "fetched": "2026-12-10T06:23:52+00:00",
+      "name": "CARES 2023 COS.pdf",
+      "sha256": "487a795d8f8d5389fff78cd218ef85c9a7d69eeec6642e0f3353feb865398d69",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223450/104670"
+    }
+  ],
+  "dockets": [
+    56181
+  ],
+  "document_id": 223450,
+  "filed_date": "2025-07-23",
+  "read": "2026-12-10"
+}

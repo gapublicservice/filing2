@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98742,
+      "bytes": 137126,
+      "fetched": "2026-12-10T08:32:43+00:00",
+      "name": "QF19-360 Telfair Thompson Solar Final.pdf",
+      "sha256": "f3d646e28080a539f930a8ee2ec6267e9440da0035369207a2823f43ef949c74",
+      "text": "pdftotext",
+      "text_file": "text/217/217605/98742.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217605/98742"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 217605,
+  "filed_date": "2024-02-19",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102567,
+      "bytes": 213867,
+      "fetched": "2026-12-10T07:05:43+00:00",
+      "name": "itc_broadband_holdings_llc-ga_psc_notice_letter_02-13-2025.zip",
+      "sha256": "6ad7153174d247ea5fe3a9c68b82a00b71ec146deb8344b2816f470d155d26a5",
+      "text": "zip (2 read)",
+      "text_file": "text/221/221451/102567.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221451/102567"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 221451,
+  "filed_date": "2025-02-14",
+  "read": "2026-12-10"
+}

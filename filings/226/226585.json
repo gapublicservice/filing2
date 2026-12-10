@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107849,
+      "bytes": 1960084,
+      "fetched": "2026-12-10T05:16:20+00:00",
+      "name": "public_disclosure_-_agls_petition_to_amend_2025-2035_icdp.zip",
+      "sha256": "a21b8116be6ac0e979e231c82499c91a023beb929ccad45fe301c89f44c4a2f6",
+      "text": "zip (7 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/226/226585/107849.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226585/107849"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 226585,
+  "filed_date": "2026-05-14",
+  "read": "2026-12-10"
+}

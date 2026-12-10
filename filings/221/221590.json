@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102723,
+      "bytes": 587258,
+      "fetched": "2026-12-10T07:02:50+00:00",
+      "name": "ringsquared_ga_family_violence_protection_affidavit_efiled_022625.pdf",
+      "sha256": "a3b9b559d550eeabaeac16d217ae8775df5865892ea73492a3536dd93560e1d9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221590/102723"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221590,
+  "filed_date": "2025-02-26",
+  "read": "2026-12-10"
+}

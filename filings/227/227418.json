@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108697,
+      "bytes": 2663697,
+      "fetched": "2026-12-10T04:57:45+00:00",
+      "name": "dn37093-227418 js26-002 tri-county public awareness insp filed 7-30-2026.pdf",
+      "sha256": "04f64278d009dbca84bb7b8d26b96e18a00ca9284e2347f4b539292366189253",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227418/108697"
+    }
+  ],
+  "dockets": [
+    37093
+  ],
+  "document_id": 227418,
+  "filed_date": "2026-07-30",
+  "read": "2026-12-10"
+}

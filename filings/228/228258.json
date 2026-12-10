@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109419,
+      "bytes": 4441497,
+      "fetched": "2026-12-10T04:41:32+00:00",
+      "name": "2027_annual_dot_rider.zip",
+      "sha256": "5ed0fd6f51769342b9018e524641c7fdd242c483b0429b8e33f88ee9755654b1",
+      "text": "not read yet: zip (8 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/228/228258/109419.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228258/109419"
+    },
+    {
+      "attachment_id": 109423,
+      "bytes": 233042,
+      "fetched": "2026-12-10T04:41:32+00:00",
+      "name": "2026-09-01 Cover Letter re DOT Rider.pdf",
+      "sha256": "79a7328f572aa425a526857f264df49137000157376686fe08cdf011584c241b",
+      "text": "pdftotext",
+      "text_file": "text/228/228258/109423.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228258/109423"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 228258,
+  "filed_date": "2026-09-01",
+  "read": "2026-12-10"
+}

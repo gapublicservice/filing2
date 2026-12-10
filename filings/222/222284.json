@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103453,
+      "bytes": 539849,
+      "fetched": "2026-12-10T06:48:37+00:00",
+      "name": "dish_q1_2025_non-usage_report_public.zip",
+      "sha256": "4268b7d2322c2ad251e1ec9e02333b4ed7cab0926c03d7515739649e02191453",
+      "text": "zip (3 read)",
+      "text_file": "text/222/222284/103453.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222284/103453"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 222284,
+  "filed_date": "2025-04-15",
+  "read": "2026-12-10"
+}

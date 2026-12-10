@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109093,
+      "bytes": 51135,
+      "fetched": "2026-12-10T04:48:25+00:00",
+      "name": "DN 37369 Staffs 28th Set of DRs - 6-months ending June 2026 Colonial.docx",
+      "sha256": "e3f17514a013f72b408a1cdd4164ff7cf57b691a399248d00fd06bfab1e04d81",
+      "text": "docx",
+      "text_file": "text/227/227820/109093.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227820/109093"
+    },
+    {
+      "attachment_id": 109094,
+      "bytes": 192442,
+      "fetched": "2026-12-10T04:48:27+00:00",
+      "name": "DN 37369 Staffs 28th Set of DRs - 6-months ending June 2026 Colonial.pdf",
+      "sha256": "10e40c242bba130d62b54684920993afe5050ac415c051412513592f2e4cf544",
+      "text": "pdftotext",
+      "text_file": "text/227/227820/109094.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227820/109094"
+    }
+  ],
+  "dockets": [
+    37369
+  ],
+  "document_id": 227820,
+  "filed_date": "2026-08-19",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106058,
+      "bytes": 1150076,
+      "fetched": "2026-12-10T05:52:49+00:00",
+      "name": "bulloch_telephone_cooperative_-_2025_uaf_application.zip",
+      "sha256": "3461f9902b63a2c48299f9a626eaeacc176f71b11935956119e6bddb96c46b76",
+      "text": "zip (13 read; 1 not read: 1 .xls; 1 trade-secret-marked files skipped)",
+      "text_file": "text/224/224848/106058.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224848/106058"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 224848,
+  "filed_date": "2025-12-15",
+  "read": "2026-12-10"
+}

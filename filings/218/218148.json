@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99164,
+      "bytes": 289105,
+      "fetched": "2026-12-10T08:21:23+00:00",
+      "name": "mcleod_2024_dkt_u-14232_annual_customer_service_escalation_contact_update.pdf",
+      "sha256": "95e7a9a2fb5dc66bfa9a727d6f863c873efb67c66c8b279e2da84ad219e88616",
+      "text": "pdftotext",
+      "text_file": "text/218/218148/99164.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218148/99164"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 218148,
+  "filed_date": "2024-03-28",
+  "read": "2026-12-10"
+}

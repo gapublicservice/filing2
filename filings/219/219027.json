@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100043,
+      "bytes": 823615,
+      "fetched": "2026-12-10T08:02:42+00:00",
+      "name": "darien_2024_caf_icc_data_collection_usac_data_report_docket_36946_public_disclosure.zip",
+      "sha256": "2b827f1c4f59a3f10c3b700e0fa2b03ab22464ec47194ba9696f2f5e49b44610",
+      "text": "not read yet: zip (2 read; 5 not read: 5 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/219/219027/100043.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219027/100043"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219027,
+  "filed_date": "2024-06-11",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97806,
+      "bytes": 103292,
+      "fetched": "2026-12-10T08:55:51+00:00",
+      "name": "QF19-1608 Coody Solar Farm FINAL.pdf",
+      "sha256": "2ced9e38150ad276fff3cb5af71f66d9462c1f7a7d00970b29df21f6eb2d8c9d",
+      "text": "pdftotext",
+      "text_file": "text/216/216600/97806.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216600/97806"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216600,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

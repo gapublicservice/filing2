@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106735,
+      "bytes": 208498,
+      "fetched": "2026-12-10T05:38:42+00:00",
+      "name": "56781 Okefenoke REMC order.docx",
+      "sha256": "e50ff7979691f556a54d250e62776fd8fd5807f520d1651b8bb37732e9470fe6",
+      "text": "docx",
+      "text_file": "text/225/225458/106735.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225458/106735"
+    },
+    {
+      "attachment_id": 106736,
+      "bytes": 718017,
+      "fetched": "2026-12-10T05:38:44+00:00",
+      "name": "225458.pdf",
+      "sha256": "97280f8996a42cc39b49d21e5f08b575c1d0a1641e8e240fa408f4368a2ce6f4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225458/106736"
+    }
+  ],
+  "dockets": [
+    56781
+  ],
+  "document_id": 225458,
+  "filed_date": "2026-02-17",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102054,
+      "bytes": 41466,
+      "fetched": "2026-12-10T07:16:55+00:00",
+      "name": "14675 XOOM 29th Set.docx",
+      "sha256": "7d73b928abc9324c8424f5c139b8b8c2eab831f45b218654e333b5e601382352",
+      "text": "docx",
+      "text_file": "text/220/220873/102054.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220873/102054"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 220873,
+  "filed_date": "2025-01-07",
+  "read": "2026-12-10"
+}

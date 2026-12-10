@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107415,
+      "bytes": 244033,
+      "fetched": "2026-12-10T05:25:48+00:00",
+      "name": "DN 56293 Axpo US LLC - Proposed Order 3-31-2026.docx",
+      "sha256": "04fee831d19ed54ee676d9f7da2a783c6440557dbc777c43748ba5812f80e1a0",
+      "text": "docx",
+      "text_file": "text/226/226080/107415.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226080/107415"
+    }
+  ],
+  "dockets": [
+    56293
+  ],
+  "document_id": 226080,
+  "filed_date": "2026-03-31",
+  "read": "2026-12-10"
+}

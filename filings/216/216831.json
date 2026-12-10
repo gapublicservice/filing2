@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98065,
+      "bytes": 213204,
+      "fetched": "2026-12-10T08:48:36+00:00",
+      "name": "44107 Order Approving Amendment to First CCSP PPA.docx",
+      "sha256": "4c53ec6a74a456793384e0c29a575de4d6ab5c07717bd20853e10e77cbc42d44",
+      "text": "docx",
+      "text_file": "text/216/216831/98065.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216831/98065"
+    },
+    {
+      "attachment_id": 98066,
+      "bytes": 807248,
+      "fetched": "2026-12-10T08:48:37+00:00",
+      "name": "216831.pdf",
+      "sha256": "5ccc687e8cc9135c9d4143b1450bbd4667e321b11b87463370ceba8e53640a4a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216831/98066"
+    }
+  ],
+  "dockets": [
+    43107
+  ],
+  "document_id": 216831,
+  "filed_date": "2023-12-19",
+  "read": "2026-12-10"
+}

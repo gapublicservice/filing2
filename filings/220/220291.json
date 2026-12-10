@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101455,
+      "bytes": 164785,
+      "fetched": "2026-12-10T07:32:09+00:00",
+      "name": "amicalola_psc_cover_letter.pdf",
+      "sha256": "b8e924213ef03a691f887acb93ebec52c825ab47668a4ceb250b29aa9a1dd79b",
+      "text": "pdftotext",
+      "text_file": "text/220/220291/101455.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220291/101455"
+    }
+  ],
+  "dockets": [
+    55990
+  ],
+  "document_id": 220291,
+  "filed_date": "2024-10-29",
+  "read": "2026-12-10"
+}

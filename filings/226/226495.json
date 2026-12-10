@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107803,
+      "bytes": 725615,
+      "fetched": "2026-12-10T05:17:25+00:00",
+      "name": "agls_motion_to_dismiss.zip",
+      "sha256": "8914d52ec816fde5c62b767ad43cb16d7d5b02bf73be78ff3ee875a0d10666ba",
+      "text": "zip (6 read)",
+      "text_file": "text/226/226495/107803.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226495/107803"
+    }
+  ],
+  "dockets": [
+    56177
+  ],
+  "document_id": 226495,
+  "filed_date": "2026-05-06",
+  "read": "2026-12-10"
+}

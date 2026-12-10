@@ -1,0 +1,455 @@
+===== 44160 & 44161 STF-BESS-8 PD/DRSUM_44160_44161_STF-BESS-8 (stamp).docx =====
+GEORGIA POWER COMPANY
+
+SUMMARY DATA REQUEST RESPONSE TRANSMITTAL
+
+                                  DATE:     February 17, 2025
+
+DOCKET
+SET NUMBER
+RESPONSE NUMBER
+STATUS
+COMMENTS
+44160 & 44161
+STF-BESS-8
+1
+COMPLETE
+TRADE SECRET
+44160 & 44161
+STF-BESS-8
+2
+COMPLETE
+TRADE SECRET
+44160 & 44161
+STF-BESS-8
+3
+COMPLETE
+NONE
+44160 & 44161
+STF-BESS-8
+4
+COMPLETE
+NONE
+44160 & 44161
+STF-BESS-8
+5
+COMPLETE
+NONE
+44160 & 44161
+STF-BESS-8
+6
+COMPLETE
+TRADE SECRET
+44160 & 44161
+STF-BESS-8
+7
+COMPLETE
+TRADE SECRET
+44160 & 44161
+STF-BESS-8
+8
+COMPLETE
+TRADE SECRET
+44160 & 44161
+STF-BESS-8
+9
+COMPLETE
+TRADE SECRET
+44160 & 44161
+STF-BESS-8
+10
+COMPLETE
+NONE
+44160 & 44161
+STF-BESS-8
+11
+COMPLETE
+NONE
+44160 & 44161
+STF-BESS-8
+12
+COMPLETE
+NONE
+44160 & 44161
+STF-BESS-8
+13
+COMPLETE
+NONE
+
+
+===== 44160 & 44161 STF-BESS-8 PD/STF-BESS-8-1 PUBLIC DISCLOSURE.docx =====
+BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+
+GEORGIA POWER COMPANY
+DOCKET NOS. 44160 & 44161
+
+Data Request No. STF-BESS-8-1
+
+BASIS FOR THE ASSERTION THAT THE 
+INFORMATION SUBMITTED IS A TRADE SECRET
+
+As part of Georgia Power Company’s 2022 Integrated Resource Plan filed in Docket No. 44160 (“2022 IRP”) and Application for the Certification, Decertification, and Amended Demand Side Management Plan filed in Docket No. 44161 (“2022 DSM Application”), Georgia Power Company (“Georgia Power” or the “Company”) submits to the Georgia Public Service Commission its response to STF-BESS-8-1 (“Response”). In the Response, the Company has provided specific competitive trade secret pricing. All of such information (the “Information”) constitutes trade secret information of Southern Company, Georgia Power, and its affiliates and is therefore protected from public disclosure under Commission Rule 515-3-1-.11.
+
+ The Information derives economic value from not being generally known to, and not being readily ascertainable by proper means by other persons who can obtain economic value from its disclosure or use. Specifically, the Information contains non-public trade secret pricing for a Company-owned battery storage project. If the Information were made public, competitors, bidders, and suppliers could use the Information to unfairly manipulate the request for proposals process and competitive market to structure future bids and set an artificial price floor to arbitrarily increase prices to the detriment of the Company and its customers. Public dissemination of the Information would undermine Georgia Power’s ability to negotiate the best price and contract terms and could harm the Company’s ability to secure the best cost bids and resources for the benefit of customers. Lastly, the Company’s competitors are not required to reveal or publish similar information and to require the Company to do so would put it at an economic disadvantage.
+
+The Information is subject to substantial procedures to maintain its secrecy. Only select Georgia Power and Southern Company Services personnel are granted access to the Information. Those personnel receive access only on a “need to know” basis. Parties outside the Company who have been granted access to the Information, if any, have been required to sign confidentiality agreements with respect to the Information.  
+
+
+STF-BESS-8-1
+
+Question:
+Regarding the Mossy Branch Battery Project:
+What was the final capital cost for the project?
+Provide an allocation of the final capital cost between construction cost, AFUDC and ad valorem.
+
+Response:
+The expected final capital cost is REDACTED.
+
+Allocations of the expected final capital cost are as follows:
+Construction:
+Battery Facility: REDACTED
+T&D: REDACTED
+AFUDC: REDACTED
+Ad valorem: REDACTED
+
+
+===== 44160 & 44161 STF-BESS-8 PD/STF-BESS-8-10.docx =====
+STF-BESS-8-10
+
+Question:
+Refer to 44160 STF-BESS-7-1 Attachment.xlsx:
+
+Please explain the possible operational reasons for AGC being ON for 22% of the time in October 2024, nearly 70% of the time in November 2024, and 96% of the time in December 2024.
+Please explain the possible operational reasons for the Mossy Branch BESS reaching 100% SOC twice in October 2024, thirteen times in November 2024, and six times in December 2024.
+Please explain the possible operational reasons for the Mossy Branch BESS reaching 100% SOC six times in December 2024, despite AGC being ON 96% of the time for that month.
+Referring to 10(c) above, would the same explanation(s) apply to the instances where the BESS reached 100% SOC despite AGC being ON in October and November?
+
+Response:
+There was a previously scheduled (planned) outage for non-BESS equipment, including some transmission related work, that resulted in the site being offline at the end of October and beginning of November. Additionally, there were additional periods in November where the site was off Automatic Generation Control (“AGC”) due to short duration outages. Some of these outages were BESS related equipment and some were related to the AGC system. There are also times when the BESS may be operated off AGC for preventative maintenance and/or testing activities. 
+
+There are a few reasons why the BESS might not always achieve 100% state of charge (“SOC”). The AGC dispatch of the BESS can result in it not reaching 100% SOC due to variations in real-time energy pricing that might result in the battery being more economical to sit idle rather than to charge. Also, if the BESS has partially charged and then discharged due to economics or regulation needs, it would result in a lower SOC where the site might not subsequently achieve 100% SOC. Additionally, the AGC system receives real-time telemetry from the battery indicating the current charging capability or rate limit. As the BESS SOC approaches the current max SOC limit, the charging capability might decrease as the battery cells approach their maximum operable voltage levels. If any battery stacks are offline for any reason, the available storage capacity is decreased and could result in the site not achieving 100% SOC. 
+See response to subpart b.
+
+See response to subpart b.
+
+
+===== 44160 & 44161 STF-BESS-8 PD/STF-BESS-8-11.docx =====
+STF-BESS-8-11
+
+Question:
+Refer to 44160 STF-BESS-7-1 Attachment.xlsx, for the October 2024 SOC data when AGC was ON:
+Please explain the possible reasons for AGC being ON for only October 23 and October 24.
+Please confirm whether Mossy Branch BESS was likely providing the Frequency Regulation Up use case on October 23 during the hours ending 2 through 5.
+Please explain the possible reasons for SOC not reaching 100% on October 23 at the hour ending 5.
+Please confirm whether Mossy Branch BESS was likely providing the Resource Adequacy/Capacity Value use case on October 23 during the hours ending 15 through 17.
+Please confirm whether Mossy Branch BESS was likely providing the Frequency Regulation Down use case on October 23 during the hours ending 17 through 22.
+Please confirm whether Mossy Branch BESS was likely providing the Frequency Regulation Up use case on October 24 during the hours ending 1 through 5.
+
+Response:
+There was a previously scheduled (planned) outage for non-BESS equipment, including some transmission related work, that resulted in the site being offline at the end of October and beginning of November.
+
+It appears that energy arbitrage was the primary use case for this period. However, Mossy Branch was available to respond to Regulation Up needs by either stopping the charge or even discharging if needed, as seen in hour ending 5.
+
+Mossy Branch discharged for a short duration at hour ending 5 due to system conditions. Automatic Generation Control (“AGC”) maintains an awareness of system conditions and elected to not continue to charge the unit any further. This was just prior to an increase in the system load ramp rate.  
+
+Mossy Branch was online and had a usable state of charge (“SOC”) for these hours so was providing capacity value to the system. 
+
+It appears that Mossy Branch was providing energy arbitrage and regulation support during this period. The economics appear to be favorable for discharging, while the varying discharge rates are indicative of system regulation support. This illustrates how AGC operation can provide multiple use-cases simultaneously. 
+
+It appears that Mossy Branch was providing energy arbitrage and regulation support during this period. The economics appear to be favorable for charging, while the varying charge rates are indicative of system regulation support. 
+
+===== 44160 & 44161 STF-BESS-8 PD/STF-BESS-8-12.docx =====
+STF-BESS-8-12
+
+Question:
+Refer to 44160 STF-BESS-7-1 Attachment.xlsx, for the November 2024 SOC data when AGC was ON:
+Please confirm whether Mossy Branch BESS was likely providing the Generation Shifting/Energy Arbitrage/Energy Benefit use case starting on November 5, hour ending 23, and ending on November 9, hour ending 20.
+
+Response:
+On 11/5/24 hour ending 23 - 11/6/24 hour ending 6, Mossy Branch was on Automatic Generation Control (“AGC”) and was providing energy arbitrage + regulation support. From 11/9/24 hours ending 15-20, Mossy Branch was on AGC and was providing energy arbitrage + regulation support. During the period when AGC was off, the site was undergoing on-site preventive maintenance testing that required manual operation of the site. 
+
+
+===== 44160 & 44161 STF-BESS-8 PD/STF-BESS-8-13.docx =====
+STF-BESS-8-13
+
+Question:
+Refer to 44160 STF-BESS-7-1 Attachment.xlsx:
+
+Why was AGC off from 11/1/24 0:00 to 11/4/24 6:30? Was there an issue with BESS, transmission system, operating conditions of the system, or something else?
+Why was SOC at 0 MWh from 11/1/24 0:00 to 11/4/24 6:30?
+Why was AGC off from 11/6/24 5:55 to 11/9/24 13:55? Was there an issue with BESS, transmission system, operating conditions of the system or something else?
+Why was AGC off from 11/14/24 12:00 to 11/14/24 19:50? Was there an issue with BESS, transmission system, operating conditions of the system or something else?
+Why was AGC off from 11/15/24 12:20 to 11/15/24 14:30? Was there an issue with BESS, transmission system, operating conditions of the system or something else?
+Why was AGC off from 11/16/24 10:15 to 11/16/24 12:10? Was there an issue with BESS, transmission system, operating conditions of the system or something else?
+Why was AGC off from 11/22/24 14:05? Was there an issue with BESS, transmission system, operating conditions of the system or something else?
+Why was AGC off from 11/23/24 1:00 to 11/23/24 1:30? Was there an issue with BESS, transmission system, operating conditions of the system or something else?
+Why was AGC off from 11/25/24 12:25 to 11/25/24 13:45? Was there an issue with BESS, transmission system, operating conditions of the system or something else? 
+Why was AGC off from 11/27/24 19:35 to 20:00? Was there an issue with BESS, transmission system, operating conditions of the system or something else? 
+Why was AGC off from 12/2/24 13:40 to 16:20? Was there an issue with BESS, transmission system, operating conditions of the system or something else?
+Why was AGC off from 12/5/24 1:05 to 2:30? Was there an issue with BESS, transmission system, operating conditions of the system or something else?
+Why was AGC off from 12/11/24 7:55 to 8:30? Was there an issue with BESS, transmission system, operating conditions of the system or something else?
+Why was AGC off from 12/11/24 8:40? Was there an issue with BESS, transmission system, operating conditions of the system or something else?
+Why was AGC off from 12/13/24 17:35 to 18:40? Was there an issue with BESS, transmission system, operating conditions of the system or something else?
+
+Response:
+There was a previously scheduled (planned) outage for non-BESS equipment, including some transmission related work, that resulted in the site being offline at the end of October and beginning of November.
+
+The state of charge (“SOC”) in the 44160 STF-BESS-7-1 Attachment is the usable SOC telemetered to the Automatic Generation Control (“AGC”) system. Referencing subpart a, when the site is offline, the usable SOC via telemetry will drop to 0 MWh. 
+
+The site was undergoing on-site preventive maintenance testing that required manual operation of the site. 
+
+Mossy Branch was under operating instructions from the Transmission Operator that was limiting charging operation during part of this time interval. During this limitation, a setting change in the control system resulted in a short outage that was non-BESS equipment related. The cause of the outage was troubleshooted, and a repair was implemented in the control system. This illustrates the benefits of having a demonstration project like Mossy Branch operating in the fleet to find such operational improvement opportunities. 
+
+Mossy Branch was taken offline for onsite maintenance. 
+
+Mossy Branch was taken offline for onsite maintenance. 
+
+Mossy Branch was taken offline on 11/21/24 for troubleshooting. The site remained offline to incorporate network changes, and the site returned to AGC operation on 11/22/24. 
+
+Mossy Branch was taken off AGC during routine backup AGC testing (e.g. operating condition of the system). 
+
+Mossy Branch was taken off AGC for controls updates/downloads. 
+
+Mossy Branch was taken off AGC during routine backup AGC testing (e.g. operating condition of the system). 
+
+Mossy Branch was taken off AGC due to transmission system limitations that affected operations.
+Mossy Branch was taken off AGC during routine backup AGC testing (e.g. operating condition of the system).
+
+Mossy Branch experience a forced outage on the inverters onsite on the morning of 12/11/24 and was taken off AGC until the site was able to be returned to service. The site was on AGC operation around 8:45 AM.   
+
+This was the same event as outlined in subpart m. The AGC status was on & off during the return to service operation. 
+
+Mossy Branch was taken offline for on-site maintenance. 
+
+
+===== 44160 & 44161 STF-BESS-8 PD/STF-BESS-8-2 PUBLIC DISCLOSURE.docx =====
+BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+
+GEORGIA POWER COMPANY
+DOCKET NOS. 44160 & 44161
+
+Data Request No. STF-BESS-8-2
+
+BASIS FOR THE ASSERTION THAT THE 
+INFORMATION SUBMITTED IS A TRADE SECRET
+
+As part of Georgia Power Company’s 2022 Integrated Resource Plan filed in Docket No. 44160 (“2022 IRP”) and Application for the Certification, Decertification, and Amended Demand Side Management Plan filed in Docket No. 44161 (“2022 DSM Application”), Georgia Power Company (“Georgia Power” or the “Company”) submits to the Georgia Public Service Commission its response to STF-BESS-8-2 (“Response”). In the Response, the Company has provided specific competitive trade secret pricing. All of such information (the “Information”) constitutes trade secret information of Southern Company, Georgia Power, and its affiliates and is therefore protected from public disclosure under Commission Rule 515-3-1-.11.
+
+ The Information derives economic value from not being generally known to, and not being readily ascertainable by proper means by other persons who can obtain economic value from its disclosure or use. Specifically, the Information contains non-public trade secret pricing for a Company-owned battery storage project. If the Information were made public, competitors, bidders, and suppliers could use the Information to unfairly manipulate the request for proposals process and competitive market to structure future bids and set an artificial price floor to arbitrarily increase prices to the detriment of the Company and its customers. Public dissemination of the Information would undermine Georgia Power’s ability to negotiate the best price and contract terms and could harm the Company’s ability to secure the best cost bids and resources for the benefit of customers. Lastly, the Company’s competitors are not required to reveal or publish similar information and to require the Company to do so would put it at an economic disadvantage.
+
+The Information is subject to substantial procedures to maintain its secrecy. Only select Georgia Power and Southern Company Services personnel are granted access to the Information. Those personnel receive access only on a “need to know” basis. Parties outside the Company who have been granted access to the Information, if any, have been required to sign confidentiality agreements with respect to the Information.  
+
+
+STF-BESS-8-2
+
+Question:
+Regarding the McGrau Ford Phase I Battery Project:
+What is the status of engineering, procurement, and construction?
+What is the current expected commercial operation date?
+What was the CWIP balance as of December 31, 2024?
+What is the current expected final capital cost?
+When does the Company expect to file its first quarterly construction monitoring report?
+
+Response:
+The executed engineering, procurement, and construction (“EPC”) agreements and battery equipment supplier agreement (“BESA”) for this project were approved by the Commission on December 12, 2024. As of December 31, 2024, engineering activities are nearing completion, and the EPC contractor has mobilized on-site to begin clearing and grading activities.
+As provided in the August 9, 2024, filing for this project, the current expected commercial operation date is October 2026. 
+As of December 31, 2024, the CWIP balance is REDACTED.
+The total deemed certified amount included in the Commission’s Final Order for the five BESS Projects is REDACTED of which McGrau Ford Phase I is approximately REDACTED.
+The schedule for the first quarterly report will be determined in coordination with Commission Staff but is expected to be submitted in April 2025, to cover activities through the end of 1st Quarter 2025.
+
+
+===== 44160 & 44161 STF-BESS-8 PD/STF-BESS-8-3.docx =====
+STF-BESS-8-3
+
+Question:
+Regarding the Form Energy Battery Project:   
+What is the current status of the Form Energy Battery Project? 
+
+
+Response:
+The Company is performing pre-development activities and contract negotiations to advance the project in a way that maximizes value to customers. Additionally, the Company is evaluating innovative funding pathways, including co-investment from large load customers, to support investing in breakthrough decarbonization technologies while preserving affordability. Once the Company completes these activities, it intends to file and request approval for this project at a later date. 
+
+===== 44160 & 44161 STF-BESS-8 PD/STF-BESS-8-4.docx =====
+STF-BESS-8-4
+
+Question:
+Regarding the Fort Stewart Battery Project:   
+What is the status of engineering, procurement, and construction?
+When does the Company expect to file EPC and battery supply agreements?
+What is the current expected commercial operation date?
+What was the CWIP balance as of December 31, 2024?
+
+Response:
+Georgia Power is currently engaged in contract negotiations with the engineering, procurement, and construction (“EPC”) contractor and battery supplier.  
+The exact date for filing the EPC and battery supply agreement is currently unknown. As stated in subpart (a) above, Georgia Power is currently engaged in contract negotiations with the installation contractor and battery integrator and has coordinated with the Army to develop a proposal to address national security requirements related to equipment sourcing. The Company is currently on hold pending confirmation from the Army regarding compliance of the proposed plan before progressing with any identified BESS projects at Fort Stewart. In accordance with the 2019 IRP Order, once discussions are complete with the Army and agreements are finalized, the Company will submit a plan through a compliance filing with the Commission before undertaking construction and procurement of this project.
+The current projected commercial operation date is second quarter 2027, but this is an estimate and will be updated once contracts have been executed.
+As of December 31, 2024, there is no CWIP balance.
+
+
+===== 44160 & 44161 STF-BESS-8 PD/STF-BESS-8-5.docx =====
+STF-BESS-8-5
+
+Question:
+Has the Company identified a specific project for the 2 MW Distribution-Interconnected BESS Project approved in the Commission Order dated July 29, 2019? If so:
+What is the status of engineering, procurement, and construction?
+What is the battery technology type?
+What is the duration (hours) at planned capacity?
+What is the interconnection voltage?
+What are the proposed use cases for the project?
+What is the current expected commercial operation date?
+What was the CWIP balance as of December 31, 2024?
+What is the expected final capital cost?
+Is this project eligible for any tax credits under the Inflation Reduction Act? If yes, provide the credit (in dollars).
+
+
+Response:
+No, the specific project for the 2 MW Distribution-Interconnected BESS Project has not yet been identified.
+
+
+===== 44160 & 44161 STF-BESS-8 PD/STF-BESS-8-6 PUBLIC DISCLOSURE.docx =====
+BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+
+GEORGIA POWER COMPANY
+DOCKET NOS. 44160 & 44161
+
+Data Request No. STF-BESS-8-6
+
+BASIS FOR THE ASSERTION THAT THE 
+INFORMATION SUBMITTED IS A TRADE SECRET
+
+As part of Georgia Power Company’s 2022 Integrated Resource Plan filed in Docket No. 44160 (“2022 IRP”) and Application for the Certification, Decertification, and Amended Demand Side Management Plan filed in Docket No. 44161 (“2022 DSM Application”), Georgia Power Company (“Georgia Power” or the “Company”) submits to the Georgia Public Service Commission its response to STF-BESS-8-6 (“Response”). In the Response, the Company has provided specific competitive trade secret pricing. All of such information (the “Information”) constitutes trade secret information of Southern Company, Georgia Power, and its affiliates and is therefore protected from public disclosure under Commission Rule 515-3-1-.11.
+
+ The Information derives economic value from not being generally known to, and not being readily ascertainable by proper means by other persons who can obtain economic value from its disclosure or use. Specifically, the Information contains non-public trade secret pricing for a Company-owned battery storage project. If the Information were made public, competitors, bidders, and suppliers could use the Information to unfairly manipulate the request for proposals process and competitive market to structure future bids and set an artificial price floor to arbitrarily increase prices to the detriment of the Company and its customers. Public dissemination of the Information would undermine Georgia Power’s ability to negotiate the best price and contract terms and could harm the Company’s ability to secure the best cost bids and resources for the benefit of customers. Lastly, the Company’s competitors are not required to reveal or publish similar information and to require the Company to do so would put it at an economic disadvantage.
+
+The Information is subject to substantial procedures to maintain its secrecy. Only select Georgia Power and Southern Company Services personnel are granted access to the Information. Those personnel receive access only on a “need to know” basis. Parties outside the Company who have been granted access to the Information, if any, have been required to sign confidentiality agreements with respect to the Information.  
+
+
+STF-BESS-8-6
+
+Question:
+Regarding the Robins Air Force Base Project:   
+What is the status of engineering, procurement, and construction?
+What is the current expected commercial operation date?
+What was the CWIP balance as of December 31, 2024?
+What is the expected final capital cost?
+
+Response:
+The executed engineering, procurement, and construction (“EPC”) agreements and battery equipment supplier agreement (“BESA”) for this project were approved by the Commission on December 12, 2024. As of December 31, 2024, engineering activities are nearing completion, and the EPC contractor has mobilized on-site to begin clearing and grading activities.
+
+As provided in the August 16, 2024, filing for this project, the current expected commercial operation date is June 2026. 
+
+As of December 31, 2024, the CWIP balance is REDACTED.
+
+The total deemed certified amount included in the Commission’s Final Order for the five BESS Projects is REDACTED of which Robins BESS is approximately REDACTED.
+
+===== 44160 & 44161 STF-BESS-8 PD/STF-BESS-8-7 PUBLIC DISCLOSURE.docx =====
+BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+
+GEORGIA POWER COMPANY
+DOCKET NOS. 44160 & 44161
+
+Data Request No. STF-BESS-8-7
+
+BASIS FOR THE ASSERTION THAT THE 
+INFORMATION SUBMITTED IS A TRADE SECRET
+
+As part of Georgia Power Company’s 2022 Integrated Resource Plan filed in Docket No. 44160 (“2022 IRP”) and Application for the Certification, Decertification, and Amended Demand Side Management Plan filed in Docket No. 44161 (“2022 DSM Application”), Georgia Power Company (“Georgia Power” or the “Company”) submits to the Georgia Public Service Commission its response to STF-BESS-8-7 (“Response”). In the Response, the Company has provided specific competitive trade secret pricing. All of such information (the “Information”) constitutes trade secret information of Southern Company, Georgia Power, and its affiliates and is therefore protected from public disclosure under Commission Rule 515-3-1-.11.
+
+ The Information derives economic value from not being generally known to, and not being readily ascertainable by proper means by other persons who can obtain economic value from its disclosure or use. Specifically, the Information contains non-public trade secret pricing for a Company-owned battery storage project. If the Information were made public, competitors, bidders, and suppliers could use the Information to unfairly manipulate the request for proposals process and competitive market to structure future bids and set an artificial price floor to arbitrarily increase prices to the detriment of the Company and its customers. Public dissemination of the Information would undermine Georgia Power’s ability to negotiate the best price and contract terms and could harm the Company’s ability to secure the best cost bids and resources for the benefit of customers. Lastly, the Company’s competitors are not required to reveal or publish similar information and to require the Company to do so would put it at an economic disadvantage.
+
+The Information is subject to substantial procedures to maintain its secrecy. Only select Georgia Power and Southern Company Services personnel are granted access to the Information. Those personnel receive access only on a “need to know” basis. Parties outside the Company who have been granted access to the Information, if any, have been required to sign confidentiality agreements with respect to the Information.  
+
+
+STF-BESS-8-7
+
+Question:
+Regarding the Moody Air Force Base:   
+What is the status of engineering, procurement, and construction?
+What is the current expected commercial operation date?
+What was the CWIP balance as of December 31, 2024?
+What is the expected final capital cost?
+
+Response:
+The executed engineering, procurement, and construction (“EPC”) agreements and battery equipment supplier agreement (“BESA”) for this project were approved by the Commission on December 12, 2024. As of December 31, 2024, engineering activities are underway, and the EPC contractor has mobilized on-site to begin grading activities.
+
+As provided in the August 16, 2024, filing for this project, the current expected commercial operation date is May 2026. 
+
+As of December 31, 2024, the CWIP balance is REDACTED.
+
+The total deemed certified amount included in the Commission’s Final Order for the five BESS Projects is REDACTED of which Moody BESS is approximately REDACTED.
+
+
+===== 44160 & 44161 STF-BESS-8 PD/STF-BESS-8-8 PUBLIC DISCLOSURE.docx =====
+BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+
+GEORGIA POWER COMPANY
+DOCKET NOS. 44160 & 44161
+
+Data Request No. STF-BESS-8-8
+
+BASIS FOR THE ASSERTION THAT THE 
+INFORMATION SUBMITTED IS A TRADE SECRET
+
+As part of Georgia Power Company’s 2022 Integrated Resource Plan filed in Docket No. 44160 (“2022 IRP”) and Application for the Certification, Decertification, and Amended Demand Side Management Plan filed in Docket No. 44161 (“2022 DSM Application”), Georgia Power Company (“Georgia Power” or the “Company”) submits to the Georgia Public Service Commission its response to STF-BESS-8-8 (“Response”). In the Response, the Company has provided specific competitive trade secret pricing. All of such information (the “Information”) constitutes trade secret information of Southern Company, Georgia Power, and its affiliates and is therefore protected from public disclosure under Commission Rule 515-3-1-.11.
+
+ The Information derives economic value from not being generally known to, and not being readily ascertainable by proper means by other persons who can obtain economic value from its disclosure or use. Specifically, the Information contains non-public trade secret pricing for a Company-owned battery storage project. If the Information were made public, competitors, bidders, and suppliers could use the Information to unfairly manipulate the request for proposals process and competitive market to structure future bids and set an artificial price floor to arbitrarily increase prices to the detriment of the Company and its customers. Public dissemination of the Information would undermine Georgia Power’s ability to negotiate the best price and contract terms and could harm the Company’s ability to secure the best cost bids and resources for the benefit of customers. Lastly, the Company’s competitors are not required to reveal or publish similar information and to require the Company to do so would put it at an economic disadvantage.
+
+The Information is subject to substantial procedures to maintain its secrecy. Only select Georgia Power and Southern Company Services personnel are granted access to the Information. Those personnel receive access only on a “need to know” basis. Parties outside the Company who have been granted access to the Information, if any, have been required to sign confidentiality agreements with respect to the Information.  
+
+
+STF-BESS-8-8
+
+Question:
+Regarding the Hammond BESS Project:   
+What is the status of engineering, procurement, and construction?
+What is the current expected commercial operation date?
+What was the CWIP balance as of December 31, 2024?
+What is the expected final capital cost?
+
+Response:
+The executed engineering, procurement, and construction (“EPC”) agreements and battery equipment supplier agreement (“BESA”) for this project approved by the Commission on December 12, 2024. As of December 31, 2024, detailed design activities are in progress to support construction mobilization in Q2 2025, ensuring commercial operation dates are achieved.
+
+As provided in the August 16, 2024, filing for this project, the current expected commercial operation date is November 2026. 
+
+As of December 31, 2024, the CWIP balance is REDACTED.
+
+The total deemed certified amount included in the Commission’s Final Order for the five BESS Projects is REDACTED of which Hammond BESS is approximately REDACTED.
+
+===== 44160 & 44161 STF-BESS-8 PD/STF-BESS-8-9 PUBLIC DISCLOSURE.docx =====
+BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+
+GEORGIA POWER COMPANY
+DOCKET NOS. 44160 & 44161
+
+Data Request No. STF-BESS-8-9
+
+BASIS FOR THE ASSERTION THAT THE 
+INFORMATION SUBMITTED IS A TRADE SECRET
+
+As part of Georgia Power Company’s 2022 Integrated Resource Plan filed in Docket No. 44160 (“2022 IRP”) and Application for the Certification, Decertification, and Amended Demand Side Management Plan filed in Docket No. 44161 (“2022 DSM Application”), Georgia Power Company (“Georgia Power” or the “Company”) submits to the Georgia Public Service Commission its response to STF-BESS-8-9 (“Response”). In the Response, the Company has provided specific competitive trade secret pricing. All of such information (the “Information”) constitutes trade secret information of Southern Company, Georgia Power, and its affiliates and is therefore protected from public disclosure under Commission Rule 515-3-1-.11.
+
+ The Information derives economic value from not being generally known to, and not being readily ascertainable by proper means by other persons who can obtain economic value from its disclosure or use. Specifically, the Information contains non-public trade secret pricing for a Company-owned battery storage project. If the Information were made public, competitors, bidders, and suppliers could use the Information to unfairly manipulate the request for proposals process and competitive market to structure future bids and set an artificial price floor to arbitrarily increase prices to the detriment of the Company and its customers. Public dissemination of the Information would undermine Georgia Power’s ability to negotiate the best price and contract terms and could harm the Company’s ability to secure the best cost bids and resources for the benefit of customers. Lastly, the Company’s competitors are not required to reveal or publish similar information and to require the Company to do so would put it at an economic disadvantage.
+
+The Information is subject to substantial procedures to maintain its secrecy. Only select Georgia Power and Southern Company Services personnel are granted access to the Information. Those personnel receive access only on a “need to know” basis. Parties outside the Company who have been granted access to the Information, if any, have been required to sign confidentiality agreements with respect to the Information.  
+
+
+STF-BESS-8-9
+
+Question:
+Regarding the McGrau Ford Phase II Project:   
+What is the status of engineering, procurement, and construction?
+What is the current expected commercial operation date?
+What was the CWIP balance as of December 31, 2024?
+What is the expected final capital cost?
+
+Response:
+The executed engineering, procurement, and construction (“EPC”) agreements and battery equipment supplier agreement (“BESA”) for this project were approved by the Commission on December 12, 2024. As of December 31, 2024, engineering activities are nearing completion, and the EPC contractor has mobilized on-site to begin clearing and grading activities.
+
+As provided in the August 16, 2024, filing for this project, the current expected commercial operation date is September 2026. 
+
+As of December 31, 2024, the CWIP balance is REDACTED.
+
+The total deemed certified amount included in the Commission’s Final Order for the five BESS Projects is REDACTED of which McGrau Ford Phase II BESS is approximately REDACTED.
+
+===== files in this zip not read =====
+44160 & 44161 STF-BESS-8 PD/STF-BESS-8 Verification and Attestation FINAL.pdf (not read yet: scanned PDF, OCR time for this run used up)

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103430,
+      "bytes": 2442296,
+      "fetched": "2026-12-10T06:49:07+00:00",
+      "name": "tpa_339_ball_park_rd_brooklet.pdf",
+      "sha256": "483b0c1d7bcd6a2e4d7b85c7d052b8f3ed7f33c873e2949996724e08dc5e5ff7",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/222/222259/103430.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222259/103430"
+    }
+  ],
+  "dockets": [
+    56187
+  ],
+  "document_id": 222259,
+  "filed_date": "2025-04-14",
+  "read": "2026-12-10"
+}

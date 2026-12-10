@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97960,
+      "bytes": 25600,
+      "fetched": "2026-12-10T08:50:53+00:00",
+      "name": "usf_deposit_letter.doc",
+      "sha256": "08e8a72d130c6c06e060f1ecad198681a93db5a9b8362df391f6dbb62793c4e2",
+      "text": "doc (antiword)",
+      "text_file": "text/216/216748/97960.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216748/97960"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 216748,
+  "filed_date": "2023-12-15",
+  "read": "2026-12-10"
+}

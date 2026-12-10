@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101412,
+      "bytes": 211046,
+      "fetched": "2026-12-10T07:33:34+00:00",
+      "name": "55954 Oconee EMC Order.docx",
+      "sha256": "adddcfdd21b46847601efccc800126133ba3360b4a62dc02fa1f9f894829e58c",
+      "text": "docx",
+      "text_file": "text/220/220223/101412.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220223/101412"
+    },
+    {
+      "attachment_id": 101413,
+      "bytes": 694418,
+      "fetched": "2026-12-10T07:33:35+00:00",
+      "name": "220223.pdf",
+      "sha256": "8a6bffd68a451b295468da807f5152ef4faa135e0a049d6b62d43a54637e7af6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220223/101413"
+    }
+  ],
+  "dockets": [
+    55954
+  ],
+  "document_id": 220223,
+  "filed_date": "2024-10-22",
+  "read": "2026-12-10"
+}

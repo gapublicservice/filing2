@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106440,
+      "bytes": 1219027,
+      "fetched": "2026-12-10T05:44:58+00:00",
+      "name": "public_service_telephone_public_filing_transmittal_letter_affidavit_5322_-_gpsc_january_2026.pdf",
+      "sha256": "4aefa63fcdfde88441bfaee3db7a074072f94b0cacbfefeff413495cbb2711c7",
+      "text": "pdftotext",
+      "text_file": "text/225/225141/106440.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225141/106440"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 225141,
+  "filed_date": "2026-01-16",
+  "read": "2026-12-10"
+}

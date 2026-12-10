@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105056,
+      "bytes": 162086,
+      "fetched": "2026-12-10T06:17:06+00:00",
+      "name": "ga_-_intent_to_obtain_initial_ivoip_numbering_midville.pdf",
+      "sha256": "e82e204b40d2ba05567f61a34ead60b9b7555dabea87f63f39ebf33cc6f65d3e",
+      "text": "pdftotext",
+      "text_file": "text/223/223768/105056.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223768/105056"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 223768,
+  "filed_date": "2025-08-21",
+  "read": "2026-12-10"
+}

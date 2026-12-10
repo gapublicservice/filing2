@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102991,
+      "bytes": 98415,
+      "fetched": "2026-12-10T06:57:08+00:00",
+      "name": "du_cs_contact_-_escalation_list_-_filed_20250318pdf.pdf",
+      "sha256": "581d69f48cdd0786b744a32197c1151de137ab2f002dbf115f741fe7fea585de",
+      "text": "pdftotext",
+      "text_file": "text/221/221867/102991.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221867/102991"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221867,
+  "filed_date": "2025-03-18",
+  "read": "2026-12-10"
+}

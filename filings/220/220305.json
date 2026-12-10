@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101480,
+      "bytes": 188665,
+      "fetched": "2026-12-10T07:31:48+00:00",
+      "name": "etc_carrier_lifeline_subscriber_count_6-2024.pdf",
+      "sha256": "dbb0442a02b5a4bae4196919d7ef15be84a6d05129b652dc962ce508496c70f6",
+      "text": "pdftotext",
+      "text_file": "text/220/220305/101480.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220305/101480"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 220305,
+  "filed_date": "2024-10-30",
+  "read": "2026-12-10"
+}

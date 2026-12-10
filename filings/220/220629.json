@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101817,
+      "bytes": 44677,
+      "fetched": "2026-12-10T07:22:51+00:00",
+      "name": "gme_ga_monthly_marketer_pricing.zip",
+      "sha256": "47eef750f98863bcc88dd2b277c46f9abe6617ff50952b8d5662dd480d9ef88c",
+      "text": "zip (2 read)",
+      "text_file": "text/220/220629/101817.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220629/101817"
+    }
+  ],
+  "dockets": [
+    45199
+  ],
+  "document_id": 220629,
+  "filed_date": "2024-11-27",
+  "read": "2026-12-10"
+}

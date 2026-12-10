@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100967,
+      "bytes": 3954453,
+      "fetched": "2026-12-10T07:43:35+00:00",
+      "name": "tri-party_agreement_packet_2111_slate_mine_rd.pdf",
+      "sha256": "62c3523086aa2d18ee0378e29a366d34aa27ea44f2ec03778a1920b6a8cb0154",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219810/100967"
+    }
+  ],
+  "dockets": [
+    55937
+  ],
+  "document_id": 219810,
+  "filed_date": "2024-09-04",
+  "read": "2026-12-10"
+}

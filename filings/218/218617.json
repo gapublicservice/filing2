@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99695,
+      "bytes": 167412,
+      "fetched": "2026-12-10T08:11:19+00:00",
+      "name": "ga36946assuranceresponsetostaffrequest050924.pdf",
+      "sha256": "2f80b0b08bee9f864c67437c09070351ad4ff5d227482e45834b465e0ead6fdd",
+      "text": "pdftotext",
+      "text_file": "text/218/218617/99695.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218617/99695"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 218617,
+  "filed_date": "2024-05-09",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105718,
+      "bytes": 266782,
+      "fetched": "2026-12-10T06:02:02+00:00",
+      "name": "qf19-1162-003_dg_southwest_solar_portfolio_2019_llc_kimberly_clark_site (1).pdf",
+      "sha256": "cac1d4193f9ce86153e8544c599ee81a28fae7c1c9c787430e7276f20580e4fa",
+      "text": "pdftotext",
+      "text_file": "text/224/224434/105718.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224434/105718"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 224434,
+  "filed_date": "2025-11-06",
+  "read": "2026-12-10"
+}

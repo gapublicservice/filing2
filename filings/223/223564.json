@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104820,
+      "bytes": 3741029,
+      "fetched": "2026-12-10T06:21:28+00:00",
+      "name": "city_of_colquitt_ixc_application.zip",
+      "sha256": "a757a6aefed7765079126fa87311ab21d5a877cb8e8d2a45d9a8a2a106e40d30",
+      "text": "zip (4 read)",
+      "text_file": "text/223/223564/104820.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223564/104820"
+    }
+  ],
+  "dockets": [
+    56346
+  ],
+  "document_id": 223564,
+  "filed_date": "2025-08-06",
+  "read": "2026-12-10"
+}

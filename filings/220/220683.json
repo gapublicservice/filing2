@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101856,
+      "bytes": 1744473,
+      "fetched": "2026-12-10T07:21:37+00:00",
+      "name": "psc_15326_5th_set_fuel_georgia_public_disclosure.zip",
+      "sha256": "18acecea2fc9111056bb2e447df9731d69cdb5c2c1e5e475395e0402f5e9e2de",
+      "text": "not read yet: zip (1 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/220/220683/101856.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220683/101856"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 220683,
+  "filed_date": "2024-12-13",
+  "read": "2026-12-10"
+}

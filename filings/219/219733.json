@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100853,
+      "bytes": 604066,
+      "fetched": "2026-12-10T07:45:43+00:00",
+      "name": "20240530173839753.pdf",
+      "sha256": "1f869e03b4616b794f06579ff8500b95796e6470791307a6ba8bf6a6b1009e2b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219733/100853"
+    },
+    {
+      "attachment_id": 100854,
+      "bytes": 182873,
+      "fetched": "2026-12-10T07:45:45+00:00",
+      "name": "Letter to PSC for UWCG (002).docx",
+      "sha256": "ecb04425a0a199375d2e8c226e2c7e6c524698dfa59e5b075a45c8337aaab588",
+      "text": "docx",
+      "text_file": "text/219/219733/100854.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219733/100854"
+    }
+  ],
+  "dockets": [
+    4232
+  ],
+  "document_id": 219733,
+  "filed_date": "2024-08-22",
+  "read": "2026-12-10"
+}

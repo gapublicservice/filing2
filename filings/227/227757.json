@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109136,
+      "bytes": 6545829,
+      "fetched": "2026-12-10T04:49:57+00:00",
+      "name": "dkt_42310_hydro_mod_report_6_30_26_pd.zip",
+      "sha256": "1d5f8ddcfa7d71e4c04950ea64dfbf8090b578b82c481e4951fb03e250b6ac42",
+      "text": "not read yet: zip (14 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/227/227757/109136.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227757/109136"
+    }
+  ],
+  "dockets": [
+    42310
+  ],
+  "document_id": 227757,
+  "filed_date": "2026-08-17",
+  "read": "2026-12-10"
+}

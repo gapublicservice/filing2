@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98514,
+      "bytes": 493501,
+      "fetched": "2026-12-10T08:38:24+00:00",
+      "name": "DN37029-217306 AT23-036 Buford NoViolLt Filed 2-2-2024.pdf",
+      "sha256": "a3545a21558d94aba691b408afe66e98f3ef72d0a9163fc5b0b74993b4fb8937",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217306/98514"
+    }
+  ],
+  "dockets": [
+    37029
+  ],
+  "document_id": 217306,
+  "filed_date": "2024-02-02",
+  "read": "2026-12-10"
+}

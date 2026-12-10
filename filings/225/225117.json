@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106412,
+      "bytes": 136048,
+      "fetched": "2026-12-10T05:45:27+00:00",
+      "name": "touchtone_company_contact_update_2025.pdf",
+      "sha256": "513d9b03ad315a49f3d8adb90366b89c39fd459c2d43f8e0006e7eabce57be8d",
+      "text": "pdftotext",
+      "text_file": "text/225/225117/106412.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225117/106412"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225117,
+  "filed_date": "2026-01-15",
+  "read": "2026-12-10"
+}

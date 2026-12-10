@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108317,
+      "bytes": 42692,
+      "fetched": "2026-12-10T05:06:52+00:00",
+      "name": "14675 True 152nd Set.docx",
+      "sha256": "00dbd4d5d2987e14efce00e919883d9f4ea5645197f08b3fca22c8132984e3c0",
+      "text": "docx",
+      "text_file": "text/226/226987/108317.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226987/108317"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 226987,
+  "filed_date": "2026-06-24",
+  "read": "2026-12-10"
+}

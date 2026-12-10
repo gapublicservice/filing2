@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107943,
+      "bytes": 209252,
+      "fetched": "2026-12-10T05:14:23+00:00",
+      "name": "19855 AccessLine Communications Corp 05-21-2026.docx",
+      "sha256": "513c5d4611675eafb40b40c4d7fceb350aeeb1a3e9d3e968e07b0e9f7123e22d",
+      "text": "docx",
+      "text_file": "text/226/226677/107943.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226677/107943"
+    },
+    {
+      "attachment_id": 107944,
+      "bytes": 336679,
+      "fetched": "2026-12-10T05:14:25+00:00",
+      "name": "226677.pdf",
+      "sha256": "128237def9fbb7147ddf446e4d15f75f9ddace95c7c91d05135de1a219ce4133",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226677/107944"
+    }
+  ],
+  "dockets": [
+    19855
+  ],
+  "document_id": 226677,
+  "filed_date": "2026-05-21",
+  "read": "2026-12-10"
+}

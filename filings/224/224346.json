@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105638,
+      "bytes": 1066574,
+      "fetched": "2026-12-10T06:04:15+00:00",
+      "name": "2025-10-28_tag_mobility_financial_statement_filing.pdf",
+      "sha256": "fae138a61dd9d34340f3dbe1498cf3fbbde91dbc1c02c8d1e1ce128b64fc29c9",
+      "text": "pdftotext",
+      "text_file": "text/224/224346/105638.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224346/105638"
+    }
+  ],
+  "dockets": [
+    56022
+  ],
+  "document_id": 224346,
+  "filed_date": "2025-10-29",
+  "read": "2026-12-10"
+}

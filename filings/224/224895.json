@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106121,
+      "bytes": 271167,
+      "fetched": "2026-12-10T05:51:25+00:00",
+      "name": "DN 43820 AGL 2026 DOT Rider Adjustment - Final Order.docx",
+      "sha256": "41ec3e5a2df30e2a3ad5dd79faca90550119337bfeccb5a3b86565d733c88c73",
+      "text": "docx",
+      "text_file": "text/224/224895/106121.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224895/106121"
+    },
+    {
+      "attachment_id": 106122,
+      "bytes": 1818975,
+      "fetched": "2026-12-10T05:51:27+00:00",
+      "name": "224895_0001.pdf",
+      "sha256": "23d05e67c550ca0b2acfc27034ad451935891b51bd62bddaa88ebe255efebbfd",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224895/106122"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 224895,
+  "filed_date": "2025-12-18",
+  "read": "2026-12-10"
+}

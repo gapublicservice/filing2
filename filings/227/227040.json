@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108338,
+      "bytes": 604296,
+      "fetched": "2026-12-10T05:05:47+00:00",
+      "name": "ga-fullapp-nonconf.pdf",
+      "sha256": "57f29bbda63e8dd6640bcb867c108de0b0b742094dda31e32d8d7cab6b914c4f",
+      "text": "pdftotext",
+      "text_file": "text/227/227040/108338.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227040/108338"
+    }
+  ],
+  "dockets": [
+    57219
+  ],
+  "document_id": 227040,
+  "filed_date": "2026-06-25",
+  "read": "2026-12-10"
+}

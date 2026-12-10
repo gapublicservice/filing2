@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104829,
+      "bytes": 71680,
+      "fetched": "2026-12-10T06:21:12+00:00",
+      "name": "56182 PB GA Asset Entity LLC 8-5-25.doc",
+      "sha256": "a2dd336ec5b95b9c3b01cba448aa545b71fd4650baca201f63fe00e281bf8564",
+      "text": "doc (antiword)",
+      "text_file": "text/223/223570/104829.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223570/104829"
+    },
+    {
+      "attachment_id": 104830,
+      "bytes": 1637142,
+      "fetched": "2026-12-10T06:21:14+00:00",
+      "name": "223570.pdf",
+      "sha256": "9c988f5f79edb55b895e0a522750595b28cafab60e805ab0720b6193a3db7c90",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223570/104830"
+    }
+  ],
+  "dockets": [
+    56182
+  ],
+  "document_id": 223570,
+  "filed_date": "2025-08-06",
+  "read": "2026-12-10"
+}

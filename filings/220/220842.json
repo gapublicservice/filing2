@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102030,
+      "bytes": 28644,
+      "fetched": "2026-12-10T07:17:31+00:00",
+      "name": "fuel_georgia_monthly_marketer_pricing_form_-_january_2025.docx",
+      "sha256": "2784310636f2ca629f68098b8306f1200e68c710d693331f4d2c9efefb2293f1",
+      "text": "docx",
+      "text_file": "text/220/220842/102030.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220842/102030"
+    }
+  ],
+  "dockets": [
+    42953
+  ],
+  "document_id": 220842,
+  "filed_date": "2025-01-03",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102010,
+      "bytes": 162519,
+      "fetched": "2026-12-10T07:18:01+00:00",
+      "name": "ga_windstream_fibernet_llc_aos_withdrawal.pdf",
+      "sha256": "393f7b4eca214b854bb145d7e93fa64159be8dabd57e919667e15fabdceb4cf9",
+      "text": "pdftotext",
+      "text_file": "text/220/220824/102010.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220824/102010"
+    }
+  ],
+  "dockets": [
+    4517
+  ],
+  "document_id": 220824,
+  "filed_date": "2025-01-03",
+  "read": "2026-12-10"
+}

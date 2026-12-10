@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103971,
+      "bytes": 254565,
+      "fetched": "2026-12-10T06:37:51+00:00",
+      "name": "dn_56177_-_application_of_southstar_energy_services_llc_for_leave_to_intervene.pdf",
+      "sha256": "81193d102d16681a6ee91cce6388f22b535afeede43fe9fd018db119321d64ae",
+      "text": "pdftotext",
+      "text_file": "text/222/222772/103971.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222772/103971"
+    }
+  ],
+  "dockets": [
+    56177
+  ],
+  "document_id": 222772,
+  "filed_date": "2025-05-22",
+  "read": "2026-12-10"
+}

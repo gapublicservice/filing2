@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109451,
+      "bytes": 294312,
+      "fetched": "2026-12-10T04:40:16+00:00",
+      "name": "docket_revised_affiliate_transaction_q32025_09022026.zip",
+      "sha256": "c7d814fd7ba9407d60fa9c819b0f2e7549daf4692428b247f15da42c5e0a6081",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/228/228277/109451.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228277/109451"
+    },
+    {
+      "attachment_id": 109457,
+      "bytes": 100649,
+      "fetched": "2026-12-10T04:40:18+00:00",
+      "name": "Cover Letter Revised Affiliate Transaction Reports DN 42315 (2).docx",
+      "sha256": "7ea8dfb5a9ef8a7216a35836caa63ae0fe2013d301ce87561cf0c7b4a369f21d",
+      "text": "docx",
+      "text_file": "text/228/228277/109457.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228277/109457"
+    },
+    {
+      "attachment_id": 109458,
+      "bytes": 122748,
+      "fetched": "2026-12-10T04:40:19+00:00",
+      "name": "Cover Letter Revised Affiliate Transaction Reports DN 42315 (2).pdf",
+      "sha256": "17e80363abeb329e774b7cd663ac13260a346636d59e418fa1333979d6dab39a",
+      "text": "pdftotext",
+      "text_file": "text/228/228277/109458.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228277/109458"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 228277,
+  "filed_date": "2026-09-02",
+  "read": "2026-12-10"
+}

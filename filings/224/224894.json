@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106119,
+      "bytes": 68509,
+      "fetched": "2026-12-10T05:51:28+00:00",
+      "name": "Docket 44669 GCDHH Contract Order 12-16-25.docx",
+      "sha256": "82dbea2380939cea2daf910195d75a4ec7f47635ef6ceac93ba5db901d8990f3",
+      "text": "docx",
+      "text_file": "text/224/224894/106119.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224894/106119"
+    },
+    {
+      "attachment_id": 106120,
+      "bytes": 714489,
+      "fetched": "2026-12-10T05:51:30+00:00",
+      "name": "224894_0001.pdf",
+      "sha256": "f6f58191df7baa4860b5d6f659df239f27a4096ff8c138aaf6e8ba73850c8fab",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224894/106120"
+    }
+  ],
+  "dockets": [
+    44669
+  ],
+  "document_id": 224894,
+  "filed_date": "2025-12-18",
+  "read": "2026-12-10"
+}

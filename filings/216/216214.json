@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97433,
+      "bytes": 308682,
+      "fetched": "2026-12-10T09:04:08+00:00",
+      "name": "public_psc_file_rules_and_regulations.pdf",
+      "sha256": "1208fe34bfe480fdfb8ccc9817270b6ac7bc536eb478a00874f175c2e3fcd182",
+      "text": "pdftotext",
+      "text_file": "text/216/216214/97433.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216214/97433"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 216214,
+  "filed_date": "2023-11-01",
+  "read": "2026-12-10"
+}

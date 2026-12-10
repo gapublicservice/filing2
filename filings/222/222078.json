@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103238,
+      "bytes": 200214,
+      "fetched": "2026-12-10T06:53:10+00:00",
+      "name": "public_communications_services_inc__contact_information_update_-_ixc_osp_cocot_inmate.pdf",
+      "sha256": "84023f27fcde3632afb8d1ab97c23000c2666b43a4b14c625b9d155fb6e4b707",
+      "text": "pdftotext",
+      "text_file": "text/222/222078/103238.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222078/103238"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222078,
+  "filed_date": "2025-03-31",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106802,
+      "bytes": 789868,
+      "fetched": "2026-12-10T05:37:28+00:00",
+      "name": "public_-_camden_telephone_and_telegraph_co_2025_uaf_docketno_32235-staff_first_set_of_dr.zip",
+      "sha256": "55ab036f7fd62184a6e9098afecd1d9218c9e493023203b4d766a6dd33423ba6",
+      "text": "zip (3 read)",
+      "text_file": "text/225/225521/106802.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225521/106802"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 225521,
+  "filed_date": "2026-02-23",
+  "read": "2026-12-10"
+}

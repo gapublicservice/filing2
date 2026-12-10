@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100560,
+      "bytes": 227999,
+      "fetched": "2026-12-10T07:51:46+00:00",
+      "name": "Docket No. 44880 - Amended Biomass Certification PSOFINAL.docx",
+      "sha256": "1decfe96757582d5caca06301d3183bd7ee66b8d1797cdb53ec7d7ea44b041f7",
+      "text": "docx",
+      "text_file": "text/219/219492/100560.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219492/100560"
+    },
+    {
+      "attachment_id": 100561,
+      "bytes": 818270,
+      "fetched": "2026-12-10T07:51:48+00:00",
+      "name": "219492.pdf",
+      "sha256": "e999666145acf321b6cfed4a0d24a4f548afb96c7c91c24bc9df60b3aa90ff0c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219492/100561"
+    }
+  ],
+  "dockets": [
+    44880
+  ],
+  "document_id": 219492,
+  "filed_date": "2024-07-29",
+  "read": "2026-12-10"
+}

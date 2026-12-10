@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98870,
+      "bytes": 485368,
+      "fetched": "2026-12-10T08:29:05+00:00",
+      "name": "pdd_dn_15296_monthly_sqm_jan_2024.zip",
+      "sha256": "16231038eab8376851b4f13b0decbe871bbfee16ba7ef31227595523132bd859",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/217/217758/98870.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217758/98870"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 217758,
+  "filed_date": "2024-02-29",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104981,
+      "bytes": 1593288,
+      "fetched": "2026-12-10T06:18:40+00:00",
+      "name": "docket_16193_quarterly_usf_report_08152025.zip",
+      "sha256": "7e2e18df4d4950ee637707cd5b615bf570fd1a27fa055f9e084a3f04b457e13e",
+      "text": "zip (3 read)",
+      "text_file": "text/223/223702/104981.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223702/104981"
+    }
+  ],
+  "dockets": [
+    16193
+  ],
+  "document_id": 223702,
+  "filed_date": "2025-08-15",
+  "read": "2026-12-10"
+}

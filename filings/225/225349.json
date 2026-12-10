@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106628,
+      "bytes": 510733,
+      "fetched": "2026-12-10T05:41:05+00:00",
+      "name": "gas_south_prices_february_2026.zip",
+      "sha256": "395d61c8b74e7b6b8d32049a1cf0e6def589b112fdd61630feec53a00d72ce28",
+      "text": "zip (2 read)",
+      "text_file": "text/225/225349/106628.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225349/106628"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 225349,
+  "filed_date": "2026-02-05",
+  "read": "2026-12-10"
+}

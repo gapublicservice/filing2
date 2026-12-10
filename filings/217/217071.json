@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98289,
+      "bytes": 915433,
+      "fetched": "2026-12-10T08:43:05+00:00",
+      "name": "psc_semi-annual_lifeline_report_certification_2024.pdf",
+      "sha256": "5e2c8ea882b6eb9f231da816052c8d7b08e657303ea384588e2dbce2c8bc4ff1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217071/98289"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217071,
+  "filed_date": "2024-01-16",
+  "read": "2026-12-10"
+}

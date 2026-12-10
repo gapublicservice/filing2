@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101780,
+      "bytes": 62778,
+      "fetched": "2026-12-10T07:23:33+00:00",
+      "name": "UNITED WAY OF THE CSRA FOR ASSIGNMENT OF THE N11 (005).docx",
+      "sha256": "7a2432879fde7ea0ec455e0d425d81734cf284f46b0f843f22629a28c5e2ca01",
+      "text": "docx",
+      "text_file": "text/220/220603/101780.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220603/101780"
+    },
+    {
+      "attachment_id": 101781,
+      "bytes": 101344,
+      "fetched": "2026-12-10T07:23:34+00:00",
+      "name": "211lettertoincludeScreven9.25.24.docx",
+      "sha256": "4371fbe05b42c9a1840d9f5c2a12c8ddda13263e2bb7749cb88f3fdc8bcc6e99",
+      "text": "docx",
+      "text_file": "text/220/220603/101781.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220603/101781"
+    },
+    {
+      "attachment_id": 101782,
+      "bytes": 190066,
+      "fetched": "2026-12-10T07:23:36+00:00",
+      "name": "Letter to PSC for UWCSRA (002).docx",
+      "sha256": "613352e723b7ef960329859b690df16e9ed59d506266df2498538956c53d9211",
+      "text": "docx",
+      "text_file": "text/220/220603/101782.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220603/101782"
+    }
+  ],
+  "dockets": [
+    4232
+  ],
+  "document_id": 220603,
+  "filed_date": "2024-12-03",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105427,
+      "bytes": 2044051,
+      "fetched": "2026-12-10T06:09:17+00:00",
+      "name": "4870_hd_atha_rd.pdf",
+      "sha256": "a202d4771f4bbee4533c4db33808814e00839841deb8ca4d3233a0739598125a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224136/105427"
+    }
+  ],
+  "dockets": [
+    56609
+  ],
+  "document_id": 224136,
+  "filed_date": "2025-10-03",
+  "read": "2026-12-10"
+}

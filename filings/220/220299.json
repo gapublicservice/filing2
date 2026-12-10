@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101474,
+      "bytes": 392537,
+      "fetched": "2026-12-10T07:31:57+00:00",
+      "name": "blueridgecommlettaccessreformbenchmarksbundlesandrateincreases0125.pdf",
+      "sha256": "239f1911cd6f6642c3f5eb51702d8245e872e99bf0a9efe27e7fbc71636c23da",
+      "text": "pdftotext",
+      "text_file": "text/220/220299/101474.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220299/101474"
+    }
+  ],
+  "dockets": [
+    32235,
+    56037
+  ],
+  "document_id": 220299,
+  "filed_date": "2024-10-30",
+  "read": "2026-12-10"
+}

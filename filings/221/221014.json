@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102196,
+      "bytes": 414476,
+      "fetched": "2026-12-10T07:13:24+00:00",
+      "name": "balsamwest_fibernet_ga_family_violence_shelter_2025_notarized.pdf",
+      "sha256": "3318ea6fed60554b1e5de4e89ec212b744854655b8a56bf305c16122bf83e89b",
+      "text": "pdftotext",
+      "text_file": "text/221/221014/102196.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221014/102196"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221014,
+  "filed_date": "2025-01-16",
+  "read": "2026-12-10"
+}

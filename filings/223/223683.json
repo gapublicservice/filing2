@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104962,
+      "bytes": 268485,
+      "fetched": "2026-12-10T06:19:06+00:00",
+      "name": "2025_etc_filing_win_ga_telephone.pdf",
+      "sha256": "db8d4398c43bd434b2baa8da0e039f60490c5b0422db5bb448645b01ae05e08e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223683/104962"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 223683,
+  "filed_date": "2025-08-15",
+  "read": "2026-12-10"
+}

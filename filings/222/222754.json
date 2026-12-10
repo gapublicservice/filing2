@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103949,
+      "bytes": 2142734,
+      "fetched": "2026-12-10T06:38:23+00:00",
+      "name": "ashburn_operator_response_form_dl24-031_signed.zip",
+      "sha256": "ff9d4f8984069b6cc97b78110ae78408b82f778f34a38c4041d71928566e7166",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222754/103949.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222754/103949"
+    }
+  ],
+  "dockets": [
+    37023
+  ],
+  "document_id": 222754,
+  "filed_date": "2025-05-21",
+  "read": "2026-12-10"
+}

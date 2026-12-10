@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102737,
+      "bytes": 158497,
+      "fetched": "2026-12-10T07:02:28+00:00",
+      "name": "Georgia Power Docket 45141 PSC 24-26358 Closed.pdf",
+      "sha256": "1a611177d64ccd03cde95e1e6484d41c36c085f0a11d000bcd9e92bc9c7c1c4e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221606/102737"
+    }
+  ],
+  "dockets": [
+    45141
+  ],
+  "document_id": 221606,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

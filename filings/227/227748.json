@@ -1,0 +1,38 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109022,
+      "bytes": 31,
+      "fetched": "2026-12-10T04:50:07+00:00",
+      "name": "Hydro Modernization Report Cover Letter PD (stamp).docx",
+      "sha256": "57e44cfae31fdc823f9defa918b7b6140be5eaa2afb47ef5f770d87ccf7b8dc9",
+      "text": "failed: BadZipFile",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227748/109022"
+    },
+    {
+      "attachment_id": 109023,
+      "bytes": 31,
+      "fetched": "2026-12-10T04:50:09+00:00",
+      "name": "dkt_42310_hydro_mod_report_6_30_26_pd.zip",
+      "sha256": "57e44cfae31fdc823f9defa918b7b6140be5eaa2afb47ef5f770d87ccf7b8dc9",
+      "text": "failed: BadZipFile",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227748/109023"
+    },
+    {
+      "attachment_id": 109025,
+      "bytes": 31,
+      "fetched": "2026-12-10T04:50:10+00:00",
+      "name": "Hydro Modernization Report Cover Letter PD (stamp).pdf",
+      "sha256": "57e44cfae31fdc823f9defa918b7b6140be5eaa2afb47ef5f770d87ccf7b8dc9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227748/109025"
+    }
+  ],
+  "dockets": [],
+  "document_id": 227748,
+  "filed_date": "1900-01-01",
+  "read": "2026-12-10"
+}

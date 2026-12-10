@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106903,
+      "bytes": 844598,
+      "fetched": "2026-12-10T05:35:08+00:00",
+      "name": "teliax_inc_contact_and_escalation_information_update.pdf",
+      "sha256": "1cc137b45f02b7072c6797123876bb01d71708cc0805aac02ffd2f6b842c359a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225643/106903"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225643,
+  "filed_date": "2026-03-02",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98996,
+      "bytes": 4604354,
+      "fetched": "2026-12-10T08:25:41+00:00",
+      "name": "dkt_2663_errata_filing_3_11_2024_pd.zip",
+      "sha256": "e5f99b54c55a05400e7ddb9f26cca5568f66578cec3770cc7b2c4e52bb0e9808",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/217/217919/98996.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217919/98996"
+    }
+  ],
+  "dockets": [
+    2663
+  ],
+  "document_id": 217919,
+  "filed_date": "2024-03-11",
+  "read": "2026-12-10"
+}

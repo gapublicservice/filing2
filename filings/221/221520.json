@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102666,
+      "bytes": 115348,
+      "fetched": "2026-12-10T07:04:14+00:00",
+      "name": "family_violence_shelter_confidentiality_affidavit_01312025.pdf",
+      "sha256": "b86e57f8cb8c92e2c8395ddd7aae846d4bdfd27145204b6b9f4e54bf3ab04c1a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221520/102666"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221520,
+  "filed_date": "2025-02-19",
+  "read": "2026-12-10"
+}

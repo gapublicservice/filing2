@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100662,
+      "bytes": 124877,
+      "fetched": "2026-12-10T07:49:07+00:00",
+      "name": "ga_leap_telecom_30_day_state_notification_2024_as_filed.pdf",
+      "sha256": "2f0e3357718881956a87f7d5278c85583379105490715b6f1bc30a98709d4bd6",
+      "text": "pdftotext",
+      "text_file": "text/219/219605/100662.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219605/100662"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 219605,
+  "filed_date": "2024-08-08",
+  "read": "2026-12-10"
+}

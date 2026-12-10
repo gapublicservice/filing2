@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107661,
+      "bytes": 638017,
+      "fetched": "2026-12-10T05:21:52+00:00",
+      "name": "dn37031-226287 JJ25-027 Camilla Comp Insp Filed 4-21-2026.pdf",
+      "sha256": "fe32e205380e3e768c3c3db8bee4e3d9f8555a5ae989f548201ca1b7075ef312",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226287/107661"
+    }
+  ],
+  "dockets": [
+    37031
+  ],
+  "document_id": 226287,
+  "filed_date": "2026-04-21",
+  "read": "2026-12-10"
+}

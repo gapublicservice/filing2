@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101102,
+      "bytes": 135200,
+      "fetched": "2026-12-10T07:39:24+00:00",
+      "name": "DN 43820 Staff's 22nd Set of DRs - RRM.docx",
+      "sha256": "341b5e2748d9107c763a26b5b934265663f5a1cefb2f606af58dba6ee84a78f8",
+      "text": "docx",
+      "text_file": "text/219/219983/101102.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219983/101102"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 219983,
+  "filed_date": "2024-09-18",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109428,
+      "bytes": 55188,
+      "fetched": "2026-12-10T04:40:55+00:00",
+      "name": "stream_georgia_gas_spe_llcs_sqm_-_2026_public_disclosure (7).zip",
+      "sha256": "3564c600a8e8894237be324dad69032affd9999c54c2dcb7b8e9c16ebc5d1db5",
+      "text": "zip (2 read)",
+      "text_file": "text/228/228265/109428.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228265/109428"
+    },
+    {
+      "attachment_id": 109435,
+      "bytes": 45191,
+      "fetched": "2026-12-10T04:40:56+00:00",
+      "name": "Stream GA SQM Cover Ltr..docx",
+      "sha256": "0ebc3d9238ea5bf908b384d1a3e7da40aa215ac646aa82e8055ec6abfc077995",
+      "text": "docx",
+      "text_file": "text/228/228265/109435.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228265/109435"
+    },
+    {
+      "attachment_id": 109436,
+      "bytes": 45400,
+      "fetched": "2026-12-10T04:40:58+00:00",
+      "name": "Stream GA SQM Cover Ltr..pdf",
+      "sha256": "cb4ba2980960afbf80711d1b417ab5a31e75951ce44ad11c96083791e28b3dd6",
+      "text": "pdftotext",
+      "text_file": "text/228/228265/109436.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228265/109436"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 228265,
+  "filed_date": "2026-09-01",
+  "read": "2026-12-10"
+}

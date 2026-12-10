@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103618,
+      "bytes": 572742,
+      "fetched": "2026-12-10T06:45:24+00:00",
+      "name": "DN37049-222443 JS24-039 Eatonton Public Awareness Insp Filed 5-1-2025.pdf",
+      "sha256": "01de445c6cc4990b0dbcdba2427de0e36b4d456f39dde1823f538865db6ec0fc",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222443/103618"
+    }
+  ],
+  "dockets": [
+    37049
+  ],
+  "document_id": 222443,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

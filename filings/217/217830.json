@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98906,
+      "bytes": 469526,
+      "fetched": "2026-12-10T08:27:40+00:00",
+      "name": "rate_schedules_2024.zip",
+      "sha256": "374e957e4181e5e80ebc1d6fb7ba315ad0105d734e017c022c4c3d3672d2cca5",
+      "text": "zip (1 read)",
+      "text_file": "text/217/217830/98906.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217830/98906"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 217830,
+  "filed_date": "2024-03-05",
+  "read": "2026-12-10"
+}

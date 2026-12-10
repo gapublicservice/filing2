@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105220,
+      "bytes": 342429,
+      "fetched": "2026-12-10T06:13:52+00:00",
+      "name": "three_notch_emc_financing_cfc_sept__2025.pdf",
+      "sha256": "53bdd8e10d1b96016eb60822b6e1a06f465413f5b6616033fb58aeb679e4e948",
+      "text": "pdftotext",
+      "text_file": "text/223/223901/105220.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223901/105220"
+    }
+  ],
+  "dockets": [
+    56507
+  ],
+  "document_id": 223901,
+  "filed_date": "2025-09-08",
+  "read": "2026-12-10"
+}

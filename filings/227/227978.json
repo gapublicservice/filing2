@@ -1,0 +1,54 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109197,
+      "bytes": 208296,
+      "fetched": "2026-12-10T04:46:04+00:00",
+      "name": "57154 CARES 2025 Certification - Joint Proposed Order-cover letter (1).docx",
+      "sha256": "327356bc042274e57ef8e75890dba5ef87c27526fc8215513b12a2704e98b990",
+      "text": "docx",
+      "text_file": "text/227/227978/109197.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227978/109197"
+    },
+    {
+      "attachment_id": 109198,
+      "bytes": 226108,
+      "fetched": "2026-12-10T04:46:06+00:00",
+      "name": "DKT 57154 CARES 2025 Certification - Joint Proposed Order.docx",
+      "sha256": "e0be771cdfad5fec7ebe9eedf422fd80d6c6a5e48fd1fb731c86dc7a41961bd1",
+      "text": "docx",
+      "text_file": "text/227/227978/109198.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227978/109198"
+    },
+    {
+      "attachment_id": 109203,
+      "bytes": 64989,
+      "fetched": "2026-12-10T04:46:07+00:00",
+      "name": "57154 CARES 2025 Certification - Joint Proposed Order-cover letter (1).pdf",
+      "sha256": "1dfbbb84360ba0d006562593a66bf9541c19a2b00d9d6ce2f33d034a51f21a72",
+      "text": "pdftotext",
+      "text_file": "text/227/227978/109203.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227978/109203"
+    },
+    {
+      "attachment_id": 109204,
+      "bytes": 160970,
+      "fetched": "2026-12-10T04:46:09+00:00",
+      "name": "DKT 57154 CARES 2025 Certification - Joint Proposed Order.pdf",
+      "sha256": "a7a29407f57df1558b3bd5970007c7df1c4a1d8e91a5cd5e9383900bb0200fbb",
+      "text": "pdftotext",
+      "text_file": "text/227/227978/109204.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227978/109204"
+    }
+  ],
+  "dockets": [
+    57154
+  ],
+  "document_id": 227978,
+  "filed_date": "2026-08-24",
+  "read": "2026-12-10"
+}

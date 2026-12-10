@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107189,
+      "bytes": 757460,
+      "fetched": "2026-12-10T05:29:17+00:00",
+      "name": "brantley_-_second_data_request-_uaf_yr_31.zip",
+      "sha256": "1252a5d0a852abc846bcd2c81236d399aa19c26ac229045740234f0498a4065d",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225903/107189.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225903/107189"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 225903,
+  "filed_date": "2026-03-18",
+  "read": "2026-12-10"
+}

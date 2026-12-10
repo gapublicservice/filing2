@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98466,
+      "bytes": 452110,
+      "fetched": "2026-12-10T08:41:26+00:00",
+      "name": "DN37090-217170 JS23-015 Thomson ClearViolLt Filed 1-24-2024.pdf",
+      "sha256": "b7fdcca60bb46b9bab4e3a8e0e8105811ec77feb57307e7f10f9b26b0a40f488",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217170/98466"
+    }
+  ],
+  "dockets": [
+    37090
+  ],
+  "document_id": 217170,
+  "filed_date": "2024-01-24",
+  "read": "2026-12-10"
+}

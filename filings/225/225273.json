@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106548,
+      "bytes": 647788,
+      "fetched": "2026-12-10T05:42:38+00:00",
+      "name": "letter_answers_to_staffs_114th_set_of_data_requests.zip",
+      "sha256": "e75d1cb344ac72497a9d2f92102d7005d1bb8af8d2155951f85273eb8fffe89d",
+      "text": "not read yet: zip (2 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/225/225273/106548.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225273/106548"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 225273,
+  "filed_date": "2026-01-30",
+  "read": "2026-12-10"
+}

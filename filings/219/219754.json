@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100870,
+      "bytes": 121860,
+      "fetched": "2026-12-10T07:45:21+00:00",
+      "name": "mansfield_power_and_gass_sqm_nopr_comments_8_24.zip",
+      "sha256": "4dd09adf4ae7d5b525960c8f852a75883fa839302ab7d8696575016e5d3d7faa",
+      "text": "zip (2 read)",
+      "text_file": "text/219/219754/100870.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219754/100870"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 219754,
+  "filed_date": "2024-08-23",
+  "read": "2026-12-10"
+}

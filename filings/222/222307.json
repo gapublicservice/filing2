@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103526,
+      "bytes": 623479,
+      "fetched": "2026-12-10T06:48:01+00:00",
+      "name": "DN37019-222307 JJ24-057 Adel Comp Insp Filed 4-17-2025.pdf",
+      "sha256": "2ef81d31237aba911996fa009ad8d048c3398e51d25edbcc62905b5eeb779661",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222307/103526"
+    }
+  ],
+  "dockets": [
+    37019
+  ],
+  "document_id": 222307,
+  "filed_date": "2025-04-17",
+  "read": "2026-12-10"
+}

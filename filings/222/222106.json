@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103266,
+      "bytes": 2148482,
+      "fetched": "2026-12-10T06:52:23+00:00",
+      "name": "revised_georgia_quarterly_update_03-2024_q3.zip",
+      "sha256": "a93f6a53934bec0bb811f4795b875c5e759d26045f93928db3858f3474a8064e",
+      "text": "zip (3 read)",
+      "text_file": "text/222/222106/103266.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222106/103266"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 222106,
+  "filed_date": "2025-03-31",
+  "read": "2026-12-10"
+}

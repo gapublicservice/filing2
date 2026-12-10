@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110281,
+      "bytes": 447526,
+      "fetched": "2026-12-10T04:10:54+00:00",
+      "name": "DN37075-229297-CW25-052 Pelham 199 insp filed 10-29-2026.pdf",
+      "sha256": "1d05b7305718a5ce4894feb7cf1e11e7ddc9f79c660455aa3f388fa6b1f9d255",
+      "text": "ocr (tesseract; 8 pages)",
+      "text_file": "text/229/229297/110281.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229297/110281"
+    }
+  ],
+  "dockets": [
+    37075
+  ],
+  "document_id": 229297,
+  "filed_date": "2026-10-29",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102081,
+      "bytes": 389922,
+      "fetched": "2026-12-10T07:16:15+00:00",
+      "name": "petition_for_waiver_of_usf_rule_for_survey_dates (1).zip",
+      "sha256": "31439e411fbb92c07f22cdf90f6e4727b073869c723ae4e6d9563352e87c7610",
+      "text": "zip (4 read)",
+      "text_file": "text/220/220900/102081.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220900/102081"
+    }
+  ],
+  "dockets": [
+    15326,
+    43510
+  ],
+  "document_id": 220900,
+  "filed_date": "2025-01-08",
+  "read": "2026-12-10"
+}

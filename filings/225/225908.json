@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107194,
+      "bytes": 872815,
+      "fetched": "2026-12-10T05:29:10+00:00",
+      "name": "glenwood_-_second_data_request_-_uaf_yr_31.zip",
+      "sha256": "bc1b71f16d8642f2dbd5b5c522821cedfd6cb93f2e08e35ad4cfc21fe32bad93",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225908/107194.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225908/107194"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 225908,
+  "filed_date": "2026-03-18",
+  "read": "2026-12-10"
+}

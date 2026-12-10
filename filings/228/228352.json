@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109599,
+      "bytes": 177299,
+      "fetched": "2026-12-10T04:36:51+00:00",
+      "name": "Call forwarding services.pdf",
+      "sha256": "2dfc40e08eb969a562f012d1afc4c09f941f8a858986593f47284e3a9626d60f",
+      "text": "ocr (tesseract; 1 pages), after pdftotext found little text",
+      "text_file": "text/228/228352/109599.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228352/109599"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 228352,
+  "filed_date": "2026-09-09",
+  "read": "2026-12-10"
+}

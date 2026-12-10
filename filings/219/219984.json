@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101103,
+      "bytes": 210906,
+      "fetched": "2026-12-10T07:39:20+00:00",
+      "name": "Georgia USF Certification Letter_2024.docx",
+      "sha256": "cb8f93a1d0db2420b0def919b537c6d54066bf648bd3187b37658aa24da1be77",
+      "text": "docx",
+      "text_file": "text/219/219984/101103.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219984/101103"
+    },
+    {
+      "attachment_id": 101104,
+      "bytes": 12640,
+      "fetched": "2026-12-10T07:39:21+00:00",
+      "name": "Georgia USF Certification Letter_Attachment_2024_final.xlsx",
+      "sha256": "e15cccc8e417585957da28225b5f975d7df01543ab3645f52aebfe809ef47447",
+      "text": "xlsx",
+      "text_file": "text/219/219984/101104.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219984/101104"
+    },
+    {
+      "attachment_id": 101445,
+      "bytes": 1014733,
+      "fetched": "2026-12-10T07:39:23+00:00",
+      "name": "Georgia USF Certification Letter_2024.pdf",
+      "sha256": "66f1e07104f6695ee11864497a51367138162efeb1ca205f6b4e89b40913c1a1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219984/101445"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219984,
+  "filed_date": "2024-09-18",
+  "read": "2026-12-10"
+}

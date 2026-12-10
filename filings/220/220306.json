@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101481,
+      "bytes": 200476,
+      "fetched": "2026-12-10T07:31:47+00:00",
+      "name": "amerimex_communications_corp__dba_safetynet_wire_etc_quarterly_lifeline_non-usage_report_6-2024.pdf",
+      "sha256": "1b84a188f746aa45ceb8d4cef7f858e97ade71ac0096f208ecc7574088d90b3a",
+      "text": "pdftotext",
+      "text_file": "text/220/220306/101481.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220306/101481"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 220306,
+  "filed_date": "2024-10-30",
+  "read": "2026-12-10"
+}

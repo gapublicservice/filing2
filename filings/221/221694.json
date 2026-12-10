@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102871,
+      "bytes": 843039,
+      "fetched": "2026-12-10T07:00:17+00:00",
+      "name": "DN37093-221694 RS24-009 Tri-County 199 Inspection Filed 3-5-2025.pdf",
+      "sha256": "aaea9219c6aee0d6cf58fd5fa07e5a8c4d4c5c9dfba24958e0b6ca685ee1c37a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221694/102871"
+    }
+  ],
+  "dockets": [
+    37093
+  ],
+  "document_id": 221694,
+  "filed_date": "2025-03-05",
+  "read": "2026-12-10"
+}

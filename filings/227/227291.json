@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108529,
+      "bytes": 4432989,
+      "fetched": "2026-12-10T05:00:05+00:00",
+      "name": "blue_stream_clec_application_-_ga_redacted_compiled_and_executed.pdf",
+      "sha256": "f8425741425fb807ad4798c0e08060030fc53339a10c4904ca6b1f90cd9944a1",
+      "text": "pdftotext",
+      "text_file": "text/227/227291/108529.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227291/108529"
+    }
+  ],
+  "dockets": [
+    57257
+  ],
+  "document_id": 227291,
+  "filed_date": "2026-07-20",
+  "read": "2026-12-10"
+}

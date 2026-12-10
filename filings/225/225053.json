@@ -1,0 +1,33 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106332,
+      "bytes": 207612,
+      "fetched": "2026-12-10T05:46:59+00:00",
+      "name": "2026Chairman and Committee Assignment Order.docx",
+      "sha256": "5fd6ad876e9a16673519b71c5ca496846a6f2bf17949d6f0d220bc06be41155c",
+      "text": "docx",
+      "text_file": "text/225/225053/106332.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225053/106332"
+    },
+    {
+      "attachment_id": 106333,
+      "bytes": 421180,
+      "fetched": "2026-12-10T05:47:01+00:00",
+      "name": "225053(f).pdf",
+      "sha256": "80c41224ebfea68dfbbd08a38eef78bccca76cc7f0bda0e608a837dddc8588bd",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225053/106333"
+    }
+  ],
+  "dockets": [
+    1,
+    2,
+    3
+  ],
+  "document_id": 225053,
+  "filed_date": "2026-01-12",
+  "read": "2026-12-10"
+}

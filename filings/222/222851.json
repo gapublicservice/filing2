@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104073,
+      "bytes": 2519176,
+      "fetched": "2026-12-10T06:36:15+00:00",
+      "name": "ga-tftovvi-notice-53025.pdf",
+      "sha256": "66f8635c266a25dcd4c8e0283031b4f3e3d676c3aad6b21b1493398b3b85c41f",
+      "text": "pdftotext",
+      "text_file": "text/222/222851/104073.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222851/104073"
+    }
+  ],
+  "dockets": [
+    26282
+  ],
+  "document_id": 222851,
+  "filed_date": "2025-05-30",
+  "read": "2026-12-10"
+}

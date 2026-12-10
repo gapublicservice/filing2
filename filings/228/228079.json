@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109229,
+      "bytes": 62706,
+      "fetched": "2026-12-10T04:45:09+00:00",
+      "name": "corrected_scana_-_dn_55356_-_p_18_1_3_-_23rd_usf_disbursement.zip",
+      "sha256": "f99e3dcec228f8d335b05bcbc523a08e9582cc9d45fe1cd56af16d62852aae20",
+      "text": "zip (3 read)",
+      "text_file": "text/228/228079/109229.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228079/109229"
+    },
+    {
+      "attachment_id": 109246,
+      "bytes": 46946,
+      "fetched": "2026-12-10T04:45:10+00:00",
+      "name": "Filing Letter - SCANA - DN 55356 - P 18.1(3) - 23rd Req Disbursement.docx",
+      "sha256": "8ac4c4d33f72bc0cda4a00c9e0e16f68bd099d3a71883042ea2b8a1973498877",
+      "text": "docx",
+      "text_file": "text/228/228079/109246.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228079/109246"
+    },
+    {
+      "attachment_id": 109247,
+      "bytes": 60898,
+      "fetched": "2026-12-10T04:45:12+00:00",
+      "name": "Filing Letter - SCANA - DN 55356 - P 18.1(3) - 23rd Req Disbursement.pdf",
+      "sha256": "38dee83f4263a7c4a54cf3a1d30bc93b9512c767096a278672b3fa08c5383cf0",
+      "text": "pdftotext",
+      "text_file": "text/228/228079/109247.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228079/109247"
+    }
+  ],
+  "dockets": [
+    55356
+  ],
+  "document_id": 228079,
+  "filed_date": "2026-08-25",
+  "read": "2026-12-10"
+}

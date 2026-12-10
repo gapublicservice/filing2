@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101476,
+      "bytes": 300381,
+      "fetched": "2026-12-10T07:31:54+00:00",
+      "name": "nbgcommlettaccessreformbenchmarksbundlesandrateincreases0125.pdf",
+      "sha256": "f0b74d5ac905bcd3e6e56bd6eae8b8dbf9a6a91b9a782e3cd79d8b239f85bbaf",
+      "text": "pdftotext",
+      "text_file": "text/220/220301/101476.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220301/101476"
+    }
+  ],
+  "dockets": [
+    32235,
+    56039
+  ],
+  "document_id": 220301,
+  "filed_date": "2024-10-30",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108633,
+      "bytes": 330152,
+      "fetched": "2026-12-10T04:59:10+00:00",
+      "name": "2026-07_27_letter_and_request_for_subpoenas_five_docket_55973.pdf",
+      "sha256": "d84d488091cd2972756f141bbc4f74e322a6e4a4536ba61cd5da285b30006138",
+      "text": "pdftotext",
+      "text_file": "text/227/227351/108633.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227351/108633"
+    }
+  ],
+  "dockets": [
+    55973
+  ],
+  "document_id": 227351,
+  "filed_date": "2026-07-28",
+  "read": "2026-12-10"
+}

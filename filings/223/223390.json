@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104615,
+      "bytes": 373548,
+      "fetched": "2026-12-10T06:25:05+00:00",
+      "name": "docket_43510_2nd_updated_wheeler_phase_3_noc_07152025.zip",
+      "sha256": "5df3fb4c077e241a2c4cc06337272c2d626d30f17de3de112533c4b2632f80cf",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/223/223390/104615.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223390/104615"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 223390,
+  "filed_date": "2025-07-16",
+  "read": "2026-12-10"
+}

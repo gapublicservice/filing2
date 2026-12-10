@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107986,
+      "bytes": 704799,
+      "fetched": "2026-12-10T05:12:56+00:00",
+      "name": "pineland_year_31_final_public.zip",
+      "sha256": "da783f009cb4aaf1e28ffae6c59a35e468e0976d124f28e0a1e7e991368bef95",
+      "text": "not read yet: zip (1 read; 3 not read: 3 scanned PDF, OCR time used up)",
+      "text_file": "text/226/226732/107986.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226732/107986"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 226732,
+  "filed_date": "2026-05-27",
+  "read": "2026-12-10"
+}

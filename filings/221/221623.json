@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102789,
+      "bytes": 574697,
+      "fetched": "2026-12-10T07:02:02+00:00",
+      "name": "DN37092-221623 RS24-029 Toccoa 199 Insp Filed 2-27-2025.pdf",
+      "sha256": "2df4b03fca7b63d79d3c96eb3256139e82c9ce8cb809fb24d71d69b4c5346b42",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221623/102789"
+    }
+  ],
+  "dockets": [
+    37092
+  ],
+  "document_id": 221623,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

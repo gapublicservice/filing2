@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106972,
+      "bytes": 474844,
+      "fetched": "2026-12-10T05:34:36+00:00",
+      "name": "DN44683-225665 JB25-039 Thomaston Housing Auth Ins Rpt Filed 3-3-2026.pdf",
+      "sha256": "bc4c17a61062fe948f421bae506bdd943513fc411c360fc53820e4ed6a0013f2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225665/106972"
+    }
+  ],
+  "dockets": [
+    44683
+  ],
+  "document_id": 225665,
+  "filed_date": "2026-03-03",
+  "read": "2026-12-10"
+}

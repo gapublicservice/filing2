@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105449,
+      "bytes": 137549,
+      "fetched": "2026-12-10T06:08:47+00:00",
+      "name": "dkt_4822_2025_short_term_needs_letter.zip",
+      "sha256": "02a78ca36ebe68092288c27f89ae0e47e7da6da1f49cdf2b10e4a16995fb77bc",
+      "text": "zip (2 read)",
+      "text_file": "text/224/224157/105449.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224157/105449"
+    }
+  ],
+  "dockets": [
+    4822,
+    16573
+  ],
+  "document_id": 224157,
+  "filed_date": "2025-10-06",
+  "read": "2026-12-10"
+}

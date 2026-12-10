@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101827,
+      "bytes": 392360,
+      "fetched": "2026-12-10T07:22:36+00:00",
+      "name": "bowman_motion_for_reconsideration_final_2.zip",
+      "sha256": "8c3d2908c1e1fc6fa4309208ca66660636319f6b7d8f271546851f5a38ce4cda",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/220/220639/101827.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220639/101827"
+    }
+  ],
+  "dockets": [
+    4822
+  ],
+  "document_id": 220639,
+  "filed_date": "2024-12-06",
+  "read": "2026-12-10"
+}

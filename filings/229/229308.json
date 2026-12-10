@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110184,
+      "bytes": 58161,
+      "fetched": "2026-12-10T04:07:39+00:00",
+      "name": "2025 ESS Resources RFP - Docket No. 56139 - Transmittal Letter of Thirteenth Revised Bid Team List Filing.docx",
+      "sha256": "b33cbdfe077d612e9173a6b0c08af947f376757132f7c2e5b16b3e8a8bcaf2ea",
+      "text": "docx",
+      "text_file": "text/229/229308/110184.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229308/110184"
+    },
+    {
+      "attachment_id": 110185,
+      "bytes": 325601,
+      "fetched": "2026-12-10T04:07:41+00:00",
+      "name": "2025 ESS Resources RFP - Docket No. 56139 - Transmittal Letter of Thirteenth Revised Bid Team List Filing.pdf",
+      "sha256": "b4f67c411d4ae9366f66597dabcce77ea1045795a91aaac3eb9419df4a8e84ad",
+      "text": "pdftotext",
+      "text_file": "text/229/229308/110185.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229308/110185"
+    }
+  ],
+  "dockets": [
+    56139
+  ],
+  "document_id": 229308,
+  "filed_date": "2026-10-29",
+  "read": "2026-12-10"
+}

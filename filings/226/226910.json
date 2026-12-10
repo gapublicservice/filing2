@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108253,
+      "bytes": 70144,
+      "fetched": "2026-12-10T05:08:43+00:00",
+      "name": "57080 Hyperlink Infrastructure LLC 06-17-26.doc",
+      "sha256": "2c3bb639285b3ee2aefc087514f6fe6c6aa79d4d9b83fb9256326000187b0cd1",
+      "text": "doc (antiword)",
+      "text_file": "text/226/226910/108253.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226910/108253"
+    },
+    {
+      "attachment_id": 108254,
+      "bytes": 1457375,
+      "fetched": "2026-12-10T05:08:45+00:00",
+      "name": "226910.pdf",
+      "sha256": "97c4760b4828086d5bacf5f43ad16ce9bd88a0075d2a85f81d42d042cc90c0b3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226910/108254"
+    }
+  ],
+  "dockets": [
+    57080
+  ],
+  "document_id": 226910,
+  "filed_date": "2026-06-17",
+  "read": "2026-12-10"
+}

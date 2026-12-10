@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109218,
+      "bytes": 276544,
+      "fetched": "2026-12-10T04:45:36+00:00",
+      "name": "dkt_2663_oper_report_jul_2026_pd.zip",
+      "sha256": "df054e73dd4412dc07f15c74bc3c3e877ed4cdf230c1290565ddd5f4020b12ab",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/228/228070/109218.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228070/109218"
+    },
+    {
+      "attachment_id": 109222,
+      "bytes": 33854,
+      "fetched": "2026-12-10T04:45:37+00:00",
+      "name": "Operating Rpt Cover Ltrh PD (stamp).docx",
+      "sha256": "10f10643acbf1ef7f5d31983e8f92f39ac6c022b70df7315d7a15760d78f891a",
+      "text": "docx",
+      "text_file": "text/228/228070/109222.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228070/109222"
+    },
+    {
+      "attachment_id": 109223,
+      "bytes": 34257,
+      "fetched": "2026-12-10T04:45:39+00:00",
+      "name": "Operating Rpt Cover Ltrh PD (stamp).pdf",
+      "sha256": "d3b5029d1fa8d0a26b9737d64892f291d95964337799830f56dadc09f7a36f6b",
+      "text": "pdftotext",
+      "text_file": "text/228/228070/109223.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228070/109223"
+    }
+  ],
+  "dockets": [
+    2663
+  ],
+  "document_id": 228070,
+  "filed_date": "2026-08-25",
+  "read": "2026-12-10"
+}

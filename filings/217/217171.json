@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98465,
+      "bytes": 479153,
+      "fetched": "2026-12-10T08:41:24+00:00",
+      "name": "DN37019-217171 AT23-016 Adel NoViol Filed 1-24-2024.pdf",
+      "sha256": "6b39e13ad9c148ef6d8ff674454c2944be204fabe84c6de3acc7f2787a2ada06",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217171/98465"
+    }
+  ],
+  "dockets": [
+    37019
+  ],
+  "document_id": 217171,
+  "filed_date": "2024-01-24",
+  "read": "2026-12-10"
+}

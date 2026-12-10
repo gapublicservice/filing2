@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104377,
+      "bytes": 33105,
+      "fetched": "2026-12-10T06:30:25+00:00",
+      "name": "dkt_55763_winter_27_28_bess_rfp_fee_cover_letter.docx",
+      "sha256": "34a3979fb12786531fe3054293ce1999a8b75bfa6af1ea522b890599e1a1c5f3",
+      "text": "docx",
+      "text_file": "text/223/223137/104377.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223137/104377"
+    }
+  ],
+  "dockets": [
+    55763
+  ],
+  "document_id": 223137,
+  "filed_date": "2025-06-26",
+  "read": "2026-12-10"
+}

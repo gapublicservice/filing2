@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102887,
+      "bytes": 35903,
+      "fetched": "2026-12-10T06:59:02+00:00",
+      "name": "atc_outdoor_das_llc_ga_contact_and_escalation_information_update-clec_ilec.pdf",
+      "sha256": "52c2ac8dcf8f5af7dbdf96f8cc2f6bcddc2dd84389422dcec50fa7e942144753",
+      "text": "pdftotext",
+      "text_file": "text/221/221753/102887.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221753/102887"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221753,
+  "filed_date": "2025-03-07",
+  "read": "2026-12-10"
+}

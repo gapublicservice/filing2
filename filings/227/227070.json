@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108354,
+      "bytes": 217844,
+      "fetched": "2026-12-10T05:05:07+00:00",
+      "name": "docket_18437_annual_benchmarking_study_06302026.zip",
+      "sha256": "602c0ba4850f43dc2023accf2d70c6c9364b94fee03b25ef085cb30a6461832b",
+      "text": "zip (1 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/227/227070/108354.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227070/108354"
+    }
+  ],
+  "dockets": [
+    18437
+  ],
+  "document_id": 227070,
+  "filed_date": "2026-06-30",
+  "read": "2026-12-10"
+}

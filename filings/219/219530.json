@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100588,
+      "bytes": 41410,
+      "fetched": "2026-12-10T07:50:54+00:00",
+      "name": "14675 Constellation 102nd Set 08.02. 2024.docx",
+      "sha256": "9bac391630f6dbfc3fc6fea5e611e3c6819537201067e3dea4b3019d20456112",
+      "text": "docx",
+      "text_file": "text/219/219530/100588.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219530/100588"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 219530,
+  "filed_date": "2024-08-02",
+  "read": "2026-12-10"
+}

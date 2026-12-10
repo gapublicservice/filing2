@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109255,
+      "bytes": 268288,
+      "fetched": "2026-12-10T04:44:43+00:00",
+      "name": "operator_response_form_-_statesboro_082426_1_1.pdf",
+      "sha256": "6ac85b5995383591b1ece2cee9c168fae1335664d8e436b4d410a106a048499b",
+      "text": "pdftotext",
+      "text_file": "text/228/228098/109255.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228098/109255"
+    }
+  ],
+  "dockets": [
+    37083
+  ],
+  "document_id": 228098,
+  "filed_date": "2026-08-25",
+  "read": "2026-12-10"
+}

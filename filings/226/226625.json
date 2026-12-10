@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107883,
+      "bytes": 124098,
+      "fetched": "2026-12-10T05:15:29+00:00",
+      "name": "gapsc_docket_37039_document_226404_-_jj25-060_-_operator_qualification_inspection_response.pdf",
+      "sha256": "7ee4ffc58bcc3cb40d9dd83a2437d0d5146dd39a3e9f50d1394ec8855711194f",
+      "text": "pdftotext",
+      "text_file": "text/226/226625/107883.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226625/107883"
+    }
+  ],
+  "dockets": [
+    37039
+  ],
+  "document_id": 226625,
+  "filed_date": "2026-05-15",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110096,
+      "bytes": 1446518,
+      "fetched": "2026-12-10T04:14:48+00:00",
+      "name": "2026-10-19_brpi_-_lingo_-_ymax_-_financing_application.zip",
+      "sha256": "f71d5cbfd7f2994cbc71679bb07fe3c9dd226e1c4bd40e9b856e2fc15f271c5e",
+      "text": "zip (2 read)",
+      "text_file": "text/229/229184/110096.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229184/110096"
+    }
+  ],
+  "dockets": [
+    22635,
+    33697
+  ],
+  "document_id": 229184,
+  "filed_date": "2026-10-19",
+  "read": "2026-12-10"
+}

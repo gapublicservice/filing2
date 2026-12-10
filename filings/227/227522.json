@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108800,
+      "bytes": 6315215,
+      "fetched": "2026-12-10T04:55:04+00:00",
+      "name": "selective_meter_test_report_2026.zip",
+      "sha256": "e83bd8dad09d4d003b4dac24d8a768fab3d210a0cf5ec468b2cfb58b75467d49",
+      "text": "zip (4 read)",
+      "text_file": "text/227/227522/108800.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227522/108800"
+    },
+    {
+      "attachment_id": 108811,
+      "bytes": 41011,
+      "fetched": "2026-12-10T04:55:05+00:00",
+      "name": "2026 Selective Meter Cover Letter (2).pdf",
+      "sha256": "a8c7fe2a35b039ab15458f2f2805b7c52206eda218d35bb1400b866348bf791a",
+      "text": "pdftotext",
+      "text_file": "text/227/227522/108811.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227522/108811"
+    },
+    {
+      "attachment_id": 108812,
+      "bytes": 33280,
+      "fetched": "2026-12-10T04:55:07+00:00",
+      "name": "2026 Selective Meter Cover Letter (2).docx",
+      "sha256": "6111645ac6c794648b7e32e6084bddf3b1abeb6b863fd12c40d42171235b2558",
+      "text": "docx",
+      "text_file": "text/227/227522/108812.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227522/108812"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 227522,
+  "filed_date": "2026-08-07",
+  "read": "2026-12-10"
+}

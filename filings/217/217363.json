@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98544,
+      "bytes": 337676,
+      "fetched": "2026-12-10T08:36:52+00:00",
+      "name": "ga_uaf_summary_2021-2023-2524_-_public_disclosure_2-7.pdf",
+      "sha256": "07844c0786800467c40b4c9e44a7ed144a7fb68d3ee7bb91d4e87ecd893fad41",
+      "text": "pdftotext",
+      "text_file": "text/217/217363/98544.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217363/98544"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 217363,
+  "filed_date": "2024-02-07",
+  "read": "2026-12-10"
+}

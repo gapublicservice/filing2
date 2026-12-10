@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104590,
+      "bytes": 1269376,
+      "fetched": "2026-12-10T06:25:51+00:00",
+      "name": "i-wireless_llc_-_etc_quarterly_lifeline_non-usage_report_2025.pdf",
+      "sha256": "b4541bae414d32601188a3317e75f8de150f3430591161ab3bd218afae8d250a",
+      "text": "pdftotext",
+      "text_file": "text/223/223361/104590.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223361/104590"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 223361,
+  "filed_date": "2025-07-15",
+  "read": "2026-12-10"
+}

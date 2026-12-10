@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109135,
+      "bytes": 1001650,
+      "fetched": "2026-12-10T04:49:47+00:00",
+      "name": "docket_4167_annual_erc_report_08172026.pdf",
+      "sha256": "423c8a9269c7556b93a16cec8a14ba2fe2cf5208145536c7c6368a7f2c568b57",
+      "text": "pdftotext",
+      "text_file": "text/227/227772/109135.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227772/109135"
+    }
+  ],
+  "dockets": [
+    4167
+  ],
+  "document_id": 227772,
+  "filed_date": "2026-08-17",
+  "read": "2026-12-10"
+}

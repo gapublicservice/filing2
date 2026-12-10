@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99699,
+      "bytes": 1910437,
+      "fetched": "2026-12-10T08:11:22+00:00",
+      "name": "public_iq_fiber_-_georgia_ga_clec_application_final.pdf",
+      "sha256": "39ec1983be0a2a3467775a60e16fff3f60e01f99984fd21b46a2914840ee1c55",
+      "text": "pdftotext",
+      "text_file": "text/218/218615/99699.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218615/99699"
+    }
+  ],
+  "dockets": [
+    55770
+  ],
+  "document_id": 218615,
+  "filed_date": "2024-05-09",
+  "read": "2026-12-10"
+}

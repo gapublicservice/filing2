@@ -1,0 +1,54 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108876,
+      "bytes": 509754,
+      "fetched": "2026-12-10T04:53:43+00:00",
+      "name": "pd_-_july_2026_-_sqm_-_july_2026.zip",
+      "sha256": "a5932033c331e355b5fdbd2f279b8e505f1ce9bb92d805aa17d2e44f1056e823",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/227/227578/108876.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227578/108876"
+    },
+    {
+      "attachment_id": 108877,
+      "bytes": 634134,
+      "fetched": "2026-12-10T04:53:45+00:00",
+      "name": "Letter July 2026 - SQM (1).docx",
+      "sha256": "31016db1ecb464e1aad95c7844a09e74816799c3ede5e518e6b16b22491d2ca4",
+      "text": "docx",
+      "text_file": "text/227/227578/108877.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227578/108877"
+    },
+    {
+      "attachment_id": 108878,
+      "bytes": 661731,
+      "fetched": "2026-12-10T04:53:46+00:00",
+      "name": "Letter July 2026 - SQM (1).pdf",
+      "sha256": "e51efacd8fbac15201ee0863bdfc1b34ff3858e8feea4f72eeec9b61e57af1ab",
+      "text": "pdftotext",
+      "text_file": "text/227/227578/108878.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227578/108878"
+    },
+    {
+      "attachment_id": 109475,
+      "bytes": 634134,
+      "fetched": "2026-12-10T04:53:48+00:00",
+      "name": "LetterJuly2026 - SQM.docx",
+      "sha256": "31016db1ecb464e1aad95c7844a09e74816799c3ede5e518e6b16b22491d2ca4",
+      "text": "docx",
+      "text_file": "text/227/227578/109475.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227578/109475"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 227578,
+  "filed_date": "2026-08-12",
+  "read": "2026-12-10"
+}

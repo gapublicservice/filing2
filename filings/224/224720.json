@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105963,
+      "bytes": 220110,
+      "fetched": "2026-12-10T05:55:31+00:00",
+      "name": "55952 - CARES 2025 RFP - Bid Refresh Order.docx",
+      "sha256": "c1cf799a562eeb83903e559e9a65361b6d835b9d403d4df43ee790bad7972f70",
+      "text": "docx",
+      "text_file": "text/224/224720/105963.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224720/105963"
+    },
+    {
+      "attachment_id": 105964,
+      "bytes": 1074530,
+      "fetched": "2026-12-10T05:55:33+00:00",
+      "name": "224720.pdf",
+      "sha256": "db92ebe5565d858440db9598f02b3eb36dbfdd8fa3f9d34e584b0a73f40b4684",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224720/105964"
+    }
+  ],
+  "dockets": [
+    55952
+  ],
+  "document_id": 224720,
+  "filed_date": "2025-12-04",
+  "read": "2026-12-10"
+}

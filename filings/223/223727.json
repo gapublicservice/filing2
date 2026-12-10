@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105008,
+      "bytes": 126976,
+      "fetched": "2026-12-10T06:18:03+00:00",
+      "name": "DN 42953 Staff's 22nd Set of DRs - 6-months ending June 2025 CENNAT.doc",
+      "sha256": "ecc8debe67c7370b5b5bcfeee48404671242857e51cbb8ec2e742cb798c82514",
+      "text": "doc (antiword)",
+      "text_file": "text/223/223727/105008.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223727/105008"
+    }
+  ],
+  "dockets": [
+    42953
+  ],
+  "document_id": 223727,
+  "filed_date": "2025-08-18",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108759,
+      "bytes": 230455,
+      "fetched": "2026-12-10T04:55:57+00:00",
+      "name": "dkt_3382_fcr_over_under_jun_2026_pd_errata.zip",
+      "sha256": "28356fd3c9e32e4b3cea1d708cef1c2100c9ff8c40b2c60569337217caa892ac",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/227/227498/108759.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227498/108759"
+    }
+  ],
+  "dockets": [
+    3382
+  ],
+  "document_id": 227498,
+  "filed_date": "2026-08-06",
+  "read": "2026-12-10"
+}

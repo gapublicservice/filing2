@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109193,
+      "bytes": 601286,
+      "fetched": "2026-12-10T04:46:13+00:00",
+      "name": "city_of_colquitt_-_etc_affidavit_8-24-2026.pdf",
+      "sha256": "8d81de3e45090a0f8b54c84f816bd26e26cc2baa06a7ea3a4755ca946c4317ac",
+      "text": "pdftotext",
+      "text_file": "text/227/227975/109193.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227975/109193"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 227975,
+  "filed_date": "2026-08-24",
+  "read": "2026-12-10"
+}

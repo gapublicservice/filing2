@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110163,
+      "bytes": 890064,
+      "fetched": "2026-12-10T04:12:30+00:00",
+      "name": "att_ga_and_onvoy_filed.pdf",
+      "sha256": "b77cb73e987ab6a42ef9fa155a99f8203c2bd5796093258c6d3c72c2ec8ac11c",
+      "text": "pdftotext",
+      "text_file": "text/229/229270/110163.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229270/110163"
+    }
+  ],
+  "dockets": [
+    38822
+  ],
+  "document_id": 229270,
+  "filed_date": "2026-10-27",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108497,
+      "bytes": 436427,
+      "fetched": "2026-12-10T05:00:53+00:00",
+      "name": "docket_12898_seasonal_rate_report_07152026.zip",
+      "sha256": "3817faedd9c1e1112e539dafbab57800e56c7803c5f8f9affa21b8e706195d30",
+      "text": "zip (2 read; 1 not read: 1 .xls)",
+      "text_file": "text/227/227253/108497.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227253/108497"
+    }
+  ],
+  "dockets": [
+    12898
+  ],
+  "document_id": 227253,
+  "filed_date": "2026-07-15",
+  "read": "2026-12-10"
+}

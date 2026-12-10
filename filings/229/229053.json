@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109969,
+      "bytes": 52469,
+      "fetched": "2026-12-10T04:18:25+00:00",
+      "name": "QTR 2_Quarterly Pricing Data Request_47th DR_Cover Letter.docx",
+      "sha256": "4523fbb429e6159315e3e8bccb02783f5f55421324ac65b045b68f22a4a5993c",
+      "text": "docx",
+      "text_file": "text/229/229053/109969.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229053/109969"
+    },
+    {
+      "attachment_id": 109970,
+      "bytes": 216435,
+      "fetched": "2026-12-10T04:18:26+00:00",
+      "name": "QTR 2_Quarterly Pricing Data Request_47th DR_Public Disclosure.pdf",
+      "sha256": "712e85cd14a5f1f8cad32762e9a00b29431ee7c4c50420f94066222c7b3cbc3e",
+      "text": "pdftotext",
+      "text_file": "text/229/229053/109970.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229053/109970"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 229053,
+  "filed_date": "2026-10-06",
+  "read": "2026-12-10"
+}

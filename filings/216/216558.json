@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98074,
+      "bytes": 109110,
+      "fetched": "2026-12-10T08:56:40+00:00",
+      "name": "Waverly Hall - Docket 32235 HB 168 Local Rate Increase Compliance Filing 12-1-23.zip",
+      "sha256": "7f279e6aeeebd4d886c506bb312ab84536686f08ad0e88360ada678ce6d7962f",
+      "text": "zip (2 read)",
+      "text_file": "text/216/216558/98074.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216558/98074"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 216558,
+  "filed_date": "2023-12-01",
+  "read": "2026-12-10"
+}

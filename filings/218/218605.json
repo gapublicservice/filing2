@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99677,
+      "bytes": 70656,
+      "fetched": "2026-12-10T08:11:42+00:00",
+      "name": "55725 Cablevision Lightpath LLC 5-7-24.doc",
+      "sha256": "83f8cc5e5a759bfcc0dc821a27f716a8e3588cfbb5fe990571cdf4085aa66c85",
+      "text": "doc (antiword)",
+      "text_file": "text/218/218605/99677.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218605/99677"
+    },
+    {
+      "attachment_id": 99678,
+      "bytes": 1441845,
+      "fetched": "2026-12-10T08:11:43+00:00",
+      "name": "218605.pdf",
+      "sha256": "f70e21a14c03e49e3c212a432137305eb963f016b6fdb82938c8b63614ca8a84",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218605/99678"
+    }
+  ],
+  "dockets": [
+    55725
+  ],
+  "document_id": 218605,
+  "filed_date": "2024-05-08",
+  "read": "2026-12-10"
+}

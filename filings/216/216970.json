@@ -1,0 +1,24 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98196,
+      "bytes": 269869,
+      "fetched": "2026-12-10T08:44:54+00:00",
+      "name": "proposed_order_-_hall_cwsp_and_gwinnett_cwsp.zip",
+      "sha256": "0d01b7ed5bc04cd8e17bd4ba131ceb7204d33cd671e563d2ed6b7d5e8b590679",
+      "text": "zip (3 read)",
+      "text_file": "text/216/216970/98196.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216970/98196"
+    }
+  ],
+  "dockets": [
+    29330,
+    29331,
+    30706,
+    30707
+  ],
+  "document_id": 216970,
+  "filed_date": "2024-01-08",
+  "read": "2026-12-10"
+}

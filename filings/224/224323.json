@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105610,
+      "bytes": 70144,
+      "fetched": "2026-12-10T06:04:50+00:00",
+      "name": "56586 Wire 3 LLC 10-21-2025.doc",
+      "sha256": "70f6895782fb018f59ba27b0776594183d6a789daf6904cd3f4ae44197edfd49",
+      "text": "doc (antiword)",
+      "text_file": "text/224/224323/105610.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224323/105610"
+    },
+    {
+      "attachment_id": 105611,
+      "bytes": 1440558,
+      "fetched": "2026-12-10T06:04:51+00:00",
+      "name": "224323.pdf",
+      "sha256": "19d0afd40464abb5b17fbee1d2423e28db7be93feed78fe1682752154112fdc2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224323/105611"
+    }
+  ],
+  "dockets": [
+    56586
+  ],
+  "document_id": 224323,
+  "filed_date": "2025-10-22",
+  "read": "2026-12-10"
+}

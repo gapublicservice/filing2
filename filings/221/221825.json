@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102952,
+      "bytes": 5305244,
+      "fetched": "2026-12-10T06:57:42+00:00",
+      "name": "response_to_58th_set_of_dr_-_dn_15727_-_mar14_2025.pdf",
+      "sha256": "1bcb8b747a86adfefaae54c7bce23ea5e3990a9f4e52b5cd8a20b716e247f628",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221825/102952"
+    }
+  ],
+  "dockets": [
+    15727
+  ],
+  "document_id": 221825,
+  "filed_date": "2025-03-14",
+  "read": "2026-12-10"
+}

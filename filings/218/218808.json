@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99872,
+      "bytes": 207981,
+      "fetched": "2026-12-10T08:07:19+00:00",
+      "name": "Dockets 5750 and 5915 Securus Technologies Tariff Revisions Order May 21 2024.docx",
+      "sha256": "ab57148c82a71ca4517664469ed845e3de4503ba7e89814f1bc3c7bd9bd38dae",
+      "text": "docx",
+      "text_file": "text/218/218808/99872.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218808/99872"
+    },
+    {
+      "attachment_id": 99873,
+      "bytes": 294789,
+      "fetched": "2026-12-10T08:07:20+00:00",
+      "name": "218808.pdf",
+      "sha256": "13304f31022196698faeb810157da8dcc0aebba6b8d3c18ac586e07d9c8c00f3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218808/99873"
+    }
+  ],
+  "dockets": [
+    5750,
+    5915
+  ],
+  "document_id": 218808,
+  "filed_date": "2024-05-24",
+  "read": "2026-12-10"
+}

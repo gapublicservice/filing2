@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102256,
+      "bytes": 812938,
+      "fetched": "2026-12-10T07:12:05+00:00",
+      "name": "2025_family_violence_shelter_affidavits_cces_and_ccfl_final_submitted.pdf",
+      "sha256": "e1c7d239157f252d908d252c2af3fb241f8ff8660d236e26f2df895b78767a29",
+      "text": "pdftotext",
+      "text_file": "text/221/221072/102256.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221072/102256"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221072,
+  "filed_date": "2025-01-22",
+  "read": "2026-12-10"
+}

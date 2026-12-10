@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99694,
+      "bytes": 1569208,
+      "fetched": "2026-12-10T08:11:21+00:00",
+      "name": "public_iq_fiber_-_georgia_ga_ixc_application_final.pdf",
+      "sha256": "2d6a871792a485311d873c34918fa19022da2f78d0faa59bfa3ac23243161628",
+      "text": "pdftotext",
+      "text_file": "text/218/218616/99694.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218616/99694"
+    }
+  ],
+  "dockets": [
+    55771
+  ],
+  "document_id": 218616,
+  "filed_date": "2024-05-09",
+  "read": "2026-12-10"
+}

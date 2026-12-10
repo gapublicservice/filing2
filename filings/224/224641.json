@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105900,
+      "bytes": 133820,
+      "fetched": "2026-12-10T05:57:25+00:00",
+      "name": "pembroke_-_docket_32235_hb_168_local_rate_increase_compliance_filing_2025.zip",
+      "sha256": "a6a53b94a8e91132d3c5ba19cf66418948b87ad11cfb644805e10d5c105cebf8",
+      "text": "zip (2 read)",
+      "text_file": "text/224/224641/105900.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224641/105900"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 224641,
+  "filed_date": "2025-11-25",
+  "read": "2026-12-10"
+}

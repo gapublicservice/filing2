@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97535,
+      "bytes": 165699,
+      "fetched": "2026-12-10T09:01:43+00:00",
+      "name": "30_day_voip_submission_ga_moticello.pdf",
+      "sha256": "049d0719e86bcb6fcc1d0df81c7ac24d79facf19b04d530170662c501bfe2778",
+      "text": "pdftotext",
+      "text_file": "text/216/216337/97535.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216337/97535"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 216337,
+  "filed_date": "2023-11-13",
+  "read": "2026-12-10"
+}

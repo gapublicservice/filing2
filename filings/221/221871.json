@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102997,
+      "bytes": 208015,
+      "fetched": "2026-12-10T06:57:00+00:00",
+      "name": "8180 Global Crossing Local Services Inc 03-18-25.docx",
+      "sha256": "42ffadc55952af3e5d7e16aa6ecb3de06f852c4a0d0f8d833f8a2cfa444add8a",
+      "text": "docx",
+      "text_file": "text/221/221871/102997.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221871/102997"
+    },
+    {
+      "attachment_id": 102998,
+      "bytes": 316810,
+      "fetched": "2026-12-10T06:57:02+00:00",
+      "name": "221871.pdf",
+      "sha256": "0a5c1eb5d9735f2ba2989e8b2d1c6cd86ed822fc2b49b3a1c58d133053794908",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221871/102998"
+    }
+  ],
+  "dockets": [
+    8180
+  ],
+  "document_id": 221871,
+  "filed_date": "2025-03-19",
+  "read": "2026-12-10"
+}

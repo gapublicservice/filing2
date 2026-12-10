@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110288,
+      "bytes": 481563,
+      "fetched": "2026-12-10T04:11:44+00:00",
+      "name": "DN37079-229292-DJ25-015 Royston Comp insp filed 10-29-2026.pdf",
+      "sha256": "6fb6fe26c262048f2ee9bd3c14ecc3287f7b8acf9fb8bfa52d49abce656726be",
+      "text": "ocr (tesseract; 9 pages)",
+      "text_file": "text/229/229292/110288.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229292/110288"
+    }
+  ],
+  "dockets": [
+    37079
+  ],
+  "document_id": 229292,
+  "filed_date": "2026-10-29",
+  "read": "2026-12-10"
+}

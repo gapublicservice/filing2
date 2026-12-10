@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97472,
+      "bytes": 384942,
+      "fetched": "2026-12-10T09:03:07+00:00",
+      "name": "dn_12897_salvation_army_petition_usf_2024-2026.pdf",
+      "sha256": "e2032dfa4df30ee6f68dab306343bcc6c0b6673fa8932628f6e85759ee7ba0e7",
+      "text": "pdftotext",
+      "text_file": "text/216/216268/97472.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216268/97472"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 216268,
+  "filed_date": "2023-11-06",
+  "read": "2026-12-10"
+}

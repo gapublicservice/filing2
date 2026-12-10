@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103053,
+      "bytes": 445435,
+      "fetched": "2026-12-10T06:55:12+00:00",
+      "name": "cox_communications_-_ga_contact_and_escalation_information_update_clec-ilec.pdf",
+      "sha256": "19e1eec867ce5c33479fad59693a4c1e8f52d647459bf3a95160a32f3389f8e7",
+      "text": "pdftotext",
+      "text_file": "text/221/221955/103053.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221955/103053"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221955,
+  "filed_date": "2025-03-21",
+  "read": "2026-12-10"
+}

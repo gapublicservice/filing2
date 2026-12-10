@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101025,
+      "bytes": 1398640,
+      "fetched": "2026-12-10T07:42:11+00:00",
+      "name": "all_companies_combined_clec_refiling.pdf",
+      "sha256": "31dea9e4f11a45b54003090be57efc52a868facaa1e5b6d65cb5d0bc953e6f82",
+      "text": "pdftotext",
+      "text_file": "text/219/219868/101025.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219868/101025"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 219868,
+  "filed_date": "2024-09-10",
+  "read": "2026-12-10"
+}

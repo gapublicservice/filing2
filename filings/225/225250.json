@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106516,
+      "bytes": 571846,
+      "fetched": "2026-12-10T05:43:08+00:00",
+      "name": "form_556_decatur_belcher_plus_acceptance.pdf",
+      "sha256": "9f24a5d87b7a01973f781aa07f854b5ea2630d5a09f9a33e09fda894b7f91773",
+      "text": "pdftotext",
+      "text_file": "text/225/225250/106516.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225250/106516"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 225250,
+  "filed_date": "2026-01-29",
+  "read": "2026-12-10"
+}

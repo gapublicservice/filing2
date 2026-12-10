@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104316,
+      "bytes": 535636,
+      "fetched": "2026-12-10T06:32:02+00:00",
+      "name": "gas_souths_answers_to_the_112th_drs.zip",
+      "sha256": "bf778607d42c5e29235401227764016c9b6a967949a559f206ffcbe4a80c7b7b",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/223/223058/104316.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223058/104316"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 223058,
+  "filed_date": "2025-06-20",
+  "read": "2026-12-10"
+}

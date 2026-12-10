@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102531,
+      "bytes": 461946,
+      "fetched": "2026-12-10T07:06:58+00:00",
+      "name": "DN37035-221388 DL24-022_Claxton_199 Insp_Filed 2-11-2025.pdf",
+      "sha256": "b630855a0d0048cb0b49f369052cf15770e8440e49d3c898757f4f328d2882b2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221388/102531"
+    }
+  ],
+  "dockets": [
+    37035
+  ],
+  "document_id": 221388,
+  "filed_date": "2025-02-11",
+  "read": "2026-12-10"
+}

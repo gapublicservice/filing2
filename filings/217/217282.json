@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98447,
+      "bytes": 2184196,
+      "fetched": "2026-12-10T08:39:07+00:00",
+      "name": "docket_15326_ciac_gross-up_01312024.zip",
+      "sha256": "6a61132f9c6ec5ea2c2db3b8dc3557f57bb1e7b93e29dddc69f78df19ba67178",
+      "text": "zip (3 read)",
+      "text_file": "text/217/217282/98447.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217282/98447"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 217282,
+  "filed_date": "2024-01-31",
+  "read": "2026-12-10"
+}

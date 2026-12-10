@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97821,
+      "bytes": 103213,
+      "fetched": "2026-12-10T08:55:27+00:00",
+      "name": "QF19-115 Freeman Ave Solar FINAL.pdf",
+      "sha256": "da2b554c6c603501e49b4d2a8e90ae4e037968cde2aa5d6bf7021fde69201bb3",
+      "text": "pdftotext",
+      "text_file": "text/216/216615/97821.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216615/97821"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216615,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

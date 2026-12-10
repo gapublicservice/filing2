@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108653,
+      "bytes": 2276573,
+      "fetched": "2026-12-10T04:58:33+00:00",
+      "name": "arium_networks_-_georgia_ga_notice_of_name_change.pdf",
+      "sha256": "d9db12429be49ea6f7261f3be7b16aed0fcbf2c86be743134f69db0cc15b2b57",
+      "text": "pdftotext",
+      "text_file": "text/227/227386/108653.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227386/108653"
+    }
+  ],
+  "dockets": [
+    41721,
+    41722
+  ],
+  "document_id": 227386,
+  "filed_date": "2026-07-30",
+  "read": "2026-12-10"
+}

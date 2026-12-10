@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101970,
+      "bytes": 1045803,
+      "fetched": "2026-12-10T07:18:55+00:00",
+      "name": "coweta-fayette_emc_psc_cover_letter_au45.pdf",
+      "sha256": "01915f83def4a12c7c8abaad44e153a466fd847ded4592ef5a58c7b112b3fa79",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220783/101970"
+    }
+  ],
+  "dockets": [
+    56033
+  ],
+  "document_id": 220783,
+  "filed_date": "2024-12-23",
+  "read": "2026-12-10"
+}

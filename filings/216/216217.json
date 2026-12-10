@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97436,
+      "bytes": 6055957,
+      "fetched": "2026-12-10T09:04:06+00:00",
+      "name": "dkt_29849_vogtle_3-4_tariffs.zip",
+      "sha256": "595dabcf695c1c5017b77d705c94ca6e598e1eb75bd4243b5426662b4d7c5057",
+      "text": "zip (101 read)",
+      "text_file": "text/216/216217/97436.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216217/97436"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 216217,
+  "filed_date": "2023-11-01",
+  "read": "2026-12-10"
+}

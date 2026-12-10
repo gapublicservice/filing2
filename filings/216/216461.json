@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97684,
+      "bytes": 22021,
+      "fetched": "2026-12-10T08:58:30+00:00",
+      "name": "29849 Staff Response Plead Abeyance.docx",
+      "sha256": "5720dc1629230e0510c9df3fd62d7fadb65e0566522f5d46dd6a29b8fb4e8e01",
+      "text": "docx",
+      "text_file": "text/216/216461/97684.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216461/97684"
+    },
+    {
+      "attachment_id": 97685,
+      "bytes": 95240,
+      "fetched": "2026-12-10T08:58:32+00:00",
+      "name": "PDF STAFF RESPONE NWS.pdf",
+      "sha256": "654b63a5147844dbf91a85a1eb4a4f80e2cb90913335f305023b9dd6696d4680",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216461/97685"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 216461,
+  "filed_date": "2023-11-22",
+  "read": "2026-12-10"
+}

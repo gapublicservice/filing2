@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99697,
+      "bytes": 2393599,
+      "fetched": "2026-12-10T08:15:03+00:00",
+      "name": "TPA 606 New Hope Road lots 46-58.pdf",
+      "sha256": "9323e8909c65db1e0a8a41364f5ccb6431ff0c0c6eab6e97d87506231f11b83a",
+      "text": "pdftotext",
+      "text_file": "text/218/218441/99697.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218441/99697"
+    }
+  ],
+  "dockets": [
+    55748
+  ],
+  "document_id": 218441,
+  "filed_date": "2024-04-23",
+  "read": "2026-12-10"
+}

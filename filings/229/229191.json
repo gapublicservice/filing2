@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110105,
+      "bytes": 62089,
+      "fetched": "2026-12-10T04:14:38+00:00",
+      "name": "buford_psc_sugarhill_80.pdf",
+      "sha256": "a181e64ad69e04261f6933a7e0d15574f01cd68f02a6c33fc7d493309ef304f8",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "text/229/229191/110105.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229191/110105"
+    }
+  ],
+  "dockets": [
+    29330
+  ],
+  "document_id": 229191,
+  "filed_date": "2026-10-20",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104266,
+      "bytes": 2615495,
+      "fetched": "2026-12-10T06:33:01+00:00",
+      "name": "dn_42959_grp_q1_2025_grp_construction_status_report_-_public_disclosure.zip",
+      "sha256": "ddf62026ec83edeaca37fc5c914b5282b2da7817c20980b2ae16f1b6368e8773",
+      "text": "zip (7 read; 4 trade-secret-marked files skipped)",
+      "text_file": "text/223/223013/104266.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223013/104266"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 223013,
+  "filed_date": "2025-06-16",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109921,
+      "bytes": 3513363,
+      "fetched": "2026-12-10T04:20:59+00:00",
+      "name": "agls_2027_annual_econ-1_rider_filing.zip",
+      "sha256": "469e93937e06ee68ed5c430da7e4639eca4b99a1a574f8914bf525aa972800c9",
+      "text": "zip (3 read)",
+      "text_file": "text/229/229000/109921.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229000/109921"
+    }
+  ],
+  "dockets": [
+    41559
+  ],
+  "document_id": 229000,
+  "filed_date": "2026-10-01",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98460,
+      "bytes": 23005,
+      "fetched": "2026-12-10T08:43:53+00:00",
+      "name": "Darien EOY 2023.pdf",
+      "sha256": "f7d8e548ddeee80e3531231746024853df1dab7d1e9e64aae668105b7197b769",
+      "text": "pdftotext",
+      "text_file": "text/217/217026/98460.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217026/98460"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 217026,
+  "filed_date": "2024-01-11",
+  "read": "2026-12-10"
+}

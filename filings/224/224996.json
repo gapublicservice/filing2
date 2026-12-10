@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106258,
+      "bytes": 137887,
+      "fetched": "2026-12-10T05:48:33+00:00",
+      "name": "QF20-1116 Odom Solar LLC Form 556 Recert (TE Exit).pdf",
+      "sha256": "0a08932eb18f18c71a09ad19950de659f825adbce2de0ebbcd5c9d9643a9a2fe",
+      "text": "pdftotext",
+      "text_file": "text/224/224996/106258.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224996/106258"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 224996,
+  "filed_date": "2026-01-06",
+  "read": "2026-12-10"
+}

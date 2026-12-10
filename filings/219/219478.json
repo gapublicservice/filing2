@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100552,
+      "bytes": 630486,
+      "fetched": "2026-12-10T07:52:00+00:00",
+      "name": "iq_fiber_-_georgia_ga_change_of_address_notice_final_7-26-24 (1).pdf",
+      "sha256": "3a186367906cc04c77f15fcf0d08e02c919f0327a48a1065fc9f9292a861b365",
+      "text": "pdftotext",
+      "text_file": "text/219/219478/100552.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219478/100552"
+    }
+  ],
+  "dockets": [
+    55771
+  ],
+  "document_id": 219478,
+  "filed_date": "2024-07-26",
+  "read": "2026-12-10"
+}

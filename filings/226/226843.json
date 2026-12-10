@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108185,
+      "bytes": 856887,
+      "fetched": "2026-12-10T05:10:20+00:00",
+      "name": "dkt_57154_cares_2025_us_ppa_supplemental_filing_pd.zip",
+      "sha256": "e7110b33a108d746c1838c03354825c18c2c0361da37dde2e4ee671ff9b36af4",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/226/226843/108185.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226843/108185"
+    }
+  ],
+  "dockets": [
+    57154
+  ],
+  "document_id": 226843,
+  "filed_date": "2026-06-11",
+  "read": "2026-12-10"
+}

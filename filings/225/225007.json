@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106274,
+      "bytes": 209294,
+      "fetched": "2026-12-10T05:48:06+00:00",
+      "name": "15452 Cypress Comm Operating Company LLC 01-06-2026.docx",
+      "sha256": "3090206d9b59d54a08db86b34dd7a8f9ddf926c7f2b88bf90820e6bf5003e214",
+      "text": "docx",
+      "text_file": "text/225/225007/106274.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225007/106274"
+    },
+    {
+      "attachment_id": 106285,
+      "bytes": 328344,
+      "fetched": "2026-12-10T05:48:08+00:00",
+      "name": "225007(f).pdf",
+      "sha256": "8e8d0d031864e8c0d7a9c54cb674ca1b34aa3d2f16694d0be8856745f17dd9fe",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225007/106285"
+    }
+  ],
+  "dockets": [
+    15452
+  ],
+  "document_id": 225007,
+  "filed_date": "2026-01-06",
+  "read": "2026-12-10"
+}

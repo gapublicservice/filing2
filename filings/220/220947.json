@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102127,
+      "bytes": 38780,
+      "fetched": "2026-12-10T07:14:59+00:00",
+      "name": "grp_dismissal_and_letter.zip",
+      "sha256": "9b6de80424abbf7fe4eb4e58e92013b1dce0fffd50fb33c598cd3a5916a5f008",
+      "text": "zip (3 read; 1 not read: 1 BadZipFile)",
+      "text_file": "text/220/220947/102127.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220947/102127"
+    }
+  ],
+  "dockets": [
+    19279,
+    27488
+  ],
+  "document_id": 220947,
+  "filed_date": "2025-01-10",
+  "read": "2026-12-10"
+}

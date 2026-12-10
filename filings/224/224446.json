@@ -1,0 +1,54 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105730,
+      "bytes": 34359,
+      "fetched": "2026-12-10T06:01:41+00:00",
+      "name": "DN 42959 Staff's 28th Set of DRs - Final.docx",
+      "sha256": "29aaae7acd0cf950f4b43095e488ba69beecddceb8ad050e36d94a9728ab6990",
+      "text": "docx",
+      "text_file": "text/224/224446/105730.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224446/105730"
+    },
+    {
+      "attachment_id": 105731,
+      "bytes": 1984749,
+      "fetched": "2026-12-10T06:01:46+00:00",
+      "name": "Staff Exhibit-1 - STF-28-1.xlsx",
+      "sha256": "f7c05765f36f0d187149662c3b339ba729cae66cea1bedef76f30268c89da2dd",
+      "text": "xlsx",
+      "text_file": "text/224/224446/105731.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224446/105731"
+    },
+    {
+      "attachment_id": 105732,
+      "bytes": 13720,
+      "fetched": "2026-12-10T06:01:46+00:00",
+      "name": "Staff Exhibit-2 - STF-28-2.xlsx",
+      "sha256": "fa337c6d1c77addb218e9e0d42873aa7860133ff3db559d5f133889df6a89898",
+      "text": "xlsx",
+      "text_file": "text/224/224446/105732.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224446/105732"
+    },
+    {
+      "attachment_id": 105733,
+      "bytes": 11607,
+      "fetched": "2026-12-10T06:01:48+00:00",
+      "name": "Staff Exhibit-3 - STF-28-3.xlsx",
+      "sha256": "3cb43a808a55ee24bec3a38b8b6a91b29a973cfafeddcb785ca8127edba03313",
+      "text": "xlsx",
+      "text_file": "text/224/224446/105733.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224446/105733"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 224446,
+  "filed_date": "2025-11-07",
+  "read": "2026-12-10"
+}

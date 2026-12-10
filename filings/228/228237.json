@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109373,
+      "bytes": 40846,
+      "fetched": "2026-12-10T04:42:21+00:00",
+      "name": "14675 Mansfield 47th Set.docx",
+      "sha256": "73b8cc92ed6b2f375df648d54b5a333e7303651004549f161ad1a359bce5b8c3",
+      "text": "docx",
+      "text_file": "text/228/228237/109373.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228237/109373"
+    },
+    {
+      "attachment_id": 109390,
+      "bytes": 102611,
+      "fetched": "2026-12-10T04:42:22+00:00",
+      "name": "14675 Mansfield 47th Set.pdf",
+      "sha256": "cd0b6134c18b9ecd1405788cf2e6c87d29bfe5c36cc8cb828e27723bbc2c4177",
+      "text": "pdftotext",
+      "text_file": "text/228/228237/109390.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228237/109390"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 228237,
+  "filed_date": "2026-08-28",
+  "read": "2026-12-10"
+}

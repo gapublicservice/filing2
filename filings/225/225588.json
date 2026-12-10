@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106851,
+      "bytes": 1072580,
+      "fetched": "2026-12-10T05:36:22+00:00",
+      "name": "velocity_ig_operations_llc_-_georgia_ga_ixc_application.pdf",
+      "sha256": "2e9dc76bf3781a00446ff41351c0b8f22650065e070ede2d5fc6635ff96ec0f8",
+      "text": "pdftotext",
+      "text_file": "text/225/225588/106851.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225588/106851"
+    }
+  ],
+  "dockets": [
+    56927
+  ],
+  "document_id": 225588,
+  "filed_date": "2026-02-26",
+  "read": "2026-12-10"
+}

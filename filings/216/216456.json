@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97679,
+      "bytes": 443151,
+      "fetched": "2026-12-10T08:58:36+00:00",
+      "name": "55200_calhoun_reply_brief_11_21_2023.zip",
+      "sha256": "1a609e85467af8cf4d4d78338927b0c26129539474e1dae7ed51a919cd7bbdd5",
+      "text": "zip (3 read)",
+      "text_file": "text/216/216456/97679.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216456/97679"
+    }
+  ],
+  "dockets": [
+    55200
+  ],
+  "document_id": 216456,
+  "filed_date": "2023-11-21",
+  "read": "2026-12-10"
+}

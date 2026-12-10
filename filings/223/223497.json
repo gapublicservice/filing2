@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104718,
+      "bytes": 212572,
+      "fetched": "2026-12-10T06:22:47+00:00",
+      "name": "DN 55356 Order Extending Regulated Provider Term.docx",
+      "sha256": "932169479ea47c33bdae16f34eac677a5ee4fe97abc39d0e61a91f9501b247e8",
+      "text": "docx",
+      "text_file": "text/223/223497/104718.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223497/104718"
+    },
+    {
+      "attachment_id": 104719,
+      "bytes": 964604,
+      "fetched": "2026-12-10T06:22:49+00:00",
+      "name": "223497.pdf",
+      "sha256": "1d87413d4a510d72e1912228bef2c940f0ee44aadde88d39312ed262cae772f2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223497/104719"
+    }
+  ],
+  "dockets": [
+    55356
+  ],
+  "document_id": 223497,
+  "filed_date": "2025-07-30",
+  "read": "2026-12-10"
+}

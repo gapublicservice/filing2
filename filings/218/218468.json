@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99566,
+      "bytes": 611721,
+      "fetched": "2026-12-10T08:14:36+00:00",
+      "name": "public_disclosure_-_agls_responses_to_staffs_19th_set_of_data_requests.zip",
+      "sha256": "5d317868db557f7f3314484b133863f6cb1188ebe29c9ccc6c470d90d660f17e",
+      "text": "zip (3 read; 3 trade-secret-marked files skipped)",
+      "text_file": "text/218/218468/99566.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218468/99566"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 218468,
+  "filed_date": "2024-04-25",
+  "read": "2026-12-10"
+}

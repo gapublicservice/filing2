@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103217,
+      "bytes": 219946,
+      "fetched": "2026-12-10T06:53:39+00:00",
+      "name": "stream_georgia_gas_spe_llc_energy_annual_carbon_offsets_report_cy_2024.pdf",
+      "sha256": "c3fcfeb55c8ec7e3c5bd0744c8bf5fa1faa8687be087ecfe639dc1960da659b0",
+      "text": "pdftotext",
+      "text_file": "text/222/222057/103217.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222057/103217"
+    }
+  ],
+  "dockets": [
+    24849
+  ],
+  "document_id": 222057,
+  "filed_date": "2025-03-28",
+  "read": "2026-12-10"
+}

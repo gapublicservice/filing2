@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108112,
+      "bytes": 359125,
+      "fetched": "2026-12-10T05:11:41+00:00",
+      "name": "transfer_of_service_brooks_cnty_industrial_pk-_section_1-_block_e-_lots_4_5.pdf",
+      "sha256": "13f45b14d152716efa52b1f6ead8d3a5f5370852678ae886fe3208c50a03fa2a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226783/108112"
+    }
+  ],
+  "dockets": [
+    57174
+  ],
+  "document_id": 226783,
+  "filed_date": "2026-06-03",
+  "read": "2026-12-10"
+}

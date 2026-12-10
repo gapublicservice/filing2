@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102808,
+      "bytes": 994787,
+      "fetched": "2026-12-10T07:02:06+00:00",
+      "name": "DN37081-221621 JJ24-047 Social Circle 199 Insp Filed 2-27-2025.pdf",
+      "sha256": "c881e50eeca6915d36a7d10c02cb5ac13cf03bbc32014232673daf7eefb9d55e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221621/102808"
+    }
+  ],
+  "dockets": [
+    37081
+  ],
+  "document_id": 221621,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

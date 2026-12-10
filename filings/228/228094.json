@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109250,
+      "bytes": 306713,
+      "fetched": "2026-12-10T04:44:51+00:00",
+      "name": "35317 Letter Order.pdf",
+      "sha256": "a2513ee44c5ef91c222bbcc99f6273f60fc339e36e6ca288ed0aceada03ae8b8",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/228/228094/109250.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228094/109250"
+    }
+  ],
+  "dockets": [
+    35317
+  ],
+  "document_id": 228094,
+  "filed_date": "2026-08-25",
+  "read": "2026-12-10"
+}

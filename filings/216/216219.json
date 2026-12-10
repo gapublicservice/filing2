@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97438,
+      "bytes": 3294644,
+      "fetched": "2026-12-10T09:04:02+00:00",
+      "name": "ga_app_clec_altafiber_2023_11_01.pdf",
+      "sha256": "fa9e90f4aabe2c00a323364077f03f2831c849704c4f89b11f11def215fad8c7",
+      "text": "pdftotext",
+      "text_file": "text/216/216219/97438.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216219/97438"
+    }
+  ],
+  "dockets": [
+    55446
+  ],
+  "document_id": 216219,
+  "filed_date": "2023-11-01",
+  "read": "2026-12-10"
+}

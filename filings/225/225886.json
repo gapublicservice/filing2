@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107168,
+      "bytes": 48342,
+      "fetched": "2026-12-10T05:29:44+00:00",
+      "name": "1912 Consolidated Communications of Florida Company 03-17-26.docx",
+      "sha256": "c371bc6a2df652c0647b68734e09e736336a2985107d7d23b5612fa64df5d97d",
+      "text": "docx",
+      "text_file": "text/225/225886/107168.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225886/107168"
+    },
+    {
+      "attachment_id": 107169,
+      "bytes": 781634,
+      "fetched": "2026-12-10T05:29:46+00:00",
+      "name": "225886.pdf",
+      "sha256": "7427558266bc6861e04c67438dec265a00d07fd0e385a6487f2b7ad73f72c997",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225886/107169"
+    }
+  ],
+  "dockets": [
+    1912
+  ],
+  "document_id": 225886,
+  "filed_date": "2026-03-17",
+  "read": "2026-12-10"
+}

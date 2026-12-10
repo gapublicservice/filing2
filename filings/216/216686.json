@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97894,
+      "bytes": 137758,
+      "fetched": "2026-12-10T08:52:16+00:00",
+      "name": "QF19-58 ACM Solar FINAL.pdf",
+      "sha256": "71f9c8539e670314ddfbfe8cb61c9f2819b8cc4b0b46c2148a893c2e25691795",
+      "text": "pdftotext",
+      "text_file": "text/216/216686/97894.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216686/97894"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216686,
+  "filed_date": "2023-12-08",
+  "read": "2026-12-10"
+}

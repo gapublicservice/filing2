@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104680,
+      "bytes": 51310,
+      "fetched": "2026-12-10T06:23:32+00:00",
+      "name": "middle_georgia_emc_usda_rus_work_plan_loan_psc_cover_letter_4.pdf",
+      "sha256": "b7199033a97a0c65feb703d27610455b7b1b5779824231b2f2f6295b02241a64",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223455/104680"
+    }
+  ],
+  "dockets": [
+    56313
+  ],
+  "document_id": 223455,
+  "filed_date": "2025-07-24",
+  "read": "2026-12-10"
+}

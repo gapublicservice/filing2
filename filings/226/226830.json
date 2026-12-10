@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108169,
+      "bytes": 1129307,
+      "fetched": "2026-12-10T05:10:35+00:00",
+      "name": "glenwood_caf-icc_state_filing_2026_pd.zip",
+      "sha256": "a3abd1eb8090bee42a9b3ef1f05238ab14571d313529713061eafda7b6687ace",
+      "text": "not read yet: zip (3 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/226/226830/108169.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226830/108169"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 226830,
+  "filed_date": "2026-06-09",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97605,
+      "bytes": 517609,
+      "fetched": "2026-12-10T09:00:15+00:00",
+      "name": "at_t_ga_and_charter_fiberlink_georgia_llc-amendment.pdf",
+      "sha256": "dd4417ab8ec7a1ca06a884982fb28a4894fe058b54bfc64c53ff92c90c7707d1",
+      "text": "pdftotext",
+      "text_file": "text/216/216400/97605.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216400/97605"
+    }
+  ],
+  "dockets": [
+    24689
+  ],
+  "document_id": 216400,
+  "filed_date": "2023-11-15",
+  "read": "2026-12-10"
+}

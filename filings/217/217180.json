@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98371,
+      "bytes": 40946,
+      "fetched": "2026-12-10T08:41:10+00:00",
+      "name": "14675 Fuel Georgia 13th Set.docx",
+      "sha256": "923ac844181beed9f08f8834dad043faee66af15ca5e80d6d4c1283118bdda11",
+      "text": "docx",
+      "text_file": "text/217/217180/98371.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217180/98371"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 217180,
+  "filed_date": "2024-01-25",
+  "read": "2026-12-10"
+}

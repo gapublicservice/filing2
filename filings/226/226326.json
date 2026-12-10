@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107660,
+      "bytes": 516173,
+      "fetched": "2026-12-10T05:20:56+00:00",
+      "name": "dn37035-226326 JS25-041 Claxton Informal Conf Filed 4-22-2026.pdf",
+      "sha256": "7013516b190dbc796c78a22c5bb0b9df3833f1aa9270e02ec356a24ac9150575",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226326/107660"
+    }
+  ],
+  "dockets": [
+    37035
+  ],
+  "document_id": 226326,
+  "filed_date": "2026-04-22",
+  "read": "2026-12-10"
+}

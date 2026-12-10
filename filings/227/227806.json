@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109062,
+      "bytes": 125952,
+      "fetched": "2026-12-10T04:49:00+00:00",
+      "name": "DN 9574 Staffs 70th Set of DRs -6 Months Ending June 2026 - Southstar(GNG).doc",
+      "sha256": "57d2c30ed194e421312a1f53907bea49cd20bdb6269b3baa598f82df440838b7",
+      "text": "doc (antiword)",
+      "text_file": "text/227/227806/109062.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227806/109062"
+    },
+    {
+      "attachment_id": 109067,
+      "bytes": 193861,
+      "fetched": "2026-12-10T04:49:01+00:00",
+      "name": "DN 9574 Staffs 70th Set of DRs -6 Months Ending June 2026 - Southstar(GNG).pdf",
+      "sha256": "4f9100e96e19bde48eb577e8a784e8ec9d44b0f13d8301cc45d86564334825e8",
+      "text": "pdftotext",
+      "text_file": "text/227/227806/109067.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227806/109067"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 227806,
+  "filed_date": "2026-08-19",
+  "read": "2026-12-10"
+}

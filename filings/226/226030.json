@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107362,
+      "bytes": 855301,
+      "fetched": "2026-12-10T05:26:54+00:00",
+      "name": "psc_annual_carbon_offset_ga_report_2025_fuel_georgia_pd.zip",
+      "sha256": "ba31bbef6d43fd4b911a210f4d75254cabb2d222654608e6c7cc643d4c37ae44",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/226/226030/107362.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226030/107362"
+    }
+  ],
+  "dockets": [
+    42953
+  ],
+  "document_id": 226030,
+  "filed_date": "2026-03-27",
+  "read": "2026-12-10"
+}

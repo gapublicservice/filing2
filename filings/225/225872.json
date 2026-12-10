@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107151,
+      "bytes": 689484,
+      "fetched": "2026-12-10T05:30:07+00:00",
+      "name": "peerless_network_of_georgia_-_notification_of_company_name_and_address_change.pdf",
+      "sha256": "7c3e3644298e2cf0220b182b2efcc0684d656711e055bdb54c98e52d994e046f",
+      "text": "pdftotext",
+      "text_file": "text/225/225872/107151.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225872/107151"
+    }
+  ],
+  "dockets": [
+    23437,
+    23438
+  ],
+  "document_id": 225872,
+  "filed_date": "2026-03-17",
+  "read": "2026-12-10"
+}

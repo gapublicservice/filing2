@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103650,
+      "bytes": 430015,
+      "fetched": "2026-12-10T06:45:19+00:00",
+      "name": "DN37023-222447 DL24-030 Asshburn DIMP Insp Filed 5-1-2025.pdf",
+      "sha256": "36e9d28089d68c47a9dbfcf9c67691e9a6c5f766ec7b02a89b6e784187900100",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222447/103650"
+    }
+  ],
+  "dockets": [
+    37023
+  ],
+  "document_id": 222447,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

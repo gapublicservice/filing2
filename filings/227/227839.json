@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109116,
+      "bytes": 246888,
+      "fetched": "2026-12-10T04:47:52+00:00",
+      "name": "tri-co_service_center_etc_cert_2026.pdf",
+      "sha256": "ef5c66c2b0850a82892246f5ef9dd5518eaf4c36ee9042769e2160bf9ed5b2d2",
+      "text": "pdftotext",
+      "text_file": "text/227/227839/109116.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227839/109116"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 227839,
+  "filed_date": "2026-08-20",
+  "read": "2026-12-10"
+}

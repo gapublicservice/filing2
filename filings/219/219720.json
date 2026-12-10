@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100827,
+      "bytes": 252799,
+      "fetched": "2026-12-10T07:46:12+00:00",
+      "name": "tri-county_ga_high-cost_certification_2024.pdf",
+      "sha256": "d700e78b2811e0329d33108c5ac72422a123bc7eb67295fe70a943a2d7c4ee50",
+      "text": "pdftotext",
+      "text_file": "text/219/219720/100827.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219720/100827"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219720,
+  "filed_date": "2024-08-21",
+  "read": "2026-12-10"
+}

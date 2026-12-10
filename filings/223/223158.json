@@ -1,0 +1,24 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104381,
+      "bytes": 538142,
+      "fetched": "2026-12-10T06:29:54+00:00",
+      "name": "point_abs_-_georgia_ga_asset_transfer_and_financing_notice_final.pdf",
+      "sha256": "0a1dce0af202d1508aee6b1978ec78e4b120ea1e7f1877e7f869e5bbc5ee3eb4",
+      "text": "pdftotext",
+      "text_file": "text/223/223158/104381.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223158/104381"
+    }
+  ],
+  "dockets": [
+    43116,
+    43876,
+    56182,
+    56183
+  ],
+  "document_id": 223158,
+  "filed_date": "2025-06-27",
+  "read": "2026-12-10"
+}

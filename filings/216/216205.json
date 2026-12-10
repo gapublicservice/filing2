@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97424,
+      "bytes": 185021,
+      "fetched": "2026-12-10T09:04:21+00:00",
+      "name": "comsouth_telecommunications_form_m_ye_2022_public_disclosure.zip",
+      "sha256": "e5dada21acfc9b6ce57300fef5302a588e147fbcc1233077c80a2a0ed985b689",
+      "text": "not read yet: zip (1 read; 2 not read: 1 scanned PDF, OCR time used up, 1 .xls; 1 trade-secret-marked files skipped)",
+      "text_file": "text/216/216205/97424.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216205/97424"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 216205,
+  "filed_date": "2023-10-30",
+  "read": "2026-12-10"
+}

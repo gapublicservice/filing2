@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108194,
+      "bytes": 1159041,
+      "fetched": "2026-12-10T05:10:10+00:00",
+      "name": "chickamauga_2026_caf-icc_summary.zip",
+      "sha256": "abb762aa8131ec0b37f5c1ce71db4d78ba0b8543a74d34547a84af22d1294802",
+      "text": "not read yet: zip (2 read; 2 not read: 2 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/226/226852/108194.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226852/108194"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 226852,
+  "filed_date": "2026-06-12",
+  "read": "2026-12-10"
+}

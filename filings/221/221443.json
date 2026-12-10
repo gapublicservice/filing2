@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102560,
+      "bytes": 770051,
+      "fetched": "2026-12-10T07:05:54+00:00",
+      "name": "comsouth_ga_uaf_data_requests_year_30-public_disclosure.zip",
+      "sha256": "ad16548906b83eccb4dabaeda8dd77332a0a5627dd5c47b8cabeec4e6d290d96",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/221/221443/102560.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221443/102560"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 221443,
+  "filed_date": "2025-02-13",
+  "read": "2026-12-10"
+}

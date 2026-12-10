@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100184,
+      "bytes": 300774,
+      "fetched": "2026-12-10T08:00:27+00:00",
+      "name": "reply_brief_to_sandersville_railroad_companys_opposition_to_applications_for_full_commission_review.pdf",
+      "sha256": "c82d9ad296b58fab1f14497052f6b16f8fcb0ceca4e99569946151343dfb2e0c",
+      "text": "pdftotext",
+      "text_file": "text/219/219126/100184.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219126/100184"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 219126,
+  "filed_date": "2024-06-20",
+  "read": "2026-12-10"
+}

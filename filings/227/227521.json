@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108797,
+      "bytes": 28160,
+      "fetched": "2026-12-10T04:55:08+00:00",
+      "name": "Sallie Tanner filing Ltr.doc",
+      "sha256": "9835e24b46bcd4ed003a97d4523fb2b3a056062c0c84311393acb023e2d12048",
+      "text": "doc (antiword)",
+      "text_file": "text/227/227521/108797.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227521/108797"
+    },
+    {
+      "attachment_id": 108798,
+      "bytes": 61999,
+      "fetched": "2026-12-10T04:55:10+00:00",
+      "name": "Sallie Tanner filing Ltr.pdf",
+      "sha256": "bdc005515dd065d1a910a6eb450bd0909d8129f1ff7da9851e38378eca1013b8",
+      "text": "pdftotext",
+      "text_file": "text/227/227521/108798.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227521/108798"
+    }
+  ],
+  "dockets": [
+    29330
+  ],
+  "document_id": 227521,
+  "filed_date": "2026-08-07",
+  "read": "2026-12-10"
+}

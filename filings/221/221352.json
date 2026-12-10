@@ -1,0 +1,33 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102488,
+      "bytes": 3372295,
+      "fetched": "2026-12-10T07:07:33+00:00",
+      "name": "PD Integrated Hydrogen Microgrid Report Q4 2024.docx",
+      "sha256": "57e5bc85f41a08a9c55208907e1c7923b81ebc14ac31c9abeae8bcf1743b66f0",
+      "text": "docx",
+      "text_file": "text/221/221352/102488.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221352/102488"
+    },
+    {
+      "attachment_id": 102489,
+      "bytes": 456147,
+      "fetched": "2026-12-10T07:07:34+00:00",
+      "name": "DKT 44160 Int Hydrogen Microgrid Report Q4 2024 PD.pdf",
+      "sha256": "6275cc0730af4a5dc1442708f06ddf0dfb310af92a6a97445f85ca548bf2b43f",
+      "text": "pdftotext",
+      "text_file": "text/221/221352/102489.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221352/102489"
+    }
+  ],
+  "dockets": [
+    44160,
+    44161
+  ],
+  "document_id": 221352,
+  "filed_date": "2025-02-06",
+  "read": "2026-12-10"
+}

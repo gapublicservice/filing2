@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99914,
+      "bytes": 1037198,
+      "fetched": "2026-12-10T08:06:18+00:00",
+      "name": "pdd_-_dn_14675_-_gngs_responses_to_145th_set_of_drs.zip",
+      "sha256": "b21fa954612daef5e659d3fadbad116c4e3f7b5effc7ac655a78157e5488afa8",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/218/218845/99914.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218845/99914"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 218845,
+  "filed_date": "2024-05-30",
+  "read": "2026-12-10"
+}

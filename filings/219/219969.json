@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101164,
+      "bytes": 1067519,
+      "fetched": "2026-12-10T07:39:51+00:00",
+      "name": "DN37024-219969 JH24-003 Incident Inspection Filed 9-17-2024.pdf",
+      "sha256": "dfaf668a75e3569816bda241f5127c798e5e729dd2d83579324540aeab085d31",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219969/101164"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 219969,
+  "filed_date": "2024-09-17",
+  "read": "2026-12-10"
+}

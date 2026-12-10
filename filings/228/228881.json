@@ -1,0 +1,61 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109767,
+      "bytes": 47104,
+      "fetched": "2026-12-10T04:26:04+00:00",
+      "name": "Sallie Tanner filing Ltr re Supplement.doc",
+      "sha256": "daf46d4199829b384fe4ca0e14945250fa8a3d8a3cedbc515087e33251e4a349",
+      "text": "doc (antiword)",
+      "text_file": "text/228/228881/109767.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228881/109767"
+    },
+    {
+      "attachment_id": 109768,
+      "bytes": 25370,
+      "fetched": "2026-12-10T04:26:06+00:00",
+      "name": "Notice of Filing Supplemental.docx",
+      "sha256": "d9933bc76dc0c23b3ff6f68ebec350c3c1b87825f9b3eefef51cc52714aa6013",
+      "text": "docx",
+      "text_file": "text/228/228881/109768.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228881/109768"
+    },
+    {
+      "attachment_id": 109769,
+      "name": "Fidem Exhibit I.zip",
+      "text": "not read: file too large",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228881/109769"
+    },
+    {
+      "attachment_id": 109770,
+      "bytes": 62149,
+      "fetched": "2026-12-10T04:26:09+00:00",
+      "name": "Sallie Tanner filing Ltr re Supplement.pdf",
+      "sha256": "024d05a6a94af817310af6fe4060a57094ed77f0799eae0aa8da02d573af124d",
+      "text": "pdftotext",
+      "text_file": "text/228/228881/109770.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228881/109770"
+    },
+    {
+      "attachment_id": 109771,
+      "bytes": 43444,
+      "fetched": "2026-12-10T04:26:10+00:00",
+      "name": "Notice of Filing Supplemental.pdf",
+      "sha256": "3755d46acd05c9afaf4dd6dd9cebc7ba5e853875ca09dcad94f5659497151037",
+      "text": "pdftotext",
+      "text_file": "text/228/228881/109771.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228881/109771"
+    }
+  ],
+  "dockets": [
+    75060
+  ],
+  "document_id": 228881,
+  "filed_date": "2026-09-15",
+  "read": "2026-12-10"
+}

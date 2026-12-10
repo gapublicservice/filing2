@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102882,
+      "bytes": 99760,
+      "fetched": "2026-12-10T06:59:08+00:00",
+      "name": "scana_-_dn_9536_-_february_2025_deregulated_tc_disclosure_statement_doc.zip",
+      "sha256": "5510dbc213e7d301fb8e1a7c236acaa1e753bd2ec9fbca634f3d377c313a7cc4",
+      "text": "zip (4 read)",
+      "text_file": "text/221/221747/102882.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221747/102882"
+    }
+  ],
+  "dockets": [
+    9536
+  ],
+  "document_id": 221747,
+  "filed_date": "2025-03-07",
+  "read": "2026-12-10"
+}

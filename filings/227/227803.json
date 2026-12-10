@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109059,
+      "bytes": 126464,
+      "fetched": "2026-12-10T04:49:13+00:00",
+      "name": "DN 40797 Staffs 30th Set of DRs - 6- Months Ending June 2026 2nd Q 2026 - Xoom Energy.doc",
+      "sha256": "9e69ca8e0b404949390a6dac250e784ffbfa97c2f08d2e52cee500e4958967fc",
+      "text": "doc (antiword)",
+      "text_file": "text/227/227803/109059.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227803/109059"
+    },
+    {
+      "attachment_id": 109065,
+      "bytes": 202472,
+      "fetched": "2026-12-10T04:49:15+00:00",
+      "name": "DN 40797 Staffs 30th Set of DRs - 6- Months Ending June 2026 2nd Q 2026 - Xoom Energy.pdf",
+      "sha256": "0b902b6bd2f25a87df0dbd0511f1e1f19dc416c651df41e846e841ae34531cf9",
+      "text": "pdftotext",
+      "text_file": "text/227/227803/109065.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227803/109065"
+    }
+  ],
+  "dockets": [
+    40797
+  ],
+  "document_id": 227803,
+  "filed_date": "2026-08-19",
+  "read": "2026-12-10"
+}

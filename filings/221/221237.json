@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102410,
+      "bytes": 150802,
+      "fetched": "2026-12-10T07:08:56+00:00",
+      "name": "plant_telephone_fcc_form_555-state.pdf",
+      "sha256": "351fc813687d650c52f47d84bb4071dc8284fa4324a103701aa8b85b193d51ab",
+      "text": "pdftotext",
+      "text_file": "text/221/221237/102410.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221237/102410"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 221237,
+  "filed_date": "2025-01-31",
+  "read": "2026-12-10"
+}

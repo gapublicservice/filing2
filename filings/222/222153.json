@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103324,
+      "bytes": 195914,
+      "fetched": "2026-12-10T06:51:15+00:00",
+      "name": "form_m_-_comsouth_telecommunications_cy_2024_redacted.pdf",
+      "sha256": "d8c927becaa9e0623b9d8b9af592040656081079e0921a6855df6099fc24ec5a",
+      "text": "pdftotext",
+      "text_file": "text/222/222153/103324.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222153/103324"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 222153,
+  "filed_date": "2025-04-02",
+  "read": "2026-12-10"
+}

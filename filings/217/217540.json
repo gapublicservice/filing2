@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98680,
+      "bytes": 42020,
+      "fetched": "2026-12-10T08:33:30+00:00",
+      "name": "dkt_29849_stf-tn-1-2_supp_vcm_30.zip",
+      "sha256": "9eacb4e28b4587990b4e471a16eebb5511bcdd6805c33e877b57ab42550814d5",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/217/217540/98680.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217540/98680"
+    }
+  ],
+  "dockets": [
+    27800
+  ],
+  "document_id": 217540,
+  "filed_date": "2024-02-15",
+  "read": "2026-12-10"
+}

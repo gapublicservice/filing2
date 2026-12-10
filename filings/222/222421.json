@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103666,
+      "bytes": 434969,
+      "fetched": "2026-12-10T06:45:49+00:00",
+      "name": "DN37050-222421 JH24-013 Edison Operator Qualification Insp Filed 5-1-2025.pdf",
+      "sha256": "ea322ccdf4eedbb6bbae51461b9167cf46968ebbe371eb8c4f092d8db6ef00d8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222421/103666"
+    }
+  ],
+  "dockets": [
+    37050
+  ],
+  "document_id": 222421,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

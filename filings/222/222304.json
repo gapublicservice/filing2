@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103512,
+      "bytes": 565197,
+      "fetched": "2026-12-10T06:48:06+00:00",
+      "name": "DN37022-222304 DJ24-030 Andersonville DIMP Insp Filed 4-17-2025.pdf",
+      "sha256": "9988822ea4e0e5945cc73df9bc1e540035e06f40aa21fb506ab298f186439dbd",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222304/103512"
+    }
+  ],
+  "dockets": [
+    37022
+  ],
+  "document_id": 222304,
+  "filed_date": "2025-04-17",
+  "read": "2026-12-10"
+}

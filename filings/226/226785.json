@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108114,
+      "bytes": 432821,
+      "fetched": "2026-12-10T05:11:38+00:00",
+      "name": "gax2602_icsolutions.pdf",
+      "sha256": "4be861896f9640b0185fe52fb3a196b873d5e72362ec8baf09de2ab1f605b423",
+      "text": "pdftotext",
+      "text_file": "text/226/226785/108114.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226785/108114"
+    }
+  ],
+  "dockets": [
+    36722
+  ],
+  "document_id": 226785,
+  "filed_date": "2026-06-04",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98071,
+      "bytes": 551999,
+      "fetched": "2026-12-10T08:48:31+00:00",
+      "name": "tpa_mcneal_rd_hahira.pdf",
+      "sha256": "087ba4e03c5891218e56d55653b2e9bbda86e6f0f1f8b14920829041d5dd17d3",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/216/216837/98071.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216837/98071"
+    }
+  ],
+  "dockets": [
+    55484
+  ],
+  "document_id": 216837,
+  "filed_date": "2023-12-20",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109603,
+      "bytes": 188045,
+      "fetched": "2026-12-10T04:36:45+00:00",
+      "name": "VoIP services.pdf",
+      "sha256": "3ac3fed2bffd96f6acf7c2705244cca3e9ddc312ba310a7ca715bc3100a39771",
+      "text": "ocr (tesseract; 1 pages), after pdftotext found little text",
+      "text_file": "text/228/228356/109603.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228356/109603"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 228356,
+  "filed_date": "2026-09-09",
+  "read": "2026-12-10"
+}

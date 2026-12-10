@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105614,
+      "bytes": 214573,
+      "fetched": "2026-12-10T06:04:44+00:00",
+      "name": "USF Low-Income Emergency Assistance Final Order. 10.22.2025.docx",
+      "sha256": "8f3554fafffde3acc8abb3564c4f42c051ae72fa33e76686ed6db42b497a6b96",
+      "text": "docx",
+      "text_file": "text/224/224326/105614.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224326/105614"
+    },
+    {
+      "attachment_id": 105615,
+      "bytes": 966892,
+      "fetched": "2026-12-10T06:04:45+00:00",
+      "name": "224326.pdf",
+      "sha256": "09c5b410a70a34901b5fb9cfafa335459e426b55955efe6a69cfab37afac5035",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224326/105615"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 224326,
+  "filed_date": "2025-10-22",
+  "read": "2026-12-10"
+}

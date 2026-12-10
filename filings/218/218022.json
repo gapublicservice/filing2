@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99070,
+      "bytes": 213571,
+      "fetched": "2026-12-10T08:23:44+00:00",
+      "name": "commio_ga_30_day_notice_3-24.pdf",
+      "sha256": "4edfc5f02f95ffe69fcf4905f462c485b444605cf0630b8f73bcb74af7e7cfc9",
+      "text": "pdftotext",
+      "text_file": "text/218/218022/99070.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218022/99070"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 218022,
+  "filed_date": "2024-03-18",
+  "read": "2026-12-10"
+}

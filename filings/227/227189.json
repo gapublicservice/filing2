@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108444,
+      "bytes": 87238,
+      "fetched": "2026-12-10T05:01:58+00:00",
+      "name": "DN 43510 Wheeler County Project Final Order.docx",
+      "sha256": "183b63a3de0f957f93fbe6f7c3ad76ac2190a74c4a4604923fd43a8674c61685",
+      "text": "docx",
+      "text_file": "text/227/227189/108444.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227189/108444"
+    },
+    {
+      "attachment_id": 108445,
+      "bytes": 1082974,
+      "fetched": "2026-12-10T05:02:00+00:00",
+      "name": "227189.pdf",
+      "sha256": "651a9c98ea2d98433fc35c3b601cf873d996ecbbbdb73590f492bff7f18c171a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227189/108445"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 227189,
+  "filed_date": "2026-07-09",
+  "read": "2026-12-10"
+}

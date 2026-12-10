@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107336,
+      "bytes": 47288,
+      "fetched": "2026-12-10T05:27:19+00:00",
+      "name": "gmec_petition_amend_cert.zip",
+      "sha256": "845179477e01930c282831f13cb2a2ebb9af8b83e360129790bb8971066025da",
+      "text": "zip (2 read)",
+      "text_file": "text/226/226002/107336.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226002/107336"
+    }
+  ],
+  "dockets": [
+    45199
+  ],
+  "document_id": 226002,
+  "filed_date": "2026-03-24",
+  "read": "2026-12-10"
+}

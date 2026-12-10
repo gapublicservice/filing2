@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104290,
+      "bytes": 2038942,
+      "fetched": "2026-12-10T06:32:34+00:00",
+      "name": "transfer_of_control_and_financing_application_and_trade_secrets_petition.zip",
+      "sha256": "552d363a71f74ffd7ccbcd7ceef0c2ffc7b1c3efac8a1a5b0fbe29db7715288c",
+      "text": "zip (3 read)",
+      "text_file": "text/223/223032/104290.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223032/104290"
+    }
+  ],
+  "dockets": [
+    5750,
+    5915
+  ],
+  "document_id": 223032,
+  "filed_date": "2025-06-09",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101925,
+      "bytes": 217439,
+      "fetched": "2026-12-10T07:19:54+00:00",
+      "name": "19279 27488 GRP Franklin and GRP Madison Order.docx",
+      "sha256": "b266b256791ee33842fabb12a19457da5cdef9a03b054f639531e467d3ce6490",
+      "text": "docx",
+      "text_file": "text/220/220749/101925.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220749/101925"
+    },
+    {
+      "attachment_id": 101926,
+      "bytes": 986448,
+      "fetched": "2026-12-10T07:19:55+00:00",
+      "name": "220749.pdf",
+      "sha256": "5ac99c6e61a0e3c85c0ebbc01deb12d0ab36650534473d1d56c9ff4aa6dcbb26",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220749/101926"
+    }
+  ],
+  "dockets": [
+    19279,
+    27488
+  ],
+  "document_id": 220749,
+  "filed_date": "2024-12-18",
+  "read": "2026-12-10"
+}

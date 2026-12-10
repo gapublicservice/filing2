@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106873,
+      "bytes": 580694,
+      "fetched": "2026-12-10T05:35:59+00:00",
+      "name": "psc_usf_grant_program_12897_february_2026_pd.zip",
+      "sha256": "9454cb7aec599b91b1c2677b6315c3b0a4168df12867b06933589cee4fae2408",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/225/225607/106873.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225607/106873"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 225607,
+  "filed_date": "2026-02-26",
+  "read": "2026-12-10"
+}

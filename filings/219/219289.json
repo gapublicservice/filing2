@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100333,
+      "bytes": 212287,
+      "fetched": "2026-12-10T07:56:28+00:00",
+      "name": "55819 Coweta-Fayette Order.docx",
+      "sha256": "b8d72ba905241054df34b8a78d040af700038d5677c20437c51e4a7d63930b66",
+      "text": "docx",
+      "text_file": "text/219/219289/100333.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219289/100333"
+    },
+    {
+      "attachment_id": 100336,
+      "bytes": 777302,
+      "fetched": "2026-12-10T07:56:29+00:00",
+      "name": "219289.pdf",
+      "sha256": "996a7386b77a76ce1789739ef959aa72068d2f6f0be4377d2ea47fcb2333bce2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219289/100336"
+    }
+  ],
+  "dockets": [
+    55819
+  ],
+  "document_id": 219289,
+  "filed_date": "2024-07-08",
+  "read": "2026-12-10"
+}

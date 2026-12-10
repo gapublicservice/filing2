@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106392,
+      "bytes": 41922,
+      "fetched": "2026-12-10T05:45:45+00:00",
+      "name": "14675 Green Mountain 1st Set.docx",
+      "sha256": "44c51dcb0c0dd720a08c0f137248ba892b5036a46f3b3c667360cbcde24d2a6e",
+      "text": "docx",
+      "text_file": "text/225/225105/106392.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225105/106392"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 225105,
+  "filed_date": "2026-01-14",
+  "read": "2026-12-10"
+}

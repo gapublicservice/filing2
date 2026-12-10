@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104426,
+      "bytes": 568708,
+      "fetched": "2026-12-10T06:30:11+00:00",
+      "name": "DN37030-223147 JJ25-001 Cairo DIMP Insp Filed 6-26-2025.pdf",
+      "sha256": "3c14a32ef556b064b01055ca5afe90533eb8fbd5e7ebeab481dab5e06e3288a2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223147/104426"
+    }
+  ],
+  "dockets": [
+    37030
+  ],
+  "document_id": 223147,
+  "filed_date": "2025-06-26",
+  "read": "2026-12-10"
+}

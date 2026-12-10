@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102541,
+      "bytes": 695860,
+      "fetched": "2026-12-10T07:07:06+00:00",
+      "name": "DN56035-221383 Staff 1st set of DRs for Data Req_City of Moultrie_Filed 2-11-2025.pdf",
+      "sha256": "06a178ce24c85886a37bfb2e006c2a61921efb2bcf8bdc48a9b37d7bb2a924c9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221383/102541"
+    }
+  ],
+  "dockets": [
+    56035
+  ],
+  "document_id": 221383,
+  "filed_date": "2025-02-11",
+  "read": "2026-12-10"
+}

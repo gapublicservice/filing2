@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105577,
+      "bytes": 4405135,
+      "fetched": "2026-12-10T06:05:35+00:00",
+      "name": "dkt_42310_stf-bess-2.zip",
+      "sha256": "f20c14a763cded419a457dfc45b3157361885e6da4fb7bef15f8f7bc5407b718",
+      "text": "zip (6 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/224/224293/105577.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224293/105577"
+    }
+  ],
+  "dockets": [
+    42310
+  ],
+  "document_id": 224293,
+  "filed_date": "2025-10-20",
+  "read": "2026-12-10"
+}

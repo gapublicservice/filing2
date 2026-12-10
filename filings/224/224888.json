@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106106,
+      "bytes": 305019,
+      "fetched": "2026-12-10T05:51:48+00:00",
+      "name": "DN 41560 Oconee County Project Final Order.docx",
+      "sha256": "ce70309403ed0ccda7afa139cf95b6919b24de2c01a179a7bd8149bf832eab2b",
+      "text": "docx",
+      "text_file": "text/224/224888/106106.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224888/106106"
+    },
+    {
+      "attachment_id": 106107,
+      "bytes": 1479456,
+      "fetched": "2026-12-10T05:51:49+00:00",
+      "name": "224888_0001.pdf",
+      "sha256": "4a0197d44ed7d0f1d2c04ca281fe1e88eb4986800cac487fa0baa523f542eae3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224888/106107"
+    }
+  ],
+  "dockets": [
+    41560
+  ],
+  "document_id": 224888,
+  "filed_date": "2025-12-17",
+  "read": "2026-12-10"
+}

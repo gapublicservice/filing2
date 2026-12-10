@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101936,
+      "bytes": 211770,
+      "fetched": "2026-12-10T07:19:40+00:00",
+      "name": "55341 Ripple Fiber LLC 12-17-2024.docx",
+      "sha256": "55684621215757c985e0557958412b1c104fac863a50fcd813ebe2bfb6750e55",
+      "text": "docx",
+      "text_file": "text/220/220754/101936.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220754/101936"
+    },
+    {
+      "attachment_id": 101937,
+      "bytes": 739790,
+      "fetched": "2026-12-10T07:19:42+00:00",
+      "name": "220754.pdf",
+      "sha256": "06c963e280422dc09f13a1430bca2c7601db82af64fe9f91eb6ed06def3512da",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220754/101937"
+    }
+  ],
+  "dockets": [
+    55341
+  ],
+  "document_id": 220754,
+  "filed_date": "2024-12-18",
+  "read": "2026-12-10"
+}

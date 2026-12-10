@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99561,
+      "bytes": 427772,
+      "fetched": "2026-12-10T08:14:43+00:00",
+      "name": "2023 Camden FS Final.pdf",
+      "sha256": "bc60f9010770d396d477a6894742436ba889836e35bd3ae75855267b819c9ba7",
+      "text": "pdftotext",
+      "text_file": "text/218/218463/99561.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218463/99561"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 218463,
+  "filed_date": "2024-04-25",
+  "read": "2026-12-10"
+}

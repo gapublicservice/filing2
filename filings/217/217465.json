@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98636,
+      "bytes": 482691,
+      "fetched": "2026-12-10T08:34:55+00:00",
+      "name": "DN37046-217465 DJ23-045 Donalsonville NoViol Filed 2-13-2024.pdf",
+      "sha256": "bdc2ab4d95d8797bdbba395dab0faa993723f1f6c10862be74517940167544a9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217465/98636"
+    }
+  ],
+  "dockets": [
+    37046
+  ],
+  "document_id": 217465,
+  "filed_date": "2024-02-13",
+  "read": "2026-12-10"
+}

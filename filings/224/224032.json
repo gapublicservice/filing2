@@ -1,0 +1,23 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105355,
+      "bytes": 770318,
+      "fetched": "2026-12-10T06:11:02+00:00",
+      "name": "uniti_fiber_gulfco_llc_-_ga_notice_and_application_of_transaction_-amendment.pdf",
+      "sha256": "12cac09c67d48c36b46350628b231f0f4ad7f3e654f7e369b4334ce8fb866501",
+      "text": "pdftotext",
+      "text_file": "text/224/224032/105355.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224032/105355"
+    }
+  ],
+  "dockets": [
+    18819,
+    27881,
+    56275
+  ],
+  "document_id": 224032,
+  "filed_date": "2025-09-19",
+  "read": "2026-12-10"
+}

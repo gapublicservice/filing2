@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107537,
+      "bytes": 227019,
+      "fetched": "2026-12-10T05:23:20+00:00",
+      "name": "tec_-_georgia_ga_consummation_notice_4-14-2026.pdf",
+      "sha256": "dfce03c475b029f0d8c5a10aa640d34d62fa9f92c8551aa692c87c29f95a2315",
+      "text": "pdftotext",
+      "text_file": "text/226/226219/107537.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226219/107537"
+    }
+  ],
+  "dockets": [
+    25679,
+    41725
+  ],
+  "document_id": 226219,
+  "filed_date": "2026-04-14",
+  "read": "2026-12-10"
+}

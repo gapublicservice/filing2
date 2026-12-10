@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102870,
+      "bytes": 4179819,
+      "fetched": "2026-12-10T07:00:21+00:00",
+      "name": "DN37093-221691 RS24-008 Tri-County Follow Up Filed 3-5-2025.pdf",
+      "sha256": "4d5bdf56b2a8a0a25c6d2809758e66d4b4af5fb5485672ca29f49135558ce521",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221691/102870"
+    }
+  ],
+  "dockets": [
+    37093
+  ],
+  "document_id": 221691,
+  "filed_date": "2025-03-05",
+  "read": "2026-12-10"
+}

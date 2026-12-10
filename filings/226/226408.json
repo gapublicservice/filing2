@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107773,
+      "bytes": 582407,
+      "fetched": "2026-12-10T05:19:12+00:00",
+      "name": "dn37040-226408 dj25-009 covington dimp inspection filed 4-28-2026.pdf",
+      "sha256": "1ed298a74d090508ff2d20f64596aebccc021640e4f0b143e2dd5b60dc80104d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226408/107773"
+    }
+  ],
+  "dockets": [
+    37040
+  ],
+  "document_id": 226408,
+  "filed_date": "2026-04-28",
+  "read": "2026-12-10"
+}

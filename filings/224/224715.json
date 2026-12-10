@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105954,
+      "bytes": 1655723,
+      "fetched": "2026-12-10T05:55:46+00:00",
+      "name": "gw_operating_-_georgia_ga_ixc_application_public_final.pdf",
+      "sha256": "50b7bc8ffde074f481b226284c8c9c43ceded32b44be4f50c193685f0a2946c3",
+      "text": "pdftotext",
+      "text_file": "text/224/224715/105954.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224715/105954"
+    }
+  ],
+  "dockets": [
+    56711
+  ],
+  "document_id": 224715,
+  "filed_date": "2025-12-04",
+  "read": "2026-12-10"
+}

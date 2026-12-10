@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104499,
+      "bytes": 156942,
+      "fetched": "2026-12-10T06:27:53+00:00",
+      "name": "ga_conexon_connect_llc_semi-annual_lifeline_subscriber_report_06302025.pdf",
+      "sha256": "ca9d05881e2bf1eda52df6b25d6e8ecddacd58fb332708df907c4614e4398a7b",
+      "text": "pdftotext",
+      "text_file": "text/223/223263/104499.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223263/104499"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 223263,
+  "filed_date": "2025-07-07",
+  "read": "2026-12-10"
+}

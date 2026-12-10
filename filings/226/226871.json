@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108215,
+      "bytes": 1370119,
+      "fetched": "2026-12-10T05:09:36+00:00",
+      "name": "wilkes_ga_caf-icc_state_filing_pd.zip",
+      "sha256": "1f56c3a19391ea3532f774b178dc38717e58f8732e812f40244f36955b0b4f67",
+      "text": "not read yet: zip (3 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/226/226871/108215.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226871/108215"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 226871,
+  "filed_date": "2026-06-15",
+  "read": "2026-12-10"
+}

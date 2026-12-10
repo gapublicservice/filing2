@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107765,
+      "bytes": 582042,
+      "fetched": "2026-12-10T05:19:23+00:00",
+      "name": "dn37038-226400 dj25-014 commerce oqprotocol 9 inspection filed 4-28-2026.pdf",
+      "sha256": "137865f0f6914ac4c19c96a22b7189a2cf9ae740367412bd80890aefbf049727",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226400/107765"
+    }
+  ],
+  "dockets": [
+    37038
+  ],
+  "document_id": 226400,
+  "filed_date": "2026-04-28",
+  "read": "2026-12-10"
+}

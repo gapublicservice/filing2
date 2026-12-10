@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107691,
+      "bytes": 500577,
+      "fetched": "2026-12-10T05:21:41+00:00",
+      "name": "dn38117-226295 JB25-037 Ballard Way Apt Insp Rept Filed 4-21-2026.pdf",
+      "sha256": "4a94c87d5e9147a8c5675c67cb9aa9aa596e099837c22c8b1600485c3001cfd6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226295/107691"
+    }
+  ],
+  "dockets": [
+    38117
+  ],
+  "document_id": 226295,
+  "filed_date": "2026-04-21",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104976,
+      "bytes": 208708,
+      "fetched": "2026-12-10T06:18:45+00:00",
+      "name": "56313 Middle Georgia EMC Order.docx",
+      "sha256": "2565281e71aa4daa02868f3e24821880554a14da89b4a06317ef968ee363a789",
+      "text": "docx",
+      "text_file": "text/223/223696/104976.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223696/104976"
+    },
+    {
+      "attachment_id": 104977,
+      "bytes": 785922,
+      "fetched": "2026-12-10T06:18:47+00:00",
+      "name": "223696.pdf",
+      "sha256": "879cf368df7ce34e18f1ea4dfca245295effd98c9dd60b6e303a2ca5109a969c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223696/104977"
+    }
+  ],
+  "dockets": [
+    56313
+  ],
+  "document_id": 223696,
+  "filed_date": "2025-08-15",
+  "read": "2026-12-10"
+}

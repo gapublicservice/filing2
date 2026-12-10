@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99748,
+      "bytes": 335614,
+      "fetched": "2026-12-10T08:09:52+00:00",
+      "name": "viasat_-_ga_pricing_update_letter_as_filed_05142024.pdf",
+      "sha256": "1a0fd43412552c5061d924d8d7fcb129b301fc9e07a71849d091ec33c1918e2c",
+      "text": "pdftotext",
+      "text_file": "text/218/218674/99748.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218674/99748"
+    }
+  ],
+  "dockets": [
+    42135
+  ],
+  "document_id": 218674,
+  "filed_date": "2024-05-14",
+  "read": "2026-12-10"
+}

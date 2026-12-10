@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100182,
+      "bytes": 1002681,
+      "fetched": "2026-12-10T08:00:30+00:00",
+      "name": "ripplefiberaffidavit.pdf",
+      "sha256": "ed592d30a1d6971e71af4cc921c2b0fa337d279238789701cada7f0228d9e4ee",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219123/100182"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 219123,
+  "filed_date": "2024-06-20",
+  "read": "2026-12-10"
+}

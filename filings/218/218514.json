@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99588,
+      "bytes": 125000,
+      "fetched": "2026-12-10T08:13:55+00:00",
+      "name": "30-day_state_notification_for_voip_providers.pdf",
+      "sha256": "e1b509780e789979373489f3e5952dfa05746f312fbab3e6aa272170544cf569",
+      "text": "pdftotext",
+      "text_file": "text/218/218514/99588.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218514/99588"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 218514,
+  "filed_date": "2024-04-30",
+  "read": "2026-12-10"
+}

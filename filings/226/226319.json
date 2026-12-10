@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107667,
+      "bytes": 600729,
+      "fetched": "2026-12-10T05:21:07+00:00",
+      "name": "dn37027-226319 JJ25-030 Blakely Follow Up Insp Rpt Filed 4-22-2026.pdf",
+      "sha256": "c90de726f54796fe9935d96cdc91c440918782e7eaf8bfe91b8a76153fa192c1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226319/107667"
+    }
+  ],
+  "dockets": [
+    37027
+  ],
+  "document_id": 226319,
+  "filed_date": "2026-04-22",
+  "read": "2026-12-10"
+}

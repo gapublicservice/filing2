@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109108,
+      "bytes": 51237,
+      "fetched": "2026-12-10T04:48:03+00:00",
+      "name": "DN 41840 Staffs 25th Set of DRs - 6-months ending June 2026 Town Square (1).docx",
+      "sha256": "db120c1cbc2a9f6dfd54e7aefc97b001a6c7697fc63a750c3e6e0287a6afe08d",
+      "text": "docx",
+      "text_file": "text/227/227829/109108.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227829/109108"
+    },
+    {
+      "attachment_id": 109109,
+      "bytes": 198737,
+      "fetched": "2026-12-10T04:48:04+00:00",
+      "name": "DN 41840 Staffs 25th Set of DRs - 6-months ending June 2026 Town Square (1).pdf",
+      "sha256": "322d03d4c4c833b9474eaf98763e19182e4c5649a3e5322e107634ead2d031ff",
+      "text": "pdftotext",
+      "text_file": "text/227/227829/109109.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227829/109109"
+    }
+  ],
+  "dockets": [
+    41840
+  ],
+  "document_id": 227829,
+  "filed_date": "2026-08-20",
+  "read": "2026-12-10"
+}

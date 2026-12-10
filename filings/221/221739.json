@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102879,
+      "bytes": 365519,
+      "fetched": "2026-12-10T06:59:17+00:00",
+      "name": "2025_3_6_ga_adad_renewal_signed.pdf",
+      "sha256": "629afc896e367965b2c8c73cc502f390fe6e40e37f041681d435aee225510354",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221739/102879"
+    }
+  ],
+  "dockets": [
+    25582
+  ],
+  "document_id": 221739,
+  "filed_date": "2025-03-06",
+  "read": "2026-12-10"
+}

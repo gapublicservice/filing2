@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97849,
+      "bytes": 224718,
+      "fetched": "2026-12-10T08:54:49+00:00",
+      "name": "DN 45199 GMEC Final Order Interim Certificate of Authority (DC).docx",
+      "sha256": "7f4564a8c9e84ac22377d8af85298990536d827d7bbc471f8831fe969edeac54",
+      "text": "docx",
+      "text_file": "text/216/216640/97849.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216640/97849"
+    },
+    {
+      "attachment_id": 97852,
+      "bytes": 4960509,
+      "fetched": "2026-12-10T08:54:51+00:00",
+      "name": "216640.pdf",
+      "sha256": "9a0ec56157f6e097ccdce01bdbd564b062ecc7215a3028f1c21a6c47fc9719dd",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216640/97852"
+    }
+  ],
+  "dockets": [
+    45199
+  ],
+  "document_id": 216640,
+  "filed_date": "2023-12-06",
+  "read": "2026-12-10"
+}

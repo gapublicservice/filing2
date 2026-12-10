@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106990,
+      "bytes": 135380,
+      "fetched": "2026-12-10T05:33:45+00:00",
+      "name": "agl_price_filing_3_1_26_-_3_31_26.zip",
+      "sha256": "88dac8edc764e501f8dc1146f30ebfeecc1aeb9cad46a02183fd7807260cf313",
+      "text": "zip (2 read)",
+      "text_file": "text/225/225709/106990.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225709/106990"
+    }
+  ],
+  "dockets": [
+    25425
+  ],
+  "document_id": 225709,
+  "filed_date": "2026-03-05",
+  "read": "2026-12-10"
+}

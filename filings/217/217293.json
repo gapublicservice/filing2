@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98458,
+      "bytes": 171321,
+      "fetched": "2026-12-10T08:38:41+00:00",
+      "name": "ga_form_5322_cos_4041434449_2022_georgia_windstream_-_public_version.pdf",
+      "sha256": "876fff42afb8d11a58cb29c224d0f6c978c605481c340f4f34217f9d135500ab",
+      "text": "pdftotext",
+      "text_file": "text/217/217293/98458.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217293/98458"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217293,
+  "filed_date": "2024-02-01",
+  "read": "2026-12-10"
+}

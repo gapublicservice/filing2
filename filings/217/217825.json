@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98901,
+      "bytes": 737634,
+      "fetched": "2026-12-10T08:27:46+00:00",
+      "name": "tpa_288_s_waco_school_rd_bremen_002.pdf",
+      "sha256": "7ce6344b459284100482523ed8013bd4d60667063819976a1863d6f2d4659b2a",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/217/217825/98901.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217825/98901"
+    }
+  ],
+  "dockets": [
+    55635
+  ],
+  "document_id": 217825,
+  "filed_date": "2024-03-04",
+  "read": "2026-12-10"
+}

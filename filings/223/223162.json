@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104385,
+      "bytes": 465866,
+      "fetched": "2026-12-10T06:29:51+00:00",
+      "name": "twiggs_county_bess_certification_-_direct_testimony_-_pd.zip",
+      "sha256": "ac11fe8ce9ae509af1ce2762f79fa8897fd17358cb0d263c36aab0bd5718be83",
+      "text": "not read yet: zip (3 read; 1 not read: 1 scanned PDF, OCR time used up; 2 trade-secret-marked files skipped)",
+      "text_file": "text/223/223162/104385.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223162/104385"
+    }
+  ],
+  "dockets": [
+    56258
+  ],
+  "document_id": 223162,
+  "filed_date": "2025-06-27",
+  "read": "2026-12-10"
+}

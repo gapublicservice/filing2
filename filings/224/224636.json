@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106401,
+      "bytes": 132857,
+      "fetched": "2026-12-10T05:57:31+00:00",
+      "name": "Glenwood - Docket 32235 HB 168 Local Rate Increase Compliance Filing 2026 Revision.zip",
+      "sha256": "8683f6350e9848fd64be7813226011a9b4715920e0c9d0f856844f277fff0958",
+      "text": "zip (2 read)",
+      "text_file": "text/224/224636/106401.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224636/106401"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 224636,
+  "filed_date": "2025-11-25",
+  "read": "2026-12-10"
+}

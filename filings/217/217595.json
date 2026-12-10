@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98729,
+      "bytes": 364959,
+      "fetched": "2026-12-10T08:32:57+00:00",
+      "name": "filing_for_ga_access_high_capacity02162024.pdf",
+      "sha256": "1e559b2d043ddca6438a903766ce01869ebf51679de407e6b3fe12a62952f89f",
+      "text": "pdftotext",
+      "text_file": "text/217/217595/98729.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217595/98729"
+    }
+  ],
+  "dockets": [
+    55599
+  ],
+  "document_id": 217595,
+  "filed_date": "2024-02-16",
+  "read": "2026-12-10"
+}

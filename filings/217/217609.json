@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98746,
+      "bytes": 137264,
+      "fetched": "2026-12-10T08:32:37+00:00",
+      "name": "QF19-62 Reed Ice Final.pdf",
+      "sha256": "8f07724b276014bd47c5e50b854f690880497132f4cb075dd6b62064565b4138",
+      "text": "pdftotext",
+      "text_file": "text/217/217609/98746.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217609/98746"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 217609,
+  "filed_date": "2024-02-19",
+  "read": "2026-12-10"
+}

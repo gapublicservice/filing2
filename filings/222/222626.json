@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103785,
+      "bytes": 210882,
+      "fetched": "2026-12-10T06:41:45+00:00",
+      "name": "56185 Tri County EMC Order.docx",
+      "sha256": "249f91d67e8d074f61c0ae12d9f0be2bdcde0dc8ae7579d4d42a270903d35784",
+      "text": "docx",
+      "text_file": "text/222/222626/103785.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222626/103785"
+    },
+    {
+      "attachment_id": 103786,
+      "bytes": 774604,
+      "fetched": "2026-12-10T06:41:46+00:00",
+      "name": "222626.pdf",
+      "sha256": "4d3cd86cb013b0a025dc321ba3421581d325fdad911c5bc8f58c92de8a280853",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222626/103786"
+    }
+  ],
+  "dockets": [
+    56185
+  ],
+  "document_id": 222626,
+  "filed_date": "2025-05-14",
+  "read": "2026-12-10"
+}

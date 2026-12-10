@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107239,
+      "bytes": 439618,
+      "fetched": "2026-12-10T05:31:55+00:00",
+      "name": "DN37069-225793 JS25-023 Millen Insp Rept Filed 3-12-2026.pdf",
+      "sha256": "6662c2f7867b0343ab45fd07eb93e8d7fcd80f539e580c38962f49bfdbfdd94f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225793/107239"
+    }
+  ],
+  "dockets": [
+    37069
+  ],
+  "document_id": 225793,
+  "filed_date": "2026-03-12",
+  "read": "2026-12-10"
+}

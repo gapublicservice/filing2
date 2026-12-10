@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108486,
+      "bytes": 470602,
+      "fetched": "2026-12-10T05:01:09+00:00",
+      "name": "jackson_emc_rates_effective_january_1_2026.pdf",
+      "sha256": "637b11f431cb8bea1da975ddcba0594f1fbc81826c5e03f14a88e5ed446780b2",
+      "text": "pdftotext",
+      "text_file": "text/227/227240/108486.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227240/108486"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 227240,
+  "filed_date": "2026-07-14",
+  "read": "2026-12-10"
+}

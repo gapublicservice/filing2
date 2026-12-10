@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106861,
+      "bytes": 236451,
+      "fetched": "2026-12-10T05:36:14+00:00",
+      "name": "ga_contact_information_update_vssi_2026.pdf",
+      "sha256": "9b335550e32d104c7a0f8a9612aa41eff185cef447fbc148b97830973309ba95",
+      "text": "pdftotext",
+      "text_file": "text/225/225595/106861.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225595/106861"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225595,
+  "filed_date": "2026-02-27",
+  "read": "2026-12-10"
+}

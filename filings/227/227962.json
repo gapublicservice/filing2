@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109172,
+      "bytes": 1290318,
+      "fetched": "2026-12-10T04:46:39+00:00",
+      "name": "public_disclosure (58).zip",
+      "sha256": "1b30863faa5dd619474aa13c2fd4aeddf3b89c33f034831f9223bd8c87abf04e",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/227/227962/109172.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227962/109172"
+    },
+    {
+      "attachment_id": 109177,
+      "bytes": 73214,
+      "fetched": "2026-12-10T04:46:40+00:00",
+      "name": "Cover Letter for Valdosta LNG - PUBLIC DISCLOSURE.docx",
+      "sha256": "0ba8f1fd963eaa484698179be7b8048c557884c9bf44cc676619352065fd4769",
+      "text": "docx",
+      "text_file": "text/227/227962/109177.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227962/109177"
+    },
+    {
+      "attachment_id": 109178,
+      "bytes": 89888,
+      "fetched": "2026-12-10T04:46:42+00:00",
+      "name": "Cover Letter for Valdosta LNG - PUBLIC DISCLOSURE.pdf",
+      "sha256": "51aa90708ac58b2299732e99835ce13f49cbd10950f031f0f38f81052f683cae",
+      "text": "pdftotext",
+      "text_file": "text/227/227962/109178.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227962/109178"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 227962,
+  "filed_date": "2026-08-24",
+  "read": "2026-12-10"
+}

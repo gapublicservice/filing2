@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109986,
+      "bytes": 440564,
+      "fetched": "2026-12-10T04:20:13+00:00",
+      "name": "DN37053-229043 JJ25-037 Ft Gaines Operator Qualification Insp_filed 10-6-2026.pdf",
+      "sha256": "b4247d122b28ce50f88fb73bd606e13554b8131dc124997574040ac7065f490d",
+      "text": "ocr (tesseract; 8 pages)",
+      "text_file": "text/229/229043/109986.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229043/109986"
+    }
+  ],
+  "dockets": [
+    37053
+  ],
+  "document_id": 229043,
+  "filed_date": "2026-10-06",
+  "read": "2026-12-10"
+}

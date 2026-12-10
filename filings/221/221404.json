@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102522,
+      "bytes": 795244,
+      "fetched": "2026-12-10T07:06:34+00:00",
+      "name": "DN41282-221404 DC24-038_Anheuser-Busch_Follow Up_Filed 2-11-2025.pdf",
+      "sha256": "35dae0cdb91c0f92c7169fe773d099935a8c506fc5fff8267cc7e3d87540fd86",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221404/102522"
+    }
+  ],
+  "dockets": [
+    41282
+  ],
+  "document_id": 221404,
+  "filed_date": "2025-02-11",
+  "read": "2026-12-10"
+}

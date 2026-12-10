@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107835,
+      "bytes": 647138,
+      "fetched": "2026-12-10T05:16:31+00:00",
+      "name": "20260513_ga_regulatory_contact_updates_-_securus.pdf",
+      "sha256": "e625c1a7ecfabcad111c359af5793a002806d72b45faa49d3a871a7525496bfc",
+      "text": "pdftotext",
+      "text_file": "text/226/226564/107835.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226564/107835"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 226564,
+  "filed_date": "2026-05-13",
+  "read": "2026-12-10"
+}

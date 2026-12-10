@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97816,
+      "bytes": 103139,
+      "fetched": "2026-12-10T08:55:34+00:00",
+      "name": "QF23-743 REDI3 Gordon Pine Hall FINAL.pdf",
+      "sha256": "b8c716262898a2c91fa0aff52839ab4e4bf69262f853ea322ad4ea693ef902ec",
+      "text": "pdftotext",
+      "text_file": "text/216/216610/97816.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216610/97816"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216610,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102880,
+      "bytes": 129636,
+      "fetched": "2026-12-10T06:59:11+00:00",
+      "name": "georgia_affidavit_-_nextgen_domestic_violence_certification-signed (1).pdf",
+      "sha256": "111bc1709d4902e68b0e6601f8d8afb9b927231ab4bf3588bb10e1442d28390a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221745/102880"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221745,
+  "filed_date": "2025-03-06",
+  "read": "2026-12-10"
+}

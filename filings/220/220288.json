@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101454,
+      "bytes": 224781,
+      "fetched": "2026-12-10T07:32:11+00:00",
+      "name": "dkt_9355_affiliate_transaction_oct_2024_pd.zip",
+      "sha256": "3d8a21014c65f35a19c6708cb71517ae41c6e0c6b5b7a28c59f4f896859d1903",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/220/220288/101454.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220288/101454"
+    }
+  ],
+  "dockets": [
+    9355
+  ],
+  "document_id": 220288,
+  "filed_date": "2024-10-29",
+  "read": "2026-12-10"
+}

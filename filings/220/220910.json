@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102091,
+      "bytes": 48105,
+      "fetched": "2026-12-10T07:15:56+00:00",
+      "name": "coastal_electric_form_555_certification.pdf",
+      "sha256": "f3e85ac53aca98cff8a2e5cc4ed817310379277e51176eab885ae5433eb0bde2",
+      "text": "pdftotext",
+      "text_file": "text/220/220910/102091.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220910/102091"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 220910,
+  "filed_date": "2025-01-09",
+  "read": "2026-12-10"
+}

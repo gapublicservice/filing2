@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109548,
+      "bytes": 159799,
+      "fetched": "2026-12-10T04:37:50+00:00",
+      "name": "monthly_pricing_form_-_sept_2026.zip",
+      "sha256": "7deecc0cc3e994d6ad00d82a62c0a52bdd563abbe47ff85e027f3a1fb6cc9096",
+      "text": "zip (2 read)",
+      "text_file": "text/228/228324/109548.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228324/109548"
+    },
+    {
+      "attachment_id": 109564,
+      "bytes": 25831,
+      "fetched": "2026-12-10T04:37:51+00:00",
+      "name": "WG Monthly Pricing Form - SEPTEMBER_2026.docx",
+      "sha256": "a965a4d43f91cc837034fa7f35ab2af5ebecd9da0ea7e3297d080d5b04b71dda",
+      "text": "docx",
+      "text_file": "text/228/228324/109564.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228324/109564"
+    },
+    {
+      "attachment_id": 109565,
+      "bytes": 44231,
+      "fetched": "2026-12-10T04:37:52+00:00",
+      "name": "WG Monthly Pricing Form - SEPTEMBER_2026.pdf",
+      "sha256": "6c8ebf89096c804071b8a93372edd3c1f8532d5fd0e3880bcde14cd095bce902",
+      "text": "pdftotext",
+      "text_file": "text/228/228324/109565.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228324/109565"
+    }
+  ],
+  "dockets": [
+    15727
+  ],
+  "document_id": 228324,
+  "filed_date": "2026-09-08",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102940,
+      "bytes": 210695,
+      "fetched": "2026-12-10T06:57:59+00:00",
+      "name": "talton_communications_inc__contact_and_escalation_information_update.pdf",
+      "sha256": "9cabc966df2aa9cd03fa906ab321d7425b8509bb837fbbfd64f6614697944e16",
+      "text": "pdftotext",
+      "text_file": "text/221/221813/102940.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221813/102940"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221813,
+  "filed_date": "2025-03-14",
+  "read": "2026-12-10"
+}

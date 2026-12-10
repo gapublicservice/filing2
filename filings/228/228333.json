@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109572,
+      "bytes": 211616,
+      "fetched": "2026-12-10T04:37:27+00:00",
+      "name": "stream_georgia_gas_spe_llc_dkt_no__14675_88th_set_drs_q2_2026-_public_disclosure.zip",
+      "sha256": "ea46549d14dddec19940552880a7940492243f6ee131f460c7e6ee3da9fead57",
+      "text": "zip (2 read)",
+      "text_file": "text/228/228333/109572.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228333/109572"
+    },
+    {
+      "attachment_id": 109578,
+      "bytes": 58598,
+      "fetched": "2026-12-10T04:37:28+00:00",
+      "name": "Stream Georgia Gas SPE LLC - Cover Letter Response to Data Request.pdf",
+      "sha256": "b6178210dac7986d0c00cfcbe393aef1eb188aa2f99c66588f28d3ac6b207b97",
+      "text": "pdftotext",
+      "text_file": "text/228/228333/109578.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228333/109578"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 228333,
+  "filed_date": "2026-09-08",
+  "read": "2026-12-10"
+}

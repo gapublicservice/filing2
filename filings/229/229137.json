@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110053,
+      "bytes": 44591,
+      "fetched": "2026-12-10T04:15:44+00:00",
+      "name": "2026-10-14 GA Q3 2026 LL Non-Usage Report Cover Letter (signed).pdf",
+      "sha256": "7024b1ecd67f8d25ad8abee26c9d0361b930c36e07b3d4b8ecf3d4716260562f",
+      "text": "ocr (tesseract; 1 pages)",
+      "text_file": "text/229/229137/110053.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229137/110053"
+    },
+    {
+      "attachment_id": 110054,
+      "bytes": 147140,
+      "fetched": "2026-12-10T04:15:48+00:00",
+      "name": "2026-10-14 GA Lifeline Quarterly Non-Usage Report---Affidavit ISO Request for Confidential Treatment (signed).pdf",
+      "sha256": "819f90d1c7f40cfcd8ceac28a2d35e7bc9dd56849c0e7353295811775a881f1e",
+      "text": "ocr (tesseract; 4 pages)",
+      "text_file": "text/229/229137/110054.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229137/110054"
+    },
+    {
+      "attachment_id": 110055,
+      "bytes": 98701,
+      "fetched": "2026-12-10T04:15:48+00:00",
+      "name": "2026-10-14 Q3---GA PSC Quarterly Report (PUBLIC DISCLOSURE DOCUMENT).pdf",
+      "sha256": "46dac6d314b60a8ad0f6c808293a57501ab308eb147158044a394aba8c0b5da6",
+      "text": "pdftotext",
+      "text_file": "text/229/229137/110055.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229137/110055"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 229137,
+  "filed_date": "2026-10-15",
+  "read": "2026-12-10"
+}

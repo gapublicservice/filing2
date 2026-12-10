@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100283,
+      "bytes": 207874,
+      "fetched": "2026-12-10T07:58:02+00:00",
+      "name": "21955 Telrite Corporation 7-2-24.docx",
+      "sha256": "c74a79f7556c00087bb1d461a23a40561f5220f8938a0766e05e9cd5622d566c",
+      "text": "docx",
+      "text_file": "text/219/219227/100283.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219227/100283"
+    },
+    {
+      "attachment_id": 100284,
+      "bytes": 316710,
+      "fetched": "2026-12-10T07:58:04+00:00",
+      "name": "219227.pdf",
+      "sha256": "7291b65d6e59394071e99d53b3c5d07f5ad849b4ccd98e4495e7b7f9575042f5",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219227/100284"
+    }
+  ],
+  "dockets": [
+    21955
+  ],
+  "document_id": 219227,
+  "filed_date": "2024-07-02",
+  "read": "2026-12-10"
+}

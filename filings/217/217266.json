@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98436,
+      "bytes": 18276,
+      "fetched": "2026-12-10T08:39:20+00:00",
+      "name": "fcc_form_555_quincy_telephone_company_ga.pdf",
+      "sha256": "ffccf06e6b80b7224a323d8b5043403ba81db522c008d0298d4f9d6dc3a6e5a3",
+      "text": "pdftotext",
+      "text_file": "text/217/217266/98436.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217266/98436"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217266,
+  "filed_date": "2024-01-31",
+  "read": "2026-12-10"
+}

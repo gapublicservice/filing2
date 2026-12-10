@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106125,
+      "bytes": 1026713,
+      "fetched": "2026-12-10T05:51:19+00:00",
+      "name": "DN 41559 AGL ECON-1 Glynn County Brunswick Order.docx",
+      "sha256": "03c58ee5e990375e456d2bdd95dcb295e5d44b85e11a7e51f9459c8e55b9e0ca",
+      "text": "docx",
+      "text_file": "text/224/224898/106125.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224898/106125"
+    },
+    {
+      "attachment_id": 106126,
+      "bytes": 3007436,
+      "fetched": "2026-12-10T05:51:22+00:00",
+      "name": "224898_0001.pdf",
+      "sha256": "8cb1932cca36661e402053f4bbd8bd8d43be9a353255f3d16f0cca705c2a52a7",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224898/106126"
+    }
+  ],
+  "dockets": [
+    41559
+  ],
+  "document_id": 224898,
+  "filed_date": "2025-12-18",
+  "read": "2026-12-10"
+}

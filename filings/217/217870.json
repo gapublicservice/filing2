@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98976,
+      "bytes": 132624,
+      "fetched": "2026-12-10T08:26:40+00:00",
+      "name": "PSC Operator Response Form.pdf",
+      "sha256": "d9b59d7f7cc0028f5768429bba755c78b7ef9aa0bf753112e2f732a2b94795e0",
+      "text": "pdftotext",
+      "text_file": "text/217/217870/98976.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217870/98976"
+    }
+  ],
+  "dockets": [
+    37054
+  ],
+  "document_id": 217870,
+  "filed_date": "2024-03-07",
+  "read": "2026-12-10"
+}

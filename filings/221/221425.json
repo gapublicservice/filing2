@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102542,
+      "bytes": 110320,
+      "fetched": "2026-12-10T07:06:14+00:00",
+      "name": "trenton_tel_uaf_data_request_year_30-public_disclosure.zip",
+      "sha256": "17e9b2ffbbd1e803f4cffdbe0a7d6726011d70d03677945b298460e43e5726d8",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/221/221425/102542.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221425/102542"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 221425,
+  "filed_date": "2025-02-12",
+  "read": "2026-12-10"
+}

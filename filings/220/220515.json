@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101719,
+      "bytes": 210567,
+      "fetched": "2026-12-10T07:25:18+00:00",
+      "name": "55990 Amicalola EMC Order.docx",
+      "sha256": "ea3ce5048f10d7486439b31ebe425a9f3f568225f9fee32c9f09d58e3ce94804",
+      "text": "docx",
+      "text_file": "text/220/220515/101719.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220515/101719"
+    },
+    {
+      "attachment_id": 101720,
+      "bytes": 797573,
+      "fetched": "2026-12-10T07:25:19+00:00",
+      "name": "220515.pdf",
+      "sha256": "89801c500afb6689481964a551ff11b933071fd900eba62e4cfe73f12d66172f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220515/101720"
+    }
+  ],
+  "dockets": [
+    55990
+  ],
+  "document_id": 220515,
+  "filed_date": "2024-11-26",
+  "read": "2026-12-10"
+}

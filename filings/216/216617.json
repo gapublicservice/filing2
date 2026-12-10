@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97824,
+      "bytes": 103206,
+      "fetched": "2026-12-10T08:55:24+00:00",
+      "name": "QF19-117 Upson Rock Solar FINAL.pdf",
+      "sha256": "cc6bf6d9a66faa48eab6432b1235ddb3f59fe6287482b0976dd81ea5cafbbc4e",
+      "text": "pdftotext",
+      "text_file": "text/216/216617/97824.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216617/97824"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216617,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100257,
+      "bytes": 662003,
+      "fetched": "2026-12-10T07:58:44+00:00",
+      "name": "viasat_ga_annual_hcf_recertification_2024_filing.pdf",
+      "sha256": "43e62486fbe2872df2568d08a1f13e13372a6a3952e43648d44d4daa179274c3",
+      "text": "pdftotext",
+      "text_file": "text/219/219198/100257.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219198/100257"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219198,
+  "filed_date": "2024-06-28",
+  "read": "2026-12-10"
+}

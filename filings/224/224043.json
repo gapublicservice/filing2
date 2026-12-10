@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105370,
+      "bytes": 7878621,
+      "fetched": "2026-12-10T06:10:51+00:00",
+      "name": "DN56377-224043 Bainbridge Response to 1st Set DR's 710 Gordon Ave Filed 9-23-2025.pdf",
+      "sha256": "0e1be0f74c49abb8714fc25b82a64278cb9d90c7698e0538b5397dd7bf953c4a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224043/105370"
+    }
+  ],
+  "dockets": [
+    56377
+  ],
+  "document_id": 224043,
+  "filed_date": "2025-09-23",
+  "read": "2026-12-10"
+}

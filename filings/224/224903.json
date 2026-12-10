@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106132,
+      "bytes": 1257927,
+      "fetched": "2026-12-10T05:51:08+00:00",
+      "name": "Exhibit A Monroe CWSP Dec 2025.pdf",
+      "sha256": "83500512e96f82622466eddd5a6b7fd2fe09ced2819dddc801ebe0ce105e3599",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224903/106132"
+    },
+    {
+      "attachment_id": 106133,
+      "bytes": 227069,
+      "fetched": "2026-12-10T05:51:09+00:00",
+      "name": "43840_43841 Monroe CWSP and Cert December 2025.docx",
+      "sha256": "58115f219a459b85d2a1b8794f5e2d2b6b670b3c71e3adcde83c78e092462772",
+      "text": "docx",
+      "text_file": "text/224/224903/106133.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224903/106133"
+    },
+    {
+      "attachment_id": 106134,
+      "bytes": 2154841,
+      "fetched": "2026-12-10T05:51:10+00:00",
+      "name": "224903_0001.pdf",
+      "sha256": "b9cf7691364779aa7c33c648f6cb1e7c969d19d4420db7f5732bb1fef827a8bd",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224903/106134"
+    }
+  ],
+  "dockets": [
+    43840,
+    43841
+  ],
+  "document_id": 224903,
+  "filed_date": "2025-12-18",
+  "read": "2026-12-10"
+}

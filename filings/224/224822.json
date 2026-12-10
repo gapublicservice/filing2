@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106034,
+      "bytes": 3554977,
+      "fetched": "2026-12-10T05:53:32+00:00",
+      "name": "public_service_2025_uaf_application_-_public_disclosure.zip",
+      "sha256": "d9a830916c5b5f6e3e5b2b32cbe70e3b04dcba8ff315eda9b2816d24147d846d",
+      "text": "not read yet: zip (13 read; 2 not read: 2 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/224/224822/106034.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224822/106034"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 224822,
+  "filed_date": "2025-12-12",
+  "read": "2026-12-10"
+}

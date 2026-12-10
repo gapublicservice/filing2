@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109602,
+      "bytes": 174966,
+      "fetched": "2026-12-10T04:36:46+00:00",
+      "name": "ring services.pdf",
+      "sha256": "9279d718aa16614ed59be2cac33b78164476dbef137f36835ae74d294341feb2",
+      "text": "ocr (tesseract; 1 pages), after pdftotext found little text",
+      "text_file": "text/228/228355/109602.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228355/109602"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 228355,
+  "filed_date": "2026-09-09",
+  "read": "2026-12-10"
+}

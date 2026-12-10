@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98255,
+      "bytes": 177577,
+      "fetched": "2026-12-10T08:43:44+00:00",
+      "name": "pineland_lifeline_subscriber_report_2024_-_final.pdf",
+      "sha256": "ade35a914cfb157603c07f737c8c2f0605d473ec900ab6e01d82c755f53c85c1",
+      "text": "pdftotext",
+      "text_file": "text/217/217032/98255.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217032/98255"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217032,
+  "filed_date": "2024-01-11",
+  "read": "2026-12-10"
+}

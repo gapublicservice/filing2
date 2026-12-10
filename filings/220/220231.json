@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101421,
+      "bytes": 40052,
+      "fetched": "2026-12-10T07:33:21+00:00",
+      "name": "14675 SCANA 147th Set.docx",
+      "sha256": "5b27484a526b4acbe954924fc8553f78d62bdf60a7ab6e6e3df2b2b8532d410a",
+      "text": "docx",
+      "text_file": "text/220/220231/101421.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220231/101421"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 220231,
+  "filed_date": "2024-10-22",
+  "read": "2026-12-10"
+}

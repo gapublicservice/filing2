@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106123,
+      "bytes": 1213891,
+      "fetched": "2026-12-10T05:51:22+00:00",
+      "name": "DN 41559 AGL ECON-1 Bartow County - Cartersville Order December 16 2025.docx",
+      "sha256": "011b369c448e5ee16881a973f2d29e7c7ca187fd2e60bda372ce6229cbea7e1b",
+      "text": "docx",
+      "text_file": "text/224/224896/106123.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224896/106123"
+    },
+    {
+      "attachment_id": 106124,
+      "bytes": 2492804,
+      "fetched": "2026-12-10T05:51:24+00:00",
+      "name": "224896_0001.pdf",
+      "sha256": "7134305976c9538ac6b55dc131fb9463a344563fac8b65649e39679a6ef636ae",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224896/106124"
+    }
+  ],
+  "dockets": [
+    41559
+  ],
+  "document_id": 224896,
+  "filed_date": "2025-12-18",
+  "read": "2026-12-10"
+}

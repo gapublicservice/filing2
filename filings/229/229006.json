@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110217,
+      "bytes": 62053,
+      "fetched": "2026-12-10T04:20:54+00:00",
+      "name": "Blue Ridge Correction.pdf",
+      "sha256": "139bed3f49b075dbb97260aef78a1b068da3a620ab91ad47b1c169c00221d867",
+      "text": "pdftotext",
+      "text_file": "text/229/229006/110217.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229006/110217"
+    }
+  ],
+  "dockets": [
+    57369
+  ],
+  "document_id": 229006,
+  "filed_date": "2026-10-02",
+  "read": "2026-12-10"
+}

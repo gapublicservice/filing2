@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103178,
+      "bytes": 190902,
+      "fetched": "2026-12-10T06:54:21+00:00",
+      "name": "earthgrid_contact_and_escalation_information_update.pdf",
+      "sha256": "f133462b14f2d778b03181157852164473a05de355006a9c17ff4aa87a1a2d73",
+      "text": "pdftotext",
+      "text_file": "text/222/222023/103178.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222023/103178"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222023,
+  "filed_date": "2025-03-26",
+  "read": "2026-12-10"
+}

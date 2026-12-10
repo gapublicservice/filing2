@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98744,
+      "bytes": 137140,
+      "fetched": "2026-12-10T08:32:40+00:00",
+      "name": "QF19-64 Telfair Holland Final.pdf",
+      "sha256": "16542990eaa18db6434a6b40f3e27cb86f57a1cc64f6fef73237567053a506bf",
+      "text": "pdftotext",
+      "text_file": "text/217/217607/98744.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217607/98744"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 217607,
+  "filed_date": "2024-02-19",
+  "read": "2026-12-10"
+}

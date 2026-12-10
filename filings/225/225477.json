@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106758,
+      "bytes": 63488,
+      "fetched": "2026-12-10T05:38:21+00:00",
+      "name": "56772 Clearwave Georgia Asset Entity LLC 02-18-2026.doc",
+      "sha256": "2c0b4bd2692284d5335411e49626ee1496414df3386725dd2ebdd14d6ddfe9cc",
+      "text": "doc (antiword)",
+      "text_file": "text/225/225477/106758.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225477/106758"
+    },
+    {
+      "attachment_id": 106759,
+      "bytes": 644164,
+      "fetched": "2026-12-10T05:38:23+00:00",
+      "name": "225477.pdf",
+      "sha256": "829495fe13a80f62066ff68cca29fc2a7fa31c151a09b5e1083dc99c02853164",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225477/106759"
+    }
+  ],
+  "dockets": [
+    56772
+  ],
+  "document_id": 225477,
+  "filed_date": "2026-02-18",
+  "read": "2026-12-10"
+}

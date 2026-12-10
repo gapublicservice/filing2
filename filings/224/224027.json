@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105346,
+      "bytes": 40936,
+      "fetched": "2026-12-10T06:11:08+00:00",
+      "name": "14675 Constellation 107th Set.docx",
+      "sha256": "319a57cb48cfdcf1fc6fbb400320c37134d947a8aee21d16f2bb7dd31f71ec12",
+      "text": "docx",
+      "text_file": "text/224/224027/105346.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224027/105346"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 224027,
+  "filed_date": "2025-09-19",
+  "read": "2026-12-10"
+}

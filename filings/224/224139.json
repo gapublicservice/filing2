@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105431,
+      "bytes": 91504,
+      "fetched": "2026-12-10T06:09:14+00:00",
+      "name": "rp_cost_adjustment_factor_calc_2025_august_pd.zip",
+      "sha256": "e34a2a66abf114531ee8b04843d4d02f5dca21b8db03f906959c5cbf6e5217b1",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/224/224139/105431.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224139/105431"
+    }
+  ],
+  "dockets": [
+    55356
+  ],
+  "document_id": 224139,
+  "filed_date": "2025-10-03",
+  "read": "2026-12-10"
+}

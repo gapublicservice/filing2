@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100143,
+      "bytes": 369754,
+      "fetched": "2026-12-10T08:01:03+00:00",
+      "name": "mpg_-_cover_letter_20th_set_drs.zip",
+      "sha256": "be2fd72493d229889b1443371fc97cf407345f6bd1c87975d1dcc53d94b38998",
+      "text": "zip (2 read)",
+      "text_file": "text/219/219101/100143.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219101/100143"
+    }
+  ],
+  "dockets": [
+    37735
+  ],
+  "document_id": 219101,
+  "filed_date": "2024-06-18",
+  "read": "2026-12-10"
+}

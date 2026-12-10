@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108904,
+      "bytes": 49152,
+      "fetched": "2026-12-10T04:53:07+00:00",
+      "name": "gpsc_cover_letter_-_mwga_annual_usf_certification_2026_-_36946.doc",
+      "sha256": "633af407edffda17c1685fa0d056d54d5193051e9ec2cb1fcf8b359b4e878817",
+      "text": "doc (antiword)",
+      "text_file": "text/227/227593/108904.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227593/108904"
+    },
+    {
+      "attachment_id": 108911,
+      "bytes": 38843,
+      "fetched": "2026-12-10T04:53:08+00:00",
+      "name": "gpsc_cover_letter_-_mwga_annual_usf_certification_2026_-_36946.pdf",
+      "sha256": "f7e518807d09ea3e150d999715467421e487a236614d6aa0dc8f7bdc765e144d",
+      "text": "pdftotext",
+      "text_file": "text/227/227593/108911.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227593/108911"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 227593,
+  "filed_date": "2026-08-14",
+  "read": "2026-12-10"
+}

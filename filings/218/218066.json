@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99099,
+      "bytes": 60905,
+      "fetched": "2026-12-10T08:22:47+00:00",
+      "name": "dn_43820_gngs_1st_set_of_data_requests_to_aglc_2025_-_2034_i-cdp_-_gram.docx",
+      "sha256": "7ae30af8550a7e2d47230c941de767ef96ad0c9ce716c547d5e7fcf48ee3105e",
+      "text": "docx",
+      "text_file": "text/218/218066/99099.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218066/99099"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 218066,
+  "filed_date": "2024-03-20",
+  "read": "2026-12-10"
+}

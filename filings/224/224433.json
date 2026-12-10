@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105717,
+      "bytes": 204718,
+      "fetched": "2026-12-10T06:02:03+00:00",
+      "name": "dn_55356_november_2025_price_offer.pdf",
+      "sha256": "53c78bab23957760cdeabdc792279bedb2709d72496966a1e5591a85e98202b7",
+      "text": "pdftotext",
+      "text_file": "text/224/224433/105717.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224433/105717"
+    }
+  ],
+  "dockets": [
+    55356
+  ],
+  "document_id": 224433,
+  "filed_date": "2025-11-05",
+  "read": "2026-12-10"
+}

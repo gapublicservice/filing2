@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109039,
+      "bytes": 82733,
+      "fetched": "2026-12-10T04:49:42+00:00",
+      "name": "july_2026_psc_heat_report.zip",
+      "sha256": "cca4ed1fde836147730bc2fa9d5d7a343485e9e3bd207c8b73bde3c38742f965",
+      "text": "zip (3 read)",
+      "text_file": "text/227/227789/109039.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227789/109039"
+    },
+    {
+      "attachment_id": 109040,
+      "bytes": 82432,
+      "fetched": "2026-12-10T04:49:43+00:00",
+      "name": "July 2026 PSC Cover Sheet (1).doc",
+      "sha256": "d0656dc5015a052f35dc20fd73030514f939c399a4a1ae69769e771043ad76fa",
+      "text": "doc (antiword)",
+      "text_file": "text/227/227789/109040.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227789/109040"
+    },
+    {
+      "attachment_id": 109041,
+      "bytes": 55995,
+      "fetched": "2026-12-10T04:49:45+00:00",
+      "name": "July 2026 PSC Cover Sheet (1).pdf",
+      "sha256": "45df63caf0beba3267e1253f6c1ea537a9e6500cef8d9406fd57be1712c441ae",
+      "text": "pdftotext",
+      "text_file": "text/227/227789/109041.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227789/109041"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 227789,
+  "filed_date": "2026-08-18",
+  "read": "2026-12-10"
+}

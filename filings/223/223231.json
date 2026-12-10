@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104466,
+      "bytes": 1921935,
+      "fetched": "2026-12-10T06:28:22+00:00",
+      "name": "rate_schedules_as_of_june_2025.zip",
+      "sha256": "2397962ac17b12a043300d5721089d2618b99ed043877bc5433bdb628b8ffc27",
+      "text": "zip (13 read)",
+      "text_file": "text/223/223231/104466.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223231/104466"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 223231,
+  "filed_date": "2025-07-03",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102740,
+      "bytes": 165265,
+      "fetched": "2026-12-10T07:02:23+00:00",
+      "name": "Atlanta Gas Light Docket 30724 PSC 24-26340 Closed.pdf",
+      "sha256": "fc5adc634e5a41b5c8f516b3ea0916562b7ad8976acac5746e6cd638c6912588",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221609/102740"
+    }
+  ],
+  "dockets": [
+    30724
+  ],
+  "document_id": 221609,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107655,
+      "bytes": 570640,
+      "fetched": "2026-12-10T05:21:02+00:00",
+      "name": "dn37036-226322 GM25-016 Cochran Operator Qualification Insp Filed 4-22-2026.pdf",
+      "sha256": "585dba3778b495617d0df148a4478c4a9a57364f2aefcb90b8ee335ed608e552",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226322/107655"
+    }
+  ],
+  "dockets": [
+    37036
+  ],
+  "document_id": 226322,
+  "filed_date": "2026-04-22",
+  "read": "2026-12-10"
+}

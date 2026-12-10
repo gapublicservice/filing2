@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107764,
+      "bytes": 573522,
+      "fetched": "2026-12-10T05:19:26+00:00",
+      "name": "dn37038-226399 dj25-005 commerce dimp insp rept filed 4-28-2026.pdf",
+      "sha256": "f74798e022e8640b841e665a1a7df23c84a22d71bc271681944def6a7ebf5a58",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226399/107764"
+    }
+  ],
+  "dockets": [
+    37038
+  ],
+  "document_id": 226399,
+  "filed_date": "2026-04-28",
+  "read": "2026-12-10"
+}

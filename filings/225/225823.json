@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107107,
+      "bytes": 42487,
+      "fetched": "2026-12-10T05:31:13+00:00",
+      "name": "14675 Stream 87th Set.docx",
+      "sha256": "bb4522ef3c3feffcc4c4e36add6932cf861c9c6339e9f6c90d6281853c67d936",
+      "text": "docx",
+      "text_file": "text/225/225823/107107.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225823/107107"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 225823,
+  "filed_date": "2026-03-12",
+  "read": "2026-12-10"
+}

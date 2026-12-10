@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97640,
+      "bytes": 999852,
+      "fetched": "2026-12-10T08:59:27+00:00",
+      "name": "cover_letter_to_psc_secretary_re_demonstrative_filing_11_20_23_final.pdf",
+      "sha256": "36cbc1a2f285e1570ec506b4740e61107e11a5324f3d0808f47abfb93f790a62",
+      "text": "pdftotext",
+      "text_file": "text/216/216435/97640.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216435/97640"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 216435,
+  "filed_date": "2023-11-20",
+  "read": "2026-12-10"
+}

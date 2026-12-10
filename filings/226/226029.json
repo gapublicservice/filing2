@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107361,
+      "bytes": 303266,
+      "fetched": "2026-12-10T05:26:56+00:00",
+      "name": "ga_trf_local_tariff_voice_description_link_updates_effective_04_29_26_-_final_pages.pdf",
+      "sha256": "d02f2e5b2627130bcb3aa13663f0a9e513b945cee3ab64da15821561db3e1bc3",
+      "text": "pdftotext",
+      "text_file": "text/226/226029/107361.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226029/107361"
+    }
+  ],
+  "dockets": [
+    57058
+  ],
+  "document_id": 226029,
+  "filed_date": "2026-03-27",
+  "read": "2026-12-10"
+}

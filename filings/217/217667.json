@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98812,
+      "bytes": 224639,
+      "fetched": "2026-12-10T08:31:01+00:00",
+      "name": "gpcs_response_to_crgs_petition_for_reconsideration.zip",
+      "sha256": "4e3bc557205a981213f7f87a99255cc802004b47aa6a8464feb83c937d8cccef",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/217/217667/98812.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217667/98812"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 217667,
+  "filed_date": "2024-02-22",
+  "read": "2026-12-10"
+}

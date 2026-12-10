@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99931,
+      "bytes": 282053,
+      "fetched": "2026-12-10T08:05:49+00:00",
+      "name": "pd_-_gemc_pole_attachment_reporting_for_2024.zip",
+      "sha256": "9c8dcfa3c206efd836811036195dbd5c02901b0261e6f172d24f7c4fad0417c0",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up; 4 trade-secret-marked files skipped)",
+      "text_file": "text/218/218881/99931.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218881/99931"
+    }
+  ],
+  "dockets": [
+    43453
+  ],
+  "document_id": 218881,
+  "filed_date": "2024-05-31",
+  "read": "2026-12-10"
+}

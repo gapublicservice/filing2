@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104524,
+      "bytes": 931957,
+      "fetched": "2026-12-10T06:27:19+00:00",
+      "name": "lifewireless_ga_2q25_etc_compliane_efiled_070925.pdf",
+      "sha256": "86a52777b290471dd6506d8505fcb6d9dbf2df64c5a7557d15fd38c495a4161d",
+      "text": "pdftotext",
+      "text_file": "text/223/223294/104524.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223294/104524"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 223294,
+  "filed_date": "2025-07-09",
+  "read": "2026-12-10"
+}

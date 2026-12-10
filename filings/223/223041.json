@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104297,
+      "bytes": 209321,
+      "fetched": "2026-12-10T06:32:25+00:00",
+      "name": "56197 Order Nunc Pro Tunc; AT&T NANPA Code Request.docx",
+      "sha256": "dc17bf332ce5ed4a84711b339832bf9a4900100e830f1a292046a681e13f24fa",
+      "text": "docx",
+      "text_file": "text/223/223041/104297.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223041/104297"
+    },
+    {
+      "attachment_id": 104298,
+      "bytes": 500091,
+      "fetched": "2026-12-10T06:32:26+00:00",
+      "name": "223041.pdf",
+      "sha256": "d79dc93d456fade4b1799a8da6814636f346a10e3b926f23fb743e3876152d2b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223041/104298"
+    }
+  ],
+  "dockets": [
+    56197
+  ],
+  "document_id": 223041,
+  "filed_date": "2025-06-18",
+  "read": "2026-12-10"
+}

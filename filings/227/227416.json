@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108695,
+      "bytes": 4456145,
+      "fetched": "2026-12-10T04:57:48+00:00",
+      "name": "dn37090-227416 js25-027 thomson comp insp filed 7-30-2026.pdf",
+      "sha256": "fbb1eaf842bd6e2b7ce9afe176761e4c5a22676ab4cf3cafc815cfd9a3192495",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227416/108695"
+    }
+  ],
+  "dockets": [
+    37090
+  ],
+  "document_id": 227416,
+  "filed_date": "2026-07-30",
+  "read": "2026-12-10"
+}

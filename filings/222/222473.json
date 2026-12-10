@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103811,
+      "bytes": 559478,
+      "fetched": "2026-12-10T06:44:43+00:00",
+      "name": "DN39975-222473 DL24-024 SOWEGA Public Awareness Insp Filed 5-1-2025.pdf",
+      "sha256": "0f7d9e3d8fca6da28a107116b1b47c2626f953415f42823371eb0dd900e9f34c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222473/103811"
+    }
+  ],
+  "dockets": [
+    39975
+  ],
+  "document_id": 222473,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

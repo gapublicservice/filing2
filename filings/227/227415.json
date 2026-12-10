@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108694,
+      "bytes": 6278271,
+      "fetched": "2026-12-10T04:57:50+00:00",
+      "name": "dn37090-227415 js25-026 thomson Consent Agreement Completed filed 7-30-2026.pdf",
+      "sha256": "f2098aa612515b7de41adb331661401b99fb909b88304fdecae0892ad8305334",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227415/108694"
+    }
+  ],
+  "dockets": [
+    37090
+  ],
+  "document_id": 227415,
+  "filed_date": "2026-07-30",
+  "read": "2026-12-10"
+}

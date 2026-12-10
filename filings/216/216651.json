@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97864,
+      "bytes": 4660658,
+      "fetched": "2026-12-10T08:54:33+00:00",
+      "name": "55308 Final Order to Adopt Rule.docx",
+      "sha256": "f616c94a6d2935f46b6a5e17caca642392ffaeae407f696b9e2859a6ce8f9f1c",
+      "text": "docx",
+      "text_file": "text/216/216651/97864.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216651/97864"
+    },
+    {
+      "attachment_id": 97865,
+      "bytes": 10385033,
+      "fetched": "2026-12-10T08:54:35+00:00",
+      "name": "216651.pdf",
+      "sha256": "eb35175e1525da3f5848b9f9020881ff98cff7ba3254e25decbf5105d1e9f867",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216651/97865"
+    }
+  ],
+  "dockets": [
+    55308
+  ],
+  "document_id": 216651,
+  "filed_date": "2023-12-07",
+  "read": "2026-12-10"
+}

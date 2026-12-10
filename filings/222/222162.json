@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103334,
+      "bytes": 386192,
+      "fetched": "2026-12-10T06:51:04+00:00",
+      "name": "4_2_25_georgia_psc_annual_usf_certification_sallie_tanner.pdf",
+      "sha256": "b979720b680293281bf8f9bb7e59b83f1fcbb72a48273af4d66be7c9c2bff6cc",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222162/103334"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 222162,
+  "filed_date": "2025-04-03",
+  "read": "2026-12-10"
+}

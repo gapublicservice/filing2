@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99272,
+      "bytes": 221574,
+      "fetched": "2026-12-10T08:19:46+00:00",
+      "name": "ga_customer_service_contact_info_2024.pdf",
+      "sha256": "9ae57b3971c65798bafd6fec96827ebdbde49c40b8749be47b4fca103bc08ea9",
+      "text": "pdftotext",
+      "text_file": "text/218/218247/99272.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218247/99272"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 218247,
+  "filed_date": "2024-04-04",
+  "read": "2026-12-10"
+}

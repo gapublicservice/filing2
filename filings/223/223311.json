@@ -1,0 +1,27 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104538,
+      "bytes": 154131,
+      "fetched": "2026-12-10T06:27:04+00:00",
+      "name": "business_telecom_llc_address_update.pdf",
+      "sha256": "0bb7c90900469e0f91a97abd528bd6693842577c5da980e7e810bc4b49b7bc4b",
+      "text": "pdftotext",
+      "text_file": "text/223/223311/104538.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223311/104538"
+    }
+  ],
+  "dockets": [
+    6328,
+    6880,
+    10588,
+    11983,
+    16516,
+    16845,
+    34710
+  ],
+  "document_id": 223311,
+  "filed_date": "2025-07-10",
+  "read": "2026-12-10"
+}

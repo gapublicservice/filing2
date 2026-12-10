@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107164,
+      "bytes": 209986,
+      "fetched": "2026-12-10T05:29:50+00:00",
+      "name": "4515 St Joe Communications Inc 3-17-2026.docx",
+      "sha256": "759c0e66aac30452fc90b961128c49199c9b184d33be8d1b9fcb64f76e3119fa",
+      "text": "docx",
+      "text_file": "text/225/225884/107164.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225884/107164"
+    },
+    {
+      "attachment_id": 107165,
+      "bytes": 651654,
+      "fetched": "2026-12-10T05:29:52+00:00",
+      "name": "225884.pdf",
+      "sha256": "1fbd9c7c0a2880c22a5c0577031903044899c33597d728ff2ce8e49834a8f470",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225884/107165"
+    }
+  ],
+  "dockets": [
+    4515
+  ],
+  "document_id": 225884,
+  "filed_date": "2026-03-17",
+  "read": "2026-12-10"
+}

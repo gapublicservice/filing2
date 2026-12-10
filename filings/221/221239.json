@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102412,
+      "bytes": 83447,
+      "fetched": "2026-12-10T07:08:53+00:00",
+      "name": "customer-service-contact-information-company-contact-escalation-list_021722_20250131.pdf",
+      "sha256": "c4c841cbeccf91af478f00dd410a409d10933b2e90240f15f42734d1136f5ecd",
+      "text": "pdftotext",
+      "text_file": "text/221/221239/102412.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221239/102412"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221239,
+  "filed_date": "2025-01-31",
+  "read": "2026-12-10"
+}

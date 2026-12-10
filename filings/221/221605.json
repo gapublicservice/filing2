@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102736,
+      "bytes": 158561,
+      "fetched": "2026-12-10T07:02:29+00:00",
+      "name": "Hargray Clearwave Docket 45147 PSC 24-26375 Closed.pdf",
+      "sha256": "3c35b0c4f24202d340e05755df69a026dbb8090c831f87e4100de957350e1a6f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221605/102736"
+    }
+  ],
+  "dockets": [
+    45147
+  ],
+  "document_id": 221605,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

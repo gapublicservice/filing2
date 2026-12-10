@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105682,
+      "bytes": 208855,
+      "fetched": "2026-12-10T06:02:50+00:00",
+      "name": "56629 Diverse Power EMC Order.docx",
+      "sha256": "c6d784e041795dbe569048dc254a403166f6a1ed29c2e3f087f04f13a34feda8",
+      "text": "docx",
+      "text_file": "text/224/224406/105682.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224406/105682"
+    },
+    {
+      "attachment_id": 105683,
+      "bytes": 794552,
+      "fetched": "2026-12-10T06:02:51+00:00",
+      "name": "224406.pdf",
+      "sha256": "79a1a911ffd1ed3602f2229eff7e5c4b5166c2e17862e17e7dcb8d513040a38b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224406/105683"
+    }
+  ],
+  "dockets": [
+    55629
+  ],
+  "document_id": 224406,
+  "filed_date": "2025-11-04",
+  "read": "2026-12-10"
+}

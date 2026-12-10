@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103458,
+      "bytes": 165617,
+      "fetched": "2026-12-10T06:48:30+00:00",
+      "name": "ga_-_intent_to_obtain_initial_ivoip_numbering_bartow_davisboro_louisville_wadley_wrens.pdf",
+      "sha256": "e09488f2653bdb3224abbe6d8ba4f04442e6ca89bddac47d6ccc0a6c2738a5fb",
+      "text": "pdftotext",
+      "text_file": "text/222/222288/103458.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222288/103458"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 222288,
+  "filed_date": "2025-04-15",
+  "read": "2026-12-10"
+}

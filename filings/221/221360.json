@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102493,
+      "bytes": 209973,
+      "fetched": "2026-12-10T07:07:24+00:00",
+      "name": "brmemc_filing_cover_letter.pdf",
+      "sha256": "9bd5fbe277bd44ab4e81918862bf8d46257a8c857b986436b97471c6aa6f366c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221360/102493"
+    }
+  ],
+  "dockets": [
+    56081
+  ],
+  "document_id": 221360,
+  "filed_date": "2025-02-07",
+  "read": "2026-12-10"
+}

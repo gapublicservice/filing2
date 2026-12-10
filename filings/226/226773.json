@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108091,
+      "bytes": 35030,
+      "fetched": "2026-12-10T05:11:57+00:00",
+      "name": "mcc_telephony_30_day_notice_ipes_georgia_markets_2026.pdf",
+      "sha256": "36dc120cec723aa37359d5f7f12af12a0d16881c1a5fb4dbd1dab9b6a740ed51",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226773/108091"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 226773,
+  "filed_date": "2026-06-02",
+  "read": "2026-12-10"
+}

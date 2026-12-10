@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104664,
+      "bytes": 2864055,
+      "fetched": "2026-12-10T06:24:30+00:00",
+      "name": "1041_mcleod_dr_tri_party - document 223414 - update.pdf",
+      "sha256": "3b6d5ecbf29fd5a78d85e51a062773182898ac8fe187899cf25f1d0cddc060c1",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/223/223414/104664.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223414/104664"
+    }
+  ],
+  "dockets": [
+    56311
+  ],
+  "document_id": 223414,
+  "filed_date": "2025-07-21",
+  "read": "2026-12-10"
+}

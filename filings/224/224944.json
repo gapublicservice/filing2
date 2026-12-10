@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106176,
+      "bytes": 150011,
+      "fetched": "2026-12-10T05:49:57+00:00",
+      "name": "ga_sangoma_30_day_state_notification_growth.pdf",
+      "sha256": "cd1f38da0e60dd505aa49a90185bc9ea4af6f7c42a3d25a415ee5a02a98d5e87",
+      "text": "pdftotext",
+      "text_file": "text/224/224944/106176.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224944/106176"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 224944,
+  "filed_date": "2025-12-24",
+  "read": "2026-12-10"
+}

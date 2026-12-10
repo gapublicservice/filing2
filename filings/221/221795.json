@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102921,
+      "bytes": 6294546,
+      "fetched": "2026-12-10T06:58:20+00:00",
+      "name": "bowman_ferc_form_556_-_sallie_tanner_filing_ltr_3_11_25_002.zip",
+      "sha256": "b063a8c825a6a06b8d5c9aafd0934055305d8fdd99b8cbb6098d910a7a28bc88",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/221/221795/102921.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221795/102921"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 221795,
+  "filed_date": "2025-03-11",
+  "read": "2026-12-10"
+}

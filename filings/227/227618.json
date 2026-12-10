@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108941,
+      "bytes": 216920,
+      "fetched": "2026-12-10T04:51:58+00:00",
+      "name": "pdd_dn_9574_2q2026_slamming_report.zip",
+      "sha256": "bcfca9c7b4cd92670601b920589d00dad26edd3f32c543c9447c5e595d6d2eac",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/227/227618/108941.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227618/108941"
+    },
+    {
+      "attachment_id": 108947,
+      "bytes": 35072,
+      "fetched": "2026-12-10T04:51:59+00:00",
+      "name": "DN 9574 SouthStar GNG Slamming Report 2Q2026_PDD.docx",
+      "sha256": "6585343e3859dbb33221cc1e1b6bd55f8fbc4a06752661d12b0ffa8ca40fe31c",
+      "text": "docx",
+      "text_file": "text/227/227618/108947.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227618/108947"
+    },
+    {
+      "attachment_id": 108948,
+      "bytes": 47127,
+      "fetched": "2026-12-10T04:52:01+00:00",
+      "name": "DN 9574 SouthStar GNG Slamming Report 2Q2026_PDD.pdf",
+      "sha256": "bbc0558f6417c865296d7e59c1d8ebcd18add2ff93278ac25c82675878a2ea7f",
+      "text": "pdftotext",
+      "text_file": "text/227/227618/108948.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227618/108948"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 227618,
+  "filed_date": "2026-08-14",
+  "read": "2026-12-10"
+}

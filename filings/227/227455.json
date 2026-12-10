@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108723,
+      "bytes": 208072,
+      "fetched": "2026-12-10T04:56:48+00:00",
+      "name": "14805 City of Moultrie 08-04-2026.docx",
+      "sha256": "d24343e7f98a25314f3144b537c6a5efdec4673945be016cf4fbd6e10cf6dffb",
+      "text": "docx",
+      "text_file": "text/227/227455/108723.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227455/108723"
+    },
+    {
+      "attachment_id": 108724,
+      "bytes": 321072,
+      "fetched": "2026-12-10T04:56:49+00:00",
+      "name": "227455.pdf",
+      "sha256": "063a52bd1028b283a0dc3729147f47faaa7aebabbf79a8936620478b5a055940",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227455/108724"
+    }
+  ],
+  "dockets": [
+    14805
+  ],
+  "document_id": 227455,
+  "filed_date": "2026-08-04",
+  "read": "2026-12-10"
+}

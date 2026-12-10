@@ -1,0 +1,41 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105559,
+      "bytes": 335160,
+      "fetched": "2026-12-10T06:05:47+00:00",
+      "name": "Cov Ltr.pdf",
+      "sha256": "26f82c9bc0b91613f0e232aea40b05cc2d63f8b3fcfbaf59783e47c43c3731d8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224278/105559"
+    },
+    {
+      "attachment_id": 105561,
+      "bytes": 342658,
+      "fetched": "2026-12-10T06:05:49+00:00",
+      "name": "COS.pdf",
+      "sha256": "db4a54d401d735ced00cea2af8051dd349352b947b39550ce211f76456a5b595",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224278/105561"
+    },
+    {
+      "attachment_id": 105590,
+      "bytes": 34371,
+      "fetched": "2026-12-10T06:05:50+00:00",
+      "name": "55931.PIAS Yates 8-10 2nd Semi-Annual Report 2025.09.30-Final R1.docx",
+      "sha256": "bd30ab93761a5523912b7333529459740427eabfb2014fd415d727141a276180",
+      "text": "docx",
+      "text_file": "text/224/224278/105590.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224278/105590"
+    }
+  ],
+  "dockets": [
+    55931
+  ],
+  "document_id": 224278,
+  "filed_date": "2025-10-16",
+  "read": "2026-12-10"
+}

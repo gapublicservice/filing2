@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102224,
+      "bytes": 350788,
+      "fetched": "2026-12-10T07:12:44+00:00",
+      "name": "toly_digital_network_ga_family_violence_shelter_confidentiality_affidavit_2025_notarized.pdf",
+      "sha256": "8faf576784f4c461ee57a935ec41ec45b8930cf2d7ada8335f03a4ab88151d88",
+      "text": "pdftotext",
+      "text_file": "text/221/221046/102224.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221046/102224"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221046,
+  "filed_date": "2025-01-21",
+  "read": "2026-12-10"
+}

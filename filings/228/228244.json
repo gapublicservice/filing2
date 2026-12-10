@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109394,
+      "bytes": 239966,
+      "fetched": "2026-12-10T04:42:03+00:00",
+      "name": "docket_15295_service_standards_report_08312026.zip",
+      "sha256": "d93ede6bb6d7389b8bfceec864aad3bd3358793d3e320de25d9d71dcb93fa888",
+      "text": "zip (3 read)",
+      "text_file": "text/228/228244/109394.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228244/109394"
+    },
+    {
+      "attachment_id": 109395,
+      "bytes": 98587,
+      "fetched": "2026-12-10T04:42:04+00:00",
+      "name": "Cover Letter.docx",
+      "sha256": "bdf24a9c3b0709e7f105d391fe118acacfd19a5e7b5abb32bf363ed99b114611",
+      "text": "docx",
+      "text_file": "text/228/228244/109395.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228244/109395"
+    },
+    {
+      "attachment_id": 109396,
+      "bytes": 92617,
+      "fetched": "2026-12-10T04:42:06+00:00",
+      "name": "Cover Letter.pdf",
+      "sha256": "e7732e342fb6c3d16e56746b5d14698edfeb84dd291cf4fe0562bcdbf22df9db",
+      "text": "pdftotext",
+      "text_file": "text/228/228244/109396.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228244/109396"
+    }
+  ],
+  "dockets": [
+    15295
+  ],
+  "document_id": 228244,
+  "filed_date": "2026-08-31",
+  "read": "2026-12-10"
+}

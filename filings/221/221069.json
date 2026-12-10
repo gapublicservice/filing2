@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102247,
+      "bytes": 70888,
+      "fetched": "2026-12-10T07:12:10+00:00",
+      "name": "comsouth_telenet_2025_affidavit_docket_19553u.pdf",
+      "sha256": "e4907769f625d638cde2059ca2444a5bcd4890da85fafd8d3bdea6dab94efec3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221069/102247"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221069,
+  "filed_date": "2025-01-22",
+  "read": "2026-12-10"
+}

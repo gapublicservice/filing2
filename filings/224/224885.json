@@ -1,0 +1,51 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106100,
+      "bytes": 248470,
+      "fetched": "2026-12-10T05:51:54+00:00",
+      "name": "DN 56709 SIR Governance Document Final Order.docx",
+      "sha256": "4415de581f2b044b7afc6d57975c0297f2a4b04dec026d5b7441e0d41c3d549e",
+      "text": "docx",
+      "text_file": "text/224/224885/106100.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224885/106100"
+    },
+    {
+      "attachment_id": 106101,
+      "bytes": 1605235,
+      "fetched": "2026-12-10T05:51:55+00:00",
+      "name": "Attachment-A DN 56709 Governance Document.pdf",
+      "sha256": "e31addb534735ccd15f9b56be19a8e732179d1c62464af305e0eb8908564bf6c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224885/106101"
+    },
+    {
+      "attachment_id": 106102,
+      "bytes": 56716,
+      "fetched": "2026-12-10T05:51:57+00:00",
+      "name": "Attachment-B DN 56709 SIR Tariff.pdf",
+      "sha256": "a40ab451351a510819738a58583ac015966a68c783adc8a9b2be54a273bf924a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224885/106102"
+    },
+    {
+      "attachment_id": 106103,
+      "bytes": 6399059,
+      "fetched": "2026-12-10T05:51:59+00:00",
+      "name": "224885.pdf",
+      "sha256": "9847de22b9c799ffda8f851691205babd6b408fc25f4392d45972750e3084e58",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224885/106103"
+    }
+  ],
+  "dockets": [
+    56709
+  ],
+  "document_id": 224885,
+  "filed_date": "2025-12-17",
+  "read": "2026-12-10"
+}

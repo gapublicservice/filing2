@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102293,
+      "bytes": 648868,
+      "fetched": "2026-12-10T07:11:14+00:00",
+      "name": "dsci_ga_family_violence_shelter_puc_202412.pdf",
+      "sha256": "5db14f99613e0e8da5fabf46ec45701f8084f640332b9d7a8abeea869b39b3ff",
+      "text": "pdftotext",
+      "text_file": "text/221/221112/102293.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221112/102293"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221112,
+  "filed_date": "2025-01-24",
+  "read": "2026-12-10"
+}

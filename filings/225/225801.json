@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107231,
+      "bytes": 544821,
+      "fetched": "2026-12-10T05:31:44+00:00",
+      "name": "DN37082-225801 JS25-012 Sparta Insp Rept Filed 3-12-2026.pdf",
+      "sha256": "a9ebd8f0316df6a92bda29a7747e5446fbe18f3594c0dffe67b0bc82359a088d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225801/107231"
+    }
+  ],
+  "dockets": [
+    37082
+  ],
+  "document_id": 225801,
+  "filed_date": "2026-03-12",
+  "read": "2026-12-10"
+}

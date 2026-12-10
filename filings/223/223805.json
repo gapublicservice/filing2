@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105094,
+      "bytes": 139971,
+      "fetched": "2026-12-10T06:16:16+00:00",
+      "name": "10_01_25_ga_fairmount_pbx_filing.pdf",
+      "sha256": "167b3cb4592ad74d6e55883a5daa29a8e790e395ea2ae4822538fa440036133d",
+      "text": "pdftotext",
+      "text_file": "text/223/223805/105094.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223805/105094"
+    }
+  ],
+  "dockets": [
+    56420
+  ],
+  "document_id": 223805,
+  "filed_date": "2025-08-25",
+  "read": "2026-12-10"
+}

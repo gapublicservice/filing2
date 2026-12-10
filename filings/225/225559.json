@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106823,
+      "bytes": 775755,
+      "fetched": "2026-12-10T05:36:58+00:00",
+      "name": "darien_2025_yr_31_uaf_staffs_first_set_of_data_requests_pd.zip",
+      "sha256": "982554dfc383a48f56f05049893af3cba083d494f379e7e6ba7adecee42c29f8",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225559/106823.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225559/106823"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 225559,
+  "filed_date": "2026-02-24",
+  "read": "2026-12-10"
+}

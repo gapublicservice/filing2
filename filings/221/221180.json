@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102351,
+      "bytes": 421102,
+      "fetched": "2026-12-10T07:09:53+00:00",
+      "name": "pineland_communications_family_violence_shelter_affidavit_20251.zip",
+      "sha256": "8a8e8e73a90b5440add9fca34783cac7fa9b163ff807a518466b635e6bc5d56c",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/221/221180/102351.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221180/102351"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221180,
+  "filed_date": "2025-01-29",
+  "read": "2026-12-10"
+}

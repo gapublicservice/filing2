@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105068,
+      "bytes": 238946,
+      "fetched": "2026-12-10T06:16:57+00:00",
+      "name": "Docket 56293 2nd NOI Letter.pdf",
+      "sha256": "9b67d38d136f9ef94f14f76aadb421ad4e9d2ab806decb98137505da15983b0e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223777/105068"
+    },
+    {
+      "attachment_id": 105069,
+      "bytes": 241971,
+      "fetched": "2026-12-10T06:16:59+00:00",
+      "name": "Docket 56293 2nd NOI Letter(f).pdf",
+      "sha256": "5c8c9a966f03b70d4706a8f66362f60916e821db8d4645b4406a13953a914b91",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223777/105069"
+    }
+  ],
+  "dockets": [
+    56293
+  ],
+  "document_id": 223777,
+  "filed_date": "2025-08-21",
+  "read": "2026-12-10"
+}

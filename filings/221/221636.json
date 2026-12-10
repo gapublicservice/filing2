@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102809,
+      "bytes": 1004333,
+      "fetched": "2026-12-10T07:01:43+00:00",
+      "name": "DN37081-221636 JJ24-048 Social Circle Public Awareness Insp Filed 2-27-2024.pdf",
+      "sha256": "54cd2b3f14b3161c98ef6edd210915104694a34767d8ba9ab11fcea939049872",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221636/102809"
+    }
+  ],
+  "dockets": [
+    37081
+  ],
+  "document_id": 221636,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

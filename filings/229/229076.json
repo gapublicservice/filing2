@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110130,
+      "bytes": 457161,
+      "fetched": "2026-12-10T04:16:48+00:00",
+      "name": "DN-37057-229076 DJ25-056 Hartwell Operator Qualification Insp filed 10-9-2026.pdf",
+      "sha256": "2e72df63f4d3c6259cc326912b63c9b1d92cea9e10042057917d903f9adcab34",
+      "text": "ocr (tesseract; 9 pages)",
+      "text_file": "text/229/229076/110130.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229076/110130"
+    }
+  ],
+  "dockets": [
+    37057
+  ],
+  "document_id": 229076,
+  "filed_date": "2026-10-09",
+  "read": "2026-12-10"
+}

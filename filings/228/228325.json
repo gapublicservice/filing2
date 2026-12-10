@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109549,
+      "bytes": 505751,
+      "fetched": "2026-12-10T04:37:45+00:00",
+      "name": "gas_south_september_2026_pricing.zip",
+      "sha256": "673833a42814fb5752876fd5bb7afcdee35a808cc458ce1d99c70c877a456594",
+      "text": "zip (2 read)",
+      "text_file": "text/228/228325/109549.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228325/109549"
+    },
+    {
+      "attachment_id": 109566,
+      "bytes": 627278,
+      "fetched": "2026-12-10T04:37:46+00:00",
+      "name": "Letter September 2026 Pricing.docx",
+      "sha256": "7888495f496762cdbf5cfee634946e2ebd640fddb09455b74cc1eeca0028fe64",
+      "text": "docx",
+      "text_file": "text/228/228325/109566.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228325/109566"
+    },
+    {
+      "attachment_id": 109567,
+      "bytes": 639185,
+      "fetched": "2026-12-10T04:37:48+00:00",
+      "name": "Letter September 2026 Pricing.pdf",
+      "sha256": "171302906d6cd1d4c5d7272a42da208aaedeeae220b7f12fe5ee278f82dcd2ce",
+      "text": "pdftotext",
+      "text_file": "text/228/228325/109567.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228325/109567"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 228325,
+  "filed_date": "2026-09-08",
+  "read": "2026-12-10"
+}

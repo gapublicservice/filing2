@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109991,
+      "bytes": 570602,
+      "fetched": "2026-12-10T04:19:14+00:00",
+      "name": "DN37047-229048_JJ25-013_Douglas_Public Awareness Insp_Filed10-6-2026.pdf",
+      "sha256": "0bb9f1e2c24f6928ade05d7299bc0a672da9ad8fd117d330e6caf386f4ed0020",
+      "text": "ocr (tesseract; 9 pages)",
+      "text_file": "text/229/229048/109991.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229048/109991"
+    }
+  ],
+  "dockets": [
+    37047
+  ],
+  "document_id": 229048,
+  "filed_date": "2026-10-06",
+  "read": "2026-12-10"
+}

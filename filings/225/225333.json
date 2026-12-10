@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106611,
+      "bytes": 2296783,
+      "fetched": "2026-12-10T05:41:28+00:00",
+      "name": "liberty_utilities_dn_31852_notice_of_construction_-_public_disclosure.zip",
+      "sha256": "5454421394513c779c48b320d9174d2d85f966fde6f4d322385bf93ed89efa16",
+      "text": "zip (2 read; 2 trade-secret-marked files skipped)",
+      "text_file": "text/225/225333/106611.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225333/106611"
+    }
+  ],
+  "dockets": [
+    31852
+  ],
+  "document_id": 225333,
+  "filed_date": "2026-02-05",
+  "read": "2026-12-10"
+}

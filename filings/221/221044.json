@@ -1,0 +1,23 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102222,
+      "bytes": 955138,
+      "fetched": "2026-12-10T07:12:47+00:00",
+      "name": "notice_of_consolidated_communications_holdings_inc__consolidated_communications_of_florida_company_st__joe_communications.zip",
+      "sha256": "83e761cc1eda8ca36b156aaee13a47e504ee8f70cddc4a569d7d2b37d4f7242b",
+      "text": "not read yet: zip (3 read; 3 not read: 3 scanned PDF, OCR time used up)",
+      "text_file": "text/221/221044/102222.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221044/102222"
+    }
+  ],
+  "dockets": [
+    1912,
+    4515,
+    41558
+  ],
+  "document_id": 221044,
+  "filed_date": "2025-01-17",
+  "read": "2026-12-10"
+}

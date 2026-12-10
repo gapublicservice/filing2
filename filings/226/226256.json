@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107571,
+      "bytes": 1285437,
+      "fetched": "2026-12-10T05:22:34+00:00",
+      "name": "gpsc_iosi (2).zip",
+      "sha256": "9bb38fb672217b0efcbb8302a22efec058e86b6bfaae12c85646b0fc55778957",
+      "text": "zip (6 read)",
+      "text_file": "text/226/226256/107571.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226256/107571"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 226256,
+  "filed_date": "2026-04-17",
+  "read": "2026-12-10"
+}

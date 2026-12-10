@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97912,
+      "bytes": 65024,
+      "fetched": "2026-12-10T08:51:50+00:00",
+      "name": "crg_addendum_to_prudency_brief.doc",
+      "sha256": "c9af952b44ea1c7076fb6966eb76f8b3dc4384958d320ba745a3a9fdefcfcf08",
+      "text": "doc (antiword)",
+      "text_file": "text/216/216705/97912.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216705/97912"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 216705,
+  "filed_date": "2023-12-11",
+  "read": "2026-12-10"
+}

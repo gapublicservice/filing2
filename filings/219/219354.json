@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100405,
+      "bytes": 1553989,
+      "fetched": "2026-12-10T07:55:06+00:00",
+      "name": "ga_adad_application_for_permit_7_11_2024.pdf",
+      "sha256": "190e8d53cc31881154f3242ffe6dc61880b70e4e0d7a3abc96d31e78d596627e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219354/100405"
+    }
+  ],
+  "dockets": [
+    44275
+  ],
+  "document_id": 219354,
+  "filed_date": "2024-07-12",
+  "read": "2026-12-10"
+}

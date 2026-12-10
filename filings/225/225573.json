@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106837,
+      "bytes": 894498,
+      "fetched": "2026-12-10T05:36:39+00:00",
+      "name": "progressive_yr_31_uaf_staffs_1st_set_of_data_req_pd.zip",
+      "sha256": "f1a74bbdc23ed055619a2ffafac53cfb57c41b9f44c48df9dbe778fbd6e01b7e",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225573/106837.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225573/106837"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 225573,
+  "filed_date": "2026-02-25",
+  "read": "2026-12-10"
+}

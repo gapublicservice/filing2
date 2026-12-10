@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99663,
+      "bytes": 51797,
+      "fetched": "2026-12-10T08:12:13+00:00",
+      "name": "Docket No. 42315 Staff's 47th Set of DRs.docx",
+      "sha256": "64bd62e73bb953d2a5defc54df180b22b73b50c2c1f77f3eb5f831ca7e03d976",
+      "text": "docx",
+      "text_file": "text/218/218590/99663.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218590/99663"
+    },
+    {
+      "attachment_id": 99664,
+      "bytes": 118323,
+      "fetched": "2026-12-10T08:12:15+00:00",
+      "name": "Staff-Attachment-1 - 47th Set.xlsx",
+      "sha256": "ec2525bf785ccb33f00a823c2376b61c2282f514b91d10eef2b5bd90bc39390e",
+      "text": "xlsx",
+      "text_file": "text/218/218590/99664.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218590/99664"
+    },
+    {
+      "attachment_id": 99665,
+      "bytes": 504864,
+      "fetched": "2026-12-10T08:12:17+00:00",
+      "name": "47th Set Exhibits.zip",
+      "sha256": "d6d849cd3debc1a1c0d2d7deadffbaf42104ca33fc5a074d2b54b5ebc4fbf921",
+      "text": "zip (5 read; 5 not read: 5 BadZipFile)",
+      "text_file": "text/218/218590/99665.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218590/99665"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 218590,
+  "filed_date": "2024-05-07",
+  "read": "2026-12-10"
+}

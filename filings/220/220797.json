@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101984,
+      "bytes": 87942,
+      "fetched": "2026-12-10T07:18:37+00:00",
+      "name": "all_source_rfp_15th_revised_evaluation_team_list.zip",
+      "sha256": "cf913d25b4e231236b4f4cc5fd8e7f23e8c2430f58812c76abb530dca4139c11",
+      "text": "zip (2 read)",
+      "text_file": "text/220/220797/101984.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220797/101984"
+    }
+  ],
+  "dockets": [
+    55268
+  ],
+  "document_id": 220797,
+  "filed_date": "2024-12-26",
+  "read": "2026-12-10"
+}

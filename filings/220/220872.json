@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102053,
+      "bytes": 41699,
+      "fetched": "2026-12-10T07:16:57+00:00",
+      "name": "14675 Walton 147th Set.docx",
+      "sha256": "7623eabf58bd0df3823d68aa6a4c73fe6b41530fbda9506eb4b0d964e1edfe16",
+      "text": "docx",
+      "text_file": "text/220/220872/102053.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220872/102053"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 220872,
+  "filed_date": "2025-01-07",
+  "read": "2026-12-10"
+}

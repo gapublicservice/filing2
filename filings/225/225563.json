@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106827,
+      "bytes": 97394,
+      "fetched": "2026-12-10T05:36:53+00:00",
+      "name": "gacontacts26.pdf",
+      "sha256": "fddb3936d64031ae8afd5c7981b0fa5b382d989a07340627189b924da522c8c2",
+      "text": "pdftotext",
+      "text_file": "text/225/225563/106827.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225563/106827"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225563,
+  "filed_date": "2026-02-24",
+  "read": "2026-12-10"
+}

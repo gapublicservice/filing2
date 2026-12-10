@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101838,
+      "bytes": 936165,
+      "fetched": "2026-12-10T07:22:00+00:00",
+      "name": "dkt_2663_june_2024_sched_73-rev_2_pd.zip",
+      "sha256": "20e9a7955cc98100e45961a720a68481bc64cadde1bf86308846db2c529c5d41",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/220/220664/101838.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220664/101838"
+    }
+  ],
+  "dockets": [
+    2663
+  ],
+  "document_id": 220664,
+  "filed_date": "2024-12-11",
+  "read": "2026-12-10"
+}

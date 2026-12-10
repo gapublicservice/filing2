@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105890,
+      "bytes": 131464,
+      "fetched": "2026-12-10T05:57:39+00:00",
+      "name": "chickamauga_-_docket_32235_hb_168_local_rate_increase_compliance_filing_2025.zip",
+      "sha256": "d746722c2ce9ecdece01d17cd74c07e358d57e111ebcad67f1ca282c6eb9ccfb",
+      "text": "zip (2 read)",
+      "text_file": "text/224/224631/105890.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224631/105890"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 224631,
+  "filed_date": "2025-11-25",
+  "read": "2026-12-10"
+}

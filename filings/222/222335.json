@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103483,
+      "bytes": 6929396,
+      "fetched": "2026-12-10T06:47:19+00:00",
+      "name": "1_1__calltower_inc__broadriver_communication_corporation_joint_application_merger.pdf",
+      "sha256": "65c28f20e95162530dfbba693c3e2a75bf8a10011c776ce02bb21d0e043915b3",
+      "text": "pdftotext",
+      "text_file": "text/222/222335/103483.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222335/103483"
+    }
+  ],
+  "dockets": [
+    56102,
+    56190
+  ],
+  "document_id": 222335,
+  "filed_date": "2025-04-21",
+  "read": "2026-12-10"
+}

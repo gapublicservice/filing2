@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103499,
+      "bytes": 145415,
+      "fetched": "2026-12-10T06:47:03+00:00",
+      "name": "quincycommlettgfbusslandressl062225.pdf",
+      "sha256": "bbb9bb40c3b19c8a978d1a7a30ecd86ddf9a53fc2069575af295e70e0d469162",
+      "text": "pdftotext",
+      "text_file": "text/222/222348/103499.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222348/103499"
+    }
+  ],
+  "dockets": [
+    56195
+  ],
+  "document_id": 222348,
+  "filed_date": "2025-04-22",
+  "read": "2026-12-10"
+}

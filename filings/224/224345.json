@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105637,
+      "bytes": 5370658,
+      "fetched": "2026-12-10T06:04:17+00:00",
+      "name": "colquitt_supplemental_materials_10-28-25.zip",
+      "sha256": "dd1d69db008e2664feff0840cc9493dd2deba2a6d4a38406fbf5d190660a3598",
+      "text": "zip (4 read)",
+      "text_file": "text/224/224345/105637.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224345/105637"
+    }
+  ],
+  "dockets": [
+    56347
+  ],
+  "document_id": 224345,
+  "filed_date": "2025-10-28",
+  "read": "2026-12-10"
+}

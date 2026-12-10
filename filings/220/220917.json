@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102098,
+      "bytes": 2087305,
+      "fetched": "2026-12-10T07:15:47+00:00",
+      "name": "docket_42315_quartery_gram_01092025.zip",
+      "sha256": "36cdedd682359a676ff16e5f387188a446fc73ea2b72db7a8716ca5eb113c1cf",
+      "text": "zip (9 read)",
+      "text_file": "text/220/220917/102098.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220917/102098"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 220917,
+  "filed_date": "2025-01-09",
+  "read": "2026-12-10"
+}

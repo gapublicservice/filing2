@@ -1,0 +1,23 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106451,
+      "bytes": 904753,
+      "fetched": "2026-12-10T05:44:43+00:00",
+      "name": "hargray_of_georgia_-_point_broadband_-_gpsc_notice_1_16_2026.pdf",
+      "sha256": "51d053568841ee02af4a48a113887494d2cf1c71e2de6a70970da6ebef4afd4b",
+      "text": "pdftotext",
+      "text_file": "text/225/225151/106451.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225151/106451"
+    }
+  ],
+  "dockets": [
+    14865,
+    43116,
+    56771
+  ],
+  "document_id": 225151,
+  "filed_date": "2026-01-20",
+  "read": "2026-12-10"
+}

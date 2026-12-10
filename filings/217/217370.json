@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98548,
+      "bytes": 214223,
+      "fetched": "2026-12-10T08:36:46+00:00",
+      "name": "DN 55516 NES GEORGIA PSC 2-1-2004.docx",
+      "sha256": "b3daa638fe9de65469a0fd1abe7d572e610710c106e40348d74dd9f0e87c61e1",
+      "text": "docx",
+      "text_file": "text/217/217370/98548.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217370/98548"
+    },
+    {
+      "attachment_id": 98549,
+      "bytes": 2105168,
+      "fetched": "2026-12-10T08:36:48+00:00",
+      "name": "217370.pdf",
+      "sha256": "3d6f75697ba6db1c901d7e2738646c8ef26eaac10bc0548cc2c2112ce512e23b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217370/98549"
+    }
+  ],
+  "dockets": [
+    55516
+  ],
+  "document_id": 217370,
+  "filed_date": "2024-02-07",
+  "read": "2026-12-10"
+}

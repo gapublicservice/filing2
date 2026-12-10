@@ -1,0 +1,291 @@
+===== Citizens GA 2025 CAF ICC Data Collection USAC Data Report Public Disclosure.pdf =====
+5/29/25, 9:01 PM                                                                                        2025 CAF ICC Data Collection
+
+                                                                                                                                                                                                 Miki Milton
+
+
+                                       Study Area                                                                           Study Area Data
+      Home                              Selection                                   Main Page                                 Input Menu                       CAF & ARC Output
+      (/caficc/Source/default.aspx)    (/caficc/Source/SelectCompany.aspx)          (/caficc/Source/SubmitData.aspx)        (/caficc/Source/SubmitData.aspx)   (/caficc/Source/CAFOutput.aspx)
+      Historic Reports                               Certification                           Instructions & Documents                   Contact Us
+
+      (/caficc/Source/SelectHistoricReport.aspx)     (/caficc/Certifications/List.aspx)     (/caficc/Source/CAFDocuments.aspx)        (/caficc/Source/ContactUS.aspx)
+    Study Area: CITIZENS TEL. CO., INC.-GA (ID: 220355)
+                                                                                            Study Area USAC Reports
+    [
+    View printer-friendly report
+    (JavaScript:popWin=window.open('PrinterFriendlyUSACForm.aspx','_blank','width=800,height=600,location=no,toolbar=no,menubar=no,status=yes,scrollbars=yes,resizable=yes');popWin.focus();)
+    ]
+                                                                     Select Report ->
+
+
+                                                                                           CONNECT AMERICA FUND
+    Settlement Type: Cost                                                                                                                                                       View USAC report in Excel
+                                                                     [Data to be provided to USAC/FCC in June 2025 for CAF ICC Purposes]
+
+
+                                                                 Test Period 7/1/25-6/30/26 Post True-up (Filing) View
+     Rate-of-Return (ROR) Carrier Revenue Requirement
+
+             1           2011 Interstate Switched Access Revenue Requirement
+
+             2           FY 2011 Intrastate Terminating Switched Access Revenues
+
+             3           FY 2011 Net Reciprocal Compensation Revenues
+
+             4           2011 ROR Carrier Base Period Revenue (Line 1 + Line 2 + Line 3)
+
+             5           ROR Carrier Baseline Adjustment Factor (0.95 ^ 14)
+
+             6           ROR Carrier Revenue Requirement (Line 4 x Line 5)
+
+             7           Pool Administration Expenses
+
+             8           Total ROR Carrier Revenue Requirement (Line 6 + Line 7)
+
+     Revenues from Reformed Intercarrier Compensation (ICC) Rates
+
+             9           Interstate Switched Access Revenues
+
+             10          Interstate Allocated Switched Access Revenues#
+
+             11          Transitional Intrastate Access Service Revenues
+
+             12          Net Transitional Reciprocal Compensation Revenues
+
+             13          Total ICC Revenue (Line 10 + Line 11 + Line 12)
+
+     Eligible Recovery
+
+             14          TRS Increment
+
+             15          Regulatory Fees Increment
+
+             16          NANPA Increment
+
+             17          Interstate Local Switching Support for Price Cap Affiliates or Estimated Duplicate LSS Costs in CAF II
+
+             18          Adjustment for Double Recovery or Corrections
+
+             19          Test Period 23/24 Trueup - Net Impact on Total Eligible Recovery
+
+             20          Eligible Recovery (Line 8 - Line 13) + (Line 14 + Line 15 + Line 16 + Line 18 + Line 19) - (Line 17)
+
+     Revenues from Access Recovery Charges (ARC)
+
+             21          Residential ARC Revenues
+
+             22          Single Line Business ARC Revenues
+
+             23          Multi-Line Business ARC Revenues
+
+             24          Total ARC Revenues (Line 21 + Line 22 + Line 23)
+
+     Connect America Fund (CAF) ICC Support**
+
+             25          Connect America Fund (CAF) ICC Support (Line 20 - Line 24)
+
+     Revised CAF ICC Support with Imputed ARC Revenues for Broadband-Only Loops
+
+             26          Imputed ARC revenue for broadband-only loops
+
+             27          Adjusted Test Period 2025-2026 CAFICC Support (Line 25 - Line 26)
+
+
+https://www.necainfo.org/caficc/Source/USACData.aspx                                                                                                                                                           1/2
+
+
+===== Cert 1.pdf =====
+                                                                     TO BE COMPLETED BY THE REPORTING CARRIER.
+
+
+                                                   Certification of Officer as to the Accuracy of the CAF ICC Data Reported
+
+ I certify that I am an officer of the reporting carrier; my responsibilities include ensuring the accuracy of the actual data reported; and, to the best of my knowledge, the
+ information reported on this form is accurate.
+
+
+Name of Reporting Carrier: CITIZENS TEL. CO., INC.-GA
+
+
+Signature of authorized officer:Jessica Molina                                          Digitally signed by Jessica Molina DN:cn=Jessica
+                                                                                        Molina,email=jessicamolina@citizensdsl.com,O=citizens tel. co., inc.-   Date: 5/23/2025
+                                                                                        ga,l=Leslie GA 31764, Date:5/23/2025
+
+
+Printed name of authorized officer: Jessica Molina
+
+
+Title or position of authorized officer: Co- President
+
+
+Telephone number of authorized officer: 229-874-4145
+
+
+Study Area Code of                                                                      Filing Due Date for this
+                                         220355                                                                                       6/16/2025
+Reporting Carrier:                                                                      form (mm/dd/yyyy)
+
+
+Persons willfully making false statements on this form can be punished by fine or forfeiture under the Communications Act of 1934, 47 U.S.C. §§ 502, 503(b), or fine
+                                            or imprisonment under Title 18 of the United States Code, 18 U.S.C. § 1001.
+
+
+===== Cert 2.pdf =====
+                                            TO BE COMPLETED BY THE REPORTING CARRIER, IF AN AGENT IS FILING DATA ON THE CARRIER'S BEHALF:
+
+
+                                     Certification of Officer to Authorize an Agent to File Data Reported on Behalf of Reporting Carrier
+
+ I certify that (Name of Agent) National Exchange Carrier Association, Inc. (NECA)      is authorized to submit the information reported on behalf of the reporting carrier. I also
+ certify that I am an officer of the reporting carrier; my responsibilities include ensuring the accuracy of the data provided to the Authorized Agent; and, to the best of my
+ knwoledge, the actual data provided to the Authorized Agent is accurate.
+
+
+Name of Authorized Agent: National Exchange Carrier Association, Inc.
+
+
+Name of Reporting Carrier: CITIZENS TEL. CO., INC.-GA
+
+
+Signature of authorized officer:Jessica Molina                                            Digitally signed by Jessica Molina DN:cn=Jessica
+                                                                                          Molina,email=jessicamolina@citizensdsl.com,O=citizens tel. co., inc.-   Date: 5/23/2025
+                                                                                          ga,l=Leslie GA 31764, Date:5/23/2025
+
+
+Printed name of authorized officer: Jessica Molina
+
+
+Title or position of authorized officer: Co- President
+
+
+Telephone number of authorized officer: 229-874-4145
+
+
+Study Area Code of                                                                        Filing Due Date for this
+                                         220355                                                                                         6/16/2025
+Reporting Carrier:                                                                        form (mm/dd/yyyy)
+
+
+    Persons willfully making false statements on this form can be punished by fine or forfeiture under the Communications Act of 1934, 47 U.S.C. §§ 502, 503(b), or fine or
+                                                   imprisonment under Title 18 of the United States Code, 18 U.S.C. § 1001.
+
+
+===== Cert 3.pdf =====
+                                                                TO BE COMPLETED BY AN OFFICER OF THE REPORTING CARRIER
+
+
+                                              Certification of Officer for Rate-of-Return Carrier Eligibility for CAF/ICC Recovery
+
+ I certify that I am an officer of the reporting carrier and that, to the best of my knowledge, the reporting carrier on this form certifies that it has complied with Eligible Recovery
+ §51.917(d) and Access Recovery Charge §51.917(e) and is eligible to receive the CAF ICC support requested pursuant to §51.917(f).
+
+
+Name of Reporting Carrier: CITIZENS TEL. CO., INC.-GA
+
+
+Signature of authorized officer or employee:Jessica Molina                                   Digitally signed by Jessica Molina DN:cn=Jessica
+                                                                                             Molina,email=jessicamolina@citizensdsl.com,O=citizens tel. co., inc.-   Date: 5/23/2025
+                                                                                             ga,l=Leslie GA 31764, Date:5/23/2025
+
+
+Printed name of authorized officer or employee: Jessica Molina
+
+
+Title or position of authorized officer or employee: Co- President
+
+
+Telephone number of authorized officer or employee: 229-874-4145
+
+
+Study Area Code of                                                                           Filing Due Date for this
+                                         220355                                                                                            6/16/2025
+Reporting Carrier:                                                                           form (mm/dd/yyyy)
+
+
+    Persons willfully making false statements on this form can be punished by fine or forfeiture under the Communications Act of 1934, 47 U.S.C. §§ 502, 503(b), or fine or
+                                                   imprisonment under Title 18 of the United States Code, 18 U.S.C. § 1001.
+
+
+===== Cert 4.pdf =====
+                                                                TO BE COMPLETED BY AN OFFICER OF THE REPORTING CARRIER
+
+
+                                            Certification of Officer for Rate-of-Return Carrier Not Seeking Duplicative Recovery
+
+ I certify that I am an officer of the reporting carrier and that, to the best of my knowledge, the reporting carrier is not seeking duplicative recovery in the state jurisdiction for
+ any Eligible Recovery subject to the recovery mechanism as per §51.917(d)(vii).
+
+
+Name of Reporting Carrier: CITIZENS TEL. CO., INC.-GA
+
+
+Signature of authorized officer or employee:Jessica Molina                                  Digitally signed by Jessica Molina DN:cn=Jessica
+                                                                                            Molina,email=jessicamolina@citizensdsl.com,O=citizens tel. co., inc.-   Date: 5/23/2025
+                                                                                            ga,l=Leslie GA 31764, Date:5/23/2025
+
+
+Printed name of authorized officer or employee: Jessica Molina
+
+
+Title or position of authorized officer or employee: Co- President
+
+
+Telephone number of authorized officer or employee: 229-874-4145
+
+
+Study Area Code of                                                                          Filing Due Date for this
+                                         220355                                                                                           6/16/2025
+Reporting Carrier:                                                                          form (mm/dd/yyyy)
+
+
+    Persons willfully making false statements on this form can be punished by fine or forfeiture under the Communications Act of 1934, 47 U.S.C. §§ 502, 503(b), or fine or
+                                                   imprisonment under Title 18 of the United States Code, 18 U.S.C. § 1001.
+
+
+===== Citizens - Transmittal Letter Docket 36946 2025.pdf =====
+              June 4, 2025
+
+
+              VIA ELECTRONIC DELIVERY
+
+              Ms. Sallie K. Tanner
+              Executive Secretary
+              Georgia Public Service Commission
+              244 Washington Street, S.W.
+              Atlanta, Georgia 30334
+
+              Re: Docket No. 36946 - Eligible Telecommunications Carrier Repository Docket
+
+              Dear Ms. Tanner:
+
+
+              On behalf of Citizens Telephone Company please find enclosed for filing on a confidential
+              basis the CAF-ICC Data Submission Report, and four (4) certifications. These initial three
+              documents certify; the accuracy of the CAF ICC Data Reported, Rate-of-Return Carrier
+              Eligibility for CAF/ICC Recovery, and the Rate-of –Return Carrier Not Seeking Duplicative
+              Recovery. The final certification form authorizes an Agent to File Data Reported on Behalf of
+              the Reporting Carrier. This filing is being made in compliance with the Federal
+              Communications Commission’s (“FCC”) rule in Section 54.304 (d)(1).
+
+              Please note that this information is being filed as a Trade Secret under Section 515-3-1.11.
+              The request for Trade Secret Treatment under 515-3-1-.11 is included with this filing.
+
+              Any questions or comments may be directed to me at the below-listed address, telephone number,
+              or email address.
+
+              Sincerely,
+              Hailey Wolff
+              Hailey Wolff
+              Hailey.wolff@jsitel.com
+
+              Authorized Representative for Citizens Telephone Company
+
+              cc: Mr. Chad Ledger, Citizens Telephone Company
+
+
+6404 Ivy Lane, Suite 700, Greenbelt, MD 20770 ▪ 240-556-1254 ▪ hailey.wolff@jsitel.com           Page | 1 of 1
+
+
+===== files in this zip not read =====
+Citizens CAF-ICC Affidavit 2025.pdf (not read yet: scanned PDF, OCR time for this run used up)

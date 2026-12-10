@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105095,
+      "bytes": 132743,
+      "fetched": "2026-12-10T06:16:15+00:00",
+      "name": "10_01_25_fc_ga_pbx_filing.pdf",
+      "sha256": "206548b9eeb2eac8f0fdc55892bab4775e420c89dd0c93532536f610c96fb1d5",
+      "text": "pdftotext",
+      "text_file": "text/223/223806/105095.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223806/105095"
+    }
+  ],
+  "dockets": [
+    56421
+  ],
+  "document_id": 223806,
+  "filed_date": "2025-08-25",
+  "read": "2026-12-10"
+}

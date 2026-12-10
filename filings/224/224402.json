@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105676,
+      "bytes": 146852,
+      "fetched": "2026-12-10T06:03:00+00:00",
+      "name": "30day_notice_824j_1194.pdf",
+      "sha256": "f07bcb75e913eb40a20582ddb280eb42d47503492f1eb5727f8cb17e63d84d26",
+      "text": "pdftotext",
+      "text_file": "text/224/224402/105676.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224402/105676"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 224402,
+  "filed_date": "2025-11-04",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110060,
+      "bytes": 114812,
+      "fetched": "2026-12-10T04:15:36+00:00",
+      "name": "the_city_of_douglas_inspection_response_jj25-010.zip",
+      "sha256": "4564c18b7791b9101832397505fcabea04ce8dc3d1df547ecf6e16f503518324",
+      "text": "zip (2 read)",
+      "text_file": "text/229/229145/110060.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229145/110060"
+    }
+  ],
+  "dockets": [
+    37047
+  ],
+  "document_id": 229145,
+  "filed_date": "2026-10-15",
+  "read": "2026-12-10"
+}

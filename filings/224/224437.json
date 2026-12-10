@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105722,
+      "bytes": 299226,
+      "fetched": "2026-12-10T06:01:55+00:00",
+      "name": "1_1_advanced_technology_group_llc_georgia_public_service_commission_notification_11062025.pdf",
+      "sha256": "d4cb5fa6e87d0539f7e71f293b36eb929d36bc2941583ef15f2f2e1b6ed2c1af",
+      "text": "pdftotext",
+      "text_file": "text/224/224437/105722.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224437/105722"
+    }
+  ],
+  "dockets": [
+    42402
+  ],
+  "document_id": 224437,
+  "filed_date": "2025-11-06",
+  "read": "2026-12-10"
+}

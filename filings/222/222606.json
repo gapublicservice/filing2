@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103758,
+      "bytes": 735095,
+      "fetched": "2026-12-10T06:42:10+00:00",
+      "name": "letter_answers_to_gas_souths_annual_cost_allocation_attestation.zip",
+      "sha256": "2e6858de937ce0b0975140a46d15b9dfc56c35254c7a072d69a3fdff3176915a",
+      "text": "zip (2 read)",
+      "text_file": "text/222/222606/103758.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222606/103758"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 222606,
+  "filed_date": "2025-05-12",
+  "read": "2026-12-10"
+}

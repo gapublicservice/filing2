@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106059,
+      "bytes": 1119713,
+      "fetched": "2026-12-10T05:52:48+00:00",
+      "name": "chickamauga_telephone_corporation_-_2025_uaf_application.zip",
+      "sha256": "0cb7c1aa2a367546de1b6c30cc7f2fde9deb58fd19bf5c0b888755241a226d6c",
+      "text": "not read yet: zip (13 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/224/224849/106059.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224849/106059"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 224849,
+  "filed_date": "2025-12-15",
+  "read": "2026-12-10"
+}

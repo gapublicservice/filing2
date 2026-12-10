@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99423,
+      "bytes": 56832,
+      "fetched": "2026-12-10T08:16:57+00:00",
+      "name": "crg_response_to_denieal_for_reconsidration.doc",
+      "sha256": "b8eb87d7fee05e1fc0778c07e8bb9337156ece9e8f188457ecde67abc2bf4328",
+      "text": "doc (antiword)",
+      "text_file": "text/218/218372/99423.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218372/99423"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 218372,
+  "filed_date": "2024-04-16",
+  "read": "2026-12-10"
+}

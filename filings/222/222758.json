@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103953,
+      "bytes": 162105,
+      "fetched": "2026-12-10T06:38:20+00:00",
+      "name": "ga_-_intent_to_obtain_initial_ivoip_numbering_mccaysvl.pdf",
+      "sha256": "a4ca0679c7671b9c18a9d4d984f089e271a926f83ab9f47b58d1cdc606f55d11",
+      "text": "pdftotext",
+      "text_file": "text/222/222758/103953.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222758/103953"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 222758,
+  "filed_date": "2025-05-21",
+  "read": "2026-12-10"
+}

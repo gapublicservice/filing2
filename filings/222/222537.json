@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103671,
+      "bytes": 184243,
+      "fetched": "2026-12-10T06:43:33+00:00",
+      "name": "global_connection_of_america_ga_etc_quarterly_lifeline_non_usage_report.pdf",
+      "sha256": "f50b1af49c1399740be25970c98090f67eafa8df4d51986ecae341e4e79a31cb",
+      "text": "pdftotext",
+      "text_file": "text/222/222537/103671.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222537/103671"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 222537,
+  "filed_date": "2025-05-06",
+  "read": "2026-12-10"
+}

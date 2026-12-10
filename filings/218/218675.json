@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99759,
+      "bytes": 388856,
+      "fetched": "2026-12-10T08:09:51+00:00",
+      "name": "gas_south_answers_to_107th_set_of_drs.zip",
+      "sha256": "c1be47ce6a4d4b6cfb45b9fb939da317b699ad10b3341ddb3260fa5481089e30",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/218/218675/99759.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218675/99759"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 218675,
+  "filed_date": "2024-05-14",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101353,
+      "bytes": 64512,
+      "fetched": "2026-12-10T07:34:21+00:00",
+      "name": "55273 DC Blox Inc 10-16-2024.doc",
+      "sha256": "a0acdc20c32aa81db1d9caeb30f9f11bc68ace77c91e11d7f726b78d3fcc010e",
+      "text": "doc (antiword)",
+      "text_file": "text/220/220193/101353.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220193/101353"
+    },
+    {
+      "attachment_id": 101354,
+      "bytes": 734835,
+      "fetched": "2026-12-10T07:34:23+00:00",
+      "name": "220193.pdf",
+      "sha256": "0e44e78126ad2a1678067e35b30b66bb09b0d4a10273cd6d0f0481cca7243065",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220193/101354"
+    }
+  ],
+  "dockets": [
+    55273
+  ],
+  "document_id": 220193,
+  "filed_date": "2024-10-16",
+  "read": "2026-12-10"
+}

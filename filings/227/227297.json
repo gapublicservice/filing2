@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108535,
+      "bytes": 91721,
+      "fetched": "2026-12-10T04:59:57+00:00",
+      "name": "nrg_gmec_2nd_pet_amend_cert.zip",
+      "sha256": "80cd8b828fd38b3b33af25fa80270b31c4c9b96235671b1fe0e7d30487f41dcf",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/227/227297/108535.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227297/108535"
+    }
+  ],
+  "dockets": [
+    45199
+  ],
+  "document_id": 227297,
+  "filed_date": "2026-07-21",
+  "read": "2026-12-10"
+}

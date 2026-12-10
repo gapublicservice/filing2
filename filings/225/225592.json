@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106858,
+      "bytes": 5692216,
+      "fetched": "2026-12-10T05:36:19+00:00",
+      "name": "att_ga_and_wide_voice_filed.pdf",
+      "sha256": "02bde5c43f976aa8039ff4bb7469a3e27b4f086e651425bc248c151c02990c43",
+      "text": "pdftotext",
+      "text_file": "text/225/225592/106858.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225592/106858"
+    }
+  ],
+  "dockets": [
+    56934
+  ],
+  "document_id": 225592,
+  "filed_date": "2026-02-26",
+  "read": "2026-12-10"
+}

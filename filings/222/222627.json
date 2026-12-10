@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103787,
+      "bytes": 210772,
+      "fetched": "2026-12-10T06:41:42+00:00",
+      "name": "56188 Hart EMC Order.docx",
+      "sha256": "5ffec0fce2b6fd126eb93f14f6c7cf43cb53f5a4c28b807030be477e382d9816",
+      "text": "docx",
+      "text_file": "text/222/222627/103787.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222627/103787"
+    },
+    {
+      "attachment_id": 103788,
+      "bytes": 743013,
+      "fetched": "2026-12-10T06:41:43+00:00",
+      "name": "222627.pdf",
+      "sha256": "af49f5b61083d9d0e49c06bdf2ac5544b77acad18b94523109f95fc48deb824d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222627/103788"
+    }
+  ],
+  "dockets": [
+    56188
+  ],
+  "document_id": 222627,
+  "filed_date": "2025-05-14",
+  "read": "2026-12-10"
+}

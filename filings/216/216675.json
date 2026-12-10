@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97883,
+      "bytes": 137810,
+      "fetched": "2026-12-10T08:52:32+00:00",
+      "name": "QF19-1670 Harris Shiloh Solar Farm FINAL.pdf",
+      "sha256": "b9974cbf0b20f66fa5268ef4cfd5667f78826d769278330c5b39392d94395697",
+      "text": "pdftotext",
+      "text_file": "text/216/216675/97883.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216675/97883"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216675,
+  "filed_date": "2023-12-08",
+  "read": "2026-12-10"
+}

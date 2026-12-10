@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98628,
+      "bytes": 518310,
+      "fetched": "2026-12-10T08:35:09+00:00",
+      "name": "DN37062-217456 DJ23-036 LaGrange NoViol Filed 2-13-2024.pdf",
+      "sha256": "1a8b5490a4e1cab3c2d52eb8bc54032f1a7744c39e8b0e1209570a358e6bc33e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217456/98628"
+    }
+  ],
+  "dockets": [
+    37062
+  ],
+  "document_id": 217456,
+  "filed_date": "2024-02-13",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100969,
+      "bytes": 1471990,
+      "fetched": "2026-12-10T07:43:33+00:00",
+      "name": "dkt_44160_44161_stf-pia-6_errata.zip",
+      "sha256": "84221119ddba1b7ddfd9d1064909f0dc282086549e4e9e4433cd8db3fdff97df",
+      "text": "not read yet: zip (5 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/219/219812/100969.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219812/100969"
+    }
+  ],
+  "dockets": [
+    44160,
+    44161
+  ],
+  "document_id": 219812,
+  "filed_date": "2024-09-04",
+  "read": "2026-12-10"
+}

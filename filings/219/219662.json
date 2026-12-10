@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100734,
+      "bytes": 538045,
+      "fetched": "2026-12-10T07:47:38+00:00",
+      "name": "dkt_40161_renewables_demo_q2_2024_pd.zip",
+      "sha256": "2260e16affda8be2ed1172fc4d44f14214bbd757c5e26e6eb050aa3ef427c597",
+      "text": "not read yet: zip (3 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/219/219662/100734.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219662/100734"
+    }
+  ],
+  "dockets": [
+    40161
+  ],
+  "document_id": 219662,
+  "filed_date": "2024-08-15",
+  "read": "2026-12-10"
+}

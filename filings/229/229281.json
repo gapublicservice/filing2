@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110174,
+      "bytes": 212186,
+      "fetched": "2026-12-10T04:12:13+00:00",
+      "name": "57364 ORDER - Planters ETC 2.docx",
+      "sha256": "7ba6635faf9206a9a2cb4c758d9ac04d35dc5211ca04c6f73b5777f51fd41dcf",
+      "text": "docx",
+      "text_file": "text/229/229281/110174.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229281/110174"
+    },
+    {
+      "attachment_id": 110175,
+      "bytes": 2229321,
+      "fetched": "2026-12-10T04:12:23+00:00",
+      "name": "229281.pdf",
+      "sha256": "2fc75f766ee04fa2296aec5c027f8c54f07cb2a7bce47603d62d492f73969291",
+      "text": "ocr (tesseract; 5 pages)",
+      "text_file": "text/229/229281/110175.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229281/110175"
+    }
+  ],
+  "dockets": [
+    57364
+  ],
+  "document_id": 229281,
+  "filed_date": "2026-10-28",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99245,
+      "bytes": 829648,
+      "fetched": "2026-12-10T08:20:05+00:00",
+      "name": "walton_emc_natural_gas_-_2023_annual_carbon_offset_georgia_report_-_docket_no__15727.docx",
+      "sha256": "e8ef5e21fb9645313cabc19a10253650953a92f243257d16e4f72c6a4713c219",
+      "text": "docx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218218/99245"
+    }
+  ],
+  "dockets": [
+    15727
+  ],
+  "document_id": 218218,
+  "filed_date": "2024-04-02",
+  "read": "2026-12-10"
+}

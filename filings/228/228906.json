@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109795,
+      "bytes": 2703253,
+      "fetched": "2026-12-10T04:25:27+00:00",
+      "name": "axpo_pd_staff_first_set_of_data_requests_2.zip",
+      "sha256": "dfe13acc682f0e9d1f7143ac12d58f77c06f0da879ec5b99cff3b18b71d0cdcc",
+      "text": "zip (5 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/228/228906/109795.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228906/109795"
+    }
+  ],
+  "dockets": [
+    56293
+  ],
+  "document_id": 228906,
+  "filed_date": "2026-09-21",
+  "read": "2026-12-10"
+}

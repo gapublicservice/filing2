@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103895,
+      "bytes": 675356,
+      "fetched": "2026-12-10T06:39:20+00:00",
+      "name": "comsouth_year_30.zip",
+      "sha256": "cf1aa0d6b38b6f0b137697de2f5db683d734cee50809df6cd60a48a2b102288c",
+      "text": "not read yet: zip (1 read; 3 not read: 3 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222712/103895.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222712/103895"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 222712,
+  "filed_date": "2025-05-19",
+  "read": "2026-12-10"
+}

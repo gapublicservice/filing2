@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98856,
+      "bytes": 208021,
+      "fetched": "2026-12-10T08:29:27+00:00",
+      "name": "55579 Habersham EMC Order.docx",
+      "sha256": "fc7efd5ad444d15635023574663508398b3a3a6bf5557414dd1b9419ef705bc9",
+      "text": "docx",
+      "text_file": "text/217/217738/98856.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217738/98856"
+    }
+  ],
+  "dockets": [
+    55579
+  ],
+  "document_id": 217738,
+  "filed_date": "2024-02-28",
+  "read": "2026-12-10"
+}

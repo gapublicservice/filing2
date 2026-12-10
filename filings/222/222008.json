@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103161,
+      "bytes": 76409,
+      "fetched": "2026-12-10T06:54:46+00:00",
+      "name": "DN 40797 Xoom Energy 24th Set Data Request - Public Disclosure.zip",
+      "sha256": "a599a54c67cd674a38aff63bcd6f6f6ff4e2593c14cff8b4ac4ae9babe11916c",
+      "text": "zip (3 read)",
+      "text_file": "text/222/222008/103161.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222008/103161"
+    }
+  ],
+  "dockets": [
+    40797
+  ],
+  "document_id": 222008,
+  "filed_date": "2025-03-25",
+  "read": "2026-12-10"
+}

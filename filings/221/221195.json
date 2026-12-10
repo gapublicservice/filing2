@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102369,
+      "bytes": 475640,
+      "fetched": "2026-12-10T07:09:32+00:00",
+      "name": "ga_shelter_affidavit_tds_ld_2025.zip",
+      "sha256": "5536442b8bc9786b10372ae559093b157248728b70b23b299fca69217fc50c9f",
+      "text": "zip (2 read)",
+      "text_file": "text/221/221195/102369.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221195/102369"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221195,
+  "filed_date": "2025-01-29",
+  "read": "2026-12-10"
+}

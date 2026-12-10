@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101895,
+      "bytes": 1424435,
+      "fetched": "2026-12-10T07:20:43+00:00",
+      "name": "2024-12-13_tag_mobility_etc_application_georgia.pdf",
+      "sha256": "f98465ddf4403d8fd6b08128c9f39b78419b8f91021fdb7eed051eb4d26d2723",
+      "text": "pdftotext",
+      "text_file": "text/220/220716/101895.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220716/101895"
+    }
+  ],
+  "dockets": [
+    56022
+  ],
+  "document_id": 220716,
+  "filed_date": "2024-12-13",
+  "read": "2026-12-10"
+}

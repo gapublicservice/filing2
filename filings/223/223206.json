@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104448,
+      "bytes": 2268140,
+      "fetched": "2026-12-10T06:28:41+00:00",
+      "name": "north_georgia_emc_psc_public_disclosure_service_rules_regulations_and_rate_files.pdf",
+      "sha256": "e1f96e8b8043a72358b185a6f312d5d8462bbb072bf7458b7a30a3985664ec8b",
+      "text": "pdftotext",
+      "text_file": "text/223/223206/104448.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223206/104448"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 223206,
+  "filed_date": "2025-07-02",
+  "read": "2026-12-10"
+}

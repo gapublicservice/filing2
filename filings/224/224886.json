@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106104,
+      "bytes": 23334,
+      "fetched": "2026-12-10T05:51:52+00:00",
+      "name": "3__dn_37369_staffs_25th_set_of_drs_-_q3_cy_2025_public_copy.xlsx",
+      "sha256": "9e32286341dde308fad208076ee119cc6202f990c5a535dee284bce6034faa9e",
+      "text": "xlsx",
+      "text_file": "text/224/224886/106104.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224886/106104"
+    }
+  ],
+  "dockets": [
+    37369
+  ],
+  "document_id": 224886,
+  "filed_date": "2025-12-17",
+  "read": "2026-12-10"
+}

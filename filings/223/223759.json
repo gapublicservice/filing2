@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105042,
+      "bytes": 215533,
+      "fetched": "2026-12-10T06:17:20+00:00",
+      "name": "55268 Order Approving TVP Waiver Request.docx",
+      "sha256": "93d69eb4558541adf8b65b18149ad1e04c0beaa8ed796d057ccf8e35de8bfd80",
+      "text": "docx",
+      "text_file": "text/223/223759/105042.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223759/105042"
+    },
+    {
+      "attachment_id": 105043,
+      "bytes": 801584,
+      "fetched": "2026-12-10T06:17:21+00:00",
+      "name": "223759.pdf",
+      "sha256": "6205fc27a37f805da99b7a5705aa420e454005061ddf47285f19069d45926097",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223759/105043"
+    }
+  ],
+  "dockets": [
+    55268
+  ],
+  "document_id": 223759,
+  "filed_date": "2025-08-20",
+  "read": "2026-12-10"
+}

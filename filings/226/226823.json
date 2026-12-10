@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108161,
+      "bytes": 2326226,
+      "fetched": "2026-12-10T05:10:44+00:00",
+      "name": "oasis_infrastructure_group_llc_ga_clec_price_sheets_2.zip",
+      "sha256": "0a9c242c11af8986a150d2b7496310f81d2d2a7034775210e2e423e68f02affa",
+      "text": "zip (3 read)",
+      "text_file": "text/226/226823/108161.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226823/108161"
+    }
+  ],
+  "dockets": [
+    57197
+  ],
+  "document_id": 226823,
+  "filed_date": "2026-05-26",
+  "read": "2026-12-10"
+}

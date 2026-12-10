@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99367,
+      "bytes": 686553,
+      "fetched": "2026-12-10T08:18:24+00:00",
+      "name": "supplemental_responses_to_17th_drs.zip",
+      "sha256": "3b529ec7f3f782e2c1a9521216f3525e12c8ccbbba6d18e953e0928f478c9916",
+      "text": "zip (5 read)",
+      "text_file": "text/218/218309/99367.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218309/99367"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 218309,
+  "filed_date": "2024-04-09",
+  "read": "2026-12-10"
+}

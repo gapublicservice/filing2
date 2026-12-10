@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104697,
+      "bytes": 216292,
+      "fetched": "2026-12-10T06:23:08+00:00",
+      "name": "dn_56178_response_to_staffs_second_set_of_discovery_-_public_disclsoure.zip",
+      "sha256": "a782a4e1d25a817e383f1bfef8810c5a13795e28d62372981375a5aa4a7162ab",
+      "text": "zip (3 read)",
+      "text_file": "text/223/223479/104697.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223479/104697"
+    }
+  ],
+  "dockets": [
+    56178
+  ],
+  "document_id": 223479,
+  "filed_date": "2025-07-29",
+  "read": "2026-12-10"
+}

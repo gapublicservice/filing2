@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97717,
+      "bytes": 213156,
+      "fetched": "2026-12-10T08:57:39+00:00",
+      "name": "4232 UW of Rome and Floyd County Letter Order 11-07-2023.docx",
+      "sha256": "1c5e03aab6bd94e07b78f45ee022bd841c25bf8f0be6fccbcf05b735b4973a28",
+      "text": "docx",
+      "text_file": "text/216/216513/97717.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216513/97717"
+    },
+    {
+      "attachment_id": 97718,
+      "bytes": 525160,
+      "fetched": "2026-12-10T08:57:41+00:00",
+      "name": "216513.pdf",
+      "sha256": "94bbe48b4dac5127ce8b47de3b31b25e71c08aa8dc3e71574d75836d61758879",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216513/97718"
+    },
+    {
+      "attachment_id": 97720,
+      "bytes": 159280,
+      "fetched": "2026-12-10T08:57:42+00:00",
+      "name": "uwrf_211_petition_1 (1).pdf",
+      "sha256": "2f643f0f433513d5bc189cdcc89b32dfef6e63e696e572c2a56b22b229aa04d6",
+      "text": "pdftotext",
+      "text_file": "text/216/216513/97720.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216513/97720"
+    }
+  ],
+  "dockets": [
+    4232
+  ],
+  "document_id": 216513,
+  "filed_date": "2023-11-28",
+  "read": "2026-12-10"
+}

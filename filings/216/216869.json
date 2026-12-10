@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98095,
+      "bytes": 216452,
+      "fetched": "2026-12-10T08:47:42+00:00",
+      "name": "45084 CARES RFP - Final Documents Order.docx",
+      "sha256": "db01c52b372e5b5fe0586ced8e52927a8f060329759563485e50f5d82e770de4",
+      "text": "docx",
+      "text_file": "text/216/216869/98095.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216869/98095"
+    },
+    {
+      "attachment_id": 98096,
+      "bytes": 141393,
+      "fetched": "2026-12-10T08:47:43+00:00",
+      "name": "45084 CARES RFP - Attachment A.pdf",
+      "sha256": "e897c6ef665ec55e07744208c968ba6a2d60166d1f4fe803129404538c22b8be",
+      "text": "pdftotext",
+      "text_file": "text/216/216869/98096.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216869/98096"
+    },
+    {
+      "attachment_id": 98097,
+      "bytes": 5225967,
+      "fetched": "2026-12-10T08:47:45+00:00",
+      "name": "216869.pdf",
+      "sha256": "2a1185a562a9220ccb6e5c7c8ce5cd0204713704a8cae60a9c70bb88a039c39f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216869/98097"
+    }
+  ],
+  "dockets": [
+    45084
+  ],
+  "document_id": 216869,
+  "filed_date": "2023-12-21",
+  "read": "2026-12-10"
+}

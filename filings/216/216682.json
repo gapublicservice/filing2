@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97890,
+      "bytes": 138036,
+      "fetched": "2026-12-10T08:52:22+00:00",
+      "name": "QF19-1671 Westberry Jesup Solar Farm FINAL.pdf",
+      "sha256": "858239a46af2fe5eaa5a9a2b40f75c912b20954df3ebbd94d9dc8804db60f5cc",
+      "text": "pdftotext",
+      "text_file": "text/216/216682/97890.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216682/97890"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216682,
+  "filed_date": "2023-12-08",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97917,
+      "bytes": 244688,
+      "fetched": "2026-12-10T08:51:43+00:00",
+      "name": "buford_objection_scheduling_30707_29331_12_11_2023.zip",
+      "sha256": "d4c908cb21562c955ca0d8b5e464f936d4b534e0e162d8da6aeb1f2f4e56ff8a",
+      "text": "zip (4 read)",
+      "text_file": "text/216/216708/97917.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216708/97917"
+    }
+  ],
+  "dockets": [
+    29331,
+    30707
+  ],
+  "document_id": 216708,
+  "filed_date": "2023-12-12",
+  "read": "2026-12-10"
+}

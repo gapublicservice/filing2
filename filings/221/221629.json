@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102805,
+      "bytes": 1345781,
+      "fetched": "2026-12-10T07:01:53+00:00",
+      "name": "DN37024-221629 JB24-010 AGL Follow Up Insp Filed 2-27-2025.pdf",
+      "sha256": "066f74168d283a37e1ba5531a2bce77cd142792f4cd197b29cb31cfc3798eb89",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221629/102805"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 221629,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99598,
+      "bytes": 40455,
+      "fetched": "2026-12-10T08:13:40+00:00",
+      "name": "14675 SCANA REGULATED 145th Set.docx",
+      "sha256": "5048e52fc7e449a517bc6e43af0182e8e1415eed5daab9ac59735523f3ff1112",
+      "text": "docx",
+      "text_file": "text/218/218524/99598.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218524/99598"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 218524,
+  "filed_date": "2024-04-30",
+  "read": "2026-12-10"
+}

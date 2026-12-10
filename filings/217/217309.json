@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98517,
+      "bytes": 495279,
+      "fetched": "2026-12-10T08:38:19+00:00",
+      "name": "DN37024-217309 AT23-031 AGL NoViolLt Filed 2-2-2024.pdf",
+      "sha256": "c6549a942459b79ce881d2dfa0d0576370a6b53d0c37f57fb4d26847aafdd1d8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217309/98517"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 217309,
+  "filed_date": "2024-02-02",
+  "read": "2026-12-10"
+}

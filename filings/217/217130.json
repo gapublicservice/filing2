@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98334,
+      "bytes": 628255,
+      "fetched": "2026-12-10T08:42:13+00:00",
+      "name": "ga_q4-2023_-_redacted_filing.pdf",
+      "sha256": "d45556142d81b97bc7e20ccb6c2245bcb6dd6d57e416cd7b0032cb29052c4496",
+      "text": "pdftotext",
+      "text_file": "text/217/217130/98334.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217130/98334"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217130,
+  "filed_date": "2024-01-19",
+  "read": "2026-12-10"
+}

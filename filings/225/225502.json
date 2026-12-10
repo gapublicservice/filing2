@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106782,
+      "bytes": 374828,
+      "fetched": "2026-12-10T05:37:51+00:00",
+      "name": "st_joe_dba_dkt_4515.pdf",
+      "sha256": "15cea8d32343e0aec50e37a2834948a8d378b52b0f61ac03d6e4554643e9493c",
+      "text": "pdftotext",
+      "text_file": "text/225/225502/106782.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225502/106782"
+    }
+  ],
+  "dockets": [
+    4515
+  ],
+  "document_id": 225502,
+  "filed_date": "2026-02-20",
+  "read": "2026-12-10"
+}

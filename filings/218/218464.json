@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99562,
+      "bytes": 417004,
+      "fetched": "2026-12-10T08:14:42+00:00",
+      "name": "2023 Blue Ridge FS Final.pdf",
+      "sha256": "86acc08d51936935331973f24c19cbef9715428d7e95671d116852bb4b5b2871",
+      "text": "pdftotext",
+      "text_file": "text/218/218464/99562.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218464/99562"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 218464,
+  "filed_date": "2024-04-25",
+  "read": "2026-12-10"
+}

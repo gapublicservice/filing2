@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103925,
+      "bytes": 2424715,
+      "fetched": "2026-12-10T06:38:35+00:00",
+      "name": "operator_response_jh24-034_grantville_dimp_imp.pdf",
+      "sha256": "08120d087c9260353aeb506963d13c9056ed8721edf9163a199b05d16fa099d1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222748/103925"
+    }
+  ],
+  "dockets": [
+    37055
+  ],
+  "document_id": 222748,
+  "filed_date": "2025-05-20",
+  "read": "2026-12-10"
+}

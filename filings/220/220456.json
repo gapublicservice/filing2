@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101639,
+      "bytes": 333019,
+      "fetched": "2026-12-10T07:28:29+00:00",
+      "name": "greystone_power_and_greystone_connect_accountant_report.pdf",
+      "sha256": "9574ff9d01d9f21686ddb856734f9f6cfd9eb2b95ef408209e9f31501f872b9b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220456/101639"
+    }
+  ],
+  "dockets": [
+    42744
+  ],
+  "document_id": 220456,
+  "filed_date": "2024-11-18",
+  "read": "2026-12-10"
+}

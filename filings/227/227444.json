@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108703,
+      "bytes": 70144,
+      "fetched": "2026-12-10T04:57:10+00:00",
+      "name": "Cover Letter July 2026 SQM Compliance Report.doc",
+      "sha256": "e6e6b49a96702d301f1880256dc703aafe6591b733cb0f2f0174970f5991feb0",
+      "text": "doc (antiword)",
+      "text_file": "text/227/227444/108703.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227444/108703"
+    },
+    {
+      "attachment_id": 108704,
+      "bytes": 34816,
+      "fetched": "2026-12-10T04:57:12+00:00",
+      "name": "COS July 2026 SQM Compliance Report.doc",
+      "sha256": "178c8bbe33735817496e783d20361787e3b39760989ea9eea2e76c6e8cf7a6c4",
+      "text": "doc (antiword)",
+      "text_file": "text/227/227444/108704.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227444/108704"
+    },
+    {
+      "attachment_id": 108705,
+      "bytes": 52736,
+      "fetched": "2026-12-10T04:57:13+00:00",
+      "name": "15296 Marketer SQM July 2026 Public Disclosure.xls",
+      "sha256": "b475b9d966fb8a63e7fd08141eb8d020ca654944334f873601742457b9a086df",
+      "text": "not read: .xls",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227444/108705"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 227444,
+  "filed_date": "2026-08-04",
+  "read": "2026-12-10"
+}

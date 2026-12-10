@@ -1,0 +1,55 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106197,
+      "bytes": 24882,
+      "fetched": "2026-12-10T05:49:46+00:00",
+      "name": "b'speed.joint.app.Sallie Tanner filing Ltr.12.29.25.docx",
+      "sha256": "61c0eaf709475bf51f5ad8705ae007bbf973f0ca57637a93c173fa5e8c688703",
+      "text": "docx",
+      "text_file": "text/224/224949/106197.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224949/106197"
+    },
+    {
+      "attachment_id": 106198,
+      "bytes": 371989,
+      "fetched": "2026-12-10T05:49:48+00:00",
+      "name": "b'speed.joint.app.conf.aff.12.29.25.pdf",
+      "sha256": "9986e808e0afc7dc91bc8d414569002a6ad4017a3f863a818df575836a94877b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224949/106198"
+    },
+    {
+      "attachment_id": 106199,
+      "bytes": 55296,
+      "fetched": "2026-12-10T05:49:49+00:00",
+      "name": "b'speed.joint.app.Statement of confidentiality.12.29.25.doc",
+      "sha256": "a5836fc8d270eeb19baf008d983415e014edd12de1bf7f3f3fe4e0948ce4ffe8",
+      "text": "doc (antiword)",
+      "text_file": "text/224/224949/106199.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224949/106199"
+    },
+    {
+      "attachment_id": 106201,
+      "bytes": 132646,
+      "fetched": "2026-12-10T05:49:51+00:00",
+      "name": "b'speed.joint.app.Brightspeed - Asset Transfer and Financing Application.12.29.25.pd.docx",
+      "sha256": "67b662d64cf0afe4768224b2a6479b6959f4994de67a5afbb5746e51240fba6e",
+      "text": "docx",
+      "text_file": "text/224/224949/106201.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224949/106201"
+    }
+  ],
+  "dockets": [
+    3,
+    44127,
+    56668
+  ],
+  "document_id": 224949,
+  "filed_date": "2025-12-29",
+  "read": "2026-12-10"
+}

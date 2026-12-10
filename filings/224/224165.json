@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105493,
+      "bytes": 214740,
+      "fetched": "2026-12-10T06:08:37+00:00",
+      "name": "DN37080-224165 DL20-035 Shellman Resp Lt Filed 10-7-2025.pdf",
+      "sha256": "d05877a74c95e9af847792bfe289f98d5e6457b868a026321082458fecfc542e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224165/105493"
+    }
+  ],
+  "dockets": [
+    37080
+  ],
+  "document_id": 224165,
+  "filed_date": "2025-10-07",
+  "read": "2026-12-10"
+}

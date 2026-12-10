@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103482,
+      "bytes": 64497,
+      "fetched": "2026-12-10T06:47:27+00:00",
+      "name": "hart_emc_filing_cover_letter_4_17_25.pdf",
+      "sha256": "508cffc0d7a01967d8e5e6b1f8979e5471a2356d1f209e07ac29f732c08a0992",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222329/103482"
+    }
+  ],
+  "dockets": [
+    56188
+  ],
+  "document_id": 222329,
+  "filed_date": "2025-04-17",
+  "read": "2026-12-10"
+}

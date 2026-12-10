@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104444,
+      "bytes": 34816,
+      "fetched": "2026-12-10T06:28:47+00:00",
+      "name": "20250630_criterion_report.doc",
+      "sha256": "f41f88c7f47cfc6fcc5cc96a5fb923f24a092a58f7f7fcf183a115d5ea937269",
+      "text": "doc (antiword)",
+      "text_file": "text/223/223204/104444.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223204/104444"
+    }
+  ],
+  "dockets": [
+    20728
+  ],
+  "document_id": 223204,
+  "filed_date": "2025-07-02",
+  "read": "2026-12-10"
+}

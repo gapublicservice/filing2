@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108805,
+      "bytes": 16546,
+      "fetched": "2026-12-10T04:54:53+00:00",
+      "name": "2607 1 Cover.pdf",
+      "sha256": "170f9939557c401c2295192e9809f882fd64d7a720e0c610da99260049a999fb",
+      "text": "pdftotext",
+      "text_file": "text/227/227525/108805.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227525/108805"
+    },
+    {
+      "attachment_id": 108806,
+      "bytes": 679695,
+      "fetched": "2026-12-10T04:54:55+00:00",
+      "name": "2026_07_share.zip",
+      "sha256": "4b1afa9d7e713701d708be572f9741eafaba8160ea170e8bdcc943e751ac395a",
+      "text": "zip (4 read)",
+      "text_file": "text/227/227525/108806.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227525/108806"
+    },
+    {
+      "attachment_id": 108807,
+      "bytes": 23228,
+      "fetched": "2026-12-10T04:54:56+00:00",
+      "name": "2607 1 Cover.docx",
+      "sha256": "7b57d1ad48645870cbb2a6c13b634946f1c3c2c54c30cb07cbaaeca2d6c1ea45",
+      "text": "docx",
+      "text_file": "text/227/227525/108807.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227525/108807"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 227525,
+  "filed_date": "2026-08-07",
+  "read": "2026-12-10"
+}

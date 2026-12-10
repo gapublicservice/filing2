@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102925,
+      "bytes": 344277,
+      "fetched": "2026-12-10T06:58:14+00:00",
+      "name": "cneg_q4_24_attachment-1_public_disclosure.zip",
+      "sha256": "fd6c11089da79ee12c021a414940a6f36a138077ca2201848187ce0b15cd3f2a",
+      "text": "zip (2 read)",
+      "text_file": "text/221/221799/102925.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221799/102925"
+    }
+  ],
+  "dockets": [
+    25425
+  ],
+  "document_id": 221799,
+  "filed_date": "2025-03-12",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103384,
+      "bytes": 1539252,
+      "fetched": "2026-12-10T06:50:22+00:00",
+      "name": "letter_certificate_and_pd_-_march_2025.pdf",
+      "sha256": "49304508b67003bb7ba34056f898e4b1515a974b2d41bb114c04ff07ec51bb81",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222201/103384"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 222201,
+  "filed_date": "2025-04-07",
+  "read": "2026-12-10"
+}

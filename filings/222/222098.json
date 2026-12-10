@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103258,
+      "bytes": 381982,
+      "fetched": "2026-12-10T06:52:40+00:00",
+      "name": "win_norlight_2025_dkt_u-14232_annual_customer_service_escalation_contact_update.pdf",
+      "sha256": "8e9906ef2be7adc8f447d52444c158049383489f30fdcce95c5a19c12099cf7c",
+      "text": "pdftotext",
+      "text_file": "text/222/222098/103258.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222098/103258"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222098,
+  "filed_date": "2025-03-31",
+  "read": "2026-12-10"
+}

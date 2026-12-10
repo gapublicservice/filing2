@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99811,
+      "bytes": 217850,
+      "fetched": "2026-12-10T08:08:19+00:00",
+      "name": "DN 41559 Port Wentworth Project - Final Order 05.08.2024.docx",
+      "sha256": "820f0ea01b21dbd49eec9bd76a4d06f46a6ecc0046353ed5956fabd5d229f3de",
+      "text": "docx",
+      "text_file": "text/218/218747/99811.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218747/99811"
+    },
+    {
+      "attachment_id": 99812,
+      "bytes": 1946663,
+      "fetched": "2026-12-10T08:08:21+00:00",
+      "name": "218747.pdf",
+      "sha256": "ef731a9e4b93c74e4ed487b45a11952634392c6fb9ed6deaccd7d062fa43296c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218747/99812"
+    }
+  ],
+  "dockets": [
+    41559
+  ],
+  "document_id": 218747,
+  "filed_date": "2024-05-16",
+  "read": "2026-12-10"
+}

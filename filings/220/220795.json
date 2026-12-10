@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101981,
+      "bytes": 48062,
+      "fetched": "2026-12-10T07:18:40+00:00",
+      "name": "brantley_telephone_form_555_filing.pdf",
+      "sha256": "bfb93fce6b3b2d053fa899fb24b36881288d3e4302273e0c2c931b350c5f5e66",
+      "text": "pdftotext",
+      "text_file": "text/220/220795/101981.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220795/101981"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 220795,
+  "filed_date": "2024-12-26",
+  "read": "2026-12-10"
+}

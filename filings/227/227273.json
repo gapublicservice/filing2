@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108514,
+      "bytes": 126611,
+      "fetched": "2026-12-10T05:00:28+00:00",
+      "name": "sqf_llc_-_georgia_ga_additional_financing_notice.pdf",
+      "sha256": "9e313999fa330938f67541bda5d9215466aeaa1a517489dfef66751923ce44eb",
+      "text": "pdftotext",
+      "text_file": "text/227/227273/108514.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227273/108514"
+    }
+  ],
+  "dockets": [
+    39976
+  ],
+  "document_id": 227273,
+  "filed_date": "2026-07-16",
+  "read": "2026-12-10"
+}

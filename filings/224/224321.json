@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105607,
+      "bytes": 111733,
+      "fetched": "2026-12-10T06:04:54+00:00",
+      "name": "georgia_business_net_telecommunication_llc__ga_contact_and_escalation_information_update_clec_ilec.pdf",
+      "sha256": "8cf08ce702de4e137f37d4595cdf18ca27144a88c87790bb699ba83b388ec092",
+      "text": "pdftotext",
+      "text_file": "text/224/224321/105607.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224321/105607"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 224321,
+  "filed_date": "2025-10-22",
+  "read": "2026-12-10"
+}

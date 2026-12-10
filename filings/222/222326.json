@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103477,
+      "bytes": 213498,
+      "fetched": "2026-12-10T06:47:33+00:00",
+      "name": "34878 Order Adopting Hearing Officer's Recommended Order.docx",
+      "sha256": "11d7b671a00cc0bbc93a29f809f20d538c2fc080a6403c3cb124c42e36ca2d98",
+      "text": "docx",
+      "text_file": "text/222/222326/103477.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222326/103477"
+    },
+    {
+      "attachment_id": 103478,
+      "bytes": 886644,
+      "fetched": "2026-12-10T06:47:34+00:00",
+      "name": "222326.pdf",
+      "sha256": "09f649505942b10a6366eddb4142d2021b0a11a556a164ab38b0e9060a8d9507",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222326/103478"
+    }
+  ],
+  "dockets": [
+    34878
+  ],
+  "document_id": 222326,
+  "filed_date": "2025-04-17",
+  "read": "2026-12-10"
+}

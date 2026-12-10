@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108942,
+      "bytes": 208374,
+      "fetched": "2026-12-10T04:51:53+00:00",
+      "name": "pdd_dn_15296_southstar_sqm_july_2026.zip",
+      "sha256": "0ad1e217d7cc344ad4925b8cfb0392d54a59322b6292000e47586b8c8b4740aa",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/227/227620/108942.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227620/108942"
+    },
+    {
+      "attachment_id": 108949,
+      "bytes": 24094,
+      "fetched": "2026-12-10T04:51:55+00:00",
+      "name": "PUBLIC DISCLOSURE DN 15296 SQM July 2026.docx",
+      "sha256": "5ce7db60ef2a42cca2bb7606f88fb38fca5db4931c8a1d2e7111b90ac6eb075a",
+      "text": "docx",
+      "text_file": "text/227/227620/108949.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227620/108949"
+    },
+    {
+      "attachment_id": 108950,
+      "bytes": 44277,
+      "fetched": "2026-12-10T04:51:56+00:00",
+      "name": "PUBLIC DISCLOSURE DN 15296 SQM July 2026.pdf",
+      "sha256": "12ab51c2fb56a0cfba70f5a34637c4bf658a7aaf4f51d39d8b9a407a72197b0f",
+      "text": "pdftotext",
+      "text_file": "text/227/227620/108950.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227620/108950"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 227620,
+  "filed_date": "2026-08-14",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109571,
+      "bytes": 260579,
+      "fetched": "2026-12-10T04:37:31+00:00",
+      "name": "Energy Chair Order.pdf",
+      "sha256": "c3b63fb56646de7b7a23485c29bd7d0ef9347b79f2251d5ab40a0013136408ed",
+      "text": "ocr (tesseract; 1 pages), after pdftotext found little text",
+      "text_file": "text/228/228332/109571.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228332/109571"
+    }
+  ],
+  "dockets": [
+    2
+  ],
+  "document_id": 228332,
+  "filed_date": "2026-09-08",
+  "read": "2026-12-10"
+}

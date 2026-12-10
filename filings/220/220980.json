@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102160,
+      "bytes": 1200658,
+      "fetched": "2026-12-10T07:14:18+00:00",
+      "name": "hedging_q4_2024_psc_-_public_disclosure.zip",
+      "sha256": "02382a766a6e7711b7db3a90f164b5d1d75fb83164cef586f31f0773b7682f2d",
+      "text": "zip (3 read; 6 trade-secret-marked files skipped)",
+      "text_file": "text/220/220980/102160.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220980/102160"
+    }
+  ],
+  "dockets": [
+    55650
+  ],
+  "document_id": 220980,
+  "filed_date": "2025-01-15",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108025,
+      "bytes": 277380,
+      "fetched": "2026-12-10T05:12:24+00:00",
+      "name": "bulloch_county_rural_telephone_coop_2025_form_m.pdf",
+      "sha256": "26c1cf933fa050d9cfa92166643c96424e2d640f2bf469fba7c515ade5af979a",
+      "text": "pdftotext",
+      "text_file": "text/226/226759/108025.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226759/108025"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 226759,
+  "filed_date": "2026-06-01",
+  "read": "2026-12-10"
+}

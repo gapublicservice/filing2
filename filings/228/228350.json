@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109597,
+      "bytes": 170550,
+      "fetched": "2026-12-10T04:36:54+00:00",
+      "name": "TDM-based voice services.pdf",
+      "sha256": "65c23890c12a8ec091a577cf1bbc6b0c46ec1a8a6b9d3e4e5389e009f083a0ee",
+      "text": "ocr (tesseract; 1 pages), after pdftotext found little text",
+      "text_file": "text/228/228350/109597.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228350/109597"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 228350,
+  "filed_date": "2026-09-09",
+  "read": "2026-12-10"
+}

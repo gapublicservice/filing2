@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108524,
+      "bytes": 401040,
+      "fetched": "2026-12-10T05:00:12+00:00",
+      "name": "ga-access-tariff.pdf",
+      "sha256": "d0aed04dd735a7bace033c33c08b45a2fbce8cc752265feaae6ac29a722e6ca2",
+      "text": "pdftotext",
+      "text_file": "text/227/227284/108524.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227284/108524"
+    }
+  ],
+  "dockets": [
+    27040
+  ],
+  "document_id": 227284,
+  "filed_date": "2026-07-17",
+  "read": "2026-12-10"
+}

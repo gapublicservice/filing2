@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103569,
+      "bytes": 1581305,
+      "fetched": "2026-12-10T06:46:14+00:00",
+      "name": "2024_gram_rtu_-_filed_2025-04-30.zip",
+      "sha256": "75e95eca649705e5d842caea5603c728e64254f89418ab3a89539dc7f96afeff",
+      "text": "zip (3 read)",
+      "text_file": "text/222/222401/103569.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222401/103569"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 222401,
+  "filed_date": "2025-04-30",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110311,
+      "bytes": 3144534,
+      "fetched": "2026-12-10T04:05:40+00:00",
+      "name": "public_vero_networks_abs_llc_georgia_clec_application_for_authority.pdf",
+      "sha256": "7a9760df86f50c93e6bd1f033052f394f91f9318fa995fa341cebbc9621b4f63",
+      "text": "pdftotext",
+      "text_file": "text/229/229382/110311.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229382/110311"
+    }
+  ],
+  "dockets": [
+    57455
+  ],
+  "document_id": 229382,
+  "filed_date": "2026-11-06",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100002,
+      "bytes": 65536,
+      "fetched": "2026-12-10T08:03:52+00:00",
+      "name": "27232 Unite Private Networks LLC 6-6-24.doc",
+      "sha256": "b16ccfa14c5f8ecf88d67ca4f7862e48512282696b8d2e1ad0c6ace371de3d5a",
+      "text": "doc (antiword)",
+      "text_file": "text/218/218976/100002.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218976/100002"
+    }
+  ],
+  "dockets": [
+    27232
+  ],
+  "document_id": 218976,
+  "filed_date": "2024-06-06",
+  "read": "2026-12-10"
+}

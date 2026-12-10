@@ -1,0 +1,33 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105569,
+      "bytes": 210072,
+      "fetched": "2026-12-10T06:05:40+00:00",
+      "name": "11-26-2025 NOTICE OF RESCHEDULING OF Committee Meetings.docx",
+      "sha256": "585102417795a89fded61db215b55e94408e7cae65c4fbe6a3c66affa6d558fa",
+      "text": "docx",
+      "text_file": "text/224/224286/105569.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224286/105569"
+    },
+    {
+      "attachment_id": 105570,
+      "bytes": 272900,
+      "fetched": "2026-12-10T06:05:41+00:00",
+      "name": "224286.pdf",
+      "sha256": "83b44e5221a692c093cc7d8323685ba41f5506d3d3796c9e3d06c9acc6a6167e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224286/105570"
+    }
+  ],
+  "dockets": [
+    1,
+    2,
+    3
+  ],
+  "document_id": 224286,
+  "filed_date": "2025-10-17",
+  "read": "2026-12-10"
+}

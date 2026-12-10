@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97744,
+      "bytes": 265214,
+      "fetched": "2026-12-10T08:57:35+00:00",
+      "name": "buford_objection_30707_29331_11_29_2023.zip",
+      "sha256": "f5522ddf96d02583c3a5e753623d4e6900324399558789f50a19e21457616601",
+      "text": "zip (4 read)",
+      "text_file": "text/216/216517/97744.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216517/97744"
+    }
+  ],
+  "dockets": [
+    29331,
+    30707
+  ],
+  "document_id": 216517,
+  "filed_date": "2023-11-29",
+  "read": "2026-12-10"
+}

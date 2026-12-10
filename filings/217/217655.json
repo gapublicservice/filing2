@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98798,
+      "bytes": 207377,
+      "fetched": "2026-12-10T08:31:22+00:00",
+      "name": "Cover Staff's Response to CRG.docx",
+      "sha256": "946333683cc12ee0aa010e15591b7279e9a34abe5dbcbb5e3df9c3a870dbd8ff",
+      "text": "docx",
+      "text_file": "text/217/217655/98798.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217655/98798"
+    },
+    {
+      "attachment_id": 98799,
+      "bytes": 28838,
+      "fetched": "2026-12-10T08:31:23+00:00",
+      "name": "29849 Staff's Response to CRG.docx",
+      "sha256": "d50a2bdce9de378d60b91d652112f9c04648df2c78653d29a5452c1afd418221",
+      "text": "docx",
+      "text_file": "text/217/217655/98799.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217655/98799"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 217655,
+  "filed_date": "2024-02-21",
+  "read": "2026-12-10"
+}

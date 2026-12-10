@@ -1,0 +1,33 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101655,
+      "bytes": 204786,
+      "fetched": "2026-12-10T07:26:27+00:00",
+      "name": "Notice of Special Admin 11-26-24.docx",
+      "sha256": "db6a2e418d36399a24327d3b0978b16ae6c28e5832241c71aa1c89afa87e33d4",
+      "text": "docx",
+      "text_file": "text/220/220473/101655.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220473/101655"
+    },
+    {
+      "attachment_id": 101656,
+      "bytes": 261186,
+      "fetched": "2026-12-10T07:26:29+00:00",
+      "name": "220473.pdf",
+      "sha256": "94e592fad03a963a05a705d82c9651abead58e0b057c58b884d741560432d336",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220473/101656"
+    }
+  ],
+  "dockets": [
+    1,
+    2,
+    3
+  ],
+  "document_id": 220473,
+  "filed_date": "2024-11-19",
+  "read": "2026-12-10"
+}

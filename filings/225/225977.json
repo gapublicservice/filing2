@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107308,
+      "bytes": 5808567,
+      "fetched": "2026-12-10T05:27:46+00:00",
+      "name": "TPA GRBK Brookside_Brookeside Parkway.pdf",
+      "sha256": "7904dfe082940a008333ec899cf8960ce83bcfdbf79c37d26330e37f95946bd0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225977/107308"
+    }
+  ],
+  "dockets": [
+    57045
+  ],
+  "document_id": 225977,
+  "filed_date": "2026-03-23",
+  "read": "2026-12-10"
+}

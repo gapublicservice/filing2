@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97610,
+      "bytes": 110592,
+      "fetched": "2026-12-10T09:00:00+00:00",
+      "name": "DN 41840 Staff's 14th Set of DRs - 3rd Q 2023 - Town Square (003)DC.doc",
+      "sha256": "a5c7a0dae10dd4eb52fd4a714239f5af4f1c9b97c7ee6054b6b84a36c5feb287",
+      "text": "doc (antiword)",
+      "text_file": "text/216/216410/97610.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216410/97610"
+    },
+    {
+      "attachment_id": 97611,
+      "bytes": 298074,
+      "fetched": "2026-12-10T09:00:02+00:00",
+      "name": "Attachment-1 2023.xlsx",
+      "sha256": "eaff412763cdafa27d8a9287e3284f72a2064e02d13dc9840ce545aed90fb46c",
+      "text": "xlsx",
+      "text_file": "text/216/216410/97611.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216410/97611"
+    }
+  ],
+  "dockets": [
+    41840
+  ],
+  "document_id": 216410,
+  "filed_date": "2023-11-16",
+  "read": "2026-12-10"
+}

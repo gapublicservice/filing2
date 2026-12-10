@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106550,
+      "bytes": 810052,
+      "fetched": "2026-12-10T05:42:35+00:00",
+      "name": "mediacom_wireless_of_georgia_-_fcc_form_555.pdf",
+      "sha256": "1794e1d40fc00d31419c2018a68fd52fba5d7a88f78d1dc7f1ea3161ab1aebc9",
+      "text": "pdftotext",
+      "text_file": "text/225/225275/106550.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225275/106550"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225275,
+  "filed_date": "2026-01-30",
+  "read": "2026-12-10"
+}

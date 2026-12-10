@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103280,
+      "bytes": 197812,
+      "fetched": "2026-12-10T06:52:06+00:00",
+      "name": "alvaria_telecommunications_ga_contact_and_escalation_information_update.pdf",
+      "sha256": "4ffd9c79de823526a01e0800718652be3f3a14c3a18184a80d0897e7ea984ebd",
+      "text": "pdftotext",
+      "text_file": "text/222/222112/103280.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222112/103280"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222112,
+  "filed_date": "2025-03-31",
+  "read": "2026-12-10"
+}

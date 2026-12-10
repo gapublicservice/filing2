@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100278,
+      "bytes": 182143,
+      "fetched": "2026-12-10T07:58:11+00:00",
+      "name": "alma_telephone_lifeline_semi-annual_subscriber_report_06302024.pdf",
+      "sha256": "793e623875a56db6f255c65f079cbc02ec67e41d133adbf08b5da2048ad3d18e",
+      "text": "pdftotext",
+      "text_file": "text/219/219219/100278.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219219/100278"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219219,
+  "filed_date": "2024-07-02",
+  "read": "2026-12-10"
+}

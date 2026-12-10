@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101662,
+      "bytes": 214188,
+      "fetched": "2026-12-10T07:26:15+00:00",
+      "name": "44942 Order Approving 2023 DG RFP Power Purchase Agreements Additional Sum Request FINAL.docx",
+      "sha256": "b9fdd788561d8c27b1d8f5a11237b4b3af9d51435d445e71d3b40009ded61d52",
+      "text": "docx",
+      "text_file": "text/220/220480/101662.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220480/101662"
+    },
+    {
+      "attachment_id": 101663,
+      "bytes": 805664,
+      "fetched": "2026-12-10T07:26:17+00:00",
+      "name": "220480.pdf",
+      "sha256": "1341591b164f9086bc0e58873145e93dc1ea04ec80a9b54ec3569d87066e76d0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220480/101663"
+    }
+  ],
+  "dockets": [
+    44942
+  ],
+  "document_id": 220480,
+  "filed_date": "2024-11-20",
+  "read": "2026-12-10"
+}

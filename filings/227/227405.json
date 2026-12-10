@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108686,
+      "bytes": 2276294,
+      "fetched": "2026-12-10T04:58:05+00:00",
+      "name": "dn37076-227405 js25-030 perry operator qualification insp filed 7-30-2026.pdf",
+      "sha256": "ae6bee10446ab6edb44e2a556ee7b88e93936cb933a2dfa3d9333d66a0178aec",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227405/108686"
+    }
+  ],
+  "dockets": [
+    37076
+  ],
+  "document_id": 227405,
+  "filed_date": "2026-07-30",
+  "read": "2026-12-10"
+}

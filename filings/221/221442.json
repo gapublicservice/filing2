@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102559,
+      "bytes": 537895,
+      "fetched": "2026-12-10T07:05:55+00:00",
+      "name": "chickamauga_ga_uaf_data_requests_year_30-public_disclosure.zip",
+      "sha256": "290f7d29524053ecd493efd8660ce2169bfef2f88211b9bed15f654469adce91",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/221/221442/102559.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221442/102559"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 221442,
+  "filed_date": "2025-02-13",
+  "read": "2026-12-10"
+}

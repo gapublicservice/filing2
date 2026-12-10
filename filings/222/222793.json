@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104003,
+      "bytes": 79568,
+      "fetched": "2026-12-10T06:37:26+00:00",
+      "name": "dn_12897_helps_amended_monthly_reporting_april_2025.zip",
+      "sha256": "fc284fabc3b8361950e77a9917fa0fc60310c5588cd3ecfa951513d912c73885",
+      "text": "zip (2 read)",
+      "text_file": "text/222/222793/104003.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222793/104003"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 222793,
+  "filed_date": "2025-05-27",
+  "read": "2026-12-10"
+}

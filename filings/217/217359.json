@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98540,
+      "bytes": 1541705,
+      "fetched": "2026-12-10T08:36:58+00:00",
+      "name": "post-hearing_brief_of_respondents_2_6_2024.pdf",
+      "sha256": "a979b54e2916b2e70cf356c6a6dd782523629b4c3b4badd3eeae5abd72896218",
+      "text": "pdftotext",
+      "text_file": "text/217/217359/98540.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217359/98540"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 217359,
+  "filed_date": "2024-02-06",
+  "read": "2026-12-10"
+}

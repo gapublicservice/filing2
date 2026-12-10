@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106287,
+      "bytes": 12618504,
+      "fetched": "2026-12-10T05:50:51+00:00",
+      "name": "224909(f).pdf",
+      "sha256": "5d43fb4186cba64166b75e8d4939db2e98d38a7613c45dedec1d0515f10dd262",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224909/106287"
+    },
+    {
+      "attachment_id": 106288,
+      "bytes": 219572,
+      "fetched": "2026-12-10T05:50:52+00:00",
+      "name": "43453 Pole Attachment Case Order.docx",
+      "sha256": "b3b97f65e93ed06156d847ab8959ac7be891df8234689fd78811adff41f36be4",
+      "text": "docx",
+      "text_file": "text/224/224909/106288.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224909/106288"
+    },
+    {
+      "attachment_id": 106289,
+      "bytes": 74564,
+      "fetched": "2026-12-10T05:50:54+00:00",
+      "name": "43453 Order; Exhibit A.docx",
+      "sha256": "74bb81dbdc2ad75e73262ee8c7b95a3b55efe33e0cc6194777089f0121b68ffb",
+      "text": "docx",
+      "text_file": "text/224/224909/106289.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224909/106289"
+    }
+  ],
+  "dockets": [
+    43453
+  ],
+  "document_id": 224909,
+  "filed_date": "2025-12-18",
+  "read": "2026-12-10"
+}

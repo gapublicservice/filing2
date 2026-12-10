@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100429,
+      "bytes": 6437430,
+      "fetched": "2026-12-10T07:54:44+00:00",
+      "name": "ga_qlink_481_2024_e-filing_7_15_24.pdf",
+      "sha256": "99637131f65af197ceed3e007e356ff580f963b7b199a9de6e7fa0dd1379a2c7",
+      "text": "pdftotext",
+      "text_file": "text/219/219371/100429.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219371/100429"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219371,
+  "filed_date": "2024-07-15",
+  "read": "2026-12-10"
+}

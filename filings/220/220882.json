@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102063,
+      "bytes": 1148024,
+      "fetched": "2026-12-10T07:16:42+00:00",
+      "name": "pstc_lifeline_semi_annual_report_jul_1-_dec_31_2024.pdf",
+      "sha256": "11cf4e1864156fd0ffbb8aad19749aff5828d41fa7e2cd0c5971c9c1064b0662",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220882/102063"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 220882,
+  "filed_date": "2025-01-07",
+  "read": "2026-12-10"
+}

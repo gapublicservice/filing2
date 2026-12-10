@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98978,
+      "bytes": 993880,
+      "fetched": "2026-12-10T08:26:37+00:00",
+      "name": "dfi_georgia_ixc_trade_secrets_petition_3_7_24.pdf",
+      "sha256": "6b28a0a2e6436ba82c45302f3922a1c5553d525a3f538b9bbdd8258691aada20",
+      "text": "pdftotext",
+      "text_file": "text/217/217872/98978.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217872/98978"
+    }
+  ],
+  "dockets": [
+    55640
+  ],
+  "document_id": 217872,
+  "filed_date": "2024-03-07",
+  "read": "2026-12-10"
+}

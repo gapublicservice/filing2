@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102933,
+      "bytes": 627637,
+      "fetched": "2026-12-10T06:58:03+00:00",
+      "name": "DN56146-221809 Staff's 1st Set of DR'S for AGL_Filed 3-13-2025.pdf",
+      "sha256": "805ab5cc4eb0568f73d46f46f2f5c9793c5bd1f39d3da21b54195190a23f368b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221809/102933"
+    }
+  ],
+  "dockets": [
+    56146
+  ],
+  "document_id": 221809,
+  "filed_date": "2025-03-13",
+  "read": "2026-12-10"
+}

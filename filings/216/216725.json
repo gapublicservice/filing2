@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97937,
+      "bytes": 501507,
+      "fetched": "2026-12-10T08:51:26+00:00",
+      "name": "dn_42959_staffs_19th_set_of_drs_-_liberty_gram.zip",
+      "sha256": "69be22f370562c1395981a863510933a1a313d908fb5afd4f096790808be3b39",
+      "text": "zip (5 read)",
+      "text_file": "text/216/216725/97937.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216725/97937"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 216725,
+  "filed_date": "2023-12-14",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107062,
+      "bytes": 208653,
+      "fetched": "2026-12-10T05:33:01+00:00",
+      "name": "intrado_safety_communications_inc_ga_contact_and_escalation_information_update_-_clec_ilec.pdf",
+      "sha256": "c16b2523f0617d115bb4c9040a4cdaa3733fa0ebdb23fea56917e8f7320de935",
+      "text": "pdftotext",
+      "text_file": "text/225/225745/107062.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225745/107062"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225745,
+  "filed_date": "2026-03-11",
+  "read": "2026-12-10"
+}

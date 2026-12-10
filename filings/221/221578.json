@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102711,
+      "bytes": 597752,
+      "fetched": "2026-12-10T07:03:08+00:00",
+      "name": "cloud_computing_ga_family_violence_protection_affidavit_efiled_022625.pdf",
+      "sha256": "a2e11cfe2bddfd494c1442242eda005dc7ed0d6ba6e0f0a5bd03dca322db86ae",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221578/102711"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221578,
+  "filed_date": "2025-02-26",
+  "read": "2026-12-10"
+}

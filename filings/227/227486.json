@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108747,
+      "bytes": 2804641,
+      "fetched": "2026-12-10T04:56:15+00:00",
+      "name": "ripple_fiber_-_ga_transfer_application_public_attachments.zip",
+      "sha256": "c5f840c061e365aa0781982f9d135b63a15f3983fcda6aab6f62af5959811898",
+      "text": "zip (4 read; 2 trade-secret-marked files skipped)",
+      "text_file": "text/227/227486/108747.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227486/108747"
+    }
+  ],
+  "dockets": [
+    55341
+  ],
+  "document_id": 227486,
+  "filed_date": "2026-08-05",
+  "read": "2026-12-10"
+}

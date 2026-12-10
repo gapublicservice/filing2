@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102272,
+      "bytes": 207924,
+      "fetched": "2026-12-10T07:11:39+00:00",
+      "name": "3 Business Telecom LLC 1-23-25.docx",
+      "sha256": "82bfbcde0c70ee0393726705b22be9c34abfc78bf96ba44d9367f7b6a7c647be",
+      "text": "docx",
+      "text_file": "text/221/221087/102272.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221087/102272"
+    },
+    {
+      "attachment_id": 102273,
+      "bytes": 322091,
+      "fetched": "2026-12-10T07:11:41+00:00",
+      "name": "221087.pdf",
+      "sha256": "56df0e5178028007c35482183ba5cbf3a4021893159b67f02077f096157604a4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221087/102273"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 221087,
+  "filed_date": "2025-01-23",
+  "read": "2026-12-10"
+}

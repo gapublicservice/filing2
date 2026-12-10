@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109117,
+      "bytes": 288831,
+      "fetched": "2026-12-10T04:47:48+00:00",
+      "name": "grp_madison_llc_-_consent_to_change_of_control.zip",
+      "sha256": "7b883ec7eb73cbe395a288189c5db2af57f426fe35127d95a2197679338c8195",
+      "text": "zip (2 read)",
+      "text_file": "text/227/227842/109117.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227842/109117"
+    },
+    {
+      "attachment_id": 109119,
+      "bytes": 128389,
+      "fetched": "2026-12-10T04:47:49+00:00",
+      "name": "GRP Madison LLC - Consent to Change of Control - Transmittal Letter (1).docx",
+      "sha256": "d9452a2321ce098998769757d5a6015ddfdf3d9f5f5763151c6b8dd2da40ae6d",
+      "text": "docx",
+      "text_file": "text/227/227842/109119.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227842/109119"
+    },
+    {
+      "attachment_id": 109120,
+      "bytes": 156186,
+      "fetched": "2026-12-10T04:47:51+00:00",
+      "name": "GRP Madison LLC - Consent to Change of Control - Transmittal Letter (1).pdf",
+      "sha256": "44b9be323cece5249b765bc0ba0e12c9318d3fa60038b238362ab38c8bf82df4",
+      "text": "pdftotext",
+      "text_file": "text/227/227842/109120.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227842/109120"
+    }
+  ],
+  "dockets": [
+    19279
+  ],
+  "document_id": 227842,
+  "filed_date": "2026-08-20",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107687,
+      "bytes": 562464,
+      "fetched": "2026-12-10T05:21:24+00:00",
+      "name": "dn37019-226307 JJ25-004 Adel 199 Insp Rept Filed 4-21-2026.pdf",
+      "sha256": "5378708e19e846662af8c028797ab7188c22061ac4596d7bcc8e55fa269ceb76",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226307/107687"
+    }
+  ],
+  "dockets": [
+    37019
+  ],
+  "document_id": 226307,
+  "filed_date": "2026-04-21",
+  "read": "2026-12-10"
+}

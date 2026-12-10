@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104185,
+      "bytes": 447215,
+      "fetched": "2026-12-10T06:34:20+00:00",
+      "name": "30-day_notice_of_voip_proivder_-_wavenation.zip",
+      "sha256": "b81546e138a7206d5bb8875bd34fa29c5d80b70968b96d2576a62fd88e23c805",
+      "text": "zip (2 read)",
+      "text_file": "text/222/222945/104185.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222945/104185"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 222945,
+  "filed_date": "2025-06-10",
+  "read": "2026-12-10"
+}

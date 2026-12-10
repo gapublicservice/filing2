@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110089,
+      "bytes": 1342304,
+      "fetched": "2026-12-10T04:14:55+00:00",
+      "name": "tempo_telecom_etc_relinquishment_petition_2026_1016.pdf",
+      "sha256": "e4379ab9632157e16818a41b06b8744e587484fab1b6022212135744c18ae3c2",
+      "text": "pdftotext",
+      "text_file": "text/229/229173/110089.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229173/110089"
+    }
+  ],
+  "dockets": [
+    36360
+  ],
+  "document_id": 229173,
+  "filed_date": "2026-10-16",
+  "read": "2026-12-10"
+}

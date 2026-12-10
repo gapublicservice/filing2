@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100978,
+      "bytes": 220979,
+      "fetched": "2026-12-10T07:43:17+00:00",
+      "name": "Repeal Rule 515-13-.01 Grant Programs final.docx",
+      "sha256": "eb74da8a788db4a588dc6370a40e8bebca79351976fa01b1b0d2006a82a448f0",
+      "text": "docx",
+      "text_file": "text/219/219818/100978.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219818/100978"
+    },
+    {
+      "attachment_id": 100979,
+      "bytes": 1507820,
+      "fetched": "2026-12-10T07:43:18+00:00",
+      "name": "219818.pdf",
+      "sha256": "994e7ee955d9080fd73219b4cabd911a0786627f888fb74769b090d38b347036",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219818/100979"
+    }
+  ],
+  "dockets": [
+    55933
+  ],
+  "document_id": 219818,
+  "filed_date": "2024-09-04",
+  "read": "2026-12-10"
+}

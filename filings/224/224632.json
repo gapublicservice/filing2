@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105891,
+      "bytes": 144309,
+      "fetched": "2026-12-10T05:57:37+00:00",
+      "name": "citizens_-_docket_32235_hb_168_local_rate_increase_compliance_filing_2025.zip",
+      "sha256": "3d0d80bed154d4a3b42ed44f6b991bc475284196d6ac0a03ebc569751b823e5d",
+      "text": "zip (2 read)",
+      "text_file": "text/224/224632/105891.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224632/105891"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 224632,
+  "filed_date": "2025-11-25",
+  "read": "2026-12-10"
+}

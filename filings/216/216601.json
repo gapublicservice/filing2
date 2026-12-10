@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97807,
+      "bytes": 103302,
+      "fetched": "2026-12-10T08:55:49+00:00",
+      "name": "QF19-1609 Fountain Folkston Solar Farm FINAL.pdf",
+      "sha256": "83751a5cb122ee51ed4dd70c74bb900497f825941c17ab93dc577c3bdc580b8b",
+      "text": "pdftotext",
+      "text_file": "text/216/216601/97807.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216601/97807"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216601,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

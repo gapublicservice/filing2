@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101830,
+      "bytes": 4025372,
+      "fetched": "2026-12-10T07:22:33+00:00",
+      "name": "dn_55650_ama_process_and_financial_audit_materials_-_public_disclosure.zip",
+      "sha256": "3562e9f91a9e7665cf6dc276f58986a53092dff23f4187810bfa37d646642dd0",
+      "text": "zip (2 read; 1 not read: 1 .pptx; 6 trade-secret-marked files skipped)",
+      "text_file": "text/220/220642/101830.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220642/101830"
+    }
+  ],
+  "dockets": [
+    55650
+  ],
+  "document_id": 220642,
+  "filed_date": "2024-12-09",
+  "read": "2026-12-10"
+}

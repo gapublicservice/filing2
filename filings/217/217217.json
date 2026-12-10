@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98390,
+      "bytes": 616942,
+      "fetched": "2026-12-10T08:40:23+00:00",
+      "name": "GA Blue Ridge SoS Ltr 0124.pdf",
+      "sha256": "e97647032268cb0d1e4bb3e846fc682adc79ca2ed432860402211dfd545a51b4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217217/98390"
+    },
+    {
+      "attachment_id": 98391,
+      "bytes": 1481318,
+      "fetched": "2026-12-10T08:40:24+00:00",
+      "name": "GA Blue Ridge SoS Tariff 0124.pdf",
+      "sha256": "25fc6c119488c00814ed246d359c27294b1656ce2fcc50d732b9de6cd40b18c9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217217/98391"
+    }
+  ],
+  "dockets": [
+    55536
+  ],
+  "document_id": 217217,
+  "filed_date": "2024-01-26",
+  "read": "2026-12-10"
+}

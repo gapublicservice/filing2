@@ -1,0 +1,35 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102776,
+      "bytes": 127965,
+      "fetched": "2026-12-10T07:01:02+00:00",
+      "name": "windstream_reorganization.docx",
+      "sha256": "cb7dfb8c92f9d3f27735df2e117d8b71b2b69c3ae55743b9ba1e01526d8801be",
+      "text": "docx",
+      "text_file": "text/221/221667/102776.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221667/102776"
+    }
+  ],
+  "dockets": [
+    3,
+    4242,
+    5891,
+    6328,
+    6643,
+    6937,
+    7539,
+    7559,
+    9471,
+    11472,
+    11575,
+    13674,
+    15374,
+    19763,
+    19921
+  ],
+  "document_id": 221667,
+  "filed_date": "2025-03-03",
+  "read": "2026-12-10"
+}

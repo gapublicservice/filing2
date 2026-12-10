@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99392,
+      "bytes": 1956647,
+      "fetched": "2026-12-10T08:17:40+00:00",
+      "name": "american_dark_fiber_application_for_certificate_of_authority_full_application_04092024.pdf",
+      "sha256": "eefd3226318f31410fb8ae692c3f6cde86328c1a6091b95a7ef3e7c0733e8c18",
+      "text": "pdftotext",
+      "text_file": "text/218/218341/99392.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218341/99392"
+    }
+  ],
+  "dockets": [
+    55728
+  ],
+  "document_id": 218341,
+  "filed_date": "2024-04-15",
+  "read": "2026-12-10"
+}

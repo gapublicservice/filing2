@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103514,
+      "bytes": 579080,
+      "fetched": "2026-12-10T06:47:40+00:00",
+      "name": "DN37022-222321 DC24-033 Andersonville 199 Insp Filed 4-17-2024.pdf",
+      "sha256": "afcbca7558e85021f053454877ef337973d8773524e52638da1a9940b335f08e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222321/103514"
+    }
+  ],
+  "dockets": [
+    37022
+  ],
+  "document_id": 222321,
+  "filed_date": "2025-04-17",
+  "read": "2026-12-10"
+}

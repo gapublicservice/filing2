@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104393,
+      "bytes": 269899,
+      "fetched": "2026-12-10T06:29:42+00:00",
+      "name": "dkt_44902_jun_2025_semi-annual_fcr_pd.zip",
+      "sha256": "6041c4e85d0d781fbdd266d118291a5a994915f4a5af84a9dee428fb854c2fdc",
+      "text": "not read yet: zip (3 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/223/223170/104393.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223170/104393"
+    }
+  ],
+  "dockets": [
+    44902
+  ],
+  "document_id": 223170,
+  "filed_date": "2025-06-30",
+  "read": "2026-12-10"
+}

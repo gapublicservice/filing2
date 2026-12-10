@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106916,
+      "bytes": 159352,
+      "fetched": "2026-12-10T05:34:50+00:00",
+      "name": "conxon_connect_customer_service_and_escalation_list_march_2026.pdf",
+      "sha256": "cfe353b5779ac8eeb5d50a8856ae7eddb99cc83af50e0e4db5c0e55bbad27252",
+      "text": "pdftotext",
+      "text_file": "text/225/225655/106916.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225655/106916"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225655,
+  "filed_date": "2026-03-03",
+  "read": "2026-12-10"
+}

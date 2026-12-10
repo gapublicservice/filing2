@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105943,
+      "bytes": 38056,
+      "fetched": "2026-12-10T05:56:04+00:00",
+      "name": "DN 42959 Staff's 32nd Set of DRs 12.2.2025.docx",
+      "sha256": "24948f4c71b2d801e83ca7a0d33cf20ef658386f4d95ef5a3ff7eda3f7242f28",
+      "text": "docx",
+      "text_file": "text/224/224706/105943.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224706/105943"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 224706,
+  "filed_date": "2025-12-03",
+  "read": "2026-12-10"
+}

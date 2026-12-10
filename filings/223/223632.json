@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104925,
+      "bytes": 711244,
+      "fetched": "2026-12-10T06:19:59+00:00",
+      "name": "responses_to_51st_drs.zip",
+      "sha256": "43b84586744a3e670a70c8265625df88fcd82eacbe73fa1a0284539d488fd5c6",
+      "text": "zip (5 read)",
+      "text_file": "text/223/223632/104925.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223632/104925"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 223632,
+  "filed_date": "2025-08-11",
+  "read": "2026-12-10"
+}

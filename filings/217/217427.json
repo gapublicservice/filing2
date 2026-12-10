@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98592,
+      "bytes": 86016,
+      "fetched": "2026-12-10T08:35:40+00:00",
+      "name": "crg_motion_for_reconsideration_doc_29849.doc",
+      "sha256": "16c55432acb2e22374259a3087d96850af91a7fbf507bfaf86c315e590b65202",
+      "text": "doc (antiword)",
+      "text_file": "text/217/217427/98592.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217427/98592"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 217427,
+  "filed_date": "2024-02-12",
+  "read": "2026-12-10"
+}

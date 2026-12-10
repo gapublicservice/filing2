@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108717,
+      "bytes": 69120,
+      "fetched": "2026-12-10T04:56:57+00:00",
+      "name": "57218 Voyant Solutions LLC 08-04-2026.doc",
+      "sha256": "9891ea9d39f3df57e3e75f9526c439487b02f7d79609d62aeac3b8f4a454053b",
+      "text": "doc (antiword)",
+      "text_file": "text/227/227452/108717.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227452/108717"
+    },
+    {
+      "attachment_id": 108718,
+      "bytes": 1456882,
+      "fetched": "2026-12-10T04:56:59+00:00",
+      "name": "227452.pdf",
+      "sha256": "082f7f782c57c3df59f307edee65d0daf9062b99c5ed9b3b7f21e82d9f113639",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227452/108718"
+    }
+  ],
+  "dockets": [
+    57218
+  ],
+  "document_id": 227452,
+  "filed_date": "2026-08-04",
+  "read": "2026-12-10"
+}

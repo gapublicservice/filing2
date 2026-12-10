@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98772,
+      "bytes": 281615,
+      "fetched": "2026-12-10T08:31:58+00:00",
+      "name": "DN 43820 Staff's 13th Set of DRs - SRR.docx",
+      "sha256": "af873eaa8f2c0085db6d6c11421b1c18b7e9a7acb9c6bf53af3e4d246b77c6ba",
+      "text": "docx",
+      "text_file": "text/217/217635/98772.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217635/98772"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 217635,
+  "filed_date": "2024-02-19",
+  "read": "2026-12-10"
+}

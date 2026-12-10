@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105819,
+      "bytes": 603460,
+      "fetched": "2026-12-10T05:59:19+00:00",
+      "name": "dkt_40161_simple_solar_q3_2025_pd.zip",
+      "sha256": "619d0f8909618173a65315554be355bbb3ebd1a4012a4dfb4ed15516a3ee872a",
+      "text": "not read yet: zip (3 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/224/224559/105819.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224559/105819"
+    }
+  ],
+  "dockets": [
+    40161
+  ],
+  "document_id": 224559,
+  "filed_date": "2025-11-17",
+  "read": "2026-12-10"
+}

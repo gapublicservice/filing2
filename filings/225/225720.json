@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107000,
+      "bytes": 824221,
+      "fetched": "2026-12-10T05:33:29+00:00",
+      "name": "DN 43510 Staff's 18th Set of DRs - Amended 2026 Plan.docx",
+      "sha256": "a67f0d15bcbb89b7f2525f90ea69e28c4d8dcb78e95101942b9bc0fb19645c38",
+      "text": "docx",
+      "text_file": "text/225/225720/107000.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225720/107000"
+    },
+    {
+      "attachment_id": 107001,
+      "bytes": 21481,
+      "fetched": "2026-12-10T05:33:30+00:00",
+      "name": "Staff-Attachment-1.xlsx",
+      "sha256": "571f5054ebf67b5e6f719a605f5b69b441a1555d8b9ca74db0274c7f3bb66b4f",
+      "text": "xlsx",
+      "text_file": "text/225/225720/107001.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225720/107001"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 225720,
+  "filed_date": "2026-03-06",
+  "read": "2026-12-10"
+}

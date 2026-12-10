@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105306,
+      "bytes": 214379,
+      "fetched": "2026-12-10T06:11:52+00:00",
+      "name": "jefferson_energy_coop_cfc_loc_sept_2025.pdf",
+      "sha256": "cac0d4d41c615442aa167927e0469f8919ff4827714ed22227758e4c7fcaca9d",
+      "text": "pdftotext",
+      "text_file": "text/223/223997/105306.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223997/105306"
+    }
+  ],
+  "dockets": [
+    56520
+  ],
+  "document_id": 223997,
+  "filed_date": "2025-09-17",
+  "read": "2026-12-10"
+}

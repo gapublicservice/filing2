@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105668,
+      "bytes": 11800241,
+      "fetched": "2026-12-10T06:03:25+00:00",
+      "name": "pineland-onvoy_ica.pdf",
+      "sha256": "83410db1064a57ea0c5acd35404213c2d121fbe5c16488f1c26b68f882fb1ee0",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/224/224394/105668.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224394/105668"
+    }
+  ],
+  "dockets": [
+    56664
+  ],
+  "document_id": 224394,
+  "filed_date": "2025-10-31",
+  "read": "2026-12-10"
+}

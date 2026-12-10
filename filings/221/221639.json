@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102743,
+      "bytes": 223955,
+      "fetched": "2026-12-10T07:01:37+00:00",
+      "name": "42959 - 2025 Final Order Approving Stipulation 2.27.25.docx",
+      "sha256": "45934d4849344ef3d374ecfa65df7fc9b860ec0984527f3394a674ad530b3084",
+      "text": "docx",
+      "text_file": "text/221/221639/102743.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221639/102743"
+    },
+    {
+      "attachment_id": 102744,
+      "bytes": 5872624,
+      "fetched": "2026-12-10T07:01:39+00:00",
+      "name": "221639.pdf",
+      "sha256": "7bfac88150ead74d8eec1b1cd31245377e97fa853b96f1ba0c9e0dc3547aa317",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221639/102744"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 221639,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108544,
+      "bytes": 958395,
+      "fetched": "2026-12-10T04:59:53+00:00",
+      "name": "wilkes_election_and_tnsmtl_ltr.pdf",
+      "sha256": "cb4b808362a21fea6511256923bcf9bad07150c06032dd23c6cbd0a19ab15e34",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227305/108544"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 227305,
+  "filed_date": "2026-07-22",
+  "read": "2026-12-10"
+}

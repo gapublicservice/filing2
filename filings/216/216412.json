@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97613,
+      "bytes": 3386989,
+      "fetched": "2026-12-10T08:59:57+00:00",
+      "name": "excelsior_tpa_95_indian_trail_twin_city_john_richard_thompson.pdf",
+      "sha256": "71ecc847771da9f0453f4597c9880fe728dd0b1b9734291058e81afae59c54c9",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/216/216412/97613.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216412/97613"
+    }
+  ],
+  "dockets": [
+    55454
+  ],
+  "document_id": 216412,
+  "filed_date": "2023-11-16",
+  "read": "2026-12-10"
+}

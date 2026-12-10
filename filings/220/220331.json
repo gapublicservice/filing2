@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102138,
+      "bytes": 57307,
+      "fetched": "2026-12-10T07:31:11+00:00",
+      "name": "SCANA - DN 55356 - P 18.1(3) - 3rd Request for Disbursement.zip",
+      "sha256": "f0bbbfa3f2396e021adfc63e315cd7a31e55a178e9d4a2a8c70614944b79fcb7",
+      "text": "zip (3 read)",
+      "text_file": "text/220/220331/102138.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220331/102138"
+    }
+  ],
+  "dockets": [
+    55356
+  ],
+  "document_id": 220331,
+  "filed_date": "2024-11-05",
+  "read": "2026-12-10"
+}

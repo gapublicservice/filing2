@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99247,
+      "bytes": 723198,
+      "fetched": "2026-12-10T08:20:03+00:00",
+      "name": "stratus_ga_companycontactlist_2024.pdf",
+      "sha256": "f9b945c59172e16eb4cfd3739f89c64291b5c3cdad0b85b715d3fc68663dd7cf",
+      "text": "pdftotext",
+      "text_file": "text/218/218225/99247.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218225/99247"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 218225,
+  "filed_date": "2024-04-02",
+  "read": "2026-12-10"
+}

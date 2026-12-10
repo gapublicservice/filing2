@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99520,
+      "bytes": 3017723,
+      "fetched": "2026-12-10T08:15:05+00:00",
+      "name": "agls_responses_to_staffs_18th_set_of_data_requests.zip",
+      "sha256": "b2398e9eecd3c916575afc9666e23bbf7a1797e6eaabc75cde8ca8ddc732d675",
+      "text": "zip (11 read)",
+      "text_file": "text/218/218440/99520.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218440/99520"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 218440,
+  "filed_date": "2024-04-22",
+  "read": "2026-12-10"
+}

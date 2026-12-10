@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100081,
+      "bytes": 583026,
+      "fetched": "2026-12-10T08:02:05+00:00",
+      "name": "acn_ga_tariff_no__2_revision.pdf",
+      "sha256": "62649526f8f91eeccf083817c3ee3adf4b97a5f0660f15c87a1ef305be41a2c9",
+      "text": "pdftotext",
+      "text_file": "text/219/219057/100081.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219057/100081"
+    }
+  ],
+  "dockets": [
+    55822
+  ],
+  "document_id": 219057,
+  "filed_date": "2024-06-13",
+  "read": "2026-12-10"
+}

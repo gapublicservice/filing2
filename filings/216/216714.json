@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97927,
+      "bytes": 159025,
+      "fetched": "2026-12-10T08:51:37+00:00",
+      "name": "level_3_financing_georgia_consummation_notice_-_12_4_23.pdf",
+      "sha256": "e3c0e109738bcae31166fc97e214486fbaf9e5ab9d85b7d1944c95841adcad26",
+      "text": "pdftotext",
+      "text_file": "text/216/216714/97927.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216714/97927"
+    }
+  ],
+  "dockets": [
+    10466
+  ],
+  "document_id": 216714,
+  "filed_date": "2023-12-12",
+  "read": "2026-12-10"
+}

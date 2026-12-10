@@ -1,0 +1,34 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110100,
+      "bytes": 207123,
+      "fetched": "2026-12-10T04:14:40+00:00",
+      "name": "Notice of Change in Committees Nov. 24, 2026.docx",
+      "sha256": "0fba79c5a3f21df0222605273a2374c4fef8735353f3ae5d77d6322941871e84",
+      "text": "docx",
+      "text_file": "text/229/229188/110100.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229188/110100"
+    },
+    {
+      "attachment_id": 110101,
+      "bytes": 256741,
+      "fetched": "2026-12-10T04:14:42+00:00",
+      "name": "229188.pdf",
+      "sha256": "365f128b3594aa1b8395e8ffba35d3dfe1ddc3b85241f5d3113901b28e32e05b",
+      "text": "ocr (tesseract; 1 pages)",
+      "text_file": "text/229/229188/110101.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229188/110101"
+    }
+  ],
+  "dockets": [
+    1,
+    2,
+    3
+  ],
+  "document_id": 229188,
+  "filed_date": "2026-10-20",
+  "read": "2026-12-10"
+}

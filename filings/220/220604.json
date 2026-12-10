@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101783,
+      "bytes": 57271,
+      "fetched": "2026-12-10T07:23:31+00:00",
+      "name": "mpg_response_to_staffs_39th_data_request.zip",
+      "sha256": "923ca65a3604ea0fe37e2d8250a6a7f75c57c132951562a1729ccec458f24ed5",
+      "text": "zip (2 read)",
+      "text_file": "text/220/220604/101783.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220604/101783"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 220604,
+  "filed_date": "2024-12-03",
+  "read": "2026-12-10"
+}

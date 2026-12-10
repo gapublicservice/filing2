@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105400,
+      "bytes": 132884,
+      "fetched": "2026-12-10T06:10:17+00:00",
+      "name": "ga_windstream_nti_llc_ixc_withdrawal.pdf",
+      "sha256": "4d4b9529aac2ff8588d4597c86003bf7daa26286d3879eebc8ba74eac19fe22a",
+      "text": "pdftotext",
+      "text_file": "text/224/224087/105400.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224087/105400"
+    }
+  ],
+  "dockets": [
+    6643
+  ],
+  "document_id": 224087,
+  "filed_date": "2025-09-30",
+  "read": "2026-12-10"
+}

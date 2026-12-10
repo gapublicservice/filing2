@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104195,
+      "bytes": 882432,
+      "fetched": "2026-12-10T06:34:05+00:00",
+      "name": "progressive_2025_caf-icc_data_collection_docket_36946_public_disclosure.zip",
+      "sha256": "9f0add612ebf1b8006fe7751a3c81c36f4c1d5d072431b099596b02ed59c546c",
+      "text": "not read yet: zip (5 read; 2 not read: 2 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/222/222958/104195.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222958/104195"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 222958,
+  "filed_date": "2025-06-11",
+  "read": "2026-12-10"
+}

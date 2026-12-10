@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109535,
+      "bytes": 229707,
+      "fetched": "2026-12-10T04:38:19+00:00",
+      "name": "dkt_56478_dg_rfp_cop_team_list_rev_13.zip",
+      "sha256": "7caa1280a55406ac88ea0a6bbd1d681b60a9f05cf067bc585e41829534b8e75b",
+      "text": "zip (3 read)",
+      "text_file": "text/228/228314/109535.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228314/109535"
+    },
+    {
+      "attachment_id": 109536,
+      "bytes": 54423,
+      "fetched": "2026-12-10T04:38:20+00:00",
+      "name": "2026 DG RFP COP Team List Letter - Revision 13.docx",
+      "sha256": "72a2c23ceb28350dc6d888c59cb6509708d017adc8aab3b9e328583f981b3f30",
+      "text": "docx",
+      "text_file": "text/228/228314/109536.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228314/109536"
+    },
+    {
+      "attachment_id": 109537,
+      "bytes": 65214,
+      "fetched": "2026-12-10T04:38:22+00:00",
+      "name": "2026 DG RFP COP Team List Letter - Revision 13.pdf",
+      "sha256": "71c55e6aacbe2b9acafe3c17495b2f1e797d532b3aefe70e67432270e2509d89",
+      "text": "pdftotext",
+      "text_file": "text/228/228314/109537.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228314/109537"
+    }
+  ],
+  "dockets": [
+    56478
+  ],
+  "document_id": 228314,
+  "filed_date": "2026-09-04",
+  "read": "2026-12-10"
+}

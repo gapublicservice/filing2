@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98085,
+      "bytes": 260830,
+      "fetched": "2026-12-10T08:47:59+00:00",
+      "name": "altamaha_emc_-_fye_6_30_2023_cam_report_with_mgmt_cert.pdf",
+      "sha256": "69d8585419b34eba4a73e540dc0e1f27fac0d985df4ea13f7dc162bf5617bda3",
+      "text": "pdftotext",
+      "text_file": "text/216/216863/98085.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216863/98085"
+    }
+  ],
+  "dockets": [
+    42744
+  ],
+  "document_id": 216863,
+  "filed_date": "2023-12-21",
+  "read": "2026-12-10"
+}

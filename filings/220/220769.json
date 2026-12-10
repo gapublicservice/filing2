@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101956,
+      "bytes": 379943,
+      "fetched": "2026-12-10T07:19:12+00:00",
+      "name": "tpa_latitude_subdivision_latitude_lane_statesboro.pdf",
+      "sha256": "fa1894b05ebd20705d2c9ad693cc984f6b1237e5daddf6324e29793b0a944738",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/220/220769/101956.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220769/101956"
+    }
+  ],
+  "dockets": [
+    56030
+  ],
+  "document_id": 220769,
+  "filed_date": "2024-12-19",
+  "read": "2026-12-10"
+}

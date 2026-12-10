@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102842,
+      "bytes": 260084,
+      "fetched": "2026-12-10T06:59:44+00:00",
+      "name": "march_2025_monthly_marketer_pricing_report.zip",
+      "sha256": "a4f63a8dba7c8968e8fc92f1fbd65223e76ff05379ae7fc0b8f28bbf5c5d14c5",
+      "text": "zip (2 read)",
+      "text_file": "text/221/221717/102842.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221717/102842"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 221717,
+  "filed_date": "2025-03-05",
+  "read": "2026-12-10"
+}

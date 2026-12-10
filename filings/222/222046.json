@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103206,
+      "bytes": 28759,
+      "fetched": "2026-12-10T06:53:54+00:00",
+      "name": "mwga_cust_service_contact_list_2025.zip",
+      "sha256": "c9259660bf7f5d5f1dc97acdc5c806ae3c6ca52e70398d2f3119b6b214c13dcb",
+      "text": "zip (2 read)",
+      "text_file": "text/222/222046/103206.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222046/103206"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222046,
+  "filed_date": "2025-03-27",
+  "read": "2026-12-10"
+}

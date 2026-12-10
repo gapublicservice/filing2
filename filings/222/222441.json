@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103622,
+      "bytes": 629738,
+      "fetched": "2026-12-10T06:45:27+00:00",
+      "name": "DN37083-222441 JS24-038 Statesboro Public Awareness Insp filed 5-1-2025.pdf",
+      "sha256": "e9ee69b028efae5aeb7eed341f246d828ecc6e3674e2577d37f64c0c0e6e3e1c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222441/103622"
+    }
+  ],
+  "dockets": [
+    37083
+  ],
+  "document_id": 222441,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105795,
+      "bytes": 278836,
+      "fetched": "2026-12-10T06:00:32+00:00",
+      "name": "42402 LOA 11-14-2025 .pdf",
+      "sha256": "3e94f9720ab4533df237e03b746f70160864977b9b04cfa9349185bd4d7a02b8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224515/105795"
+    }
+  ],
+  "dockets": [
+    42402
+  ],
+  "document_id": 224515,
+  "filed_date": "2025-11-14",
+  "read": "2026-12-10"
+}

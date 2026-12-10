@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103227,
+      "bytes": 529544,
+      "fetched": "2026-12-10T06:53:27+00:00",
+      "name": "grasshopper_ga_annual_contact_information_update_2025.pdf",
+      "sha256": "9a685e6602994b7ed4e86a39d87f9bc89ea56c8b9ebb09874f11a911b0745fe9",
+      "text": "pdftotext",
+      "text_file": "text/222/222067/103227.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222067/103227"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222067,
+  "filed_date": "2025-03-28",
+  "read": "2026-12-10"
+}

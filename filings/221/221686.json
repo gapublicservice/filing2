@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102824,
+      "bytes": 351064,
+      "fetched": "2026-12-10T07:00:29+00:00",
+      "name": "mpg_sqm_report_february_2025.zip",
+      "sha256": "7aacef3b6c6baebb48d2cdd06102d535dfebb15b8a680b43bcb1340b886d3da2",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/221/221686/102824.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221686/102824"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 221686,
+  "filed_date": "2025-03-05",
+  "read": "2026-12-10"
+}

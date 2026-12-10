@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104889,
+      "bytes": 1224078,
+      "fetched": "2026-12-10T06:20:56+00:00",
+      "name": "2025-08-07_ga_ixc_resale_application_-_shentel_asset_entity_i_llc.pdf",
+      "sha256": "bdc1a3f6d66a847885e549dc7c3f0ee1fd7db7d6307688ba73931ad841259678",
+      "text": "pdftotext",
+      "text_file": "text/223/223579/104889.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223579/104889"
+    }
+  ],
+  "dockets": [
+    56354
+  ],
+  "document_id": 223579,
+  "filed_date": "2025-08-07",
+  "read": "2026-12-10"
+}

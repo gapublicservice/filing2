@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98392,
+      "bytes": 612472,
+      "fetched": "2026-12-10T08:40:20+00:00",
+      "name": "GA Camden SoS Ltr 0124.pdf",
+      "sha256": "54a12a536cf2cff89782f5e2ce3ef2ec25354d2d7e03edb99df3b7a8001158a6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217218/98392"
+    },
+    {
+      "attachment_id": 98393,
+      "bytes": 1577255,
+      "fetched": "2026-12-10T08:40:21+00:00",
+      "name": "GA Camden SoS Tariff 0124.pdf",
+      "sha256": "f31dc77258cd9527a8d53b12ece1d569a8794782024ffc5f500cebb60f83abe0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217218/98393"
+    }
+  ],
+  "dockets": [
+    55538
+  ],
+  "document_id": 217218,
+  "filed_date": "2024-01-26",
+  "read": "2026-12-10"
+}

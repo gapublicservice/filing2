@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99574,
+      "bytes": 30208,
+      "fetched": "2026-12-10T08:14:24+00:00",
+      "name": "sallie_tanner_filing_ltr.doc",
+      "sha256": "45f2ce5e3c481e5ef9d789ef4bdb40c3a85a5db8a8194bcba37e2878221df81e",
+      "text": "doc (antiword)",
+      "text_file": "text/218/218486/99574.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218486/99574"
+    }
+  ],
+  "dockets": [
+    4822
+  ],
+  "document_id": 218486,
+  "filed_date": "2024-04-26",
+  "read": "2026-12-10"
+}

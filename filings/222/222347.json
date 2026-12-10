@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103498,
+      "bytes": 146869,
+      "fetched": "2026-12-10T06:47:04+00:00",
+      "name": "nelsonballgroundcommlettgfbusslandressl062225.pdf",
+      "sha256": "d8b67a70b022c0503706c5a42209c565db93712dab003661ab7872a4b6421006",
+      "text": "pdftotext",
+      "text_file": "text/222/222347/103498.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222347/103498"
+    }
+  ],
+  "dockets": [
+    56194
+  ],
+  "document_id": 222347,
+  "filed_date": "2025-04-22",
+  "read": "2026-12-10"
+}

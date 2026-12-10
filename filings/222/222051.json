@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103211,
+      "bytes": 1048234,
+      "fetched": "2026-12-10T06:53:46+00:00",
+      "name": "annual_carbon_offset_report_2025_-_mar27_2028.pdf",
+      "sha256": "5b25dedbc67ce95eecb440058edae658f7f7a8cb077bfcabe1e9430e1b5bdd4a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222051/103211"
+    }
+  ],
+  "dockets": [
+    15727
+  ],
+  "document_id": 222051,
+  "filed_date": "2025-03-27",
+  "read": "2026-12-10"
+}

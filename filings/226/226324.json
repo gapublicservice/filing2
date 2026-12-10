@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107657,
+      "bytes": 569615,
+      "fetched": "2026-12-10T05:20:59+00:00",
+      "name": "dn37036-226324 GM25-031 Cochran OQ Protocol 9 Inspection Filed 4-22-2026.pdf",
+      "sha256": "096540aa8634acade0d8fb224396abd72703346955545849f3cf01fade762db4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226324/107657"
+    }
+  ],
+  "dockets": [
+    37036
+  ],
+  "document_id": 226324,
+  "filed_date": "2026-04-22",
+  "read": "2026-12-10"
+}

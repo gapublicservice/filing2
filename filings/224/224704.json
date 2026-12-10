@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105941,
+      "bytes": 89728,
+      "fetched": "2026-12-10T05:56:06+00:00",
+      "name": "brightspeed_georgia_ixc_application_revised_p_7_access_tariff.zip",
+      "sha256": "e0ea19739b668f361f527f7c153bdae6744c677423217ca9679ca8a6934c6711",
+      "text": "zip (2 read)",
+      "text_file": "text/224/224704/105941.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224704/105941"
+    }
+  ],
+  "dockets": [
+    56667
+  ],
+  "document_id": 224704,
+  "filed_date": "2025-12-03",
+  "read": "2026-12-10"
+}

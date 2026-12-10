@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106888,
+      "bytes": 237078,
+      "fetched": "2026-12-10T05:35:30+00:00",
+      "name": "cpni_compliance_certification_2026_signed_version_2_27_2026.pdf",
+      "sha256": "02d288b3dfbf1449eba58d5103b5770020d770c4123779ff30137a655d9c3767",
+      "text": "pdftotext",
+      "text_file": "text/225/225629/106888.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225629/106888"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 225629,
+  "filed_date": "2026-03-02",
+  "read": "2026-12-10"
+}

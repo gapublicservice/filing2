@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106156,
+      "bytes": 8589732,
+      "fetched": "2026-12-10T05:50:36+00:00",
+      "name": "3pa_eastman_gpc_ev_chargers.pdf",
+      "sha256": "9969db861ecb0645bcb0dff2f568ec4474e5a6f2a881f1307043102f9d840111",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/224/224919/106156.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224919/106156"
+    }
+  ],
+  "dockets": [
+    56759
+  ],
+  "document_id": 224919,
+  "filed_date": "2025-12-19",
+  "read": "2026-12-10"
+}

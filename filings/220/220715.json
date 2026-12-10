@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101894,
+      "bytes": 1185925,
+      "fetched": "2026-12-10T07:20:45+00:00",
+      "name": "ringgold_-_public_disclosure_copy_-_2024_uaf_filing.zip",
+      "sha256": "6205831b7ecc20814f390c500ed1754a318261d00f06a274a67c4ff3772f3683",
+      "text": "not read yet: zip (4 read; 2 not read: 1 scanned PDF, OCR time used up, 1 .xls; 9 trade-secret-marked files skipped)",
+      "text_file": "text/220/220715/101894.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220715/101894"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 220715,
+  "filed_date": "2024-12-13",
+  "read": "2026-12-10"
+}

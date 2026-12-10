@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106680,
+      "bytes": 223980,
+      "fetched": "2026-12-10T05:40:09+00:00",
+      "name": "pd_dn_14675_town_square_response_22nd_drs.zip",
+      "sha256": "0cc16bccc5908bc87c48359df3a886deab8c2fda58e85040342beed100488412",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/225/225401/106680.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225401/106680"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 225401,
+  "filed_date": "2026-02-12",
+  "read": "2026-12-10"
+}

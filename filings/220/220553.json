@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101741,
+      "bytes": 134049,
+      "fetched": "2026-12-10T07:24:48+00:00",
+      "name": "glenwood_-_docket_32235_hb_168_local_rate_increase_compliance_filing_2024.zip",
+      "sha256": "c73a3a7b7a54c54ee8a85696c4e1ccc8a98f2bf12b2eeb9d7c73f68feb5525ee",
+      "text": "zip (2 read)",
+      "text_file": "text/220/220553/101741.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220553/101741"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 220553,
+  "filed_date": "2024-11-27",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101814,
+      "bytes": 84344,
+      "fetched": "2026-12-10T07:23:01+00:00",
+      "name": "cincinnati_bell_et_al__georgia_consummation_notice.pdf",
+      "sha256": "db5fd4460aa8a0636907b1ebff920494ab7e4b1fb30355c81b2d3efe97790f34",
+      "text": "pdftotext",
+      "text_file": "text/220/220622/101814.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220622/101814"
+    }
+  ],
+  "dockets": [
+    30108
+  ],
+  "document_id": 220622,
+  "filed_date": "2024-12-05",
+  "read": "2026-12-10"
+}

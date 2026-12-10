@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105604,
+      "bytes": 71680,
+      "fetched": "2026-12-10T06:04:59+00:00",
+      "name": "56472 Kinetic ABS GA LLC 10-21-2025.doc",
+      "sha256": "7e4c9f63a6401259036bd4a2f6e2949f7aee779a03013ea95cd2479e0411d9af",
+      "text": "doc (antiword)",
+      "text_file": "text/224/224319/105604.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224319/105604"
+    },
+    {
+      "attachment_id": 105605,
+      "bytes": 1618492,
+      "fetched": "2026-12-10T06:05:00+00:00",
+      "name": "224319.pdf",
+      "sha256": "02a3f88c684b8d23a8f786da71bfea662f3ed99740559464f49a49130d18a36a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224319/105605"
+    }
+  ],
+  "dockets": [
+    56472
+  ],
+  "document_id": 224319,
+  "filed_date": "2025-10-22",
+  "read": "2026-12-10"
+}

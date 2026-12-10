@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104281,
+      "bytes": 424690,
+      "fetched": "2026-12-10T06:32:43+00:00",
+      "name": "pd_town_squares_response_20th_drs.zip",
+      "sha256": "b4dc536732a3ecb1f8d2d47818c4d1faf914d7f70ce11f924f2ac2498de9b3cd",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/223/223025/104281.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223025/104281"
+    }
+  ],
+  "dockets": [
+    41840
+  ],
+  "document_id": 223025,
+  "filed_date": "2025-06-16",
+  "read": "2026-12-10"
+}

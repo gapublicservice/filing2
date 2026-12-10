@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99962,
+      "bytes": 519182,
+      "fetched": "2026-12-10T08:05:08+00:00",
+      "name": "DN37063-218915 JJ24-012 Lawrenceville Comprehensive Inspection Filed 6-3-2024.pdf",
+      "sha256": "96243f3efa81b0357e6bd5985f4cfe168ee783c092c6d10b468781e0f1312559",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218915/99962"
+    }
+  ],
+  "dockets": [
+    37063
+  ],
+  "document_id": 218915,
+  "filed_date": "2024-06-03",
+  "read": "2026-12-10"
+}

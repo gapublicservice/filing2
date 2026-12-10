@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108229,
+      "bytes": 2649204,
+      "fetched": "2026-12-10T05:09:18+00:00",
+      "name": "docket_36946_tds_2026_caf-icc_filing_-_public_disclosure_ga.zip",
+      "sha256": "c449cb6ee9a51685dde24240d55ace35ded1bc2a04ed75ab31691ae6c932b083",
+      "text": "zip (4 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/226/226886/108229.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226886/108229"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 226886,
+  "filed_date": "2026-06-16",
+  "read": "2026-12-10"
+}

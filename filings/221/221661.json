@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102767,
+      "bytes": 126933,
+      "fetched": "2026-12-10T07:01:09+00:00",
+      "name": "dkt_3382_fcr_over_under_q4_2024_pd.zip",
+      "sha256": "6bffd6eb6404396ea0c9189b6c9aac8db08f8ad887bd4e25cd11be3e368b4b9c",
+      "text": "zip (1 read)",
+      "text_file": "text/221/221661/102767.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221661/102767"
+    },
+    {
+      "attachment_id": 102768,
+      "bytes": 33399,
+      "fetched": "2026-12-10T07:01:11+00:00",
+      "name": "FCR Over-Under ltrh Q4 2024.docx",
+      "sha256": "045027acb359fb6094cbb1982f2ab254c465f806019db9c4d65f6a11bd6cd312",
+      "text": "docx",
+      "text_file": "text/221/221661/102768.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221661/102768"
+    },
+    {
+      "attachment_id": 102769,
+      "bytes": 46880,
+      "fetched": "2026-12-10T07:01:12+00:00",
+      "name": "FCR Over Under Recovery - Q4 2024 PD.xlsx",
+      "sha256": "c1bab0cf83adb6b2a8f8919db5277f7d33d3ce7bbacbd25bda57187e66233767",
+      "text": "xlsx",
+      "text_file": "text/221/221661/102769.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221661/102769"
+    }
+  ],
+  "dockets": [
+    3382
+  ],
+  "document_id": 221661,
+  "filed_date": "2025-03-03",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97818,
+      "bytes": 102707,
+      "fetched": "2026-12-10T08:55:31+00:00",
+      "name": "QF18-1709 GP - Inman Pallet FINAL.pdf",
+      "sha256": "05a4ac7976f067b9934d6d41bde384e4d8b9d9a6f69e4bb7c98928e4fff24518",
+      "text": "pdftotext",
+      "text_file": "text/216/216612/97818.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216612/97818"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216612,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

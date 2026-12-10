@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108255,
+      "bytes": 993417,
+      "fetched": "2026-12-10T05:08:42+00:00",
+      "name": "psc_fin_tech_cap_42953_q1_2026_fg_pd.zip",
+      "sha256": "fa8f87cea9348d2091c5c6272a8b76c069a9ab182c6b21fd719c8c19baf6ffd7",
+      "text": "not read yet: zip (0 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/226/226911/108255.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226911/108255"
+    }
+  ],
+  "dockets": [
+    42953
+  ],
+  "document_id": 226911,
+  "filed_date": "2026-06-17",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97561,
+      "bytes": 10364125,
+      "fetched": "2026-12-10T09:01:23+00:00",
+      "name": "agl_petition_for_expedited_approval_of_hall_cwsp.zip",
+      "sha256": "23afb64113dfcbe12dd53c86a690440317b70e80c44e52c36d1882a471640d78",
+      "text": "zip (9 read)",
+      "text_file": "text/216/216354/97561.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216354/97561"
+    }
+  ],
+  "dockets": [
+    29331,
+    30707
+  ],
+  "document_id": 216354,
+  "filed_date": "2023-11-14",
+  "read": "2026-12-10"
+}

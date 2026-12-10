@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107988,
+      "bytes": 657976,
+      "fetched": "2026-12-10T05:12:53+00:00",
+      "name": "planters_year_31_final_public.zip",
+      "sha256": "6fa91bd9622b05cdf8ac981e1b8a8d0283530987e2142dce035663695a42d1c4",
+      "text": "not read yet: zip (1 read; 3 not read: 3 scanned PDF, OCR time used up)",
+      "text_file": "text/226/226734/107988.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226734/107988"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 226734,
+  "filed_date": "2026-05-27",
+  "read": "2026-12-10"
+}

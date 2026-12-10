@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99923,
+      "bytes": 218032,
+      "fetched": "2026-12-10T08:06:04+00:00",
+      "name": "4822 Pine Gate Renewables Emergency Petition Order - FINAL.docx",
+      "sha256": "e4e00e53d2ec0edf499a4de273472af15584889e624647fc3b26901027495256",
+      "text": "docx",
+      "text_file": "text/218/218875/99923.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218875/99923"
+    },
+    {
+      "attachment_id": 99924,
+      "bytes": 1823529,
+      "fetched": "2026-12-10T08:06:06+00:00",
+      "name": "218875.pdf",
+      "sha256": "3987d4df88b1a162c74eb10e770333d95cb5e0102148cebd2d09d47cd6135ebf",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218875/99924"
+    }
+  ],
+  "dockets": [
+    4822
+  ],
+  "document_id": 218875,
+  "filed_date": "2024-05-31",
+  "read": "2026-12-10"
+}

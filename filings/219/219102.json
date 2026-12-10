@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100159,
+      "bytes": 250128,
+      "fetched": "2026-12-10T08:01:02+00:00",
+      "name": "STF-BESS-3.DR-44160.docx",
+      "sha256": "11d207ef6235136e6f94e8be701e18a324b54118f5acb4cb7a664e6c519a7b7a",
+      "text": "docx",
+      "text_file": "text/219/219102/100159.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219102/100159"
+    }
+  ],
+  "dockets": [
+    44160
+  ],
+  "document_id": 219102,
+  "filed_date": "2024-06-18",
+  "read": "2026-12-10"
+}

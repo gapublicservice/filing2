@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99709,
+      "bytes": 938868,
+      "fetched": "2026-12-10T08:10:51+00:00",
+      "name": "ngemcs_reply_brief_-_full_psc_review.zip",
+      "sha256": "e77615fba8656c087cccb8a9cf25a2dec3d63196a35f12033e08157d10d5eadb",
+      "text": "zip (2 read)",
+      "text_file": "text/218/218646/99709.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218646/99709"
+    }
+  ],
+  "dockets": [
+    55200
+  ],
+  "document_id": 218646,
+  "filed_date": "2024-05-10",
+  "read": "2026-12-10"
+}

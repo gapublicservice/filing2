@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103525,
+      "bytes": 561616,
+      "fetched": "2026-12-10T06:48:09+00:00",
+      "name": "DN37019-222302 DJ24-011 Adel DIMP Insp Filed 4-17-2025.pdf",
+      "sha256": "3d125b338a955acc6d9100f501d101ef8a525fbbe15518c6f37ff264dcbbc66b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222302/103525"
+    }
+  ],
+  "dockets": [
+    37019
+  ],
+  "document_id": 222302,
+  "filed_date": "2025-04-17",
+  "read": "2026-12-10"
+}

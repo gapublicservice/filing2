@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107097,
+      "bytes": 97389,
+      "fetched": "2026-12-10T05:31:28+00:00",
+      "name": "260312_vn_2006_gpsc_customer_escalation_list.pdf",
+      "sha256": "c1c143bbdd4ac7f911b67e1e4ef8b9a20318a0f785b68e350840ec04e272f576",
+      "text": "pdftotext",
+      "text_file": "text/225/225813/107097.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225813/107097"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225813,
+  "filed_date": "2026-03-13",
+  "read": "2026-12-10"
+}

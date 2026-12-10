@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101162,
+      "bytes": 850899,
+      "fetched": "2026-12-10T07:39:54+00:00",
+      "name": "DN37617-219967 DJ24-003 Southern Co Pipelines Public Awareness Insp Filed 9-17-2024.pdf",
+      "sha256": "c4c5cf424bbf9719f37facdfddbc86ffe47f695d7ac525e482930a63705f2fae",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219967/101162"
+    }
+  ],
+  "dockets": [
+    37617
+  ],
+  "document_id": 219967,
+  "filed_date": "2024-09-17",
+  "read": "2026-12-10"
+}

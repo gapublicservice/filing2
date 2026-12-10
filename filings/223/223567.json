@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104824,
+      "bytes": 210110,
+      "fetched": "2026-12-10T06:21:20+00:00",
+      "name": "56277 Uniti Fiber GulfCo LLC 8-5-25.docx",
+      "sha256": "09674cf004076d3a8726a6b7e2820fab3831ba598c91920d28f6ca4d6fad4d49",
+      "text": "docx",
+      "text_file": "text/223/223567/104824.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223567/104824"
+    },
+    {
+      "attachment_id": 104825,
+      "bytes": 650385,
+      "fetched": "2026-12-10T06:21:22+00:00",
+      "name": "223567.pdf",
+      "sha256": "5949891450cf97c23387f592128c0320072114ffb7f6fb5ae528dba2cbb39d65",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223567/104825"
+    }
+  ],
+  "dockets": [
+    56277
+  ],
+  "document_id": 223567,
+  "filed_date": "2025-08-06",
+  "read": "2026-12-10"
+}

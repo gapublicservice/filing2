@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107976,
+      "bytes": 442749,
+      "fetched": "2026-12-10T05:13:11+00:00",
+      "name": "blue_ridge_year_31_final.pdf",
+      "sha256": "9ac02059445120514d2f9e27448eca58a23b37a78d950507cccb358e3e92ef6f",
+      "text": "pdftotext",
+      "text_file": "text/226/226722/107976.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226722/107976"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 226722,
+  "filed_date": "2026-05-27",
+  "read": "2026-12-10"
+}

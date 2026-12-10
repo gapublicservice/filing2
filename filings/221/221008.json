@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102188,
+      "bytes": 1129202,
+      "fetched": "2026-12-10T07:13:36+00:00",
+      "name": "amendment_to_the_cobb_countywide_safety_plan.zip",
+      "sha256": "05132621472123848b2174ef913e75200c0d744d64a1e8534f1b9372259598d0",
+      "text": "zip (7 read)",
+      "text_file": "text/221/221008/102188.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221008/102188"
+    }
+  ],
+  "dockets": [
+    29324,
+    30702
+  ],
+  "document_id": 221008,
+  "filed_date": "2025-01-15",
+  "read": "2026-12-10"
+}

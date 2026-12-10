@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97539,
+      "bytes": 868649,
+      "fetched": "2026-12-10T09:01:37+00:00",
+      "name": "north_ga__emc_response_brief.zip",
+      "sha256": "5ee10e6da57f880d141d4e83ec4919da119f5423c489c8dfab7663c3d02afbb3",
+      "text": "zip (2 read)",
+      "text_file": "text/216/216341/97539.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216341/97539"
+    }
+  ],
+  "dockets": [
+    55200
+  ],
+  "document_id": 216341,
+  "filed_date": "2023-11-13",
+  "read": "2026-12-10"
+}

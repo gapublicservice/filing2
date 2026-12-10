@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108824,
+      "bytes": 623620,
+      "fetched": "2026-12-10T04:54:37+00:00",
+      "name": "2026-08_07_abc_legal_-_service_on_steve_london.pdf",
+      "sha256": "deabfd68a3627ae8301dedc883e57f376446fb814c4fc1c76d267eca41c88834",
+      "text": "pdftotext",
+      "text_file": "text/227/227534/108824.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227534/108824"
+    },
+    {
+      "attachment_id": 108837,
+      "bytes": 609746,
+      "fetched": "2026-12-10T04:54:39+00:00",
+      "name": "2026-08_07_abc_legal_-_service_on_steve_london.pdf",
+      "sha256": "a6e2e9fd701226dc5b95ff289088902d15ef526dbbfa082c1a1df2d07776c328",
+      "text": "pdftotext",
+      "text_file": "text/227/227534/108837.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227534/108837"
+    }
+  ],
+  "dockets": [
+    55973
+  ],
+  "document_id": 227534,
+  "filed_date": "2026-08-10",
+  "read": "2026-12-10"
+}

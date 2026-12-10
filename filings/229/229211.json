@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110117,
+      "bytes": 105454,
+      "fetched": "2026-12-10T04:14:24+00:00",
+      "name": "mansfield_power_gas_llcs_sqm_report_october_2026.zip",
+      "sha256": "043811248a9a829b0770cca8acdd2551cbb951898ef7cb6e46bfe7b807be93f1",
+      "text": "zip (1 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/229/229211/110117.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229211/110117"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 229211,
+  "filed_date": "2026-10-20",
+  "read": "2026-12-10"
+}

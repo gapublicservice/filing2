@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103662,
+      "bytes": 771224,
+      "fetched": "2026-12-10T06:45:50+00:00",
+      "name": "DN37024-222420 DL24-012 AGL Comp Insp Filed 5-1-2025.pdf",
+      "sha256": "a9091ad7bf45715e47e954708b338a24067dd836daa32c625831fe9e1abd694c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222420/103662"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 222420,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

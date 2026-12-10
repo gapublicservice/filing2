@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105345,
+      "bytes": 40725,
+      "fetched": "2026-12-10T06:11:10+00:00",
+      "name": "14675 Mansfield 43rd Set.docx",
+      "sha256": "67867b881687233e4d74e0c294a1903d34a06d4af856f4fe32e8a3585fa172d9",
+      "text": "docx",
+      "text_file": "text/224/224026/105345.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224026/105345"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 224026,
+  "filed_date": "2025-09-19",
+  "read": "2026-12-10"
+}

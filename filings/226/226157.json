@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107493,
+      "bytes": 9508167,
+      "fetched": "2026-12-10T05:24:11+00:00",
+      "name": "flint_energies_psc_filing_-_for_public_disclosure.zip",
+      "sha256": "52aebccb6b700a3c3bd210853d55a0d03b5a49048a2a0146db80045eec916eac",
+      "text": "zip (3 read)",
+      "text_file": "text/226/226157/107493.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226157/107493"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 226157,
+  "filed_date": "2026-04-08",
+  "read": "2026-12-10"
+}

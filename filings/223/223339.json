@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104568,
+      "bytes": 217838,
+      "fetched": "2026-12-10T06:26:24+00:00",
+      "name": "ga_q2-2025_non-usage_report_-_redacted_-_2025-07-14.pdf",
+      "sha256": "6daa1f22c68b53f7ba7e1c488770919d2d5b9a18c2f69bb89da7a2cb2e3d3bb2",
+      "text": "pdftotext",
+      "text_file": "text/223/223339/104568.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223339/104568"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 223339,
+  "filed_date": "2025-07-14",
+  "read": "2026-12-10"
+}

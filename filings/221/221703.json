@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102859,
+      "bytes": 1028729,
+      "fetched": "2026-12-10T07:00:03+00:00",
+      "name": "DN37101-221703 DJ24-044 Winder Public Awarness Insp Filed 3-5-2025.pdf",
+      "sha256": "f8274238ffa48ae52fe2afd30fa255ee1d044d7d561ecd64fda075aa0f83ca6a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221703/102859"
+    }
+  ],
+  "dockets": [
+    37101
+  ],
+  "document_id": 221703,
+  "filed_date": "2025-03-05",
+  "read": "2026-12-10"
+}

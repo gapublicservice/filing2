@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106027,
+      "bytes": 220017,
+      "fetched": "2026-12-10T05:53:40+00:00",
+      "name": "ga_trf_local_tariff_bundle_rate_increase_effective_01_15_26_-_final_pages.pdf",
+      "sha256": "00c3b283f6b90c7e863adbd6b722f3c692722804bd195de28776d037d70b33e6",
+      "text": "pdftotext",
+      "text_file": "text/224/224815/106027.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224815/106027"
+    }
+  ],
+  "dockets": [
+    56725
+  ],
+  "document_id": 224815,
+  "filed_date": "2025-12-12",
+  "read": "2026-12-10"
+}

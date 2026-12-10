@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102115,
+      "bytes": 239873,
+      "fetched": "2026-12-10T07:15:17+00:00",
+      "name": "agls_application_for_amended_cpcn_for_cobb_county.zip",
+      "sha256": "09d2354ac655c8a7a3a105b9d912b0e424f35aaaae660e6133f5999b6ab9afde",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/220/220935/102115.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220935/102115"
+    }
+  ],
+  "dockets": [
+    29324,
+    30702
+  ],
+  "document_id": 220935,
+  "filed_date": "2025-01-10",
+  "read": "2026-12-10"
+}

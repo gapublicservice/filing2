@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100567,
+      "bytes": 264153,
+      "fetched": "2026-12-10T07:51:21+00:00",
+      "name": "comsouth_telecommunications_-_notice_of_trade_name_7-30-2024.pdf",
+      "sha256": "bab940ecb35847653736b756480f42203c428768d051e76eed74f7fcebc47103",
+      "text": "pdftotext",
+      "text_file": "text/219/219512/100567.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219512/100567"
+    }
+  ],
+  "dockets": [
+    7960
+  ],
+  "document_id": 219512,
+  "filed_date": "2024-07-30",
+  "read": "2026-12-10"
+}

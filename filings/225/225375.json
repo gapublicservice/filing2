@@ -1,0 +1,33 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106659,
+      "bytes": 207087,
+      "fetched": "2026-12-10T05:40:24+00:00",
+      "name": "Reschedule of Admin 2-18-2026.docx",
+      "sha256": "c3ac4a3a471ea8a5b27af5ff71826dc3f8f3e87f4315d5522e893b4e1b898e08",
+      "text": "docx",
+      "text_file": "text/225/225375/106659.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225375/106659"
+    },
+    {
+      "attachment_id": 106660,
+      "bytes": 273222,
+      "fetched": "2026-12-10T05:40:26+00:00",
+      "name": "225375(f).pdf",
+      "sha256": "e5b9cf7537b38580131080f86c5a3b6003b62c072c7433754891e1472cb4386f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225375/106660"
+    }
+  ],
+  "dockets": [
+    1,
+    2,
+    3
+  ],
+  "document_id": 225375,
+  "filed_date": "2026-02-11",
+  "read": "2026-12-10"
+}

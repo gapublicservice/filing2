@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106915,
+      "bytes": 92090,
+      "fetched": "2026-12-10T05:34:51+00:00",
+      "name": "uniti_national_llc_contact_and_escalation_information_update.pdf",
+      "sha256": "65ef1c7864d533db4bfdb2b6f978a197dcb83bdd8fc0837054b61406875f16d6",
+      "text": "pdftotext",
+      "text_file": "text/225/225654/106915.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225654/106915"
+    }
+  ],
+  "dockets": [
+    43215
+  ],
+  "document_id": 225654,
+  "filed_date": "2026-03-03",
+  "read": "2026-12-10"
+}

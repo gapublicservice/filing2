@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104890,
+      "bytes": 5391586,
+      "fetched": "2026-12-10T06:20:55+00:00",
+      "name": "axpo_u_s__supplement_dkt__56293_pd.zip",
+      "sha256": "580f7d6a8b7aeee1ff26a116051a14925a3757de384a2bd0565c9aeacd050e3c",
+      "text": "zip (9 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/223/223580/104890.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223580/104890"
+    }
+  ],
+  "dockets": [
+    56293
+  ],
+  "document_id": 223580,
+  "filed_date": "2025-08-07",
+  "read": "2026-12-10"
+}

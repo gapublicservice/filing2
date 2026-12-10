@@ -1,0 +1,63 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104671,
+      "bytes": 243758,
+      "fetched": "2026-12-10T06:23:38+00:00",
+      "name": "56258 Winter BESS - PIA Staff Testimony - filing letter.pdf",
+      "sha256": "d99813d4c58aecbed82bacd6a7a8e3bf51c7ed1365d561f2f8e4823aded852bb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223451/104671"
+    },
+    {
+      "attachment_id": 104672,
+      "bytes": 48958,
+      "fetched": "2026-12-10T06:23:40+00:00",
+      "name": "56258 PIA Staff BESS Certification Testimony - FINAL.docx",
+      "sha256": "a4e3a264206cf9a4c4217ea26592da21b0e7f5a4f8f9c760c0c08c5d8bb8aea3",
+      "text": "docx",
+      "text_file": "text/223/223451/104672.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223451/104672"
+    },
+    {
+      "attachment_id": 104673,
+      "bytes": 17125,
+      "fetched": "2026-12-10T06:23:41+00:00",
+      "name": "56258 PIA Staff Exhibit_KS-1.docx",
+      "sha256": "6b0f48913f4177f055878fa5a63902096039d12d13b430c9d2c405eb76dc306d",
+      "text": "docx",
+      "text_file": "text/223/223451/104673.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223451/104673"
+    },
+    {
+      "attachment_id": 104674,
+      "bytes": 24306,
+      "fetched": "2026-12-10T06:23:43+00:00",
+      "name": "56258 PIA Staff Exhibit_KS-2.docx",
+      "sha256": "8d038fe651b4a7a286fd1caffe25f3bca7dc6ba93af58d924b9b1e51766789cb",
+      "text": "docx",
+      "text_file": "text/223/223451/104674.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223451/104674"
+    },
+    {
+      "attachment_id": 104675,
+      "bytes": 231159,
+      "fetched": "2026-12-10T06:23:44+00:00",
+      "name": "Winter BESS COS.pdf",
+      "sha256": "4bdbad12d9d1e9888eea946d2d0f25e4804b63fa3823b4888b1eb949370ed4d3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223451/104675"
+    }
+  ],
+  "dockets": [
+    56258
+  ],
+  "document_id": 223451,
+  "filed_date": "2025-07-23",
+  "read": "2026-12-10"
+}

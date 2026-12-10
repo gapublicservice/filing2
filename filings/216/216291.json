@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97492,
+      "bytes": 2826700,
+      "fetched": "2026-12-10T09:02:40+00:00",
+      "name": "public_-_46_labs-intrado_georgia_toc_application_final_11_7_23_-_4876-0367-0926_1.pdf",
+      "sha256": "42411b53bfc7eff6c3007232e30416eb07eb277a13d48741e3e8449e79dc7cbf",
+      "text": "pdftotext",
+      "text_file": "text/216/216291/97492.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216291/97492"
+    }
+  ],
+  "dockets": [
+    55449
+  ],
+  "document_id": 216291,
+  "filed_date": "2023-11-07",
+  "read": "2026-12-10"
+}

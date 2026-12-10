@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104457,
+      "bytes": 227830,
+      "fetched": "2026-12-10T06:28:31+00:00",
+      "name": "blue_ridge_commlettdisconsuspensionofsrv070325.pdf",
+      "sha256": "9813010ce2d7cfc1d052f8df84f4b55ed20cbbbd31cf4875f2cd10871964aab9",
+      "text": "pdftotext",
+      "text_file": "text/223/223222/104457.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223222/104457"
+    }
+  ],
+  "dockets": [
+    56294
+  ],
+  "document_id": 223222,
+  "filed_date": "2025-07-03",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99473,
+      "bytes": 2186950,
+      "fetched": "2026-12-10T08:16:26+00:00",
+      "name": "servicetitan_ga_ixc_application_public_efiled_041824.pdf",
+      "sha256": "076cd16bdcaa7c46402c4173da2a727531525484681f8c272fa84ce649fc422f",
+      "text": "pdftotext",
+      "text_file": "text/218/218394/99473.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218394/99473"
+    }
+  ],
+  "dockets": [
+    55745
+  ],
+  "document_id": 218394,
+  "filed_date": "2024-04-18",
+  "read": "2026-12-10"
+}

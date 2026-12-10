@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105501,
+      "bytes": 33518,
+      "fetched": "2026-12-10T06:07:41+00:00",
+      "name": "constellation_-_agl_filing_10_01_25_-_10_31_25_update_10_09_25_002.docx",
+      "sha256": "4e90d48b45a5ee185ec0f11730280a3103b0df0c7078422436ce2acea2c845d6",
+      "text": "docx",
+      "text_file": "text/224/224194/105501.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224194/105501"
+    }
+  ],
+  "dockets": [
+    25425
+  ],
+  "document_id": 224194,
+  "filed_date": "2025-10-10",
+  "read": "2026-12-10"
+}

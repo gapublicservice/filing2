@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99405,
+      "bytes": 517317,
+      "fetched": "2026-12-10T08:17:21+00:00",
+      "name": "DN45145-218355 GUFPA PSC24-26376 Charter Fiberlink-GA Motion Extension Filed 4-15-2024.pdf",
+      "sha256": "55c7451e990a396e114c6bd7bf44c54edaaacb5a711d66cb73be56774dc38207",
+      "text": "pdftotext",
+      "text_file": "text/218/218355/99405.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218355/99405"
+    },
+    {
+      "attachment_id": 99406,
+      "bytes": 447672,
+      "fetched": "2026-12-10T08:17:23+00:00",
+      "name": "Charter Q4 Late Locate data.pdf",
+      "sha256": "37ee2492b1e3eeb491b5ef277da72474fb050104464393a510adfc68382075b9",
+      "text": "pdftotext",
+      "text_file": "text/218/218355/99406.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218355/99406"
+    }
+  ],
+  "dockets": [
+    45145
+  ],
+  "document_id": 218355,
+  "filed_date": "2024-04-15",
+  "read": "2026-12-10"
+}

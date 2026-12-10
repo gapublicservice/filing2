@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110289,
+      "bytes": 432661,
+      "fetched": "2026-12-10T04:11:34+00:00",
+      "name": "DN37079-229293-BW25-013 Royston Contruction insp filed 10-29-2026.pdf",
+      "sha256": "f23647ee51f93fc99278341ddc793c3be9ea72009910ebf71b0b639ebc87ae8a",
+      "text": "ocr (tesseract; 8 pages)",
+      "text_file": "text/229/229293/110289.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229293/110289"
+    }
+  ],
+  "dockets": [
+    37079
+  ],
+  "document_id": 229293,
+  "filed_date": "2026-10-29",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100102,
+      "bytes": 4056918,
+      "fetched": "2026-12-10T08:01:36+00:00",
+      "name": "comsouth_-_2024_caf-icc_trp_summary_for_usac_docket_36946_public_disclosure.zip",
+      "sha256": "efd9874a08e20134b1d936062b4a026185dd6738db154a2a2230444fcc920b4b",
+      "text": "not read yet: zip (2 read; 2 not read: 2 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/219/219079/100102.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219079/100102"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219079,
+  "filed_date": "2024-06-14",
+  "read": "2026-12-10"
+}

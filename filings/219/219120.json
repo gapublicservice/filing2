@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100180,
+      "bytes": 4627903,
+      "fetched": "2026-12-10T08:00:33+00:00",
+      "name": "proposed_order_adopting_stipulation.zip",
+      "sha256": "038616fcb9dcc60e9d3d2f51b4566d7621b94ab4a6affb38b86eddc4ca1d6420",
+      "text": "zip (7 read)",
+      "text_file": "text/219/219120/100180.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219120/100180"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 219120,
+  "filed_date": "2024-06-20",
+  "read": "2026-12-10"
+}

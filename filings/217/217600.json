@@ -1,0 +1,23 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98736,
+      "bytes": 207227,
+      "fetched": "2026-12-10T08:32:51+00:00",
+      "name": "starlink_-_ga_certificate_relinquishment_request_-_2-16-24.pdf",
+      "sha256": "b770ab54845f85684b5106c4e33d976e4dd82c912cb2fcdcf3232537709d232c",
+      "text": "pdftotext",
+      "text_file": "text/217/217600/98736.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217600/98736"
+    }
+  ],
+  "dockets": [
+    43703,
+    43913,
+    43914
+  ],
+  "document_id": 217600,
+  "filed_date": "2024-02-19",
+  "read": "2026-12-10"
+}

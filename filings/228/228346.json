@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109592,
+      "bytes": 693280,
+      "fetched": "2026-12-10T04:36:58+00:00",
+      "name": "ga_notice_of_satisfaction_-_point_broadband.pdf",
+      "sha256": "37ae1869974b018b680a90d4135e9ef6aa235762741dfc93599452a7329457b9",
+      "text": "pdftotext",
+      "text_file": "text/228/228346/109592.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228346/109592"
+    }
+  ],
+  "dockets": [
+    43705
+  ],
+  "document_id": 228346,
+  "filed_date": "2026-09-09",
+  "read": "2026-12-10"
+}

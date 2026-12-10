@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105055,
+      "bytes": 159229,
+      "fetched": "2026-12-10T06:17:08+00:00",
+      "name": "georgia_termination_of_telemarketing_registration.pdf",
+      "sha256": "552a06d2681414acbdb7101431dc3b798bbc6ee2ceff9d585b8e0bfbc3a11658",
+      "text": "pdftotext",
+      "text_file": "text/223/223767/105055.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223767/105055"
+    }
+  ],
+  "dockets": [
+    35017
+  ],
+  "document_id": 223767,
+  "filed_date": "2025-08-20",
+  "read": "2026-12-10"
+}

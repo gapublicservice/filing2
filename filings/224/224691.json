@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105929,
+      "bytes": 110389,
+      "fetched": "2026-12-10T05:56:22+00:00",
+      "name": "amended_2026_usf.zip",
+      "sha256": "1916e816ce2866490c8b8d171155e52ab4b6b4a1e6d2611aefd33eb0b73f4b7c",
+      "text": "zip (3 read)",
+      "text_file": "text/224/224691/105929.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224691/105929"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 224691,
+  "filed_date": "2025-12-01",
+  "read": "2026-12-10"
+}

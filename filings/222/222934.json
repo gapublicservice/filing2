@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104156,
+      "bytes": 593801,
+      "fetched": "2026-12-10T06:34:26+00:00",
+      "name": "glenwood_2025_caf_icc_data_collection_usac_data_report_docket_36946_public_disclosure.zip",
+      "sha256": "436513ea262b6d74176be8785fb166151ad677d93fe01f21e34f78ba1b5bb206",
+      "text": "not read yet: zip (6 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/222/222934/104156.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222934/104156"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 222934,
+  "filed_date": "2025-06-06",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100765,
+      "bytes": 480645,
+      "fetched": "2026-12-10T07:46:55+00:00",
+      "name": "44880 - Cover Letter.pdf",
+      "sha256": "5db0680f2e6ed7efeb3f1be5bcad3db3b2fbc0a0ea70a4c65a9cda39f92eb58e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219694/100765"
+    },
+    {
+      "attachment_id": 100766,
+      "bytes": 583763,
+      "fetched": "2026-12-10T07:46:57+00:00",
+      "name": "Accion GPC BioMASS Prefile Testimony.pdf",
+      "sha256": "cd38b97bd8dfe17c9606293cf368f4af80c51e834e95617d11a5f7cefb3d7791",
+      "text": "pdftotext",
+      "text_file": "text/219/219694/100766.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219694/100766"
+    },
+    {
+      "attachment_id": 100769,
+      "bytes": 123477,
+      "fetched": "2026-12-10T07:46:58+00:00",
+      "name": "44880 - COS.pdf",
+      "sha256": "1d2a91b35ce1a5ecba807e8032e36023f7231117e3d561a3ad3ae902cc1b38ec",
+      "text": "pdftotext",
+      "text_file": "text/219/219694/100769.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219694/100769"
+    }
+  ],
+  "dockets": [
+    44880
+  ],
+  "document_id": 219694,
+  "filed_date": "2024-08-16",
+  "read": "2026-12-10"
+}

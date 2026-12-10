@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98739,
+      "bytes": 137656,
+      "fetched": "2026-12-10T08:32:46+00:00",
+      "name": "QF19-362 Liberty Martin Solar Final.pdf",
+      "sha256": "659597df50208ed1caa339beedb5bab63caf729f70e1bd4f024ea70cca8c915d",
+      "text": "pdftotext",
+      "text_file": "text/217/217603/98739.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217603/98739"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 217603,
+  "filed_date": "2024-02-19",
+  "read": "2026-12-10"
+}

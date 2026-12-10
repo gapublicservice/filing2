@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104282,
+      "bytes": 1625347,
+      "fetched": "2026-12-10T06:32:41+00:00",
+      "name": "ringgold_tel_caf_icc_2025.zip",
+      "sha256": "01038f1026f31523ec7b5605c439c07a6e44d4deb6db41c09f83da4d795ea5f0",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 2 trade-secret-marked files skipped)",
+      "text_file": "text/223/223026/104282.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223026/104282"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 223026,
+  "filed_date": "2025-06-16",
+  "read": "2026-12-10"
+}

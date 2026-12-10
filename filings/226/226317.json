@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107658,
+      "bytes": 830870,
+      "fetched": "2026-12-10T05:21:10+00:00",
+      "name": "dn37035-226317 JS25-032 Claxton Follow Up Insp Filed 4-22-2026.pdf",
+      "sha256": "73d413d8e7a999c405c7a8dfd35a7f2472a011cf25eb2adbed28408be24c74ab",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226317/107658"
+    }
+  ],
+  "dockets": [
+    37035
+  ],
+  "document_id": 226317,
+  "filed_date": "2026-04-22",
+  "read": "2026-12-10"
+}

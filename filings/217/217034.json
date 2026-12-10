@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98257,
+      "bytes": 184362,
+      "fetched": "2026-12-10T08:43:41+00:00",
+      "name": "coastal_-_fcc_form_555_2024_-_final_state_filing.pdf",
+      "sha256": "ee4a94f1b73610722fc88a81ce6867e9e04d5229d2f6c16fd492f0b95f65556b",
+      "text": "pdftotext",
+      "text_file": "text/217/217034/98257.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217034/98257"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217034,
+  "filed_date": "2024-01-11",
+  "read": "2026-12-10"
+}

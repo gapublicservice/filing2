@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97952,
+      "bytes": 675643,
+      "fetched": "2026-12-10T08:51:02+00:00",
+      "name": "NBG Cover Letter.pdf",
+      "sha256": "02d618c95d64b2c5a6205f97255e6f6da5bf64523c10b1107dc7c5bb416329fc",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216741/97952"
+    },
+    {
+      "attachment_id": 97953,
+      "bytes": 5884133,
+      "fetched": "2026-12-10T08:51:04+00:00",
+      "name": "NBG Final.pdf",
+      "sha256": "9c469da717f25c351b27cb9509bc6dc9e9b2ed9701c104410c63661149723ae4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216741/97953"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 216741,
+  "filed_date": "2023-12-14",
+  "read": "2026-12-10"
+}

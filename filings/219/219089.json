@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100114,
+      "bytes": 102057,
+      "fetched": "2026-12-10T08:01:18+00:00",
+      "name": "agl_june_6_15_24_-_6_30_24.zip",
+      "sha256": "e1f578df48348891a75170780bb83c07921d3f97e64ed57c0e5456049d01ffd7",
+      "text": "zip (2 read)",
+      "text_file": "text/219/219089/100114.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219089/100114"
+    }
+  ],
+  "dockets": [
+    25425
+  ],
+  "document_id": 219089,
+  "filed_date": "2024-06-17",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103615,
+      "bytes": 661125,
+      "fetched": "2026-12-10T06:45:22+00:00",
+      "name": "DN37059-222444 JS24-034 Hogansville DIMP Insp Filed 5-1-2025.pdf",
+      "sha256": "e0a00eeda87b2c885245de40c0ef8fcb713551daa075312550c0f9b49ccc97da",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222444/103615"
+    }
+  ],
+  "dockets": [
+    37059
+  ],
+  "document_id": 222444,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

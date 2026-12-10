@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100902,
+      "bytes": 353387,
+      "fetched": "2026-12-10T07:44:56+00:00",
+      "name": "DN 12897 HopeWorks 2025 - 2029 USF Funding Request - FINAL ORDER.kc.docx",
+      "sha256": "f8989e1ac9b4899e282de87e2ea123c0542bc44d4a5af6f76da38a7e61189ba8",
+      "text": "docx",
+      "text_file": "text/219/219770/100902.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219770/100902"
+    },
+    {
+      "attachment_id": 100903,
+      "bytes": 3588770,
+      "fetched": "2026-12-10T07:44:58+00:00",
+      "name": "219770.pdf",
+      "sha256": "3d61779f0b6a838ce65083f387d3d5558fad87e3c2a6c7f4af852d4db39be03c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219770/100903"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 219770,
+  "filed_date": "2024-08-26",
+  "read": "2026-12-10"
+}

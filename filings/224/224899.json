@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106127,
+      "bytes": 218945,
+      "fetched": "2026-12-10T05:51:16+00:00",
+      "name": "Atlanta Gas Light Company's ECON-1 Tariff Final Order. December 2025 AGL.docx",
+      "sha256": "83ba3bcc7e27be45886d96c57ffd19a47955abd9bdc9edf9aaed9313957ea0a7",
+      "text": "docx",
+      "text_file": "text/224/224899/106127.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224899/106127"
+    },
+    {
+      "attachment_id": 106128,
+      "bytes": 1512494,
+      "fetched": "2026-12-10T05:51:18+00:00",
+      "name": "224899_0001.pdf",
+      "sha256": "3e0b3181192a3e32d2772c7c5a8aab0545d2c6bb9d70f0e8fd576ea46b2d6d8b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224899/106128"
+    }
+  ],
+  "dockets": [
+    41559
+  ],
+  "document_id": 224899,
+  "filed_date": "2025-12-18",
+  "read": "2026-12-10"
+}

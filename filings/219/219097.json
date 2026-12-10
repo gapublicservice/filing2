@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100138,
+      "bytes": 1065493,
+      "fetched": "2026-12-10T08:01:09+00:00",
+      "name": "public_service_tel_2024_caf_icc.zip",
+      "sha256": "81506514f6056b7721df3723729643b53c21bfcd8b3ef6cf85002065020ea270",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 2 trade-secret-marked files skipped)",
+      "text_file": "text/219/219097/100138.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219097/100138"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219097,
+  "filed_date": "2024-06-17",
+  "read": "2026-12-10"
+}

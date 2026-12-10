@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102363,
+      "bytes": 164368,
+      "fetched": "2026-12-10T07:09:36+00:00",
+      "name": "tracfone_wireless_ga_555_filing_2025-01-29.pdf",
+      "sha256": "bcc7af56f300f00e78aa94155d86728e05bf9e2b9c682cb3ce83923291dbf778",
+      "text": "pdftotext",
+      "text_file": "text/221/221192/102363.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221192/102363"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 221192,
+  "filed_date": "2025-01-29",
+  "read": "2026-12-10"
+}

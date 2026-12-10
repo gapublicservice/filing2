@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102692,
+      "bytes": 1661328,
+      "fetched": "2026-12-10T07:03:31+00:00",
+      "name": "tpa_21865_hwy_301_n_statesboro.pdf",
+      "sha256": "4a4dcba7103da5e88993aaeb6e3f205f9166073c7d7e9f4aaf04a42624a2cc46",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/221/221559/102692.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221559/102692"
+    },
+    {
+      "attachment_id": 102746,
+      "bytes": 3392063,
+      "fetched": "2026-12-10T07:03:33+00:00",
+      "name": "Docket 56133 Document - 221559 - Bulloch - update.pdf",
+      "sha256": "773bf37d5ac122d3469600c20325b3fc7cf1393b8585be88f94641bb8508fbe7",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/221/221559/102746.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221559/102746"
+    }
+  ],
+  "dockets": [
+    56133
+  ],
+  "document_id": 221559,
+  "filed_date": "2025-02-25",
+  "read": "2026-12-10"
+}

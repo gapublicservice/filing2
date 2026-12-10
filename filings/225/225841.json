@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107121,
+      "bytes": 723906,
+      "fetched": "2026-12-10T05:30:47+00:00",
+      "name": "lingo_telecom_contact_information_update_-_ixc_osp_inmate.pdf",
+      "sha256": "b0cff6d0d8012d51ba223f1dcd28eec5fea107a01264fa591ea0340d51b6390d",
+      "text": "pdftotext",
+      "text_file": "text/225/225841/107121.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225841/107121"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225841,
+  "filed_date": "2026-03-13",
+  "read": "2026-12-10"
+}

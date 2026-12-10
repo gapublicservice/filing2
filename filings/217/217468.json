@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98621,
+      "bytes": 618011,
+      "fetched": "2026-12-10T08:34:51+00:00",
+      "name": "DN37094-217468 RS23-015 Town of Trion NoViol Filed 2-13-2024.pdf",
+      "sha256": "73afac3bc2158a626b043755194e47b3aca9a682d6c8c13da6a472359684b8a0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217468/98621"
+    }
+  ],
+  "dockets": [
+    37094
+  ],
+  "document_id": 217468,
+  "filed_date": "2024-02-13",
+  "read": "2026-12-10"
+}

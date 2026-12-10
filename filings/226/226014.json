@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107348,
+      "bytes": 728447,
+      "fetched": "2026-12-10T05:27:07+00:00",
+      "name": "legent_comm_contact_information_update_-_ixc_osp_inmate.pdf",
+      "sha256": "f8f3dca88077a95efcc4d62bb4d50c98d311e4b73139c1293a201cbc1880f4a2",
+      "text": "pdftotext",
+      "text_file": "text/226/226014/107348.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226014/107348"
+    }
+  ],
+  "dockets": [
+    14232,
+    14973
+  ],
+  "document_id": 226014,
+  "filed_date": "2026-03-26",
+  "read": "2026-12-10"
+}

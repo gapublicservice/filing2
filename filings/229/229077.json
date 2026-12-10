@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110120,
+      "bytes": 479674,
+      "fetched": "2026-12-10T04:16:39+00:00",
+      "name": "DN37059-229077 GM25-027 Hogansville Comprehensive Insp Filed 10-9-2026.pdf",
+      "sha256": "ca5a30ed9ffd83d3c01c84e4251aaf038f1ef295a1894b273b1a50100d54f8ed",
+      "text": "ocr (tesseract; 9 pages)",
+      "text_file": "text/229/229077/110120.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229077/110120"
+    }
+  ],
+  "dockets": [
+    37059
+  ],
+  "document_id": 229077,
+  "filed_date": "2026-10-09",
+  "read": "2026-12-10"
+}

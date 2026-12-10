@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100409,
+      "bytes": 7510625,
+      "fetched": "2026-12-10T07:55:01+00:00",
+      "name": "viasat_ga_fcc_2024_form_481_high_cost_recertification_supplemental_filing.pdf",
+      "sha256": "de03b0341abfbed85c49624cbc0cdd0ca15f43f60ab442982063fe42af229cac",
+      "text": "pdftotext",
+      "text_file": "text/219/219358/100409.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219358/100409"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219358,
+  "filed_date": "2024-07-12",
+  "read": "2026-12-10"
+}

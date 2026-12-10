@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98166,
+      "bytes": 210684,
+      "fetched": "2026-12-10T08:48:39+00:00",
+      "name": "55447 CBET LLC 12-19-2023.docx",
+      "sha256": "aaebb30098dfca6f88f32c4365a56afdd285c23ae5be48374cd2e4f9a6858fec",
+      "text": "docx",
+      "text_file": "text/216/216830/98166.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216830/98166"
+    },
+    {
+      "attachment_id": 98167,
+      "bytes": 689580,
+      "fetched": "2026-12-10T08:48:40+00:00",
+      "name": "216830(f).pdf",
+      "sha256": "36d29d2950566b5cde203374bb1c228946b40741f6bf94b97abdcdc0de1b3844",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216830/98167"
+    }
+  ],
+  "dockets": [
+    55447
+  ],
+  "document_id": 216830,
+  "filed_date": "2023-12-19",
+  "read": "2026-12-10"
+}

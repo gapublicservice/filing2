@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98624,
+      "bytes": 1330361,
+      "fetched": "2026-12-10T08:34:36+00:00",
+      "name": "DN37074-217479 JJ23-023 Ocilla ContViol Filed 2-13-2024.pdf",
+      "sha256": "5a78455b0637504a4ab3d99e011bd2bcb6f70f296cc8821d122a89fe5762a172",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217479/98624"
+    }
+  ],
+  "dockets": [
+    37074
+  ],
+  "document_id": 217479,
+  "filed_date": "2024-02-13",
+  "read": "2026-12-10"
+}

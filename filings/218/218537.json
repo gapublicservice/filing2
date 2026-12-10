@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99611,
+      "bytes": 203306,
+      "fetched": "2026-12-10T08:13:21+00:00",
+      "name": "dkt_55763_winter_27_28_bess_rfp.zip",
+      "sha256": "c999dab9c33bdd34212227be97c3497281aabfa1f531492f12318eb35961b1f3",
+      "text": "zip (3 read)",
+      "text_file": "text/218/218537/99611.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218537/99611"
+    }
+  ],
+  "dockets": [
+    55763
+  ],
+  "document_id": 218537,
+  "filed_date": "2024-05-01",
+  "read": "2026-12-10"
+}

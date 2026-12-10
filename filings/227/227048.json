@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108345,
+      "bytes": 516128,
+      "fetched": "2026-12-10T05:05:39+00:00",
+      "name": "dkt_4822_16573_2026_purpa_avoided_cost.zip",
+      "sha256": "814a1eec623f793266859d21e2d71ea0c4ea25867bae6f8783b9e1209c740944",
+      "text": "zip (3 read; 1 not read: 1 .db)",
+      "text_file": "text/227/227048/108345.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227048/108345"
+    }
+  ],
+  "dockets": [
+    4822,
+    16573
+  ],
+  "document_id": 227048,
+  "filed_date": "2026-06-26",
+  "read": "2026-12-10"
+}

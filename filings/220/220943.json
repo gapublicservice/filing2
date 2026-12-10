@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102123,
+      "bytes": 218460,
+      "fetched": "2026-12-10T07:15:05+00:00",
+      "name": "tri-county_service_center_ga_psc_-lifeline_customer_certification_1_8_25.pdf",
+      "sha256": "3c39d92f498c94f37edba61df0bb539692e337ee87e8e0e9abb1b9cd75c4d882",
+      "text": "pdftotext",
+      "text_file": "text/220/220943/102123.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220943/102123"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 220943,
+  "filed_date": "2025-01-10",
+  "read": "2026-12-10"
+}

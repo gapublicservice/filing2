@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102551,
+      "bytes": 856230,
+      "fetched": "2026-12-10T07:06:06+00:00",
+      "name": "bulloch_staffs_first_set_of_data_requests_yr_30-public_disclosure.zip",
+      "sha256": "b7c82678fbe2ba7f41b0c0589b7fe037cd3c3a2fc9f7eec891d44286fe6fd873",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/221/221434/102551.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221434/102551"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 221434,
+  "filed_date": "2025-02-13",
+  "read": "2026-12-10"
+}

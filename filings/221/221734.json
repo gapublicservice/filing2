@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102874,
+      "bytes": 2212956,
+      "fetched": "2026-12-10T06:59:24+00:00",
+      "name": "oakleigh_glen_tpa.pdf",
+      "sha256": "07a93e5d60d93241eab6dab6a05020d669ebac54536c1876810ed17b5aa999ab",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221734/102874"
+    }
+  ],
+  "dockets": [
+    56140
+  ],
+  "document_id": 221734,
+  "filed_date": "2025-03-06",
+  "read": "2026-12-10"
+}

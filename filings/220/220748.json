@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101924,
+      "bytes": 493840,
+      "fetched": "2026-12-10T07:19:57+00:00",
+      "name": "letter_to_sallie_turner_-_psc_approval_of_loan_az8.pdf",
+      "sha256": "2a661874ed51a52d4fed772d495963420ffb0a3f67700c0b9c8fc8687d2bdbfb",
+      "text": "pdftotext",
+      "text_file": "text/220/220748/101924.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220748/101924"
+    }
+  ],
+  "dockets": [
+    56026
+  ],
+  "document_id": 220748,
+  "filed_date": "2024-12-18",
+  "read": "2026-12-10"
+}

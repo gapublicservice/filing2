@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100406,
+      "bytes": 32768,
+      "fetched": "2026-12-10T07:55:05+00:00",
+      "name": "tempo_telecom_llc_lifeline_semi-annual_subscriber_report.xls",
+      "sha256": "f8a81a8be46141e74900c03a30a3a745302298bd554a055d5530e93945bf8a78",
+      "text": "not read: .xls",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219355/100406"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219355,
+  "filed_date": "2024-07-12",
+  "read": "2026-12-10"
+}

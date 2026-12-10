@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105786,
+      "bytes": 487773,
+      "fetched": "2026-12-10T06:00:17+00:00",
+      "name": "docket_12898_seasonal_report_11142025.zip",
+      "sha256": "14c6ab2b4d6beed283c3e59b444238b6730d2901adac9676ab8cf05eb4d57e59",
+      "text": "zip (3 read)",
+      "text_file": "text/224/224529/105786.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224529/105786"
+    }
+  ],
+  "dockets": [
+    12898
+  ],
+  "document_id": 224529,
+  "filed_date": "2025-11-14",
+  "read": "2026-12-10"
+}

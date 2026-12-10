@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99135,
+      "bytes": 498854,
+      "fetched": "2026-12-10T08:23:19+00:00",
+      "name": "DN37042-218041 JS23-032 Dalton ViolRpt Filed 3-19-2024.pdf",
+      "sha256": "fda50215e57cc27eb9414101a6bcdcd756afa0782d23ea7bb348ce50c4cb83ff",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218041/99135"
+    }
+  ],
+  "dockets": [
+    37042
+  ],
+  "document_id": 218041,
+  "filed_date": "2024-03-19",
+  "read": "2026-12-10"
+}

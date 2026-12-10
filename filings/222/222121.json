@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103291,
+      "bytes": 232610,
+      "fetched": "2026-12-10T06:51:54+00:00",
+      "name": "mpg_carbon_offset_report_2024_public_disclosure.zip",
+      "sha256": "2d063658c7dc9805d19c0cd1dbe2e4293d7e7ab3702eed6a8bf77437d4044db7",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/222/222121/103291.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222121/103291"
+    }
+  ],
+  "dockets": [
+    37735
+  ],
+  "document_id": 222121,
+  "filed_date": "2025-03-31",
+  "read": "2026-12-10"
+}

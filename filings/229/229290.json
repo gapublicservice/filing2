@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110290,
+      "bytes": 631968,
+      "fetched": "2026-12-10T04:12:07+00:00",
+      "name": "DN37079-229290-DJ25-032 Royston Public Awareness insp filed 10-29-2026.pdf",
+      "sha256": "3a51882e8be29ab9458ac9bc0e4b6edf58e7750f438e844d7a66a335f59c5b10",
+      "text": "ocr (tesseract; 10 pages)",
+      "text_file": "text/229/229290/110290.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229290/110290"
+    }
+  ],
+  "dockets": [
+    37079
+  ],
+  "document_id": 229290,
+  "filed_date": "2026-10-29",
+  "read": "2026-12-10"
+}

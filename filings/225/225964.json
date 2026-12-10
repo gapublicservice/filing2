@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107281,
+      "bytes": 371970,
+      "fetched": "2026-12-10T05:28:01+00:00",
+      "name": "20260320_ga_financing_notice.pdf",
+      "sha256": "349e2cd139aefb9f4fc435745185bec70a221f16d9bfc05fa9c486a0f9d636c3",
+      "text": "pdftotext",
+      "text_file": "text/225/225964/107281.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225964/107281"
+    }
+  ],
+  "dockets": [
+    18819,
+    27881,
+    38898,
+    38999,
+    43215
+  ],
+  "document_id": 225964,
+  "filed_date": "2026-03-20",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110072,
+      "bytes": 914412,
+      "fetched": "2026-12-10T04:15:18+00:00",
+      "name": "ws_kineticsabs_3_0_pd_asset_transfer_application_final.zip",
+      "sha256": "f6f62e671a78efc846d5bf06b91aa76ce784e5e3a2136170be01b06d2fcc5bdb",
+      "text": "zip (3 read)",
+      "text_file": "text/229/229157/110072.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229157/110072"
+    }
+  ],
+  "dockets": [
+    3,
+    12815,
+    38898,
+    38899,
+    56471
+  ],
+  "document_id": 229157,
+  "filed_date": "2026-10-15",
+  "read": "2026-12-10"
+}

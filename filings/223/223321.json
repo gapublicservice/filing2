@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104550,
+      "bytes": 160761,
+      "fetched": "2026-12-10T06:26:46+00:00",
+      "name": "2025_06_ga_trs.pdf",
+      "sha256": "9560077a1593953f6571537b25ee95bb204ba0437e9671f3e6241f410d4840f5",
+      "text": "pdftotext",
+      "text_file": "text/223/223321/104550.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223321/104550"
+    }
+  ],
+  "dockets": [
+    43817
+  ],
+  "document_id": 223321,
+  "filed_date": "2025-07-11",
+  "read": "2026-12-10"
+}

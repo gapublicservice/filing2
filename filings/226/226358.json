@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107636,
+      "bytes": 158503,
+      "fetched": "2026-12-10T05:20:11+00:00",
+      "name": "calltower-court_square_-_georgia_psc_-_consummation_notice.pdf",
+      "sha256": "836ee4c9df56717a97029bd62f1a21009f2f64cec0e510cad06e3a8ee6189f0c",
+      "text": "pdftotext",
+      "text_file": "text/226/226358/107636.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226358/107636"
+    }
+  ],
+  "dockets": [
+    56102
+  ],
+  "document_id": 226358,
+  "filed_date": "2026-04-24",
+  "read": "2026-12-10"
+}

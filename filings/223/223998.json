@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105307,
+      "bytes": 111718,
+      "fetched": "2026-12-10T06:11:50+00:00",
+      "name": "dkt_56139_-_9_17_2025_-_3rd_revised_eval_team_list.zip",
+      "sha256": "660e4ea21e07d722adbc00c2fc85b49099e59eb5218f9c6005a3c8ca7c394dda",
+      "text": "zip (4 read)",
+      "text_file": "text/223/223998/105307.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223998/105307"
+    }
+  ],
+  "dockets": [
+    56139
+  ],
+  "document_id": 223998,
+  "filed_date": "2025-09-17",
+  "read": "2026-12-10"
+}

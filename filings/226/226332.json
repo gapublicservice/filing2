@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107607,
+      "bytes": 213709,
+      "fetched": "2026-12-10T05:20:49+00:00",
+      "name": "56181 Order Approving Consent to Change of Control.docx",
+      "sha256": "dc52ae246e9ef3355e13896b19e9ceb557e442eb45e56940bba47cbd528721c7",
+      "text": "docx",
+      "text_file": "text/226/226332/107607.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226332/107607"
+    },
+    {
+      "attachment_id": 107608,
+      "bytes": 810017,
+      "fetched": "2026-12-10T05:20:50+00:00",
+      "name": "226332.pdf",
+      "sha256": "e47caf84b4945e43699b21b7286298223c0688f37ae9cb01c3cb4f4b6bb133ff",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226332/107608"
+    }
+  ],
+  "dockets": [
+    56181
+  ],
+  "document_id": 226332,
+  "filed_date": "2026-04-22",
+  "read": "2026-12-10"
+}

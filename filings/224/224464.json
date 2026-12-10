@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105740,
+      "bytes": 400253,
+      "fetched": "2026-12-10T06:01:32+00:00",
+      "name": "dkt_44160_44161_stf-pia-10_pd.zip",
+      "sha256": "d2b1d476422498daa8e54d7363c557cb03e376f70e078773e89be7bd09a5e211",
+      "text": "not read yet: zip (11 read; 1 not read: 1 scanned PDF, OCR time used up; 3 trade-secret-marked files skipped)",
+      "text_file": "text/224/224464/105740.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224464/105740"
+    }
+  ],
+  "dockets": [
+    44160,
+    44161
+  ],
+  "document_id": 224464,
+  "filed_date": "2025-11-10",
+  "read": "2026-12-10"
+}

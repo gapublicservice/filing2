@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105845,
+      "bytes": 147997,
+      "fetched": "2026-12-10T05:58:42+00:00",
+      "name": "ga_psc_exemption_letter_11-14-25_signed.pdf",
+      "sha256": "ab385dcec97434aac9d4433a75b45e02a53e516c41370dd359a23a295ff83eaf",
+      "text": "pdftotext",
+      "text_file": "text/224/224581/105845.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224581/105845"
+    }
+  ],
+  "dockets": [
+    55855
+  ],
+  "document_id": 224581,
+  "filed_date": "2025-11-19",
+  "read": "2026-12-10"
+}

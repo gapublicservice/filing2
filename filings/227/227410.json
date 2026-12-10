@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108689,
+      "bytes": 1955826,
+      "fetched": "2026-12-10T04:57:57+00:00",
+      "name": "dn37086-227410 js26-008 sylvania dimp insp filed 7-30-2026.pdf",
+      "sha256": "65092e96752ecc63da21b34d0451c4131efe2b975b1978f76e328fab96998ddc",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227410/108689"
+    }
+  ],
+  "dockets": [
+    37086
+  ],
+  "document_id": 227410,
+  "filed_date": "2026-07-30",
+  "read": "2026-12-10"
+}

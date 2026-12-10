@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99199,
+      "bytes": 15448741,
+      "fetched": "2026-12-10T08:20:33+00:00",
+      "name": "dkt_43083_ccr_aro_semi-annual_pd.zip",
+      "sha256": "090ee6425b2d89cb826ac6e4cdf0d2ee2214e9752e37cd3ee37a2d65c912a717",
+      "text": "not read yet: zip (6 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/218/218184/99199.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218184/99199"
+    }
+  ],
+  "dockets": [
+    43083
+  ],
+  "document_id": 218184,
+  "filed_date": "2024-04-01",
+  "read": "2026-12-10"
+}

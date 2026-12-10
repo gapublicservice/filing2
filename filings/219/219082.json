@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100106,
+      "bytes": 2025835,
+      "fetched": "2026-12-10T08:01:30+00:00",
+      "name": "219082.pdf",
+      "sha256": "04324cb467beb9ac0855e8c97d8096d3d5c66443440f2187dbbf30f69e85e4f4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219082/100106"
+    },
+    {
+      "attachment_id": 100107,
+      "bytes": 217636,
+      "fetched": "2026-12-10T08:01:32+00:00",
+      "name": "45084 Order CARES ORDER Approving Request 61124.docx",
+      "sha256": "fcf657893aa24289b398822c3638efd75a524389697902f751876c9467eac1cf",
+      "text": "docx",
+      "text_file": "text/219/219082/100107.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219082/100107"
+    }
+  ],
+  "dockets": [
+    45084
+  ],
+  "document_id": 219082,
+  "filed_date": "2024-06-13",
+  "read": "2026-12-10"
+}

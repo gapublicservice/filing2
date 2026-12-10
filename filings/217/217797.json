@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98963,
+      "bytes": 436637,
+      "fetched": "2026-12-10T08:28:11+00:00",
+      "name": "DN37018-217797 JB23-017 Adairsville NOA LOC filed 3-1-2024.pdf",
+      "sha256": "67543e18fc391d7f7d1986fe3ac3f7aec0d6f9dcd707143ab56d97433303a6d4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217797/98963"
+    }
+  ],
+  "dockets": [
+    37018
+  ],
+  "document_id": 217797,
+  "filed_date": "2024-03-01",
+  "read": "2026-12-10"
+}

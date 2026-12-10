@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107209,
+      "bytes": 1075959,
+      "fetched": "2026-12-10T05:28:53+00:00",
+      "name": "waverly_hall_year_31_uaf_data_req_2_dkt_32235_-_public_filing.zip",
+      "sha256": "8ab2e7aade8e2050b2eeab1d88eb193bc040bd77a0938ec04bb0c0aee9bc33e0",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225923/107209.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225923/107209"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 225923,
+  "filed_date": "2026-03-19",
+  "read": "2026-12-10"
+}

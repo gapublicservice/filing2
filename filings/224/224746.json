@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105995,
+      "bytes": 3162132,
+      "fetched": "2026-12-10T05:54:57+00:00",
+      "name": "mcdonald_bluff_3pa_ga_power_signed.pdf",
+      "sha256": "534d8eef169b52c679378b2f9cd49951ac94580396dc6754f8efdca10277125f",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/224/224746/105995.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224746/105995"
+    }
+  ],
+  "dockets": [
+    56712
+  ],
+  "document_id": 224746,
+  "filed_date": "2025-12-09",
+  "read": "2026-12-10"
+}

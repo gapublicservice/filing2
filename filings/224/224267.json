@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105548,
+      "bytes": 308990,
+      "fetched": "2026-12-10T06:06:07+00:00",
+      "name": "amerimex_communications_corp_ga_etc_quarterly_lifeline_non-usage_report_quarter_ending_9-30-2025.pdf",
+      "sha256": "2b522c2e76953261d8193e3ed7fe428c028c1e42f503a55c55a74d06d396919a",
+      "text": "pdftotext",
+      "text_file": "text/224/224267/105548.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224267/105548"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 224267,
+  "filed_date": "2025-10-16",
+  "read": "2026-12-10"
+}

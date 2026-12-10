@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106216,
+      "bytes": 302656,
+      "fetched": "2026-12-10T05:49:23+00:00",
+      "name": "dkt_44902_fuel_compliance_12_31_2025_pd.zip",
+      "sha256": "adcd1ae552d972b3b4a5d8d65b2aefe23d93350f0514cb643cf6136f434c2780",
+      "text": "zip (3 read; 3 trade-secret-marked files skipped)",
+      "text_file": "text/224/224963/106216.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224963/106216"
+    }
+  ],
+  "dockets": [
+    44902
+  ],
+  "document_id": 224963,
+  "filed_date": "2025-12-31",
+  "read": "2026-12-10"
+}

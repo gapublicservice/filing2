@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100187,
+      "bytes": 22637,
+      "fetched": "2026-12-10T08:00:20+00:00",
+      "name": "All Source Capacity RFP Final Drafts Request for Approval Transmittal(171669522.4).pdf",
+      "sha256": "324a2cd4510f4db31e2f06b18b95d10c93a28562eea5b5ead9c6a6a516c69294",
+      "text": "pdftotext",
+      "text_file": "text/219/219130/100187.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219130/100187"
+    },
+    {
+      "attachment_id": 100189,
+      "bytes": 12947940,
+      "fetched": "2026-12-10T08:00:24+00:00",
+      "name": "documents.zip",
+      "sha256": "db913f3806aa37d8cddbaf6f00e67c82e4272e5bedd0d50d32278d1d3b96a754",
+      "text": "zip (8 read)",
+      "text_file": "text/219/219130/100189.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219130/100189"
+    }
+  ],
+  "dockets": [
+    55268
+  ],
+  "document_id": 219130,
+  "filed_date": "2024-06-20",
+  "read": "2026-12-10"
+}

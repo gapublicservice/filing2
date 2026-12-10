@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104827,
+      "bytes": 2678009,
+      "fetched": "2026-12-10T06:21:16+00:00",
+      "name": "point_broadband_etc_relinquishment.zip",
+      "sha256": "58b2e51b338d87a75759eda267d163c7340d0eb1cf77a5742551529c3d1e065e",
+      "text": "zip (4 read)",
+      "text_file": "text/223/223569/104827.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223569/104827"
+    }
+  ],
+  "dockets": [
+    43705
+  ],
+  "document_id": 223569,
+  "filed_date": "2025-08-06",
+  "read": "2026-12-10"
+}

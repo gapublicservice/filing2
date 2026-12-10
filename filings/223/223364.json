@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104594,
+      "bytes": 349550,
+      "fetched": "2026-12-10T06:25:47+00:00",
+      "name": "coastal_semi-annual_lifeline_subscriber_report_july_2025.zip",
+      "sha256": "245f241d02b552b94b160b970f758cddc3fefdbecbf1119b3f2b4416ed844cc8",
+      "text": "zip (2 read)",
+      "text_file": "text/223/223364/104594.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223364/104594"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 223364,
+  "filed_date": "2025-07-15",
+  "read": "2026-12-10"
+}

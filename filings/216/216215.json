@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97434,
+      "bytes": 307418,
+      "fetched": "2026-12-10T09:04:07+00:00",
+      "name": "docket_no_7892-u_90th_georgia_corrective_action_plan-110123.pdf",
+      "sha256": "a3bb90f3f8ea2a679c382d93cb7bf97fe3c4a25cbdafd5840898bfae3021e8a1",
+      "text": "pdftotext",
+      "text_file": "text/216/216215/97434.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216215/97434"
+    }
+  ],
+  "dockets": [
+    7892
+  ],
+  "document_id": 216215,
+  "filed_date": "2023-11-01",
+  "read": "2026-12-10"
+}

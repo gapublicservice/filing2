@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109412,
+      "bytes": 327290,
+      "fetched": "2026-12-10T04:41:38+00:00",
+      "name": "2027_usf.zip",
+      "sha256": "7d7ac9514c2793a5e378e229b3a49616348d6998a024f7c333600c5502477294",
+      "text": "zip (2 read)",
+      "text_file": "text/228/228253/109412.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228253/109412"
+    },
+    {
+      "attachment_id": 109413,
+      "bytes": 173700,
+      "fetched": "2026-12-10T04:41:40+00:00",
+      "name": "Cover Letter for 2027 USF Notice.docx",
+      "sha256": "0c8f17e8afd4379f757b8021a449cdc3aa2e3ccccfa2a774b908e7a1de8f7e96",
+      "text": "docx",
+      "text_file": "text/228/228253/109413.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228253/109413"
+    },
+    {
+      "attachment_id": 109414,
+      "bytes": 229403,
+      "fetched": "2026-12-10T04:41:41+00:00",
+      "name": "Cover Letter for 2027 USF Notice.pdf",
+      "sha256": "958108707fdcf3f530463cf6f61355a1050c728595d96879493b69114040e404",
+      "text": "pdftotext",
+      "text_file": "text/228/228253/109414.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228253/109414"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 228253,
+  "filed_date": "2026-09-01",
+  "read": "2026-12-10"
+}

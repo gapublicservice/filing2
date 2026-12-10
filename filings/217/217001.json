@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98222,
+      "bytes": 176246,
+      "fetched": "2026-12-10T08:44:23+00:00",
+      "name": "progressive_ga_semi-annual_lifeline_subscriber_report_final.pdf",
+      "sha256": "ca67fb65c13a4eccd556955cd1cb69909e0b970f397ca5fa29d4c97e9d58daf9",
+      "text": "pdftotext",
+      "text_file": "text/217/217001/98222.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217001/98222"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217001,
+  "filed_date": "2024-01-10",
+  "read": "2026-12-10"
+}

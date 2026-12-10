@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105861,
+      "bytes": 3358617,
+      "fetched": "2026-12-10T05:58:20+00:00",
+      "name": "docket_43820_dot_rider_11212025.zip",
+      "sha256": "69dc6d1f535eea294268db7bf07f4078cf13f961b38855437f9906237114d5bb",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/224/224604/105861.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224604/105861"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 224604,
+  "filed_date": "2025-11-21",
+  "read": "2026-12-10"
+}

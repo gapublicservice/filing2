@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100067,
+      "bytes": 328597,
+      "fetched": "2026-12-10T08:02:21+00:00",
+      "name": "ga_trf_local_tariff_19_99_to_22_99_rate_increase_effective_07_16_24_-_final_pages.pdf",
+      "sha256": "00fb86f361f77eff5b525f7a19197e93d29be96de3dec9ee2a33dda983762ef9",
+      "text": "pdftotext",
+      "text_file": "text/219/219042/100067.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219042/100067"
+    }
+  ],
+  "dockets": [
+    55818
+  ],
+  "document_id": 219042,
+  "filed_date": "2024-06-12",
+  "read": "2026-12-10"
+}

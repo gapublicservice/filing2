@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108409,
+      "bytes": 71168,
+      "fetched": "2026-12-10T05:03:33+00:00",
+      "name": "15124 Broadview Networks LLC 07-07-2026.doc",
+      "sha256": "987442b818b915f77426279a98452058f88eafe7a862e217b5c0200c5ed95cee",
+      "text": "doc (antiword)",
+      "text_file": "text/227/227122/108409.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227122/108409"
+    },
+    {
+      "attachment_id": 108410,
+      "bytes": 1624421,
+      "fetched": "2026-12-10T05:03:35+00:00",
+      "name": "227122.pdf",
+      "sha256": "99bf3e95b085488c0c20f6c8be627568422ca2dcb3c73c57223f02fa79ce6d2d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227122/108410"
+    }
+  ],
+  "dockets": [
+    15124
+  ],
+  "document_id": 227122,
+  "filed_date": "2026-07-07",
+  "read": "2026-12-10"
+}

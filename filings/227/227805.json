@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109061,
+      "bytes": 43505,
+      "fetched": "2026-12-10T04:49:03+00:00",
+      "name": "DN 15727 Staffs 64th Set of DRs - 6 Months Ending June 2026 -Walton.docx",
+      "sha256": "c40c12064e0640811081969e96ab9a2c7dd56aae22319f4a41798d90c3b7e043",
+      "text": "docx",
+      "text_file": "text/227/227805/109061.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227805/109061"
+    },
+    {
+      "attachment_id": 109073,
+      "bytes": 203946,
+      "fetched": "2026-12-10T04:49:04+00:00",
+      "name": "DN 15727 Staffs 64th Set of DRs - 6 Months Ending June 2026 -Walton.pdf",
+      "sha256": "3d5e85b9a6add8c3b9fa5898d07ab21b8d85558c93c054370a4948137a787585",
+      "text": "pdftotext",
+      "text_file": "text/227/227805/109073.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227805/109073"
+    },
+    {
+      "attachment_id": 109074,
+      "bytes": 197327,
+      "fetched": "2026-12-10T04:49:06+00:00",
+      "name": "DN 15727 Staffs 64th Set of DRs - 6 Months Ending June 2026 -Walton.pdf",
+      "sha256": "ab7cbe821965833e1c9182521b76933ac170cead0542dc3b46e28b0fc4618498",
+      "text": "pdftotext",
+      "text_file": "text/227/227805/109074.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227805/109074"
+    }
+  ],
+  "dockets": [
+    15727
+  ],
+  "document_id": 227805,
+  "filed_date": "2026-08-19",
+  "read": "2026-12-10"
+}

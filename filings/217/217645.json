@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98782,
+      "bytes": 209183,
+      "fetched": "2026-12-10T08:31:45+00:00",
+      "name": "9559 Electric Lightwave LLC 02-20-2024.docx",
+      "sha256": "10430a9bb55a0c0dcc0760f3b12be7e4355008cf7cbe63371c818f03d90e7c8e",
+      "text": "docx",
+      "text_file": "text/217/217645/98782.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217645/98782"
+    },
+    {
+      "attachment_id": 98783,
+      "bytes": 346356,
+      "fetched": "2026-12-10T08:31:46+00:00",
+      "name": "217645.pdf",
+      "sha256": "8dadb6ad202c46344525d145221474909c976c201aa9158e23d138f96e480131",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217645/98783"
+    }
+  ],
+  "dockets": [
+    9559
+  ],
+  "document_id": 217645,
+  "filed_date": "2024-02-20",
+  "read": "2026-12-10"
+}

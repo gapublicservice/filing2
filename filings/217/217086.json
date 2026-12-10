@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98299,
+      "bytes": 604263,
+      "fetched": "2026-12-10T08:42:51+00:00",
+      "name": "gas_south_slamming_quarterly_filing_q4_2023.zip",
+      "sha256": "daeb902b4068d1dcaf82b073954e3848c7a0406c1b6a57108a3dd2ce3feab853",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/217/217086/98299.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217086/98299"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 217086,
+  "filed_date": "2024-01-16",
+  "read": "2026-12-10"
+}

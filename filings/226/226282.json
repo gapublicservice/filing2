@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107669,
+      "bytes": 590687,
+      "fetched": "2026-12-10T05:21:59+00:00",
+      "name": "dn37027-226282 JJ25-032 Blakely Public Awareness Insp Filed 4-21-2026.pdf",
+      "sha256": "c8c5b099ff92fac7ba6b7f33d8c92149077099768812a7b5c4eb6ced1d303656",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226282/107669"
+    }
+  ],
+  "dockets": [
+    37027
+  ],
+  "document_id": 226282,
+  "filed_date": "2026-04-21",
+  "read": "2026-12-10"
+}

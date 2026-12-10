@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108681,
+      "bytes": 1907409,
+      "fetched": "2026-12-10T04:58:08+00:00",
+      "name": "dn37072-227403 js25-006 moultrie insp rept filed 7-30-2026.pdf",
+      "sha256": "a0c2271854af041cf1d93c17cc12847ead4a1f276b494407a28d4cc3942ecf06",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227403/108681"
+    }
+  ],
+  "dockets": [
+    37072
+  ],
+  "document_id": 227403,
+  "filed_date": "2026-07-30",
+  "read": "2026-12-10"
+}

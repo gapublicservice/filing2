@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109706,
+      "bytes": 75551,
+      "fetched": "2026-12-10T04:27:04+00:00",
+      "name": "public_disclosure_-_scana_-_dn_9536_-_72nd_resp_to_dr.zip",
+      "sha256": "535c64b6b9f1802d4e3a9726674175a35246e1c6a3e49aee525f6f7036009086",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/228/228434/109706.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228434/109706"
+    },
+    {
+      "attachment_id": 109708,
+      "bytes": 25397,
+      "fetched": "2026-12-10T04:27:05+00:00",
+      "name": "Filing Letter - SCANA - DN9536 - 72nd Resp to DR.pdf",
+      "sha256": "fb1305be28a45616a024089f3970b3b02e2f114d056023627da2dda7e987986d",
+      "text": "pdftotext",
+      "text_file": "text/228/228434/109708.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228434/109708"
+    }
+  ],
+  "dockets": [
+    9536
+  ],
+  "document_id": 228434,
+  "filed_date": "2026-09-15",
+  "read": "2026-12-10"
+}

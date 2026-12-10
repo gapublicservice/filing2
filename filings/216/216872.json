@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98102,
+      "bytes": 47793,
+      "fetched": "2026-12-10T08:47:34+00:00",
+      "name": "public_psc_file_snapping_shoals_emc_12_21_2023.docx",
+      "sha256": "76e63666cc467fdc447dc0e1974f13af337bdd414e8e0ace79eee0a3ba91a11c",
+      "text": "docx",
+      "text_file": "text/216/216872/98102.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216872/98102"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216872,
+  "filed_date": "2023-12-22",
+  "read": "2026-12-10"
+}

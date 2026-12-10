@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107763,
+      "bytes": 1075724,
+      "fetched": "2026-12-10T05:19:27+00:00",
+      "name": "dn37038-226398 dj25-004 commerce inspection rept filed 4-28-2026.pdf",
+      "sha256": "b510f4c113c317ba2ac2c70f1a9f6562dd2113fce1acb5e5ec162c5a44e3d193",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226398/107763"
+    }
+  ],
+  "dockets": [
+    37038
+  ],
+  "document_id": 226398,
+  "filed_date": "2026-04-28",
+  "read": "2026-12-10"
+}

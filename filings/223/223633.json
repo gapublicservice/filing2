@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104926,
+      "bytes": 318633,
+      "fetched": "2026-12-10T06:19:58+00:00",
+      "name": "petitioners_brief_in_opposition_to_respondents_motion_for_summary_judgment.pdf",
+      "sha256": "b3ac7395dbf30b4f0ecb9ac94f085a9eed20b3768eb491f1109a8635d437426b",
+      "text": "pdftotext",
+      "text_file": "text/223/223633/104926.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223633/104926"
+    }
+  ],
+  "dockets": [
+    55973
+  ],
+  "document_id": 223633,
+  "filed_date": "2025-08-11",
+  "read": "2026-12-10"
+}

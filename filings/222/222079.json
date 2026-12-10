@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103239,
+      "bytes": 347292,
+      "fetched": "2026-12-10T06:53:09+00:00",
+      "name": "broadview_networks_2025_dkt_u-14232_annual_customer_service_escalation_contact_update.pdf",
+      "sha256": "a0a24c25087b1bbf8d11779b3b15a8a3072219ab6b132558bed8e842b7415a1a",
+      "text": "pdftotext",
+      "text_file": "text/222/222079/103239.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222079/103239"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222079,
+  "filed_date": "2025-03-31",
+  "read": "2026-12-10"
+}

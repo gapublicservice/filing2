@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102020,
+      "bytes": 163257,
+      "fetched": "2026-12-10T07:17:46+00:00",
+      "name": "ga_business_telecom_llc_aos_withdrawal.pdf",
+      "sha256": "9122c3d9f6be5a54dff8ff4b57d131a11d958a28b49ec5b0ce4644efe816bca2",
+      "text": "pdftotext",
+      "text_file": "text/220/220832/102020.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220832/102020"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 220832,
+  "filed_date": "2025-01-03",
+  "read": "2026-12-10"
+}

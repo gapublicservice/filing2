@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105176,
+      "bytes": 70656,
+      "fetched": "2026-12-10T06:14:50+00:00",
+      "name": "56315 Zayo Network Services LLC 09-04-2025.doc",
+      "sha256": "42fa8d7a8054aee97c3adb2b7bab2e9792e23d2048dbdd8f976c2342099c7508",
+      "text": "doc (antiword)",
+      "text_file": "text/223/223863/105176.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223863/105176"
+    },
+    {
+      "attachment_id": 105177,
+      "bytes": 1589830,
+      "fetched": "2026-12-10T06:14:52+00:00",
+      "name": "223863.pdf",
+      "sha256": "2e6d26f1d453bf9db908a77990460b3f6ffa4bf23991a4d6409534b519a8692d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223863/105177"
+    }
+  ],
+  "dockets": [
+    56315
+  ],
+  "document_id": 223863,
+  "filed_date": "2025-09-04",
+  "read": "2026-12-10"
+}

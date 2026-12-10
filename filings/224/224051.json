@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105377,
+      "bytes": 136154,
+      "fetched": "2026-12-10T06:10:40+00:00",
+      "name": "camden_commlettbusvoicebundlepromo100125.pdf",
+      "sha256": "e017501f7794cbe90807516a3e9a14bb0b3b1ced552117924221a75bcb2a1561",
+      "text": "pdftotext",
+      "text_file": "text/224/224051/105377.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224051/105377"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 224051,
+  "filed_date": "2025-09-24",
+  "read": "2026-12-10"
+}

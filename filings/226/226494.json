@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107802,
+      "bytes": 129165,
+      "fetched": "2026-12-10T05:17:25+00:00",
+      "name": "preferred_long_distance_inc__advice_letter_no__25_5_6_26 (1).pdf",
+      "sha256": "9361783a0be60760c781842b797af05d98d54cec6f389cf9c799a9deed04ef45",
+      "text": "pdftotext",
+      "text_file": "text/226/226494/107802.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226494/107802"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 226494,
+  "filed_date": "2026-05-06",
+  "read": "2026-12-10"
+}

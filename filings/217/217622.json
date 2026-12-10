@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98759,
+      "bytes": 136298,
+      "fetched": "2026-12-10T08:32:18+00:00",
+      "name": "QF18-1710 GP - Inman Woody Final.pdf",
+      "sha256": "ec76de6ba30a83f093e1d0476a8da0d9676e960547e3f3bf8d7c6a925fbb9993",
+      "text": "pdftotext",
+      "text_file": "text/217/217622/98759.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217622/98759"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 217622,
+  "filed_date": "2024-02-19",
+  "read": "2026-12-10"
+}

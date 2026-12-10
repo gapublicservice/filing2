@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97585,
+      "bytes": 100796,
+      "fetched": "2026-12-10T09:00:45+00:00",
+      "name": "public_disclosure_-_scana_-_dn_43404_-_pp_3_13_4_13_-_3rd_qtr_2023.zip",
+      "sha256": "259a6a0ce7d3eddb9d36021783296302de81334201499857e31b81ae2782bfb8",
+      "text": "zip (2 read; 2 trade-secret-marked files skipped)",
+      "text_file": "text/216/216379/97585.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216379/97585"
+    }
+  ],
+  "dockets": [
+    43404
+  ],
+  "document_id": 216379,
+  "filed_date": "2023-11-15",
+  "read": "2026-12-10"
+}

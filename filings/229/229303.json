@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110278,
+      "bytes": 445771,
+      "fetched": "2026-12-10T04:08:58+00:00",
+      "name": "DN37073-229303-JJ25-024 Nashville Public Awareness insp filed 10-29-2026.pdf",
+      "sha256": "40d1910ce8aea24d0646b018ade5dc1308a52f32e5a5030705c61ea8635f394b",
+      "text": "ocr (tesseract; 8 pages)",
+      "text_file": "text/229/229303/110278.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229303/110278"
+    }
+  ],
+  "dockets": [
+    37073
+  ],
+  "document_id": 229303,
+  "filed_date": "2026-10-29",
+  "read": "2026-12-10"
+}

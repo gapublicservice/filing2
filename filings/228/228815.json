@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109752,
+      "bytes": 237990,
+      "fetched": "2026-12-10T04:26:25+00:00",
+      "name": "nelson_ball_ground_commlettrresdataincrease111626.pdf",
+      "sha256": "123719201a01cefd3911794fa26772a1b16555cac96e9c3585b80a07a709fd37",
+      "text": "pdftotext",
+      "text_file": "text/228/228815/109752.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228815/109752"
+    }
+  ],
+  "dockets": [
+    75085
+  ],
+  "document_id": 228815,
+  "filed_date": "2026-09-17",
+  "read": "2026-12-10"
+}

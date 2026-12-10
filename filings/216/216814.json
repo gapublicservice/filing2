@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98040,
+      "bytes": 212406,
+      "fetched": "2026-12-10T08:49:06+00:00",
+      "name": "24044 Order Piedmont Green Power Change of Control.docx",
+      "sha256": "76d7a249af8942cd0cda1c361d25fe87208d1135f348a6d4bfe57847e9ddbfd9",
+      "text": "docx",
+      "text_file": "text/216/216814/98040.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216814/98040"
+    },
+    {
+      "attachment_id": 98041,
+      "bytes": 816777,
+      "fetched": "2026-12-10T08:49:07+00:00",
+      "name": "216814.pdf",
+      "sha256": "d3d459565a909a4d3a31622140977df7540962e9ec8d5439bc2023389de54ab0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216814/98041"
+    }
+  ],
+  "dockets": [
+    24044
+  ],
+  "document_id": 216814,
+  "filed_date": "2023-12-19",
+  "read": "2026-12-10"
+}

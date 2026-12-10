@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102676,
+      "bytes": 200615,
+      "fetched": "2026-12-10T07:03:59+00:00",
+      "name": "calltower_inc__ga_letter_to_commission_public_version.pdf",
+      "sha256": "2d1372ecfa33448cfdfa5327fedc2a88e1336004880ad1e55e44c9d251f1a6c9",
+      "text": "pdftotext",
+      "text_file": "text/221/221539/102676.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221539/102676"
+    }
+  ],
+  "dockets": [
+    56102
+  ],
+  "document_id": 221539,
+  "filed_date": "2025-02-21",
+  "read": "2026-12-10"
+}

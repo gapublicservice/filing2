@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98477,
+      "bytes": 308900,
+      "fetched": "2026-12-10T08:38:06+00:00",
+      "name": "citizens-pineland_interconnection_agreement_adoption.pdf",
+      "sha256": "ac04ef913e1a62a29830d2a2d02b403be559f46a10e65de5c9a3454e46d441cc",
+      "text": "pdftotext",
+      "text_file": "text/217/217317/98477.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217317/98477"
+    }
+  ],
+  "dockets": [
+    55574
+  ],
+  "document_id": 217317,
+  "filed_date": "2024-02-02",
+  "read": "2026-12-10"
+}

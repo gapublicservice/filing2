@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103289,
+      "bytes": 204171,
+      "fetched": "2026-12-10T06:51:57+00:00",
+      "name": "darien_customer_service_contact_information_list_2025.zip",
+      "sha256": "50e3c769ff7f713af0bca1b622a0c6610f2a33b0e96dbc9b0b178e50ecc473a6",
+      "text": "zip (2 read)",
+      "text_file": "text/222/222119/103289.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222119/103289"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222119,
+  "filed_date": "2025-03-31",
+  "read": "2026-12-10"
+}

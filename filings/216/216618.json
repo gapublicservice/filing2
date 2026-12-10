@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97825,
+      "bytes": 209932,
+      "fetched": "2026-12-10T08:55:21+00:00",
+      "name": "55342 Puretalk Holdings Inc 12-05-23.docx",
+      "sha256": "6fbd41c7a2ba8a3b0b727f871c0dc000bf827b5cafe2479c67e168316d25c5bb",
+      "text": "docx",
+      "text_file": "text/216/216618/97825.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216618/97825"
+    },
+    {
+      "attachment_id": 97826,
+      "bytes": 677026,
+      "fetched": "2026-12-10T08:55:22+00:00",
+      "name": "216618.pdf",
+      "sha256": "7cf84e09d28c4ffc64a9764819a6c75780d3ec9d7a8124cbc1c31aaf121b875e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216618/97826"
+    }
+  ],
+  "dockets": [
+    55342
+  ],
+  "document_id": 216618,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

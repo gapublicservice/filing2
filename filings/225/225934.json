@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108069,
+      "bytes": 833485,
+      "fetched": "2026-12-10T05:28:37+00:00",
+      "name": "document 225934 docket 56469.pdf",
+      "sha256": "989fcb2519e9d511f3a5649e377501ed7b0799caa62950e8574a60c850f8dba9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225934/108069"
+    }
+  ],
+  "dockets": [
+    56469
+  ],
+  "document_id": 225934,
+  "filed_date": "2026-03-19",
+  "read": "2026-12-10"
+}

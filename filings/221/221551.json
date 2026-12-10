@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102685,
+      "bytes": 1636312,
+      "fetched": "2026-12-10T07:03:42+00:00",
+      "name": "econ-1_hall_county.zip",
+      "sha256": "db34e7837f31596ab8f5206228f4acb16a0422f01b144a1df517820c87436b7d",
+      "text": "not read yet: zip (6 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/221/221551/102685.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221551/102685"
+    }
+  ],
+  "dockets": [
+    41559
+  ],
+  "document_id": 221551,
+  "filed_date": "2025-02-21",
+  "read": "2026-12-10"
+}

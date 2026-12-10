@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106404,
+      "bytes": 174301,
+      "fetched": "2026-12-10T05:45:40+00:00",
+      "name": "pbbfh_-_ga_customer_contacts_1_9_2026.pdf",
+      "sha256": "7a8594c2ca5e284f4eecc57f96dac2fb06ee59c92bb46675f917e2e2231788f5",
+      "text": "pdftotext",
+      "text_file": "text/225/225109/106404.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225109/106404"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225109,
+  "filed_date": "2026-01-15",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109377,
+      "bytes": 41241,
+      "fetched": "2026-12-10T04:42:09+00:00",
+      "name": "14675 SCANA 155th Set.docx",
+      "sha256": "99ccc60551e03266cc521599ae015ede1ade51ebfe4fb8c2dbd3d015f55cfd60",
+      "text": "docx",
+      "text_file": "text/228/228241/109377.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228241/109377"
+    },
+    {
+      "attachment_id": 109389,
+      "bytes": 100232,
+      "fetched": "2026-12-10T04:42:10+00:00",
+      "name": "14675 SCANA 155th Set.pdf",
+      "sha256": "bbe787794d87529913a72c97440c00c65a7aa8b1862e15ddfd35ffa5e4f683c9",
+      "text": "pdftotext",
+      "text_file": "text/228/228241/109389.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228241/109389"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 228241,
+  "filed_date": "2026-08-28",
+  "read": "2026-12-10"
+}

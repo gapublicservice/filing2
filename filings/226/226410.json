@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107775,
+      "bytes": 578110,
+      "fetched": "2026-12-10T05:19:09+00:00",
+      "name": "dn37041-226410 jj25-008 cuthbert dimp inspection filed 4-28-2026.pdf",
+      "sha256": "e4b7f52cdf892dfcb96a2e2d62cdbf28884281f3689da3f4542cc407019bb715",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226410/107775"
+    }
+  ],
+  "dockets": [
+    37041
+  ],
+  "document_id": 226410,
+  "filed_date": "2026-04-28",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103200,
+      "bytes": 50283,
+      "fetched": "2026-12-10T06:54:01+00:00",
+      "name": "toccoa_response_to_insp_rs24-030.docx",
+      "sha256": "19a9cb917f8d50549517c1a561f4f0e0ea0fa17903eea0197e76f8e904d0b1ca",
+      "text": "docx",
+      "text_file": "text/222/222040/103200.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222040/103200"
+    }
+  ],
+  "dockets": [
+    37092
+  ],
+  "document_id": 222040,
+  "filed_date": "2025-03-27",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104012,
+      "bytes": 3313514,
+      "fetched": "2026-12-10T06:37:15+00:00",
+      "name": "lumpkin_oerator_response_form_jj24-009_5_27_25.zip",
+      "sha256": "9888f2c124051bd636aa83040d2f26d434ccc0fd7c8b9a8b5ace6d5d5df0c0ac",
+      "text": "not read yet: zip (1 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222800/104012.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222800/104012"
+    }
+  ],
+  "dockets": [
+    37066
+  ],
+  "document_id": 222800,
+  "filed_date": "2025-05-27",
+  "read": "2026-12-10"
+}

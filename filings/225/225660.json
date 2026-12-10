@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106975,
+      "bytes": 379312,
+      "fetched": "2026-12-10T05:34:44+00:00",
+      "name": "DN44737-225660 JB25-042 Pelham Housing Auth Insp Rept Filed 3-3-2026.pdf",
+      "sha256": "510c0169082eec67fc8da3e85b9704a461bc55b2d4ca43df604632678671b8c4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225660/106975"
+    }
+  ],
+  "dockets": [
+    44737
+  ],
+  "document_id": 225660,
+  "filed_date": "2026-03-03",
+  "read": "2026-12-10"
+}

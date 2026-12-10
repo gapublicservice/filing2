@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104940,
+      "bytes": 1157495,
+      "fetched": "2026-12-10T06:19:41+00:00",
+      "name": "alma_-_local_tariff_-_8-13-2025.zip",
+      "sha256": "b21c89c0c67dfca7d000685363d3445264246a6a7522d0bd744dee5a979cd95c",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/223/223652/104940.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223652/104940"
+    }
+  ],
+  "dockets": [
+    56374
+  ],
+  "document_id": 223652,
+  "filed_date": "2025-08-13",
+  "read": "2026-12-10"
+}

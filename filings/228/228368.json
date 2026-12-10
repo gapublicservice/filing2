@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109615,
+      "bytes": 422842,
+      "fetched": "2026-12-10T04:36:24+00:00",
+      "name": "psc_fin_tech_q2_2026_public_disclosure.zip",
+      "sha256": "fc97dac689af31d15032e47d0e9937c2c9661b34bd9ac97325efd4d1861d002b",
+      "text": "zip (2 read)",
+      "text_file": "text/228/228368/109615.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228368/109615"
+    },
+    {
+      "attachment_id": 109618,
+      "bytes": 231081,
+      "fetched": "2026-12-10T04:36:25+00:00",
+      "name": "Cover Letter Sallie Tanner Response to Staffs 78th Set 15969-U.pdf",
+      "sha256": "a5aeb01d1155a24e0334a1bf6d4c9e5706bebaf3b8cf26821ff736c196e01cbf",
+      "text": "pdftotext",
+      "text_file": "text/228/228368/109618.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228368/109618"
+    }
+  ],
+  "dockets": [
+    15969
+  ],
+  "document_id": 228368,
+  "filed_date": "2026-09-09",
+  "read": "2026-12-10"
+}

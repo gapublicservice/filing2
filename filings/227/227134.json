@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108423,
+      "bytes": 907110,
+      "fetched": "2026-12-10T05:03:11+00:00",
+      "name": "Exhibit A.pdf",
+      "sha256": "5a55e999d417f2f3671030d5d7e22acb27243c509c4f6737d1e2d49dee208923",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227134/108423"
+    },
+    {
+      "attachment_id": 108424,
+      "bytes": 67593,
+      "fetched": "2026-12-10T05:03:12+00:00",
+      "name": "29309_ 30300_41159 Meriwether CWSP AGL Liberty Cert Order Jul 2026.docx",
+      "sha256": "64a06332959032ad6c82f98f29c9f0ae1f4630a4811f6a124c4c85ad4d064725",
+      "text": "docx",
+      "text_file": "text/227/227134/108424.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227134/108424"
+    },
+    {
+      "attachment_id": 108425,
+      "bytes": 3635514,
+      "fetched": "2026-12-10T05:03:14+00:00",
+      "name": "227134.pdf",
+      "sha256": "4e8c5fc15ba22dd33b65ca9378c3bb5fe089a13df1abe13ffb5f19e737570f7a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227134/108425"
+    }
+  ],
+  "dockets": [
+    29309,
+    30300,
+    41159
+  ],
+  "document_id": 227134,
+  "filed_date": "2026-07-07",
+  "read": "2026-12-10"
+}

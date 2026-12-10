@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99190,
+      "bytes": 383066,
+      "fetched": "2026-12-10T08:20:44+00:00",
+      "name": "pdd_dn9574u_gngs_annual_carbon_offset_georgia_report.zip",
+      "sha256": "2db2371e170ea35ae453dce46d2e3b3461a8523e95e58565bad05d653a5f955d",
+      "text": "zip (5 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/218/218175/99190.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218175/99190"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 218175,
+  "filed_date": "2024-04-01",
+  "read": "2026-12-10"
+}

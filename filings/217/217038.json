@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98261,
+      "bytes": 870931,
+      "fetched": "2026-12-10T08:43:36+00:00",
+      "name": "cneg_dec_service_measures_2023_as_filed_public_disclosure_dec-23.pdf",
+      "sha256": "abd7a80a6030ad735c86065bcc9e07fc2e61bb44d5cfc9cdb1d17a7734e83df2",
+      "text": "pdftotext",
+      "text_file": "text/217/217038/98261.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217038/98261"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 217038,
+  "filed_date": "2024-01-12",
+  "read": "2026-12-10"
+}

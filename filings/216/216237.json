@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97460,
+      "bytes": 482027,
+      "fetched": "2026-12-10T09:03:41+00:00",
+      "name": "wg_comments_on_sqm_nopr_-_dn_15296.pdf",
+      "sha256": "c0bf169891289951cb30fdcbba9ab2ca7f510ab3db92ffb5cc3ccde0a7cb2ba6",
+      "text": "pdftotext",
+      "text_file": "text/216/216237/97460.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216237/97460"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 216237,
+  "filed_date": "2023-11-03",
+  "read": "2026-12-10"
+}

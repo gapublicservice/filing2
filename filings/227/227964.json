@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109174,
+      "bytes": 1347628,
+      "fetched": "2026-12-10T04:46:30+00:00",
+      "name": "public_disclosure (60).zip",
+      "sha256": "9facf9cee7f21a1be86162ef2f8e775e0cb4734fee70739a207f9e8556c62d00",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/227/227964/109174.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227964/109174"
+    },
+    {
+      "attachment_id": 109181,
+      "bytes": 72963,
+      "fetched": "2026-12-10T04:46:31+00:00",
+      "name": "Cover Letter for Cherokee LNG - PUBLIC DISCLOSURE.docx",
+      "sha256": "cbadf25c0d65525b946329dbc333004a196e77376860c02432e55f8a71fef654",
+      "text": "docx",
+      "text_file": "text/227/227964/109181.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227964/109181"
+    },
+    {
+      "attachment_id": 109182,
+      "bytes": 90649,
+      "fetched": "2026-12-10T04:46:33+00:00",
+      "name": "Cover Letter for Cherokee LNG - PUBLIC DISCLOSURE.pdf",
+      "sha256": "c9887265675cb54f76c68bfca8201082264aecb3490289b9e3475d97868143ba",
+      "text": "pdftotext",
+      "text_file": "text/227/227964/109182.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227964/109182"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 227964,
+  "filed_date": "2026-08-24",
+  "read": "2026-12-10"
+}

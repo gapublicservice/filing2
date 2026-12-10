@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108458,
+      "bytes": 124657,
+      "fetched": "2026-12-10T05:01:45+00:00",
+      "name": "20260630_psc_lifeline_cover_letter.zip",
+      "sha256": "a4a0aae1ef4ed9878b6d7fb552e1c286d5a8162f9c6409ea2ac75424a5e4592e",
+      "text": "zip (2 read)",
+      "text_file": "text/227/227201/108458.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227201/108458"
+    }
+  ],
+  "dockets": [
+    20728,
+    36946
+  ],
+  "document_id": 227201,
+  "filed_date": "2026-07-10",
+  "read": "2026-12-10"
+}

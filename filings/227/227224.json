@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108476,
+      "bytes": 2944722,
+      "fetched": "2026-12-10T05:01:23+00:00",
+      "name": "carroll_emc_public_disclosure_filings_-_7-14-26.pdf",
+      "sha256": "7f43da17fa67569212442b5946b470b92ca483909bab880afcef7b7dfbaef5f1",
+      "text": "pdftotext",
+      "text_file": "text/227/227224/108476.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227224/108476"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 227224,
+  "filed_date": "2026-07-14",
+  "read": "2026-12-10"
+}

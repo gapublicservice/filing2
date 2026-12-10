@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103366,
+      "bytes": 445440,
+      "fetched": "2026-12-10T06:50:46+00:00",
+      "name": "light_source_communications_llc_-_ga_contact_and_escalation_information_update.pdf",
+      "sha256": "81ec9362b3bb3706dbc1014dc1602e9a4c6731b554cc10074a61916a1e1bceb8",
+      "text": "pdftotext",
+      "text_file": "text/222/222183/103366.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222183/103366"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222183,
+  "filed_date": "2025-04-04",
+  "read": "2026-12-10"
+}

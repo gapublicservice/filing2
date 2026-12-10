@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97545,
+      "bytes": 179368,
+      "fetched": "2026-12-10T09:01:33+00:00",
+      "name": "filing_cover_letter_colquitt_emc_usda_rus_november_2023.pdf",
+      "sha256": "36251569bbf3bb392dd5a23ce016b251f25257e7201a93085861c90525fc6b0f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216346/97545"
+    }
+  ],
+  "dockets": [
+    55452
+  ],
+  "document_id": 216346,
+  "filed_date": "2023-11-13",
+  "read": "2026-12-10"
+}

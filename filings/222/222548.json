@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103704,
+      "bytes": 349250,
+      "fetched": "2026-12-10T06:43:17+00:00",
+      "name": "nopr 56198_X (transportation).docx",
+      "sha256": "14178c06b64e4e30a498f7b40b15461fe7c6a4cb924d22919efae8e6f2e75803",
+      "text": "docx",
+      "text_file": "text/222/222548/103704.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222548/103704"
+    },
+    {
+      "attachment_id": 103705,
+      "bytes": 1197285,
+      "fetched": "2026-12-10T06:43:18+00:00",
+      "name": "222548.pdf",
+      "sha256": "f23cab8a53df0733eceac881f3d2fa583d0411b8a0c66af3d94a4008604b4eaf",
+      "text": "pdftotext",
+      "text_file": "text/222/222548/103705.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222548/103705"
+    }
+  ],
+  "dockets": [
+    56198
+  ],
+  "document_id": 222548,
+  "filed_date": "2025-05-07",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104122,
+      "bytes": 147768,
+      "fetched": "2026-12-10T06:35:29+00:00",
+      "name": "docket_37024_dl24-012_response_form_brunswick_06052025.zip",
+      "sha256": "44d1d4f02179ab4d9d7d069aa30f907ec3c11f3b5209bb085608b099a9981d13",
+      "text": "zip (2 read)",
+      "text_file": "text/222/222892/104122.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222892/104122"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 222892,
+  "filed_date": "2025-06-05",
+  "read": "2026-12-10"
+}

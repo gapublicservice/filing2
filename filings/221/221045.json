@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102223,
+      "bytes": 1230789,
+      "fetched": "2026-12-10T07:12:45+00:00",
+      "name": "walton_gas_annual_cam_filing_-_dn_15717_-_jan17_2025.zip",
+      "sha256": "794217f5d40f7a00a761bf2896f53b047af824a3edaf7338b001cd12945e74aa",
+      "text": "not read yet: zip (0 read; 3 not read: 3 scanned PDF, OCR time used up)",
+      "text_file": "text/221/221045/102223.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221045/102223"
+    }
+  ],
+  "dockets": [
+    15727
+  ],
+  "document_id": 221045,
+  "filed_date": "2025-01-17",
+  "read": "2026-12-10"
+}

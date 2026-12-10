@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100879,
+      "bytes": 776996,
+      "fetched": "2026-12-10T07:45:07+00:00",
+      "name": "comcasts_response_to_notice_of_probable_violation.zip",
+      "sha256": "0a92476c5010ad26dd93bc2973a615eab327d8b4e0a739f57cdf56302dfb9de2",
+      "text": "zip (2 read)",
+      "text_file": "text/219/219764/100879.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219764/100879"
+    }
+  ],
+  "dockets": [
+    45140
+  ],
+  "document_id": 219764,
+  "filed_date": "2024-08-23",
+  "read": "2026-12-10"
+}

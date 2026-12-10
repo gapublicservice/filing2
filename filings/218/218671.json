@@ -1,0 +1,186 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99730,
+      "bytes": 324150,
+      "fetched": "2026-12-10T08:09:57+00:00",
+      "name": "PUBLIC DISCLOSURE - 43820 Staff Testimony Cover Ltr. and COS.pdf",
+      "sha256": "c4a73783c0afd1823afd16e39d963fefb3798ea470fd48d20d44fe43d1d76506",
+      "text": "pdftotext",
+      "text_file": "text/218/218671/99730.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218671/99730"
+    },
+    {
+      "attachment_id": 99733,
+      "bytes": 705167,
+      "fetched": "2026-12-10T08:09:58+00:00",
+      "name": "6. PIA Staff Exhibit__(WC-6).pdf",
+      "sha256": "168d7ad64cc3458ecdf7de9d94193eb217995bbb281eb0176b254d2b84c996f6",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/218/218671/99733.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218671/99733"
+    },
+    {
+      "attachment_id": 99734,
+      "bytes": 186567,
+      "fetched": "2026-12-10T08:10:00+00:00",
+      "name": "1. PIA Staff Exhibit__(WC-1).pdf",
+      "sha256": "9b9e903c576e2de4b8d926a5e7d292ec0e1cae55febd514f221138a55f9029d5",
+      "text": "pdftotext",
+      "text_file": "text/218/218671/99734.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218671/99734"
+    },
+    {
+      "attachment_id": 99735,
+      "bytes": 345353,
+      "fetched": "2026-12-10T08:10:01+00:00",
+      "name": "2. PIA Staff Exhibit__(WC-2 A & B).pdf",
+      "sha256": "efc8d24517be5a0e3098f28ec32fc8825da4ca47cd8ad6b7a0aed1ae8773d8de",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/218/218671/99735.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218671/99735"
+    },
+    {
+      "attachment_id": 99736,
+      "bytes": 656469,
+      "fetched": "2026-12-10T08:10:03+00:00",
+      "name": "3. PIA Staff Exhibit__(WC-3).pdf",
+      "sha256": "28728021802c8402423a2d70d358706ba5366bf198bbace904b2c6e44ef008ab",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/218/218671/99736.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218671/99736"
+    },
+    {
+      "attachment_id": 99737,
+      "bytes": 118772,
+      "fetched": "2026-12-10T08:10:04+00:00",
+      "name": "4. PIA Staff Exhibit__(WC-4).pdf",
+      "sha256": "36858f51f4e6d0a386954d64faef3d58a1be4b71c69ff72ff0400e617c5402a2",
+      "text": "pdftotext",
+      "text_file": "text/218/218671/99737.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218671/99737"
+    },
+    {
+      "attachment_id": 99738,
+      "bytes": 566345,
+      "fetched": "2026-12-10T08:10:06+00:00",
+      "name": "5. PIA Staff Exhibit__(WC-5).pdf",
+      "sha256": "8e58b79e0b2be2426e78071b78ae2803bd44869997c024ff4b696d9d3f9d1048",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/218/218671/99738.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218671/99738"
+    },
+    {
+      "attachment_id": 99739,
+      "bytes": 360258,
+      "fetched": "2026-12-10T08:10:07+00:00",
+      "name": "PIA Staff Exhibit___(RAF-3) - Response to STF-17-2.pdf",
+      "sha256": "74457a5ac4fbfa467a50db4a03e3165d5d36e7d351f924b8a97b547b8bbf5c1c",
+      "text": "pdftotext",
+      "text_file": "text/218/218671/99739.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218671/99739"
+    },
+    {
+      "attachment_id": 99740,
+      "bytes": 197827,
+      "fetched": "2026-12-10T08:10:09+00:00",
+      "name": "DN 43820 AGLC - Audit Report (PIA Staff Exhibit___(RAF-2) - FINAL Public Redacted.docx",
+      "sha256": "d14b7fd99e78ea190d914fad3b6b7a698b5b3c7a72df284cb29c1ed473141b15",
+      "text": "docx",
+      "text_file": "text/218/218671/99740.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218671/99740"
+    },
+    {
+      "attachment_id": 99741,
+      "bytes": 1050424,
+      "fetched": "2026-12-10T08:10:10+00:00",
+      "name": "DN 43820 AGLC - Audit Report (PIA Staff Exhibit___(RAF-2) - FINAL Public Redacted.pdf",
+      "sha256": "bf88743331c382678bab53c2a50db6528e41e242be21161cdc90a3d4a3164c47",
+      "text": "pdftotext",
+      "text_file": "text/218/218671/99741.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218671/99741"
+    },
+    {
+      "attachment_id": 99742,
+      "bytes": 99694,
+      "fetched": "2026-12-10T08:10:12+00:00",
+      "name": "DN 43820 AGLC Futral Direct FINAL.docx",
+      "sha256": "fef335adf2074365b9d96b491d16708d4d27836b3d068702cd967527e0a6fc6e",
+      "text": "docx",
+      "text_file": "text/218/218671/99742.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218671/99742"
+    },
+    {
+      "attachment_id": 99743,
+      "bytes": 854042,
+      "fetched": "2026-12-10T08:10:13+00:00",
+      "name": "DN 43820 AGLC Futral Direct Testimony - FINAL.pdf",
+      "sha256": "e08972bb5e9c67e0346b39e43ec0784b2e0f10afe0598517b40ad316aa50e0fc",
+      "text": "pdftotext",
+      "text_file": "text/218/218671/99743.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218671/99743"
+    },
+    {
+      "attachment_id": 99744,
+      "bytes": 31534,
+      "fetched": "2026-12-10T08:10:15+00:00",
+      "name": "PIA Staff Exhibit___(RAF-1) - Futral Resume.docx",
+      "sha256": "edcc02d7346d53092e72e2c3a984f29aacde860ff734d3479430ab00650b8a45",
+      "text": "docx",
+      "text_file": "text/218/218671/99744.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218671/99744"
+    },
+    {
+      "attachment_id": 99745,
+      "bytes": 313468,
+      "fetched": "2026-12-10T08:10:16+00:00",
+      "name": "PIA Staff Exhibit___(RAF-1) - Futral Resume.pdf",
+      "sha256": "eecb6d87254814d40b4c25ecba4a60406051db3ff9a162e0ccf089a62518a724",
+      "text": "pdftotext",
+      "text_file": "text/218/218671/99745.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218671/99745"
+    },
+    {
+      "attachment_id": 99749,
+      "bytes": 1375819,
+      "fetched": "2026-12-10T08:10:18+00:00",
+      "name": "DN 43820 Wackerly-Chauvet Direct Testimony(S).pdf",
+      "sha256": "d7a92c993a37ab7fa3da2da90d3fb20e98cd02d47dd159ffcb6626a7bba8788f",
+      "text": "pdftotext",
+      "text_file": "text/218/218671/99749.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218671/99749"
+    },
+    {
+      "attachment_id": 99750,
+      "bytes": 254984,
+      "fetched": "2026-12-10T08:10:19+00:00",
+      "name": "DN 43820 Wackerly-Chauvet Direct Testimony(S).docx",
+      "sha256": "53f95aba231f74684401e65130b83d290ae976a867751e0bb3c3bd6804e7fca2",
+      "text": "docx",
+      "text_file": "text/218/218671/99750.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218671/99750"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 218671,
+  "filed_date": "2024-05-14",
+  "read": "2026-12-10"
+}

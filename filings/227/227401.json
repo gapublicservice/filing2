@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108678,
+      "bytes": 3167184,
+      "fetched": "2026-12-10T04:58:11+00:00",
+      "name": "dn37071-227401 js26-003 monticello public awareness inspection filed 7-30-2026.pdf",
+      "sha256": "cce9e254bc1dd200e5a3da09e5614c8afd6a30433a5cb4fe9d72e22ef9e965f7",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227401/108678"
+    }
+  ],
+  "dockets": [
+    37071
+  ],
+  "document_id": 227401,
+  "filed_date": "2026-07-30",
+  "read": "2026-12-10"
+}

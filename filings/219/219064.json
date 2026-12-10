@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101573,
+      "bytes": 126363,
+      "fetched": "2026-12-10T08:01:56+00:00",
+      "name": "pbb_letter_to_ga_psc_-_6_10_24_002.pdf",
+      "sha256": "6c6122fa2f72ce8804b3a692d96fdcc94a908303d9e99e365e8dcf9908b9921e",
+      "text": "pdftotext",
+      "text_file": "text/219/219064/101573.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219064/101573"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 219064,
+  "filed_date": "2024-06-13",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105127,
+      "bytes": 54457,
+      "fetched": "2026-12-10T06:15:40+00:00",
+      "name": "55973 Second Amendment to Notice of Scheduling Oral Argument.pdf",
+      "sha256": "4453ab11afa7e698db345d49fe7df901e8eb0fc8c7fb8f3434456580ea39c115",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223829/105127"
+    }
+  ],
+  "dockets": [
+    55973
+  ],
+  "document_id": 223829,
+  "filed_date": "2025-08-28",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110188,
+      "bytes": 381975,
+      "fetched": "2026-12-10T04:07:38+00:00",
+      "name": "lawrenceville_ltr_resp_10_29_26.docx",
+      "sha256": "b11bb016fc12a1a1dc600c315b86b47ad4f47a9ec9f7860e7855c844d10f0aca",
+      "text": "docx",
+      "text_file": "text/229/229310/110188.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229310/110188"
+    }
+  ],
+  "dockets": [
+    29330
+  ],
+  "document_id": 229310,
+  "filed_date": "2026-10-29",
+  "read": "2026-12-10"
+}

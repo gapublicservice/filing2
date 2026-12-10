@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108013,
+      "bytes": 3516544,
+      "fetched": "2026-12-10T05:12:36+00:00",
+      "name": "southern_telecom_inc__annual_report_2026.pdf",
+      "sha256": "059870db4f16f299bab6179182bb64db15caba142737f0fa37b66e74b9c5b92c",
+      "text": "pdftotext",
+      "text_file": "text/226/226748/108013.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226748/108013"
+    }
+  ],
+  "dockets": [
+    12247
+  ],
+  "document_id": 226748,
+  "filed_date": "2026-05-28",
+  "read": "2026-12-10"
+}

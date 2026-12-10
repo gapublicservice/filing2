@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97609,
+      "bytes": 160557,
+      "fetched": "2026-12-10T09:00:03+00:00",
+      "name": "dn15296_gng_nopr_515-7-8_withrawal_oral_argument.zip",
+      "sha256": "6ff0b646fe0abbaebdd6f98487855e42c0ffd3783983b47e73c9db6bcc8ac816",
+      "text": "zip (2 read)",
+      "text_file": "text/216/216409/97609.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216409/97609"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 216409,
+  "filed_date": "2023-11-16",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97817,
+      "bytes": 103054,
+      "fetched": "2026-12-10T08:55:33+00:00",
+      "name": "QF23-744 REDI3 Bulloch Rushing FINAL.pdf",
+      "sha256": "69e9b110d36219f285a9f20d603f502241fd95a5ca8b09c36c1c10a8337040df",
+      "text": "pdftotext",
+      "text_file": "text/216/216611/97817.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216611/97817"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216611,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

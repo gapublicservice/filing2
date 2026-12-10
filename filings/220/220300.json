@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101475,
+      "bytes": 475976,
+      "fetched": "2026-12-10T07:31:56+00:00",
+      "name": "camdencommlettaccessreformbenchmarksbundlesandrateincreases0125.pdf",
+      "sha256": "6606b88e44ce3f78f3cb847640507c780ae3169da30031443e5d6d840271f9b1",
+      "text": "pdftotext",
+      "text_file": "text/220/220300/101475.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220300/101475"
+    }
+  ],
+  "dockets": [
+    32235,
+    56036
+  ],
+  "document_id": 220300,
+  "filed_date": "2024-10-30",
+  "read": "2026-12-10"
+}

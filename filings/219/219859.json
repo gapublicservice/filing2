@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101015,
+      "bytes": 488701,
+      "fetched": "2026-12-10T07:42:21+00:00",
+      "name": "2024_09_06_44880_gipl_post-hearing_brief.pdf",
+      "sha256": "60e9bc286f6736907ff2df6f4cd571eed61d72e721066852592b94d7dd8e07d8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219859/101015"
+    }
+  ],
+  "dockets": [
+    44880
+  ],
+  "document_id": 219859,
+  "filed_date": "2024-09-06",
+  "read": "2026-12-10"
+}

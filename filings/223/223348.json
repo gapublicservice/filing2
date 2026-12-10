@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104577,
+      "bytes": 34101,
+      "fetched": "2026-12-10T06:26:09+00:00",
+      "name": "DN 56178 Staff's Second Set of DRs.docx",
+      "sha256": "2a54d325f9d9345f99d0b11030cd849426fad96eecaafafefe4c1d1d5c1f69f2",
+      "text": "docx",
+      "text_file": "text/223/223348/104577.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223348/104577"
+    }
+  ],
+  "dockets": [
+    56178
+  ],
+  "document_id": 223348,
+  "filed_date": "2025-07-14",
+  "read": "2026-12-10"
+}

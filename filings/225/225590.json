@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106856,
+      "bytes": 762498,
+      "fetched": "2026-12-10T05:36:21+00:00",
+      "name": "crown_castle_fiber_llc_-_georgia_ga_financing_notice.pdf",
+      "sha256": "60dca2a2fc05e600ce56470d8ddb68aeb85790939ac61bc50ac990d876659033",
+      "text": "pdftotext",
+      "text_file": "text/225/225590/106856.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225590/106856"
+    }
+  ],
+  "dockets": [
+    41721,
+    41722
+  ],
+  "document_id": 225590,
+  "filed_date": "2026-02-26",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105813,
+      "bytes": 165855,
+      "fetched": "2026-12-10T05:59:28+00:00",
+      "name": "dkt_2663_load_duration_curves_2025_q3.zip",
+      "sha256": "f0d5e462b99af7591d82ec87e7be480e05e226ec7d358205c003599e1e4cf06f",
+      "text": "zip (3 read)",
+      "text_file": "text/224/224553/105813.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224553/105813"
+    }
+  ],
+  "dockets": [
+    2663
+  ],
+  "document_id": 224553,
+  "filed_date": "2025-11-17",
+  "read": "2026-12-10"
+}

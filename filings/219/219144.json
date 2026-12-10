@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100202,
+      "bytes": 196364,
+      "fetched": "2026-12-10T08:00:04+00:00",
+      "name": "brantley_year_29.zip",
+      "sha256": "973b0aa714cc850101a6b9c085aa46e59acca704c07e795336b37c620cac230c",
+      "text": "not read yet: zip (1 read; 3 not read: 3 scanned PDF, OCR time used up)",
+      "text_file": "text/219/219144/100202.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219144/100202"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 219144,
+  "filed_date": "2024-06-24",
+  "read": "2026-12-10"
+}

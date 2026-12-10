@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106999,
+      "bytes": 439189,
+      "fetched": "2026-12-10T05:33:32+00:00",
+      "name": "amerimex_communications_corp__dba_safetynet_wire_contact_and_escalation_information_update.pdf",
+      "sha256": "5a70d7e857ba13d7f303095c04ed3713f192a3edba0c625e1f27ef6250e7e12a",
+      "text": "pdftotext",
+      "text_file": "text/225/225719/106999.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225719/106999"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225719,
+  "filed_date": "2026-03-06",
+  "read": "2026-12-10"
+}

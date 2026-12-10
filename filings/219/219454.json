@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100530,
+      "bytes": 210867,
+      "fetched": "2026-12-10T07:52:36+00:00",
+      "name": "55831 Canoochee EMC Order.docx",
+      "sha256": "7e05a8d10cec794cd520e5c320881fb04482cfd41b3ff682466c954d9530190b",
+      "text": "docx",
+      "text_file": "text/219/219454/100530.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219454/100530"
+    },
+    {
+      "attachment_id": 100531,
+      "bytes": 715252,
+      "fetched": "2026-12-10T07:52:38+00:00",
+      "name": "219454.pdf",
+      "sha256": "fb18b56fc05cd7c9eadfde92f298d0e4e4e3b1ddcc37821cf13e6898ca68c918",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219454/100531"
+    }
+  ],
+  "dockets": [
+    55831
+  ],
+  "document_id": 219454,
+  "filed_date": "2024-07-24",
+  "read": "2026-12-10"
+}

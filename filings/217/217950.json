@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99026,
+      "bytes": 2370669,
+      "fetched": "2026-12-10T08:25:07+00:00",
+      "name": "georgia_debt_financing_approval_application_for_open_fiber.zip",
+      "sha256": "e6fb5a806a4e1c54a5cb11ab54d7bfcd96c79ad4521cacc5cdee2dd60ced1eb5",
+      "text": "zip (4 read; 1 not read: 1 .pptx)",
+      "text_file": "text/217/217950/99026.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217950/99026"
+    }
+  ],
+  "dockets": [
+    55341
+  ],
+  "document_id": 217950,
+  "filed_date": "2024-03-13",
+  "read": "2026-12-10"
+}

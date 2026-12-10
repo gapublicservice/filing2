@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109749,
+      "bytes": 230992,
+      "fetched": "2026-12-10T04:26:30+00:00",
+      "name": "quincy_commlettrresdataincrease111626.pdf",
+      "sha256": "ff449dbd66fc4111e5e570faeb9423d6daaa6bdc6cb0b4009ad7e6ebfd06f703",
+      "text": "pdftotext",
+      "text_file": "text/228/228812/109749.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228812/109749"
+    }
+  ],
+  "dockets": [
+    75086
+  ],
+  "document_id": 228812,
+  "filed_date": "2026-09-17",
+  "read": "2026-12-10"
+}

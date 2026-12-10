@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100553,
+      "bytes": 1180306,
+      "fetched": "2026-12-10T07:51:59+00:00",
+      "name": "at_t_comsouth_telenet_termination_notice_-_local_services_july_2024_as_filed.pdf",
+      "sha256": "a7c955faf63adaffd0de9aaae450e29620af8979b97ae566e035adadf9cc584a",
+      "text": "pdftotext",
+      "text_file": "text/219/219479/100553.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219479/100553"
+    }
+  ],
+  "dockets": [
+    3,
+    24539
+  ],
+  "document_id": 219479,
+  "filed_date": "2024-07-26",
+  "read": "2026-12-10"
+}

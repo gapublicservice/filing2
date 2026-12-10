@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99108,
+      "bytes": 191397,
+      "fetched": "2026-12-10T08:22:35+00:00",
+      "name": "dkt_13518_flatbill_report_feb_2024.zip",
+      "sha256": "465948bd9b979560a106cdaf79edeb9f0ef33370043b801892642e8e079ddf64",
+      "text": "zip (3 read)",
+      "text_file": "text/218/218076/99108.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218076/99108"
+    }
+  ],
+  "dockets": [
+    13518
+  ],
+  "document_id": 218076,
+  "filed_date": "2024-03-22",
+  "read": "2026-12-10"
+}

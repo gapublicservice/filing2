@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98459,
+      "bytes": 476279,
+      "fetched": "2026-12-10T08:38:39+00:00",
+      "name": "cneg_ga_q4_23_involuntary_switching_report_public_as_filed.pdf",
+      "sha256": "54dd59f31f056817877987c39bbb153e0945d5729e75349385b202563f039682",
+      "text": "pdftotext",
+      "text_file": "text/217/217294/98459.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217294/98459"
+    }
+  ],
+  "dockets": [
+    25425
+  ],
+  "document_id": 217294,
+  "filed_date": "2024-02-01",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103653,
+      "bytes": 60928,
+      "fetched": "2026-12-10T06:43:44+00:00",
+      "name": "56196 AT&T Safety Valve 05-06-25.doc",
+      "sha256": "0f3be7a8e3275fa1164ca6571efc22a9a2957c7f9508be9a78110efe115c610b",
+      "text": "doc (antiword)",
+      "text_file": "text/222/222533/103653.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222533/103653"
+    },
+    {
+      "attachment_id": 103654,
+      "bytes": 356358,
+      "fetched": "2026-12-10T06:43:45+00:00",
+      "name": "222533.pdf",
+      "sha256": "1b9a847c5fe35982c8ab282b8e30bc9d158a33f2825c2706b62edd075d70bb3a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222533/103654"
+    }
+  ],
+  "dockets": [
+    56196
+  ],
+  "document_id": 222533,
+  "filed_date": "2025-05-06",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103230,
+      "bytes": 263663,
+      "fetched": "2026-12-10T06:53:22+00:00",
+      "name": "gpsc_-_custmer_service_contact_information_-_flint_2025.pdf",
+      "sha256": "14a040aec1826ae0fadad19519eddb9ea7afc0130393b76b394cb24b23a89cdc",
+      "text": "pdftotext",
+      "text_file": "text/222/222070/103230.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222070/103230"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222070,
+  "filed_date": "2025-03-28",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99089,
+      "bytes": 70144,
+      "fetched": "2026-12-10T08:22:59+00:00",
+      "name": "55621 Presto Wirless Corp 03-14-2024.doc",
+      "sha256": "a05bbf3acdc8de650405f5dba4b57bd42abe9f850735b5b82bafe73ffcc6beb7",
+      "text": "doc (antiword)",
+      "text_file": "text/218/218053/99089.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218053/99089"
+    },
+    {
+      "attachment_id": 99090,
+      "bytes": 2146626,
+      "fetched": "2026-12-10T08:23:01+00:00",
+      "name": "218053.pdf",
+      "sha256": "ebe5f9ddb4472329bb2e5c85f6bfb9bb8cc51d89539f1fda24e1fef64458cadb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218053/99090"
+    }
+  ],
+  "dockets": [
+    55621
+  ],
+  "document_id": 218053,
+  "filed_date": "2024-03-20",
+  "read": "2026-12-10"
+}

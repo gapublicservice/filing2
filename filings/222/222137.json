@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103303,
+      "bytes": 70656,
+      "fetched": "2026-12-10T06:51:39+00:00",
+      "name": "56142 U.S. TelePacific Corp 04-01-2025.doc",
+      "sha256": "c610d3226898a489eb40eefa748aac2db71be1b26a1348ef336905ebadba8947",
+      "text": "doc (antiword)",
+      "text_file": "text/222/222137/103303.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222137/103303"
+    },
+    {
+      "attachment_id": 103304,
+      "bytes": 1449893,
+      "fetched": "2026-12-10T06:51:40+00:00",
+      "name": "222137.pdf",
+      "sha256": "9e35343256b5626a35846df434ceb5e440f68c698235ddb8ec217f83742a2e99",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222137/103304"
+    }
+  ],
+  "dockets": [
+    56142
+  ],
+  "document_id": 222137,
+  "filed_date": "2025-04-01",
+  "read": "2026-12-10"
+}

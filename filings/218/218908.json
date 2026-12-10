@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99967,
+      "bytes": 610548,
+      "fetched": "2026-12-10T08:05:17+00:00",
+      "name": "DN37095-218908 JJ23-049 Unadilla Operator Qualification Inspect Filed 6-3-2024.pdf",
+      "sha256": "128ea9f850dee069e0112166b4f83de3091e75395f5af3d2c79438657a6c1459",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218908/99967"
+    }
+  ],
+  "dockets": [
+    37095
+  ],
+  "document_id": 218908,
+  "filed_date": "2024-06-03",
+  "read": "2026-12-10"
+}

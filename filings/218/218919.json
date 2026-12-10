@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99953,
+      "bytes": 528196,
+      "fetched": "2026-12-10T08:05:02+00:00",
+      "name": "DN37020-218919 JJ23-015 Albany Follow Up Inspect Filed 6-3-2024.pdf",
+      "sha256": "afabd0df0d00fceaf73287f532aa5a356ce83da334999e5192d082542ddd5a7e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218919/99953"
+    }
+  ],
+  "dockets": [
+    37020
+  ],
+  "document_id": 218919,
+  "filed_date": "2024-06-03",
+  "read": "2026-12-10"
+}

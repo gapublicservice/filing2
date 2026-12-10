@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103167,
+      "bytes": 213531,
+      "fetched": "2026-12-10T06:54:37+00:00",
+      "name": "Docket 44669 GCCN's Extension Order 3-18-25.docx",
+      "sha256": "13e7ac8e297ff9a5361020327e46b0f6b1646f43041e3ae94dfad5171127005f",
+      "text": "docx",
+      "text_file": "text/222/222013/103167.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222013/103167"
+    },
+    {
+      "attachment_id": 103168,
+      "bytes": 771838,
+      "fetched": "2026-12-10T06:54:39+00:00",
+      "name": "222013.pdf",
+      "sha256": "2406ea8426090edf1d6d1c6be161630b508b8bcd0389be5be242bea30e62d395",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222013/103168"
+    }
+  ],
+  "dockets": [
+    44669
+  ],
+  "document_id": 222013,
+  "filed_date": "2025-03-25",
+  "read": "2026-12-10"
+}

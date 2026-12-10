@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105860,
+      "bytes": 126156,
+      "fetched": "2026-12-10T05:58:20+00:00",
+      "name": "response_-_gpsc_noi_to_municipal_clec_dkt56628_2025-11-20.pdf",
+      "sha256": "fe66808cd891e0849cc044e1986f5fa18f7ed94e9922e3df0e764720e3bd8771",
+      "text": "pdftotext",
+      "text_file": "text/224/224601/105860.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224601/105860"
+    }
+  ],
+  "dockets": [
+    56628
+  ],
+  "document_id": 224601,
+  "filed_date": "2025-11-20",
+  "read": "2026-12-10"
+}

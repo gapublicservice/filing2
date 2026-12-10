@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107200,
+      "bytes": 865021,
+      "fetched": "2026-12-10T05:29:02+00:00",
+      "name": "planters_-_second_data_request_-_uaf_yr_31.zip",
+      "sha256": "244889b2d4461d0dbd86b7a439229ec6e3ea9fd1ea0c3bc9d5179d42247b2799",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225914/107200.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225914/107200"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 225914,
+  "filed_date": "2026-03-18",
+  "read": "2026-12-10"
+}

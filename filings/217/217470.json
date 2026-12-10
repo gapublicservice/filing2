@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98640,
+      "bytes": 500090,
+      "fetched": "2026-12-10T08:34:48+00:00",
+      "name": "DN37059-217470 DJ23-042 Hogansville NoViol Filed 2-13-2024.pdf",
+      "sha256": "491cb0e5dcf391bee886c85a401c05b335c3ef58e256e3d0bb02789ba761939e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217470/98640"
+    }
+  ],
+  "dockets": [
+    37059
+  ],
+  "document_id": 217470,
+  "filed_date": "2024-02-13",
+  "read": "2026-12-10"
+}

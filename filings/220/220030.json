@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101204,
+      "bytes": 11331773,
+      "fetched": "2026-12-10T07:38:05+00:00",
+      "name": "tpa_1200_ozora_rd_loganville.pdf",
+      "sha256": "0bb898da52459c9984465dffe48bf921c9d11d1f63467f9d16b495c96e786b33",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/220/220030/101204.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220030/101204"
+    }
+  ],
+  "dockets": [
+    55953
+  ],
+  "document_id": 220030,
+  "filed_date": "2024-09-26",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105547,
+      "bytes": 770123,
+      "fetched": "2026-12-10T06:06:08+00:00",
+      "name": "dish_wireless_llc_non-usage_report_q3_2025_public.zip",
+      "sha256": "8ca5f49e5fe855415101b6f4900c9b95517a74544b3a55f87827f93663d19b94",
+      "text": "zip (3 read)",
+      "text_file": "text/224/224266/105547.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224266/105547"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 224266,
+  "filed_date": "2025-10-16",
+  "read": "2026-12-10"
+}

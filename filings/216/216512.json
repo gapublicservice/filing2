@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97715,
+      "bytes": 207983,
+      "fetched": "2026-12-10T08:57:44+00:00",
+      "name": "55424 Coastal Electric Cooperative Order.docx",
+      "sha256": "00e87899390a23d9161506d28a2591b07aa96d32fa2282d78c1291c6ac4b4594",
+      "text": "docx",
+      "text_file": "text/216/216512/97715.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216512/97715"
+    },
+    {
+      "attachment_id": 97752,
+      "bytes": 821909,
+      "fetched": "2026-12-10T08:57:45+00:00",
+      "name": "216512f.pdf",
+      "sha256": "5f6cc4623ad555c0e38027186d0903ee0624315b9c192e638b7347e37f1cc9d3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216512/97752"
+    }
+  ],
+  "dockets": [
+    55424
+  ],
+  "document_id": 216512,
+  "filed_date": "2023-11-28",
+  "read": "2026-12-10"
+}

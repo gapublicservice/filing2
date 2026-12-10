@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98115,
+      "bytes": 605699,
+      "fetched": "2026-12-10T08:47:03+00:00",
+      "name": "gc_pivotal_llc_-_georgia_pro_forma_transfer_of_control_application.pdf",
+      "sha256": "71822b8e3325d02a75761fabdf2227efeb886c10ce02c69b7107adf4b5473db3",
+      "text": "pdftotext",
+      "text_file": "text/216/216893/98115.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216893/98115"
+    }
+  ],
+  "dockets": [
+    33605
+  ],
+  "document_id": 216893,
+  "filed_date": "2023-12-27",
+  "read": "2026-12-10"
+}

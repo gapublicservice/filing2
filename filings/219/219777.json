@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100928,
+      "bytes": 109081,
+      "fetched": "2026-12-10T07:44:47+00:00",
+      "name": "xcast_ga_psc_withdrawal_letter.pdf",
+      "sha256": "dafce02c883ad96a1ef7cdf58875d8c5eb8d3250723a4ae8e7d85dec8f2c5682",
+      "text": "pdftotext",
+      "text_file": "text/219/219777/100928.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219777/100928"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 219777,
+  "filed_date": "2024-08-28",
+  "read": "2026-12-10"
+}

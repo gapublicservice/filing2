@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101426,
+      "bytes": 41593,
+      "fetched": "2026-12-10T07:33:14+00:00",
+      "name": "14675 True 145th Set.docx",
+      "sha256": "3f1af66dae4f82220c996e4cde6079af72630588fc6417d9a91957924796eba4",
+      "text": "docx",
+      "text_file": "text/220/220236/101426.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220236/101426"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 220236,
+  "filed_date": "2024-10-22",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99471,
+      "bytes": 306181,
+      "fetched": "2026-12-10T08:16:29+00:00",
+      "name": "ga_officer_update_-_gme_stm.pdf",
+      "sha256": "b771d2e919b08d154c7feb1b8d41c3c5ac5f7b1c8b1b72e9de595d37c8f0923a",
+      "text": "pdftotext",
+      "text_file": "text/218/218392/99471.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218392/99471"
+    }
+  ],
+  "dockets": [
+    45199
+  ],
+  "document_id": 218392,
+  "filed_date": "2024-04-18",
+  "read": "2026-12-10"
+}

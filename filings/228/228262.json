@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109425,
+      "bytes": 5228078,
+      "fetched": "2026-12-10T04:41:14+00:00",
+      "name": "georgia_quarterly_update_2026_q2_-_final.zip",
+      "sha256": "b875a31a358deaba09bcbdb65ad8a8f66f8512715bb9058f8d566196c838a269",
+      "text": "zip (3 read)",
+      "text_file": "text/228/228262/109425.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228262/109425"
+    },
+    {
+      "attachment_id": 109432,
+      "bytes": 444520,
+      "fetched": "2026-12-10T04:41:15+00:00",
+      "name": "Transmittal Letter and Cert of Service GRAM .pdf",
+      "sha256": "1c4fbe23e2a2eef5c2a2a493548fdad1e811ea0f8c3573757f6416349f9d5241",
+      "text": "pdftotext",
+      "text_file": "text/228/228262/109432.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228262/109432"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 228262,
+  "filed_date": "2026-09-01",
+  "read": "2026-12-10"
+}

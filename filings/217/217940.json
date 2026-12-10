@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99016,
+      "bytes": 50626,
+      "fetched": "2026-12-10T08:25:19+00:00",
+      "name": "cces_customer-service-contact-information.docx",
+      "sha256": "2d4eb5cb7e4d9bc234adfd7cf401274436115afc06fb6d4666931b306f704116",
+      "text": "docx",
+      "text_file": "text/217/217940/99016.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217940/99016"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 217940,
+  "filed_date": "2024-03-12",
+  "read": "2026-12-10"
+}

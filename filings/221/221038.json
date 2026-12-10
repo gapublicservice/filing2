@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102220,
+      "bytes": 392531,
+      "fetched": "2026-12-10T07:12:50+00:00",
+      "name": "quantumshift_ga_family_violence_shelter_2025_notarized.pdf",
+      "sha256": "f484a13722aef410934bf9dfed1cb3623f602d84bc7a5ce2e43664716b13a54e",
+      "text": "pdftotext",
+      "text_file": "text/221/221038/102220.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221038/102220"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221038,
+  "filed_date": "2025-01-17",
+  "read": "2026-12-10"
+}

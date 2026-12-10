@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108133,
+      "bytes": 659228,
+      "fetched": "2026-12-10T05:11:12+00:00",
+      "name": "scana_response_in_opp__to_agls_mtd_dkt__56177.zip",
+      "sha256": "0612eabd803014a4643a101e257e032942723e71c1db7aef8afcd07ab9fd0f19",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/226/226800/108133.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226800/108133"
+    }
+  ],
+  "dockets": [
+    56177
+  ],
+  "document_id": 226800,
+  "filed_date": "2026-06-05",
+  "read": "2026-12-10"
+}

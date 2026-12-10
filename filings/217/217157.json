@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98354,
+      "bytes": 45268,
+      "fetched": "2026-12-10T08:41:46+00:00",
+      "name": "mcalister_letter_1-23-24.docx",
+      "sha256": "ea43ec1f1c05815d347815b9611d0c96ea556b7ea5d04e94fa0ef06e0154b99e",
+      "text": "docx",
+      "text_file": "text/217/217157/98354.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217157/98354"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217157,
+  "filed_date": "2024-01-24",
+  "read": "2026-12-10"
+}

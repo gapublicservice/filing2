@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99150,
+      "bytes": 394156,
+      "fetched": "2026-12-10T08:21:41+00:00",
+      "name": "ga-clec-application-notarized.pdf",
+      "sha256": "b3256ab5b890d0bce454e71d54b4c4c56ef1ade6200823b6e220b1ab2332c54b",
+      "text": "pdftotext",
+      "text_file": "text/218/218130/99150.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218130/99150"
+    }
+  ],
+  "dockets": [
+    55719
+  ],
+  "document_id": 218130,
+  "filed_date": "2024-03-27",
+  "read": "2026-12-10"
+}

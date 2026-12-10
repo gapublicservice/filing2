@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106650,
+      "bytes": 201573,
+      "fetched": "2026-12-10T05:40:36+00:00",
+      "name": "glenwood_georgia_30_day_voip_numbering_notice_to_state_commission.pdf",
+      "sha256": "2c553a62697858fd49c82b59c37633f0664e50817b18bb3dde3cb8cbdc09484b",
+      "text": "pdftotext",
+      "text_file": "text/225/225371/106650.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225371/106650"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 225371,
+  "filed_date": "2026-02-10",
+  "read": "2026-12-10"
+}

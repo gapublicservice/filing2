@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98970,
+      "bytes": 561052,
+      "fetched": "2026-12-10T08:28:19+00:00",
+      "name": "DN37035-217792 JH23-008 Claxton ContViol Filed 3-1-2024.pdf",
+      "sha256": "3abc9124f779976f2221e1e639102b0b7b69116ceded89bc53dab932d7303187",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217792/98970"
+    }
+  ],
+  "dockets": [
+    37035
+  ],
+  "document_id": 217792,
+  "filed_date": "2024-03-01",
+  "read": "2026-12-10"
+}

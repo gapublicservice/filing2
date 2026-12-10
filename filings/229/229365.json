@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110233,
+      "bytes": 207159,
+      "fetched": "2026-12-10T04:06:04+00:00",
+      "name": "57420 Excelsior EMC Order.docx",
+      "sha256": "a64be5c042550e2d64ed36716448791de4b0ee62cd414d7a4ced90dc6f92ec6d",
+      "text": "docx",
+      "text_file": "text/229/229365/110233.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229365/110233"
+    },
+    {
+      "attachment_id": 110234,
+      "bytes": 734794,
+      "fetched": "2026-12-10T04:06:08+00:00",
+      "name": "229365.pdf",
+      "sha256": "5de1c69e46d5ce989f4943e2b373924c545f8eaefa01ddd06f3fdd31fdbd104f",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "text/229/229365/110234.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229365/110234"
+    }
+  ],
+  "dockets": [
+    57420
+  ],
+  "document_id": 229365,
+  "filed_date": "2026-11-06",
+  "read": "2026-12-10"
+}

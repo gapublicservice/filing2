@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110277,
+      "bytes": 440562,
+      "fetched": "2026-12-10T04:08:49+00:00",
+      "name": "DN37073-229304-JJ25-025 Nashville DIMP insp filed 10-29-2026.pdf",
+      "sha256": "4062d20d40fa7839bfced52759c8ab8f7642dcbad23cc4f7a0fb971d03b277be",
+      "text": "ocr (tesseract; 7 pages)",
+      "text_file": "text/229/229304/110277.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229304/110277"
+    }
+  ],
+  "dockets": [
+    37073
+  ],
+  "document_id": 229304,
+  "filed_date": "2026-10-29",
+  "read": "2026-12-10"
+}

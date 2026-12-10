@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102099,
+      "bytes": 12370,
+      "fetched": "2026-12-10T07:15:40+00:00",
+      "name": "chickamauga_-_lifeline_semi-annual_subscriber_report (1).pdf",
+      "sha256": "44a765da12d0be2e685511f6e03851216ffd912907296ed5f6183aa3904e70dc",
+      "text": "pdftotext",
+      "text_file": "text/220/220918/102099.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220918/102099"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 220918,
+  "filed_date": "2025-01-09",
+  "read": "2026-12-10"
+}

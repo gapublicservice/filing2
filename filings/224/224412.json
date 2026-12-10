@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105695,
+      "bytes": 59392,
+      "fetched": "2026-12-10T06:02:35+00:00",
+      "name": "56625 MCC Telephony 11-04-2025.doc",
+      "sha256": "2e6d36d7a390501c2b32ae836674f8b197fd8bb120e46e500fb19744898f612e",
+      "text": "doc (antiword)",
+      "text_file": "text/224/224412/105695.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224412/105695"
+    },
+    {
+      "attachment_id": 105696,
+      "bytes": 492940,
+      "fetched": "2026-12-10T06:02:36+00:00",
+      "name": "224412.pdf",
+      "sha256": "e604111696f79d9e09bfdeb0594ac92e8d5d670631428ed7184415f281bb295b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224412/105696"
+    }
+  ],
+  "dockets": [
+    56625
+  ],
+  "document_id": 224412,
+  "filed_date": "2025-11-04",
+  "read": "2026-12-10"
+}

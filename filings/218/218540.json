@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99613,
+      "bytes": 473828,
+      "fetched": "2026-12-10T08:13:18+00:00",
+      "name": "responses_to_46th_set_of_drs.zip",
+      "sha256": "a620dcade5a0e32920f8c835d566b905f48e8a52e2a64db78f4eb5440ceb9688",
+      "text": "zip (4 read)",
+      "text_file": "text/218/218540/99613.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218540/99613"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 218540,
+  "filed_date": "2024-05-01",
+  "read": "2026-12-10"
+}

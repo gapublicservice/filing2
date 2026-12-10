@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108926,
+      "bytes": 9119281,
+      "fetched": "2026-12-10T04:52:35+00:00",
+      "name": "2025_all-source_supplemental_bess_3rd_quarterly_cm_report_pd.zip",
+      "sha256": "cd761bd44deed401e0ae5ae5f33ccc5733bce1b11e37e4253598c8e6263b3464",
+      "text": "zip (2 read)",
+      "text_file": "text/227/227604/108926.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227604/108926"
+    },
+    {
+      "attachment_id": 108929,
+      "bytes": 1259587,
+      "fetched": "2026-12-10T04:52:36+00:00",
+      "name": "2025 All-Source Supplemental BESS 3rd Quarterly CM Report_PD.pdf",
+      "sha256": "7a0d9cc1598f1bc1e2eaad42703f36a717b56ffffe750bf82131e46cc43e4825",
+      "text": "pdftotext",
+      "text_file": "text/227/227604/108929.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227604/108929"
+    }
+  ],
+  "dockets": [
+    56824
+  ],
+  "document_id": 227604,
+  "filed_date": "2026-08-14",
+  "read": "2026-12-10"
+}

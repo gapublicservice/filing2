@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99286,
+      "bytes": 216524,
+      "fetched": "2026-12-10T08:19:29+00:00",
+      "name": "DN 55356 Order Selecting Regulated Provider.docx",
+      "sha256": "a3d5d999ca927ea4c474927b770c69b24ced6e7f4ac37ef4ef64f62198f535e6",
+      "text": "docx",
+      "text_file": "text/218/218253/99286.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218253/99286"
+    },
+    {
+      "attachment_id": 99287,
+      "bytes": 1385665,
+      "fetched": "2026-12-10T08:19:30+00:00",
+      "name": "218253.pdf",
+      "sha256": "fa1ac775e762dd313a9df2f7544c7ba2c1f9f73cb8edafc1ec4d737eb73858af",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218253/99287"
+    }
+  ],
+  "dockets": [
+    55356
+  ],
+  "document_id": 218253,
+  "filed_date": "2024-04-04",
+  "read": "2026-12-10"
+}

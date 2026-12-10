@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106082,
+      "bytes": 19259,
+      "fetched": "2026-12-10T05:52:17+00:00",
+      "name": "town_square_usf_unclaimed_deposit_2025.zip",
+      "sha256": "2cefc4e6cced08afb57ecea17b21b8d811d3a3e55e640724b9c2a16968ea8dc8",
+      "text": "zip (2 read)",
+      "text_file": "text/224/224870/106082.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224870/106082"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 224870,
+  "filed_date": "2025-12-16",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97745,
+      "bytes": 548791,
+      "fetched": "2026-12-10T08:57:33+00:00",
+      "name": "response_to_staffs_21st_set_of_data_requests-public_disclosure.pdf",
+      "sha256": "6dcc06247d8726d47fe2a8c8be701ce1073152b2ce7dbfb6ab3096d828b67bc7",
+      "text": "pdftotext",
+      "text_file": "text/216/216518/97745.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216518/97745"
+    }
+  ],
+  "dockets": [
+    25471
+  ],
+  "document_id": 216518,
+  "filed_date": "2023-11-29",
+  "read": "2026-12-10"
+}

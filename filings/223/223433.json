@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104653,
+      "bytes": 441321,
+      "fetched": "2026-12-10T06:24:10+00:00",
+      "name": "psc_oper_resp_form_rs24-022_grantville_follow-up_0072225.pdf",
+      "sha256": "3d019514cccc03c71e3c2abed50bb8fd4991bbdf894113cfd09c84894ff354e1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223433/104653"
+    }
+  ],
+  "dockets": [
+    37055
+  ],
+  "document_id": 223433,
+  "filed_date": "2025-07-22",
+  "read": "2026-12-10"
+}

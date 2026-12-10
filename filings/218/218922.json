@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99958,
+      "bytes": 449537,
+      "fetched": "2026-12-10T08:04:59+00:00",
+      "name": "DN37020-218922 JJ23-016 Albany Inspection Rpt Filed 6-3-2024.pdf",
+      "sha256": "915624685c555c9bf1a196e0575ba1d014f6fe37215aaed8e493f9439d81fba1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218922/99958"
+    }
+  ],
+  "dockets": [
+    37020
+  ],
+  "document_id": 218922,
+  "filed_date": "2024-06-03",
+  "read": "2026-12-10"
+}

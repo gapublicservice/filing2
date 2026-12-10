@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103655,
+      "bytes": 210367,
+      "fetched": "2026-12-10T06:43:41+00:00",
+      "name": "26978 Network Innovations LLC dba Nitel 05-06-25.docx",
+      "sha256": "47e5d254a0ae0438ab7ff0d728f41a2a4cabb04649920f930a741bc97e825675",
+      "text": "docx",
+      "text_file": "text/222/222534/103655.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222534/103655"
+    },
+    {
+      "attachment_id": 103656,
+      "bytes": 661533,
+      "fetched": "2026-12-10T06:43:42+00:00",
+      "name": "222534.pdf",
+      "sha256": "02f5bf6c32a0446343763444cb8d052056b1fa46d14c666301ed38c5488d0a15",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222534/103656"
+    }
+  ],
+  "dockets": [
+    26978
+  ],
+  "document_id": 222534,
+  "filed_date": "2025-05-06",
+  "read": "2026-12-10"
+}

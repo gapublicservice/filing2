@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107088,
+      "bytes": 233459,
+      "fetched": "2026-12-10T05:31:40+00:00",
+      "name": "260312_vn_ltr_georgia_public_service_commission_-_usf.pdf",
+      "sha256": "2c529ea1487eef3708be80ed9b1d1d8ee0033924aba2729a0397247087d0ea14",
+      "text": "pdftotext",
+      "text_file": "text/225/225804/107088.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225804/107088"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225804,
+  "filed_date": "2026-03-12",
+  "read": "2026-12-10"
+}

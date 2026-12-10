@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100395,
+      "bytes": 94126,
+      "fetched": "2026-12-10T07:55:20+00:00",
+      "name": "dkt_55485_hourly_data_compliance_filing_7_11_24.zip",
+      "sha256": "6f9c1d410c61659202ef9b9d19901bd3e92810757d66edddcf1e61ccdee3873c",
+      "text": "zip (2 read)",
+      "text_file": "text/219/219342/100395.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219342/100395"
+    }
+  ],
+  "dockets": [
+    55485
+  ],
+  "document_id": 219342,
+  "filed_date": "2024-07-11",
+  "read": "2026-12-10"
+}

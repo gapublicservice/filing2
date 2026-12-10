@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107083,
+      "bytes": 202902,
+      "fetched": "2026-12-10T05:32:14+00:00",
+      "name": "georgia_30_day_voip_numbering_notice_to_state_commission (1).pdf",
+      "sha256": "67589fe8ea0150d012bff01c14c8df56ce7798003b87984dc77d126a812b721d",
+      "text": "pdftotext",
+      "text_file": "text/225/225780/107083.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225780/107083"
+    }
+  ],
+  "dockets": [
+    57003
+  ],
+  "document_id": 225780,
+  "filed_date": "2026-03-12",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108617,
+      "bytes": 55600,
+      "fetched": "2026-12-10T04:59:28+00:00",
+      "name": "56181 PIA Staff CARES 2023 RESERVE LIST Testimony - FINAL.docx",
+      "sha256": "51cb654fac7675511861401794b20311dd5f42e0cee1c7b598bb7c289fa2d70d",
+      "text": "docx",
+      "text_file": "text/227/227332/108617.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227332/108617"
+    },
+    {
+      "attachment_id": 108618,
+      "bytes": 1538638,
+      "fetched": "2026-12-10T04:59:30+00:00",
+      "name": "56181 PIA Staff -Testimony.pdf",
+      "sha256": "56a749d18d22a92b304952c4ea61a13aacb121a74e082cd8dcabe65798182351",
+      "text": "pdftotext",
+      "text_file": "text/227/227332/108618.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227332/108618"
+    }
+  ],
+  "dockets": [
+    56181
+  ],
+  "document_id": 227332,
+  "filed_date": "2026-07-24",
+  "read": "2026-12-10"
+}

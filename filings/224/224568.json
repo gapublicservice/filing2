@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105827,
+      "bytes": 225266,
+      "fetched": "2026-12-10T05:59:07+00:00",
+      "name": "stream_dn_15326_usf_annual_report_public_disclosure_2025.zip",
+      "sha256": "997ce8c85d8a886056e6713dec2a22301819cd430998b129b7ec44b2842d3631",
+      "text": "zip (2 read)",
+      "text_file": "text/224/224568/105827.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224568/105827"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 224568,
+  "filed_date": "2025-11-18",
+  "read": "2026-12-10"
+}

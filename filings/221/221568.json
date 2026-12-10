@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102701,
+      "bytes": 50072,
+      "fetched": "2026-12-10T07:03:22+00:00",
+      "name": "rate_schedule_dg-1_effective_march_2025.docx",
+      "sha256": "9b48e3504f843aff34e0a086439ea931c8c5192af34a0f7093fe848eccf3c02e",
+      "text": "docx",
+      "text_file": "text/221/221568/102701.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221568/102701"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 221568,
+  "filed_date": "2025-02-26",
+  "read": "2026-12-10"
+}

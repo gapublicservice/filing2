@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99244,
+      "bytes": 229844,
+      "fetched": "2026-12-10T08:20:06+00:00",
+      "name": "operator_response_form_-_js23-034_-_commerce_-_da.pdf",
+      "sha256": "3f2321ebf8dfb88e30a6945e54d0a494094c6056c2395d850c670f2aa9e01bf6",
+      "text": "pdftotext",
+      "text_file": "text/218/218217/99244.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218217/99244"
+    }
+  ],
+  "dockets": [
+    37038
+  ],
+  "document_id": 218217,
+  "filed_date": "2024-04-02",
+  "read": "2026-12-10"
+}

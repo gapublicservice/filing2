@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110149,
+      "bytes": 474897,
+      "fetched": "2026-12-10T04:12:51+00:00",
+      "name": "cpcn_-_gwinnett.zip",
+      "sha256": "ea1c8a2c6dd863079fda149de4958ffc3c0528d5816045fc27f70f51bd08f94d",
+      "text": "zip (3 read)",
+      "text_file": "text/229/229257/110149.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229257/110149"
+    }
+  ],
+  "dockets": [
+    29330,
+    30706
+  ],
+  "document_id": 229257,
+  "filed_date": "2026-10-23",
+  "read": "2026-12-10"
+}

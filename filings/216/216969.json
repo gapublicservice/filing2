@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98195,
+      "bytes": 24672214,
+      "fetched": "2026-12-10T08:45:05+00:00",
+      "name": "joint_consent_agreement_gwinnett_cwsp (1).zip",
+      "sha256": "dd03ae62b7663efc3e90ecfb55665e7e7374d0d2181af88f88b3226b9552dbee",
+      "text": "zip (5 read)",
+      "text_file": "text/216/216969/98195.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216969/98195"
+    }
+  ],
+  "dockets": [
+    29330,
+    30706
+  ],
+  "document_id": 216969,
+  "filed_date": "2024-01-08",
+  "read": "2026-12-10"
+}

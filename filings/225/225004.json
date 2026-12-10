@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106279,
+      "bytes": 320527,
+      "fetched": "2026-12-10T05:48:16+00:00",
+      "name": "LOA DN 3 01-06-26.pdf",
+      "sha256": "19663d7777ea12d823d7bae3cfacd609aef9a9cc673873d0039fc65abb7f3c22",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225004/106279"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 225004,
+  "filed_date": "2026-01-06",
+  "read": "2026-12-10"
+}

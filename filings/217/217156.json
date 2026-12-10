@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98353,
+      "bytes": 769699,
+      "fetched": "2026-12-10T08:41:48+00:00",
+      "name": "nextera_energy_services_georgia_llc_prefiled_testimony_certificate_application.pdf",
+      "sha256": "46ee7fcd1c3c80f118785c26da76d111ccb5eafd7fb492344a8c50a15c83e78a",
+      "text": "pdftotext",
+      "text_file": "text/217/217156/98353.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217156/98353"
+    }
+  ],
+  "dockets": [
+    55516
+  ],
+  "document_id": 217156,
+  "filed_date": "2024-01-23",
+  "read": "2026-12-10"
+}

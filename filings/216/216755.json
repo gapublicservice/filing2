@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97967,
+      "bytes": 505489,
+      "fetched": "2026-12-10T08:50:43+00:00",
+      "name": "glenwood_telephone_company_-_2023_uaf_application.zip",
+      "sha256": "4985d5c58d26957815cf73b35cc72777fb77d94fbd6da3f73d07b5be3e418e3f",
+      "text": "not read yet: zip (7 read; 1 not read: 1 scanned PDF, OCR time used up; 7 trade-secret-marked files skipped)",
+      "text_file": "text/216/216755/97967.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216755/97967"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 216755,
+  "filed_date": "2023-12-15",
+  "read": "2026-12-10"
+}

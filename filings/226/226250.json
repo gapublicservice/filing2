@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107565,
+      "bytes": 523114,
+      "fetched": "2026-12-10T05:22:39+00:00",
+      "name": "gas_south_motion_to_withdraw_intervention_for_axpo_us_llc.zip",
+      "sha256": "9eeff5d10907bf3818887491a3de501f9dfda3f4ed8762911414ee7218abe383",
+      "text": "zip (2 read)",
+      "text_file": "text/226/226250/107565.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226250/107565"
+    }
+  ],
+  "dockets": [
+    56293
+  ],
+  "document_id": 226250,
+  "filed_date": "2026-04-16",
+  "read": "2026-12-10"
+}

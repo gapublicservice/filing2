@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104011,
+      "bytes": 213585,
+      "fetched": "2026-12-10T06:37:16+00:00",
+      "name": "ICA order 56155.docx",
+      "sha256": "eae0292929acf6dadb5e9dc47e8cfdc540c43ee7863a295bc7e46d6030c3c40e",
+      "text": "docx",
+      "text_file": "text/222/222799/104011.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222799/104011"
+    }
+  ],
+  "dockets": [
+    56155
+  ],
+  "document_id": 222799,
+  "filed_date": "2025-05-27",
+  "read": "2026-12-10"
+}

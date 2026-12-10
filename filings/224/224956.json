@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106191,
+      "bytes": 87657,
+      "fetched": "2026-12-10T05:49:39+00:00",
+      "name": "docket_15527_annual_lost_gas_report_12302025.zip",
+      "sha256": "b051ac36f72eb4bba5ca0e33238beeac212bce7d099a00dedd8aab4467858d10",
+      "text": "zip (3 read)",
+      "text_file": "text/224/224956/106191.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224956/106191"
+    }
+  ],
+  "dockets": [
+    15527
+  ],
+  "document_id": 224956,
+  "filed_date": "2025-12-30",
+  "read": "2026-12-10"
+}

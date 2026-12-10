@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101205,
+      "bytes": 218782,
+      "fetched": "2026-12-10T07:38:00+00:00",
+      "name": "DN 55650 2024-2025 Liberty Gas Supply Plan Order.docx",
+      "sha256": "732556e60fd792c4abdb643105542edbfecd7ededbfe48ee3b16a31d702a0be6",
+      "text": "docx",
+      "text_file": "text/220/220031/101205.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220031/101205"
+    },
+    {
+      "attachment_id": 101214,
+      "bytes": 232260,
+      "fetched": "2026-12-10T07:38:02+00:00",
+      "name": "DN 55650 Exhibit A (Stip-1) Stipulation.pdf",
+      "sha256": "a9648c6797fe2790dec09f851fd0432666810541fd2532b59cc1f69d7c2b0e7e",
+      "text": "pdftotext",
+      "text_file": "text/220/220031/101214.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220031/101214"
+    },
+    {
+      "attachment_id": 101215,
+      "bytes": 3526547,
+      "fetched": "2026-12-10T07:38:04+00:00",
+      "name": "220031(f).pdf",
+      "sha256": "86e9d85fa0f5e5586263d6ead5afb880ab17899bc28d090933437579f3387ff8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220031/101215"
+    }
+  ],
+  "dockets": [
+    55650
+  ],
+  "document_id": 220031,
+  "filed_date": "2024-09-26",
+  "read": "2026-12-10"
+}

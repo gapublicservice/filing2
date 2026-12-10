@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102987,
+      "bytes": 194544,
+      "fetched": "2026-12-10T06:57:14+00:00",
+      "name": "amerimex_solutions_ga_contact_and_escalation_information_update.pdf",
+      "sha256": "97985e8c91206499d9efa9cd2dfaf7fb6ee411b614e56971d17420ee3ea19ceb",
+      "text": "pdftotext",
+      "text_file": "text/221/221863/102987.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221863/102987"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221863,
+  "filed_date": "2025-03-18",
+  "read": "2026-12-10"
+}

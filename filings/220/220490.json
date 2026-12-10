@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101674,
+      "bytes": 675387,
+      "fetched": "2026-12-10T07:26:00+00:00",
+      "name": "docket_43820_quarterly_srr_11212024.zip",
+      "sha256": "778cd3780791f8c958b3e354b4832d5600fea37a0441ea87d58194dfba3ee7f8",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/220/220490/101674.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220490/101674"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 220490,
+  "filed_date": "2024-11-21",
+  "read": "2026-12-10"
+}

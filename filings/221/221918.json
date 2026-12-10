@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103016,
+      "bytes": 448050,
+      "fetched": "2026-12-10T06:55:57+00:00",
+      "name": "velocity_fiber_llc_contact_and_escalation_information_update.pdf",
+      "sha256": "a0b74c165002a223d87f65e2c40adbda6a8c2877095af8e53ad3531ac30f5990",
+      "text": "pdftotext",
+      "text_file": "text/221/221918/103016.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221918/103016"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221918,
+  "filed_date": "2025-03-20",
+  "read": "2026-12-10"
+}

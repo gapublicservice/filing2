@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104822,
+      "bytes": 69632,
+      "fetched": "2026-12-10T06:21:23+00:00",
+      "name": "56279 Fiber AssetCo LLC 8-5-25.doc",
+      "sha256": "17902e84bb75d95dc14e1f9683fcde3e158e5f299090ac48c463f6ef214c11cc",
+      "text": "doc (antiword)",
+      "text_file": "text/223/223566/104822.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223566/104822"
+    },
+    {
+      "attachment_id": 104823,
+      "bytes": 1456457,
+      "fetched": "2026-12-10T06:21:25+00:00",
+      "name": "223566.pdf",
+      "sha256": "d1ef471d53c00b05d321f660453c67f2f5e153e647ce8d6e1f722600ccdd8bc3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223566/104823"
+    }
+  ],
+  "dockets": [
+    56279
+  ],
+  "document_id": 223566,
+  "filed_date": "2025-08-06",
+  "read": "2026-12-10"
+}

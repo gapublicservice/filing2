@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100387,
+      "bytes": 265075,
+      "fetched": "2026-12-10T07:55:34+00:00",
+      "name": "ellijay_telephone_company-docket_36946-u-lifeline_subscribers_by_criterion_as_of_06_30_24.pdf",
+      "sha256": "fd6c674171a41a54d06b858be892b2ae460e28c15546943fbbb3120962999032",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219332/100387"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219332,
+  "filed_date": "2024-07-10",
+  "read": "2026-12-10"
+}

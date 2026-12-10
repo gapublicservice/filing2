@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108963,
+      "bytes": 90276,
+      "fetched": "2026-12-10T04:51:04+00:00",
+      "name": "public_dislcosure_-_scana_-_dn_55356_-_p_16_3_-_2nd_qtr_2026_report.zip",
+      "sha256": "01fd4bdf2985b6b2e7dda0dafd08cf28f446d9fe009e7ec8fa2174af6ae33c65",
+      "text": "zip (2 read; 2 trade-secret-marked files skipped)",
+      "text_file": "text/227/227634/108963.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227634/108963"
+    },
+    {
+      "attachment_id": 108967,
+      "bytes": 58332,
+      "fetched": "2026-12-10T04:51:06+00:00",
+      "name": "Filing Letter - SCANA - DN 55356 - P 16.3 - 2nd Qtr 2026 Report.DOCX",
+      "sha256": "8e3464a8073e267da84ebc78cff99d6afe2f16c36f6d1b2f775cc65dc82efa6b",
+      "text": "docx",
+      "text_file": "text/227/227634/108967.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227634/108967"
+    },
+    {
+      "attachment_id": 108968,
+      "bytes": 60640,
+      "fetched": "2026-12-10T04:51:07+00:00",
+      "name": "Filing Letter - SCANA - DN 55356 - P 16.3 - 2nd Qtr 2026 Report.pdf",
+      "sha256": "cac9f865e3963ef6f90553e2c2e478457ab9bfc7d3c8a9ebeadef802734bba6a",
+      "text": "pdftotext",
+      "text_file": "text/227/227634/108968.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227634/108968"
+    }
+  ],
+  "dockets": [
+    55356
+  ],
+  "document_id": 227634,
+  "filed_date": "2026-08-14",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103651,
+      "bytes": 596144,
+      "fetched": "2026-12-10T06:45:29+00:00",
+      "name": "DN37023-222439 DL24-031 Ashurn Public Awareness Insp Filed 5-1-2025.pdf",
+      "sha256": "c00a8757172a2fc01c4997e68f265016a66702623288428ca8ebe6eb4eeefe6e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222439/103651"
+    }
+  ],
+  "dockets": [
+    37023
+  ],
+  "document_id": 222439,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

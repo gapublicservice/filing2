@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108484,
+      "bytes": 825664,
+      "fetched": "2026-12-10T05:01:11+00:00",
+      "name": "ga_conexon_connect_llc_annual_usf_certification_20260714.pdf",
+      "sha256": "3ac903d3a282f91bc461f748cdf1ad27e9bfb4d07976e41e553d634c9fd0b06f",
+      "text": "pdftotext",
+      "text_file": "text/227/227238/108484.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227238/108484"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 227238,
+  "filed_date": "2026-07-14",
+  "read": "2026-12-10"
+}

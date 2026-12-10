@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104329,
+      "bytes": 202463,
+      "fetched": "2026-12-10T06:31:47+00:00",
+      "name": "dkt_56181_errata_to_cares_2023_us_rfp_certification_application.zip",
+      "sha256": "3caa381ac3746768c8a89ee50e7840dfa1f02b5b8a7af8f03925b5524b17bd2e",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/223/223074/104329.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223074/104329"
+    }
+  ],
+  "dockets": [
+    56181
+  ],
+  "document_id": 223074,
+  "filed_date": "2025-06-20",
+  "read": "2026-12-10"
+}

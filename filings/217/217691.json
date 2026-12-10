@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98829,
+      "bytes": 62743,
+      "fetched": "2026-12-10T08:30:32+00:00",
+      "name": "pinegate_claxton_reply_brief_final2.zip",
+      "sha256": "b73f8ef8e23d50419d264bc205494a99edb4fca8f3e49a9a5b1883642d47a505",
+      "text": "zip (2 read)",
+      "text_file": "text/217/217691/98829.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217691/98829"
+    }
+  ],
+  "dockets": [
+    4822
+  ],
+  "document_id": 217691,
+  "filed_date": "2024-02-23",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104595,
+      "bytes": 60416,
+      "fetched": "2026-12-10T06:25:44+00:00",
+      "name": "56264 Cherry Technologies Inc 07-15-25.doc",
+      "sha256": "72729703d12df0a609c74b239d571b197d8520bdfeaf2305e40a66ebc9f6a972",
+      "text": "doc (antiword)",
+      "text_file": "text/223/223365/104595.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223365/104595"
+    },
+    {
+      "attachment_id": 104596,
+      "bytes": 607103,
+      "fetched": "2026-12-10T06:25:45+00:00",
+      "name": "223365.pdf",
+      "sha256": "70ae8de0a4b8f356c87947ad8ffb0b88cd7a3ad0e354f9316d5c00e946f2d962",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223365/104596"
+    }
+  ],
+  "dockets": [
+    56264
+  ],
+  "document_id": 223365,
+  "filed_date": "2025-07-15",
+  "read": "2026-12-10"
+}

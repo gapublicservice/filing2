@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107202,
+      "bytes": 569732,
+      "fetched": "2026-12-10T05:28:59+00:00",
+      "name": "trenton_-_second_data_request_-_uaf_yr_31.zip",
+      "sha256": "b8cd51f0a612c06ced548f02c5f02d1984098fec91388509a7274e0be999f5d8",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225916/107202.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225916/107202"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 225916,
+  "filed_date": "2026-03-18",
+  "read": "2026-12-10"
+}

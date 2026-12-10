@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103835,
+      "bytes": 284880,
+      "fetched": "2026-12-10T06:40:55+00:00",
+      "name": "agl_quarterly_damage_billing_report_05152025.zip",
+      "sha256": "8bbe214d2690bb608ead5f152952ea3aa0572b02be3a600dddfd796a0cac01fa",
+      "text": "zip (3 read)",
+      "text_file": "text/222/222660/103835.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222660/103835"
+    }
+  ],
+  "dockets": [
+    2
+  ],
+  "document_id": 222660,
+  "filed_date": "2025-05-15",
+  "read": "2026-12-10"
+}

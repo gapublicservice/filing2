@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102296,
+      "bytes": 531667,
+      "fetched": "2026-12-10T07:11:11+00:00",
+      "name": "broadriver_ga_family_violence_shelter_2025_notarized.pdf",
+      "sha256": "5aa730240db48a154139b7f4b79c67117c552c01158d78d23cf7bfac9b9b0ee1",
+      "text": "pdftotext",
+      "text_file": "text/221/221115/102296.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221115/102296"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221115,
+  "filed_date": "2025-01-24",
+  "read": "2026-12-10"
+}

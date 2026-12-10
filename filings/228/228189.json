@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109325,
+      "bytes": 934558,
+      "fetched": "2026-12-10T04:43:54+00:00",
+      "name": "att_ky_and_wide_voice_filed.pdf",
+      "sha256": "b8eaf2201536487c17c7cc645f68c48a0dd8436cc4f54ff6d680e30eecb4442f",
+      "text": "pdftotext",
+      "text_file": "text/228/228189/109325.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228189/109325"
+    }
+  ],
+  "dockets": [
+    56934
+  ],
+  "document_id": 228189,
+  "filed_date": "2026-08-28",
+  "read": "2026-12-10"
+}

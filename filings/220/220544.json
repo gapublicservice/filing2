@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101731,
+      "bytes": 562898,
+      "fetched": "2026-12-10T07:25:01+00:00",
+      "name": "fiberlight_llc_georgia_financing_application.pdf",
+      "sha256": "4f5ceae9b74dbb44a123a50e8b14d4f3e96d9435ea6239480afad0fd75744444",
+      "text": "pdftotext",
+      "text_file": "text/220/220544/101731.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220544/101731"
+    }
+  ],
+  "dockets": [
+    21207
+  ],
+  "document_id": 220544,
+  "filed_date": "2024-11-27",
+  "read": "2026-12-10"
+}

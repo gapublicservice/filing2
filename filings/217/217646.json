@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98784,
+      "bytes": 471639,
+      "fetched": "2026-12-10T08:31:43+00:00",
+      "name": "supplemental_response_to_staffs_21st_set_of_data_requests_fireside_acquisition_-public.pdf",
+      "sha256": "ee614ad009db022666879a8bbbd49766b9147acfc54371f1861c1143058df58f",
+      "text": "pdftotext",
+      "text_file": "text/217/217646/98784.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217646/98784"
+    }
+  ],
+  "dockets": [
+    25471
+  ],
+  "document_id": 217646,
+  "filed_date": "2024-02-20",
+  "read": "2026-12-10"
+}

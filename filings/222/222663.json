@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103838,
+      "bytes": 499008,
+      "fetched": "2026-12-10T06:40:51+00:00",
+      "name": "dkt_56143_bess_constr_mon_report_q1_2025_pd.zip",
+      "sha256": "1fdd57dcb53c9718f51ff94429cf6745fcc509bafb760464ec320fac0a714689",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/222/222663/103838.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222663/103838"
+    }
+  ],
+  "dockets": [
+    56143
+  ],
+  "document_id": 222663,
+  "filed_date": "2025-05-15",
+  "read": "2026-12-10"
+}

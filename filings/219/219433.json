@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100490,
+      "bytes": 204331,
+      "fetched": "2026-12-10T07:53:09+00:00",
+      "name": "dkt_13518_flatbill_report_may_2024_-_errata_filing.zip",
+      "sha256": "7a6bb6557ff4d9b567d7fdad58fd6e8b2d032e34a4b8826bc8e2604ce28fa265",
+      "text": "zip (3 read; 1 not read: 1 BadZipFile)",
+      "text_file": "text/219/219433/100490.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219433/100490"
+    }
+  ],
+  "dockets": [
+    13518
+  ],
+  "document_id": 219433,
+  "filed_date": "2024-07-22",
+  "read": "2026-12-10"
+}

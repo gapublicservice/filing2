@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104677,
+      "bytes": 960520,
+      "fetched": "2026-12-10T06:23:36+00:00",
+      "name": "tri-party_agreement_-_southwire_rod_mill_site_-_carrollton.pdf",
+      "sha256": "acc3f4894afee3d4b05af73b34c70bc9fd1fc3be43d4259646f2da63f6c29d3c",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/223/223453/104677.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223453/104677"
+    }
+  ],
+  "dockets": [
+    56312
+  ],
+  "document_id": 223453,
+  "filed_date": "2025-07-24",
+  "read": "2026-12-10"
+}

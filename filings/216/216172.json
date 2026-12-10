@@ -1,0 +1,87 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97398,
+      "bytes": 205915,
+      "fetched": "2026-12-10T09:05:03+00:00",
+      "name": "29849. Application Units 3&4 Cover Ltr. 29VCM.docx",
+      "sha256": "f7399d2b7bb3be119296ea58f043e600e53bfd0c9b5cbb7c10205dd7f24ba7d0",
+      "text": "docx",
+      "text_file": "text/216/216172/97398.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216172/97398"
+    },
+    {
+      "attachment_id": 97399,
+      "bytes": 111442,
+      "fetched": "2026-12-10T09:05:05+00:00",
+      "name": "29849. Roetger-Jacobs Testimony -Application Units.docx",
+      "sha256": "0874a7303805a9fd8dadb87c11b5f75c7ca5e245db7ac86d75768a572a0a2412",
+      "text": "docx",
+      "text_file": "text/216/216172/97399.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216172/97399"
+    },
+    {
+      "attachment_id": 97400,
+      "bytes": 39373,
+      "fetched": "2026-12-10T09:05:07+00:00",
+      "name": "29849. COS Prudence 29VCM.docx",
+      "sha256": "ef66a894acaaa5cd255c385ad59af043a90c8c55892d44d1523a8d5f93a97b49",
+      "text": "docx",
+      "text_file": "text/216/216172/97400.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216172/97400"
+    },
+    {
+      "attachment_id": 97401,
+      "bytes": 82832,
+      "fetched": "2026-12-10T09:05:08+00:00",
+      "name": "29849. D. Grace Testimony -Application Units 3&4.docx",
+      "sha256": "3b489fbcb04bd259a271eb42b2f77bafac2094c00d3dcd41aa1f0153ef893c6d",
+      "text": "docx",
+      "text_file": "text/216/216172/97401.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216172/97401"
+    },
+    {
+      "attachment_id": 97402,
+      "bytes": 251244,
+      "fetched": "2026-12-10T09:05:10+00:00",
+      "name": "29849. D. Grace Report -Application Units 3&4 -PD.docx",
+      "sha256": "8b161863cb67ce838ea66b5ce5413fb8cb1a755f4b898acf87db68e16b84db82",
+      "text": "docx",
+      "text_file": "text/216/216172/97402.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216172/97402"
+    },
+    {
+      "attachment_id": 97408,
+      "bytes": 457058,
+      "fetched": "2026-12-10T09:05:11+00:00",
+      "name": "29849. JKA Report -Application Units 3&4.docx",
+      "sha256": "3680d6f16776d5a8ae606393c83b9ae3f9f3c3d8501c28ace6e941d69d45fc78",
+      "text": "docx",
+      "text_file": "text/216/216172/97408.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216172/97408"
+    },
+    {
+      "attachment_id": 97409,
+      "bytes": 171262,
+      "fetched": "2026-12-10T09:05:13+00:00",
+      "name": "29849. JKA Testimony -Application Units 3&4.docx",
+      "sha256": "a380d894d8fe737991c47e6acd45299585cac47f7b613f7c469c496569126e83",
+      "text": "docx",
+      "text_file": "text/216/216172/97409.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216172/97409"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 216172,
+  "filed_date": "2023-10-27",
+  "read": "2026-12-10"
+}

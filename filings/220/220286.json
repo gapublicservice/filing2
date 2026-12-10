@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101452,
+      "bytes": 1998327,
+      "fetched": "2026-12-10T07:32:15+00:00",
+      "name": "gpc_2023_dg_rfp_final_filing_and_request_for_additional_sum_docket_44942.zip",
+      "sha256": "efa7b7a7ef861e8b9b924f78db6fb87a2a693b515c9845e6e79aa7d47d232617",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/220/220286/101452.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220286/101452"
+    }
+  ],
+  "dockets": [
+    44942
+  ],
+  "document_id": 220286,
+  "filed_date": "2024-10-28",
+  "read": "2026-12-10"
+}

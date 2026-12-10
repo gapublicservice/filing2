@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107188,
+      "bytes": 565085,
+      "fetched": "2026-12-10T05:29:20+00:00",
+      "name": "alma_-_staffs_second_data_request-_uaf_yr_31.zip",
+      "sha256": "1f3ac198e27b13e8235a5f70192896c3f49c0550b5bb978a974121b81e4643eb",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225902/107188.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225902/107188"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 225902,
+  "filed_date": "2026-03-18",
+  "read": "2026-12-10"
+}

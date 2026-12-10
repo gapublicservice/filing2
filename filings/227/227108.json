@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108391,
+      "bytes": 186354,
+      "fetched": "2026-12-10T05:03:59+00:00",
+      "name": "uniti_semi_annual_lifeline_report_june_30_2026_public_copy.pdf",
+      "sha256": "cc1b142037c1aa8cba686a69ba2b0e15cac55daac311958576b52ba4ad8f725d",
+      "text": "pdftotext",
+      "text_file": "text/227/227108/108391.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227108/108391"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 227108,
+  "filed_date": "2026-07-06",
+  "read": "2026-12-10"
+}

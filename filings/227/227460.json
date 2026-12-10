@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108732,
+      "bytes": 38831,
+      "fetched": "2026-12-10T04:56:34+00:00",
+      "name": "CARES 2023 Supplemental Certification - Notice of No Rebuttal Testimony.pdf",
+      "sha256": "4d15a12a3b5b815c21fa2333b977c21ce5627084f370d4377d81b634599453e3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227460/108732"
+    },
+    {
+      "attachment_id": 108733,
+      "bytes": 169842,
+      "fetched": "2026-12-10T04:56:36+00:00",
+      "name": "CARES 2023 Supplemental Certification - Notice of No Rebuttal Testimony.docx",
+      "sha256": "ba7de487b688ddfac89190e3b93bc260e2eec24b688c82106af2b68893b2c9a0",
+      "text": "docx",
+      "text_file": "text/227/227460/108733.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227460/108733"
+    }
+  ],
+  "dockets": [
+    56181
+  ],
+  "document_id": 227460,
+  "filed_date": "2026-08-04",
+  "read": "2026-12-10"
+}

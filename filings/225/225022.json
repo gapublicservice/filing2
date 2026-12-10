@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106299,
+      "bytes": 1389012,
+      "fetched": "2026-12-10T05:47:43+00:00",
+      "name": "calltower-court_square_-_ga_application_-_1_7_2026_-_public_disclosure_document.pdf",
+      "sha256": "d3a21fa84f1a6fcc1e723d9b5a98f90df7388077d3ad5996427f994f91146d3f",
+      "text": "pdftotext",
+      "text_file": "text/225/225022/106299.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225022/106299"
+    }
+  ],
+  "dockets": [
+    56102
+  ],
+  "document_id": 225022,
+  "filed_date": "2026-01-08",
+  "read": "2026-12-10"
+}

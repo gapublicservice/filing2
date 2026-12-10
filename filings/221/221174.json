@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102345,
+      "bytes": 986982,
+      "fetched": "2026-12-10T07:10:02+00:00",
+      "name": "brantley_telephone_company_family_violence_shelter_affidavit_2025.zip",
+      "sha256": "fc0d1af2ab45198f4d9ed49d054b8314da2d6f411f57fbb11029de57e2b29a97",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/221/221174/102345.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221174/102345"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221174,
+  "filed_date": "2025-01-29",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108619,
+      "bytes": 54143,
+      "fetched": "2026-12-10T04:59:25+00:00",
+      "name": "57154 PIA Staff CARES 2025 Certification Testimony - FINAL.docx",
+      "sha256": "20d4bfb59e45d13607d374fdfcac5185c19bee4dde135485f7cfab4c50b8bdba",
+      "text": "docx",
+      "text_file": "text/227/227333/108619.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227333/108619"
+    },
+    {
+      "attachment_id": 108620,
+      "bytes": 1541913,
+      "fetched": "2026-12-10T04:59:27+00:00",
+      "name": "57154 PIA Staff -Testimony.pdf",
+      "sha256": "ce657ce47d3a267d5ffdbb418bd91085cc26e62aca26866028abff4f73d7ae8f",
+      "text": "pdftotext",
+      "text_file": "text/227/227333/108620.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227333/108620"
+    }
+  ],
+  "dockets": [
+    57154
+  ],
+  "document_id": 227333,
+  "filed_date": "2026-07-24",
+  "read": "2026-12-10"
+}

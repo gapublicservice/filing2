@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100318,
+      "bytes": 179084,
+      "fetched": "2026-12-10T07:56:55+00:00",
+      "name": "ga_state_notice_05_24.pdf",
+      "sha256": "80739111fe900abfdbfff371c66038d7f8ece19cfb592b29a007b763b2f594e0",
+      "text": "pdftotext",
+      "text_file": "text/219/219272/100318.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219272/100318"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 219272,
+  "filed_date": "2024-07-08",
+  "read": "2026-12-10"
+}

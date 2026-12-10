@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100986,
+      "bytes": 345699,
+      "fetched": "2026-12-10T07:43:09+00:00",
+      "name": "pd_response_to_staffs_16th_drs.zip",
+      "sha256": "2341c41afe815d9f117c3d1ecf7d8af837008fe8cd0a0541c58fa4e45ed1bc59",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/219/219822/100986.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219822/100986"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 219822,
+  "filed_date": "2024-09-04",
+  "read": "2026-12-10"
+}

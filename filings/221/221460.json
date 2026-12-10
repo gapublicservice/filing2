@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102575,
+      "bytes": 566077,
+      "fetched": "2026-12-10T07:05:34+00:00",
+      "name": "dkt_55931_yates_units_8-10_1st_semi_annual_construction_monitoring_report_pd.zip",
+      "sha256": "630d8a97fd51f42ec90a5aaca4d55eb253a504d419fab6e6238bd356d383c1e3",
+      "text": "zip (1 read)",
+      "text_file": "text/221/221460/102575.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221460/102575"
+    }
+  ],
+  "dockets": [
+    55931
+  ],
+  "document_id": 221460,
+  "filed_date": "2025-02-14",
+  "read": "2026-12-10"
+}

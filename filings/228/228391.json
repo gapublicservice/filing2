@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109646,
+      "bytes": 268236,
+      "fetched": "2026-12-10T04:31:06+00:00",
+      "name": "dkt_11941_stf-pia-1.zip",
+      "sha256": "89e8566aa8b03ee70dba01fa2f9c926e3c35a07dd6e5abab535a8e5b5c9c4d4a",
+      "text": "zip (10 read)",
+      "text_file": "text/228/228391/109646.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228391/109646"
+    },
+    {
+      "attachment_id": 109649,
+      "bytes": 40639,
+      "fetched": "2026-12-10T04:31:07+00:00",
+      "name": "STF-PIA-1 Verification - Grubb (11941).pdf",
+      "sha256": "5373bd0a5b8495492dbcaaffc64fc8662a7e2bbf01b2fe7404ba37b06fefbc13",
+      "text": "ocr (tesseract; 1 pages), after pdftotext found little text",
+      "text_file": "text/228/228391/109649.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228391/109649"
+    }
+  ],
+  "dockets": [
+    11941
+  ],
+  "document_id": 228391,
+  "filed_date": "2026-09-11",
+  "read": "2026-12-10"
+}

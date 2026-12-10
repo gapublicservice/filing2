@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101804,
+      "bytes": 156859,
+      "fetched": "2026-12-10T07:23:13+00:00",
+      "name": "ga36946assurance3qnonusagerpt120424.pdf",
+      "sha256": "fe4c89d25cb2b9f722e3cf5111361d1b52ba82ae4da9201d38bb643b6776c1f3",
+      "text": "pdftotext",
+      "text_file": "text/220/220614/101804.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220614/101804"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 220614,
+  "filed_date": "2024-12-04",
+  "read": "2026-12-10"
+}

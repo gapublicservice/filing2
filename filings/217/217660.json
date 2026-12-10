@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98804,
+      "bytes": 206027,
+      "fetched": "2026-12-10T08:31:11+00:00",
+      "name": "ga_ixc_efiling_2_21_24.pdf",
+      "sha256": "2a3b7ae3b18a47a82a5c42f97dd4edc010010ef27b106fe5b1c133a88a3d2602",
+      "text": "pdftotext",
+      "text_file": "text/217/217660/98804.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217660/98804"
+    }
+  ],
+  "dockets": [
+    55622
+  ],
+  "document_id": 217660,
+  "filed_date": "2024-02-21",
+  "read": "2026-12-10"
+}

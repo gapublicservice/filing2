@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101845,
+      "bytes": 212668,
+      "fetched": "2026-12-10T07:21:51+00:00",
+      "name": "DN 42315.AGL 2024 GRAM -12.12.2024.docx",
+      "sha256": "84b91633733bf5f581f4310b800ae7779e3b54df4f98c3c5fb032f2b9261cf67",
+      "text": "docx",
+      "text_file": "text/220/220673/101845.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220673/101845"
+    },
+    {
+      "attachment_id": 101846,
+      "bytes": 5050280,
+      "fetched": "2026-12-10T07:21:52+00:00",
+      "name": "220673.pdf",
+      "sha256": "8a27b2aba2db86ce0b7471b7d8fe05dc14dd25ec0ec7b0d2e683f8d9a3bc1eda",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220673/101846"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 220673,
+  "filed_date": "2024-12-12",
+  "read": "2026-12-10"
+}

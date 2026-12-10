@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108310,
+      "bytes": 5494690,
+      "fetched": "2026-12-10T05:07:03+00:00",
+      "name": "voyant_solutions_ga_ixc_application_6-24-2026.pdf",
+      "sha256": "ef417f37346f66b3e852aece4ab4bf124d574c469f337a964a65180b6ba36601",
+      "text": "pdftotext",
+      "text_file": "text/226/226980/108310.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226980/108310"
+    }
+  ],
+  "dockets": [
+    57217
+  ],
+  "document_id": 226980,
+  "filed_date": "2026-06-24",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109085,
+      "bytes": 173635,
+      "fetched": "2026-12-10T04:48:34+00:00",
+      "name": "Floyd County CWSP Filing_Cover Letter.docx",
+      "sha256": "f3c22e18de5129624d11b0a22e1d9d61e1f6a3d707d10386a46ac5cb71b3fb45",
+      "text": "docx",
+      "text_file": "text/227/227814/109085.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227814/109085"
+    },
+    {
+      "attachment_id": 109086,
+      "bytes": 231960,
+      "fetched": "2026-12-10T04:48:36+00:00",
+      "name": "Floyd County CWSP Filing_Cover Letter.pdf",
+      "sha256": "214f0dcb901cd7912f1142589e9e869fe46936c6cd652cf335ff50db0b480a5a",
+      "text": "pdftotext",
+      "text_file": "text/227/227814/109086.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227814/109086"
+    }
+  ],
+  "dockets": [
+    29327
+  ],
+  "document_id": 227814,
+  "filed_date": "2026-08-18",
+  "read": "2026-12-10"
+}

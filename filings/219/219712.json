@@ -1,0 +1,35 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100813,
+      "bytes": 211718,
+      "fetched": "2026-12-10T07:46:31+00:00",
+      "name": "CEI EMC Order.docx",
+      "sha256": "bbafb04da6c484c35ab3a0e2a44ddf46aa746cefca053971fdf7b14ae35288c3",
+      "text": "docx",
+      "text_file": "text/219/219712/100813.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219712/100813"
+    },
+    {
+      "attachment_id": 100814,
+      "bytes": 1035809,
+      "fetched": "2026-12-10T07:46:33+00:00",
+      "name": "219712.pdf",
+      "sha256": "d08bb49f9e9b0a70b9ffa597f131dcb91fe54f8c8e6de7cba76da269ffd0856e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219712/100814"
+    }
+  ],
+  "dockets": [
+    55861,
+    55862,
+    55863,
+    55864,
+    55865
+  ],
+  "document_id": 219712,
+  "filed_date": "2024-08-20",
+  "read": "2026-12-10"
+}

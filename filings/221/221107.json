@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102288,
+      "bytes": 897293,
+      "fetched": "2026-12-10T07:11:20+00:00",
+      "name": "gas_south_answers_to_staffs_110th_set_of_data_requests.zip",
+      "sha256": "f34750909cac5a706ed2d21e8e9206d3cb410923559be5b5283ef013ded73842",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/221/221107/102288.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221107/102288"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 221107,
+  "filed_date": "2025-01-23",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98297,
+      "bytes": 122939,
+      "fetched": "2026-12-10T08:42:53+00:00",
+      "name": "southern_communications_services_inc__dba_southern_linc_-_semi-annual_lifeline_report_1_16_24.pdf",
+      "sha256": "c4f05ea585b3df7d024e991e8ce0e2da85f093791e09d381c38c50c718cc6fd9",
+      "text": "pdftotext",
+      "text_file": "text/217/217084/98297.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217084/98297"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217084,
+  "filed_date": "2024-01-16",
+  "read": "2026-12-10"
+}

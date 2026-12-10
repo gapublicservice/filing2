@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107984,
+      "bytes": 472759,
+      "fetched": "2026-12-10T05:12:59+00:00",
+      "name": "hart_year_31_final_public.zip",
+      "sha256": "73df0dc7e60f14beb640074a5637ece7ad72fd819914a62923d361a91c00fd8c",
+      "text": "not read yet: zip (1 read; 3 not read: 3 scanned PDF, OCR time used up)",
+      "text_file": "text/226/226730/107984.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226730/107984"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 226730,
+  "filed_date": "2026-05-27",
+  "read": "2026-12-10"
+}

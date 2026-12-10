@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110064,
+      "bytes": 126138,
+      "fetched": "2026-12-10T04:15:30+00:00",
+      "name": "october_deregulated_public_disclosure.zip",
+      "sha256": "4f13d0ecb6739ffea12cd2293e8a4b6328fad1f43d6b23912897c95d459e936a",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/229/229149/110064.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229149/110064"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 229149,
+  "filed_date": "2026-10-15",
+  "read": "2026-12-10"
+}

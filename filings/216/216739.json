@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97948,
+      "bytes": 767455,
+      "fetched": "2026-12-10T08:51:08+00:00",
+      "name": "Blue Ridge Cover Letter.pdf",
+      "sha256": "d357f503225aeee27e5aa8fb60cb008a87cb5c1e7d018e80650b213272451fc3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216739/97948"
+    },
+    {
+      "attachment_id": 97949,
+      "bytes": 12654951,
+      "fetched": "2026-12-10T08:51:10+00:00",
+      "name": "Blue Ridge Final.pdf",
+      "sha256": "637d61b845e1e584569a6901b2365a0a7c50d3bca79159ae859e8d5cc9a05168",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216739/97949"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 216739,
+  "filed_date": "2023-12-14",
+  "read": "2026-12-10"
+}

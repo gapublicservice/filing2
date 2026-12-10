@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108327,
+      "bytes": 213682,
+      "fetched": "2026-12-10T05:06:38+00:00",
+      "name": "here_is_your_signed_document_cei_letter_in_s.zip",
+      "sha256": "0d3e0578e2aca0233389bdfb3c86a840a5681f7617b7ddd35d62114a17a7353a",
+      "text": "zip (2 read)",
+      "text_file": "text/226/226997/108327.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226997/108327"
+    }
+  ],
+  "dockets": [
+    56177
+  ],
+  "document_id": 226997,
+  "filed_date": "2026-06-25",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,41 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103563,
+      "bytes": 518794,
+      "fetched": "2026-12-10T06:46:19+00:00",
+      "name": "55931.Cover Ltr.pdf",
+      "sha256": "7dd03d04f73aca46e66570e842db639573fd2bdd17efcd67befd5f13060d67a7",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222396/103563"
+    },
+    {
+      "attachment_id": 103564,
+      "bytes": 141874,
+      "fetched": "2026-12-10T06:46:21+00:00",
+      "name": "55931.PIAS Yates 8-10 1st Semi-Annual Report 2025.02.28-Final.pdf",
+      "sha256": "606f043e129248b2c3b55bf2091901588c7f5559ee8eeb93cbe86a2986a6da2e",
+      "text": "pdftotext",
+      "text_file": "text/222/222396/103564.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222396/103564"
+    },
+    {
+      "attachment_id": 103565,
+      "bytes": 520424,
+      "fetched": "2026-12-10T06:46:22+00:00",
+      "name": "55931.COS.pdf",
+      "sha256": "32abe7a6c78d865b5c7d754f917ea25711237010c5d16e4d1c14a81202dcadf9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222396/103565"
+    }
+  ],
+  "dockets": [
+    55931
+  ],
+  "document_id": 222396,
+  "filed_date": "2025-04-28",
+  "read": "2026-12-10"
+}

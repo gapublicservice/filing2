@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102732,
+      "bytes": 597547,
+      "fetched": "2026-12-10T07:02:37+00:00",
+      "name": "voicecom_ga_family_violence_protection_affidavit_efiled_022625.pdf",
+      "sha256": "a77dc9319ab58e797cc5416a648627d11147453b98a22564cfd63e0b17fc898c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221599/102732"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221599,
+  "filed_date": "2025-02-26",
+  "read": "2026-12-10"
+}

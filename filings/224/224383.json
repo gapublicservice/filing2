@@ -1,0 +1,27 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105664,
+      "bytes": 891634,
+      "fetched": "2026-12-10T06:03:26+00:00",
+      "name": "lvlt_2025_debt_refinancing_notice_-_georgia_-_10_31_2025.pdf",
+      "sha256": "01002663133c3df2c633de3cbf812a3ca7df15d1b51297962ed60ea81757935c",
+      "text": "pdftotext",
+      "text_file": "text/224/224383/105664.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224383/105664"
+    }
+  ],
+  "dockets": [
+    6215,
+    7511,
+    8180,
+    8558,
+    10049,
+    10466,
+    12978
+  ],
+  "document_id": 224383,
+  "filed_date": "2025-10-31",
+  "read": "2026-12-10"
+}

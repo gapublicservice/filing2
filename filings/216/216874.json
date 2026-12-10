@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98104,
+      "bytes": 182219,
+      "fetched": "2026-12-10T08:47:31+00:00",
+      "name": "docket_42315_gram_tariff_revision_12222023.zip",
+      "sha256": "6efb519d6753b49789e48d134b761e0a713e4fd7b074c90d3e9889878a235973",
+      "text": "zip (3 read)",
+      "text_file": "text/216/216874/98104.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216874/98104"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 216874,
+  "filed_date": "2023-12-22",
+  "read": "2026-12-10"
+}

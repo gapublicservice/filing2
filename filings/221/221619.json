@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102786,
+      "bytes": 1876142,
+      "fetched": "2026-12-10T07:02:08+00:00",
+      "name": "DN37092-221619 JH24-046 Toccoa Dimp Filed 2-27-2025.pdf",
+      "sha256": "946e509a58e5424d6db3c1d8dc2254e9dc2082bd0e1a782d655a15bd173a464c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221619/102786"
+    }
+  ],
+  "dockets": [
+    37092
+  ],
+  "document_id": 221619,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

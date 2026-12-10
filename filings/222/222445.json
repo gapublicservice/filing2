@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103624,
+      "bytes": 577375,
+      "fetched": "2026-12-10T06:45:21+00:00",
+      "name": "dn37083-222445-JJ24-052 Statesboro DIMP filed 5-1-2025.pdf",
+      "sha256": "187fac13aa651446ee1d7a41d2bc824d1fbd5f025afa591aa64e8bcd4291ffc9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222445/103624"
+    }
+  ],
+  "dockets": [
+    37083
+  ],
+  "document_id": 222445,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

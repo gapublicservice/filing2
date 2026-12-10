@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99601,
+      "bytes": 2960184,
+      "fetched": "2026-12-10T08:13:36+00:00",
+      "name": "respondents_application_for_full_commission_review.zip",
+      "sha256": "80986756d89a3fe321c83028be1291a86f5b941f848807bb6cdb61d4d2c9e050",
+      "text": "zip (4 read)",
+      "text_file": "text/218/218527/99601.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218527/99601"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 218527,
+  "filed_date": "2024-04-30",
+  "read": "2026-12-10"
+}

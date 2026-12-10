@@ -1,0 +1,54 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101683,
+      "bytes": 11641,
+      "fetched": "2026-12-10T07:25:44+00:00",
+      "name": "order ETCs_X_Att1.xlsx",
+      "sha256": "632345c48c0fd10c66c11bf35e7bd8dc8396edb336f9e5979a78f8104467831f",
+      "text": "xlsx",
+      "text_file": "text/220/220499/101683.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220499/101683"
+    },
+    {
+      "attachment_id": 101684,
+      "bytes": 214657,
+      "fetched": "2026-12-10T07:25:45+00:00",
+      "name": "order ETC Resellers_X.docx",
+      "sha256": "3576ed5ed5a1adb5a142671111108a3569ec18ae4c591ba5a825e0e05d619067",
+      "text": "docx",
+      "text_file": "text/220/220499/101684.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220499/101684"
+    },
+    {
+      "attachment_id": 101685,
+      "bytes": 1177269,
+      "fetched": "2026-12-10T07:25:47+00:00",
+      "name": "220499.pdf",
+      "sha256": "ee42af3803d990935141003e6c6a1f63ba5d01d65b4bc0dba5c7498ca8deb7b7",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220499/101685"
+    }
+  ],
+  "dockets": [
+    21955,
+    25481,
+    26282,
+    31297,
+    32948,
+    33600,
+    35701,
+    36360,
+    38390,
+    39332,
+    40193,
+    44386,
+    55239
+  ],
+  "document_id": 220499,
+  "filed_date": "2024-11-22",
+  "read": "2026-12-10"
+}

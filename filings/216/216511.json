@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97713,
+      "bytes": 227046,
+      "fetched": "2026-12-10T08:57:47+00:00",
+      "name": "55341 Open Fiber USA Inc 11-21-2023.docx",
+      "sha256": "01cdbfb0a83e4896cdc56be339940ee6a12a6dd299311842b3698c58accac219",
+      "text": "docx",
+      "text_file": "text/216/216511/97713.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216511/97713"
+    },
+    {
+      "attachment_id": 97714,
+      "bytes": 2484521,
+      "fetched": "2026-12-10T08:57:48+00:00",
+      "name": "216511.pdf",
+      "sha256": "76f3305589ef46b93cf08363b8bbef85fe56dc1296415b188454a6dc297dfcef",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216511/97714"
+    }
+  ],
+  "dockets": [
+    55341
+  ],
+  "document_id": 216511,
+  "filed_date": "2023-11-28",
+  "read": "2026-12-10"
+}

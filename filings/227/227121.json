@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108407,
+      "bytes": 209335,
+      "fetched": "2026-12-10T05:03:36+00:00",
+      "name": "44151 Maxsip Tel LLC Cancel 07-07-2026.docx",
+      "sha256": "fb59ef2b43be156ee054cc25db9412368b1e201ae7ea603bfab82dbbaa5bcd8e",
+      "text": "docx",
+      "text_file": "text/227/227121/108407.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227121/108407"
+    },
+    {
+      "attachment_id": 108408,
+      "bytes": 321803,
+      "fetched": "2026-12-10T05:03:37+00:00",
+      "name": "227121.pdf",
+      "sha256": "eed2ce1289c79fffdba5a55b827527159d11f131437c997b49c947b939deffec",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227121/108408"
+    }
+  ],
+  "dockets": [
+    44151
+  ],
+  "document_id": 227121,
+  "filed_date": "2026-07-07",
+  "read": "2026-12-10"
+}

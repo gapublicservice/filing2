@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103707,
+      "bytes": 406536,
+      "fetched": "2026-12-10T06:43:14+00:00",
+      "name": "iq_fiber_-_georgia_ga_pro_forma_transfer_and_financing_notice_final (1).pdf",
+      "sha256": "c82df4ccf43b92305c44a741f212f141e3dfbd4ddc2f69a62af2912b5cd3d2ee",
+      "text": "pdftotext",
+      "text_file": "text/222/222550/103707.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222550/103707"
+    }
+  ],
+  "dockets": [
+    55771
+  ],
+  "document_id": 222550,
+  "filed_date": "2025-05-07",
+  "read": "2026-12-10"
+}

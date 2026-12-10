@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102675,
+      "bytes": 412360,
+      "fetched": "2026-12-10T07:04:01+00:00",
+      "name": "progressive_rural-level_3_ica_amendment_1.pdf",
+      "sha256": "8acab2c70dd3fd44740f2885f486b7c8d595b570d7cf6bc7b4e87c8f0fcb95dc",
+      "text": "pdftotext",
+      "text_file": "text/221/221538/102675.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221538/102675"
+    }
+  ],
+  "dockets": [
+    55207
+  ],
+  "document_id": 221538,
+  "filed_date": "2025-02-21",
+  "read": "2026-12-10"
+}

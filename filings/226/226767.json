@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108071,
+      "bytes": 38505,
+      "fetched": "2026-12-10T05:12:06+00:00",
+      "name": "operator_response_-_city_of_adairsville_-_gpsc_inspection_report_pdf.docx",
+      "sha256": "235aede0586b864d15150b3d51b90a5c080714455595782659667d768983a8f3",
+      "text": "docx",
+      "text_file": "text/226/226767/108071.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226767/108071"
+    }
+  ],
+  "dockets": [
+    37018
+  ],
+  "document_id": 226767,
+  "filed_date": "2026-06-02",
+  "read": "2026-12-10"
+}

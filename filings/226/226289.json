@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107673,
+      "bytes": 599215,
+      "fetched": "2026-12-10T05:21:50+00:00",
+      "name": "dn37025-226289 BS25-005 Austell Comp Insp Filed 4-21-2026.pdf",
+      "sha256": "0548660579cc5b102e10bbfd18e47843f388bbd4798c17cd4dd413344d8dcada",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226289/107673"
+    }
+  ],
+  "dockets": [
+    37025
+  ],
+  "document_id": 226289,
+  "filed_date": "2026-04-21",
+  "read": "2026-12-10"
+}

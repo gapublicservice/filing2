@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99034,
+      "bytes": 64000,
+      "fetched": "2026-12-10T08:24:53+00:00",
+      "name": "ORDER 36074 36086 ATT Corp 2-28-24.doc",
+      "sha256": "442a7d292a4cc5e1753a011f0b12a70142a6a8a6c0b1ca01b21f3a44c29b7ac4",
+      "text": "doc (antiword)",
+      "text_file": "text/217/217958/99034.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217958/99034"
+    },
+    {
+      "attachment_id": 99035,
+      "bytes": 950085,
+      "fetched": "2026-12-10T08:24:55+00:00",
+      "name": "217958.pdf",
+      "sha256": "f4f291c1b210fe0d9439824b1eb11b46f7fc2cfcdb9fa13f793c855565d0d297",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217958/99035"
+    }
+  ],
+  "dockets": [
+    36074,
+    36086
+  ],
+  "document_id": 217958,
+  "filed_date": "2024-03-13",
+  "read": "2026-12-10"
+}

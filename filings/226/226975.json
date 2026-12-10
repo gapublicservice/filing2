@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108305,
+      "bytes": 281528,
+      "fetched": "2026-12-10T05:07:08+00:00",
+      "name": "fifteenth_revised_evaluation_team_list.zip",
+      "sha256": "84667395dcaabfddf917fc4c7191cd6482cf2c4b1a37b9b91809ff70c04a2e15",
+      "text": "zip (2 read)",
+      "text_file": "text/226/226975/108305.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226975/108305"
+    }
+  ],
+  "dockets": [
+    56139
+  ],
+  "document_id": 226975,
+  "filed_date": "2026-06-23",
+  "read": "2026-12-10"
+}

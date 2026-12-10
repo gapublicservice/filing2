@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102152,
+      "bytes": 178697,
+      "fetched": "2026-12-10T07:14:30+00:00",
+      "name": "pineland_semi-annual_lifeline_subscriber_report_january_2025.zip",
+      "sha256": "3dcb1a24c46803c5b4ea174551f7a20aadffb25f17a07788d6e4a5650c91cab4",
+      "text": "zip (2 read)",
+      "text_file": "text/220/220972/102152.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220972/102152"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 220972,
+  "filed_date": "2025-01-15",
+  "read": "2026-12-10"
+}

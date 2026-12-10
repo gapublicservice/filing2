@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108638,
+      "bytes": 494914,
+      "fetched": "2026-12-10T04:59:03+00:00",
+      "name": "coastal_annual_etc_certification_2026.pdf",
+      "sha256": "1deba59fa1e49d3d20d7e2cc40b159f442f41422267173ee7be0065d91079d09",
+      "text": "pdftotext",
+      "text_file": "text/227/227356/108638.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227356/108638"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 227356,
+  "filed_date": "2026-07-28",
+  "read": "2026-12-10"
+}

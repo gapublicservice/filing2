@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106438,
+      "bytes": 12591,
+      "fetched": "2026-12-10T05:45:00+00:00",
+      "name": "form_5322_2025_corrected.xlsx",
+      "sha256": "3775c939343c2086712f0c28d5873f91d9f6c960e4c7b5169f49b91050178f17",
+      "text": "xlsx",
+      "text_file": "text/225/225139/106438.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225139/106438"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 225139,
+  "filed_date": "2026-01-16",
+  "read": "2026-12-10"
+}

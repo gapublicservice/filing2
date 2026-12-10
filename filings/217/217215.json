@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98388,
+      "bytes": 195618,
+      "fetched": "2026-12-10T08:40:27+00:00",
+      "name": "fcc_form_555_2023_wilkes_ga_-_state_filing.pdf",
+      "sha256": "86a19fcdd2b96085196c2b3f52c1726e67462cfb1ccdfda9bbe5e80c9c7d7158",
+      "text": "pdftotext",
+      "text_file": "text/217/217215/98388.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217215/98388"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217215,
+  "filed_date": "2024-01-26",
+  "read": "2026-12-10"
+}

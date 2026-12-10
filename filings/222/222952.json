@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104189,
+      "bytes": 1322567,
+      "fetched": "2026-12-10T06:34:14+00:00",
+      "name": "hart_2025_caf_icc_data_collection_usac_data_report_docket_36946_public_disclosure.zip",
+      "sha256": "99114b09fc4188983cfedb7e6539cbcafc7a9754b6cae1c4d4a0f9b6c98d1417",
+      "text": "not read yet: zip (1 read; 6 not read: 6 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/222/222952/104189.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222952/104189"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 222952,
+  "filed_date": "2025-06-10",
+  "read": "2026-12-10"
+}

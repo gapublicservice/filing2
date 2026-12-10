@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100297,
+      "bytes": 234949,
+      "fetched": "2026-12-10T07:57:44+00:00",
+      "name": "55268 Order Approving GPC 2029-2031 All-Source Capacity RFP.docx",
+      "sha256": "3e3292479da304a8159726966bac94b2e26c9900ff0c9a887ddd189df858fd6d",
+      "text": "docx",
+      "text_file": "text/219/219238/100297.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219238/100297"
+    },
+    {
+      "attachment_id": 100298,
+      "bytes": 2830899,
+      "fetched": "2026-12-10T07:57:46+00:00",
+      "name": "219238.pdf",
+      "sha256": "a7984679e0a9e177ceb9fe6d33d7f41518fb94a3a7e5a333b7bbd6305b2638cf",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219238/100298"
+    }
+  ],
+  "dockets": [
+    55268
+  ],
+  "document_id": 219238,
+  "filed_date": "2024-07-03",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98430,
+      "bytes": 1261450,
+      "fetched": "2026-12-10T08:39:30+00:00",
+      "name": "public_disclosure_-_gngs_quarterly_sqm_nov-dec_2023.zip",
+      "sha256": "278ce5fd51be3d180ac55acd04fca4c07ba9d34dca91a3b9b4d333dcd37e1dea",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/217/217260/98430.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217260/98430"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 217260,
+  "filed_date": "2024-01-30",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103888,
+      "bytes": 316668,
+      "fetched": "2026-12-10T06:39:31+00:00",
+      "name": "alma_year_30.zip",
+      "sha256": "b9ecc68f6185f5a1a2272647ee9bed8924f70cb194965b36a70d116507034e49",
+      "text": "not read yet: zip (2 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222705/103888.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222705/103888"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 222705,
+  "filed_date": "2025-05-19",
+  "read": "2026-12-10"
+}

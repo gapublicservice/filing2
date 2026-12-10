@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106897,
+      "bytes": 762070,
+      "fetched": "2026-12-10T05:35:17+00:00",
+      "name": "b1_rate_increase_2026_sent_to_gapsc_signed.pdf",
+      "sha256": "654004f188dfd9726a2b5bbf5c9cda62ccdfa46c7ea628a7cd5a98e1ec4aa70a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225637/106897"
+    }
+  ],
+  "dockets": [
+    56943
+  ],
+  "document_id": 225637,
+  "filed_date": "2026-03-02",
+  "read": "2026-12-10"
+}

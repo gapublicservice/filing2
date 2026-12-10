@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103543,
+      "bytes": 484554,
+      "fetched": "2026-12-10T06:46:42+00:00",
+      "name": "waverly_hall-_l3_ica_final_to_file_4_24_2025.pdf",
+      "sha256": "7e30bb45da7f72476c12f3fa50907902d6f9734fb44ded2fe234f4b7302705e0",
+      "text": "pdftotext",
+      "text_file": "text/222/222369/103543.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222369/103543"
+    }
+  ],
+  "dockets": [
+    55643
+  ],
+  "document_id": 222369,
+  "filed_date": "2025-04-24",
+  "read": "2026-12-10"
+}

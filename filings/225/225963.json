@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107267,
+      "bytes": 291813,
+      "fetched": "2026-12-10T05:28:03+00:00",
+      "name": "wanrack_ga_annual_contact_form_2026.pdf",
+      "sha256": "3dc4c65615c6cd2034aaf09a56c8494d9806ffd40b3b5d3785987eb377eb7ce0",
+      "text": "pdftotext",
+      "text_file": "text/225/225963/107267.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225963/107267"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225963,
+  "filed_date": "2026-03-20",
+  "read": "2026-12-10"
+}

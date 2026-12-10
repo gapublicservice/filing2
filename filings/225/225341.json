@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106620,
+      "bytes": 1141831,
+      "fetched": "2026-12-10T05:41:17+00:00",
+      "name": "velocity_-_georgia_ga_asset_transfer_notice_2-5-2026.pdf",
+      "sha256": "e7a5fad05417ba86965c45a4b0f106d63ef7eafb2794efb551541c774a19f018",
+      "text": "pdftotext",
+      "text_file": "text/225/225341/106620.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225341/106620"
+    }
+  ],
+  "dockets": [
+    41725,
+    44336
+  ],
+  "document_id": 225341,
+  "filed_date": "2026-02-05",
+  "read": "2026-12-10"
+}

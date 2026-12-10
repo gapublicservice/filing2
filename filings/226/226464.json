@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107752,
+      "bytes": 266500,
+      "fetched": "2026-12-10T05:18:15+00:00",
+      "name": "DN 42315 Staff's 53rd Set - 2025 GRAM RTU.docx",
+      "sha256": "fc9729a67027187a921acd55322f3ec19a1342ef683198a914d6639e3ec7fad4",
+      "text": "docx",
+      "text_file": "text/226/226464/107752.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226464/107752"
+    },
+    {
+      "attachment_id": 107753,
+      "bytes": 284125,
+      "fetched": "2026-12-10T05:18:16+00:00",
+      "name": "Staff-53rd-Set-1.xlsx",
+      "sha256": "d9220bd50321bb3f3f846f24f0dcd85044fe023ed4f32fad265dc0d3ff7c32dc",
+      "text": "xlsx",
+      "text_file": "text/226/226464/107753.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226464/107753"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 226464,
+  "filed_date": "2026-05-04",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106445,
+      "bytes": 447695,
+      "fetched": "2026-12-10T05:44:50+00:00",
+      "name": "zayo_group_llc_and_zayo_network_services_llc_-_georgia_ga_asset_transfer_and_financing_notice (1).pdf",
+      "sha256": "8eec4b8a3b5c68c434fdb02c0e0b41eb3159740e7afe4b0f14b1bdb8afbf0472",
+      "text": "pdftotext",
+      "text_file": "text/225/225146/106445.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225146/106445"
+    }
+  ],
+  "dockets": [
+    33613,
+    56314
+  ],
+  "document_id": 225146,
+  "filed_date": "2026-01-20",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98260,
+      "bytes": 116291,
+      "fetched": "2026-12-10T08:43:38+00:00",
+      "name": "public_disclosure_november_2023_section_18_2.zip",
+      "sha256": "6c384cc236c7977c9cd147619f40950125242af4336f1be89d1f8bfc6c4120a8",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/217/217037/98260.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217037/98260"
+    }
+  ],
+  "dockets": [
+    43404
+  ],
+  "document_id": 217037,
+  "filed_date": "2024-01-12",
+  "read": "2026-12-10"
+}

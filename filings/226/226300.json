@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107699,
+      "bytes": 596920,
+      "fetched": "2026-12-10T05:21:34+00:00",
+      "name": "dn37024-226300 JH25-010 AGL IMP Insp Filed 4-21-2026.pdf",
+      "sha256": "6629354654779aee618a10614a3dee4a58416e115e38816cb5451675f8a79ba7",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226300/107699"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 226300,
+  "filed_date": "2026-04-21",
+  "read": "2026-12-10"
+}

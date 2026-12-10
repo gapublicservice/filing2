@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103789,
+      "bytes": 730101,
+      "fetched": "2026-12-10T06:41:40+00:00",
+      "name": "docket_4167_quarterly_erc_report_05132025.pdf",
+      "sha256": "78a7feb30ea41ccd9b463c0db0e01f3177903a37fc2fa288a71418cb9a6627b0",
+      "text": "pdftotext",
+      "text_file": "text/222/222628/103789.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222628/103789"
+    }
+  ],
+  "dockets": [
+    4167
+  ],
+  "document_id": 222628,
+  "filed_date": "2025-05-13",
+  "read": "2026-12-10"
+}

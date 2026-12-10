@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108779,
+      "bytes": 173261,
+      "fetched": "2026-12-10T04:55:34+00:00",
+      "name": "return_of_service_-_subpoena_of_steve_london_august_1_2026.pdf",
+      "sha256": "616fba3b0d3bfcbe711d4c3c616e49ea0f904fcf4fb6ad10ab5e90c1c43b4d8c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227511/108779"
+    }
+  ],
+  "dockets": [
+    55973
+  ],
+  "document_id": 227511,
+  "filed_date": "2026-08-06",
+  "read": "2026-12-10"
+}

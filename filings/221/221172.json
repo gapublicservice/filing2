@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102340,
+      "bytes": 212824,
+      "fetched": "2026-12-10T07:10:05+00:00",
+      "name": "DN 25471 Order Approving Surrendering of Fireside Certificate.docx",
+      "sha256": "370b2f30f7b9b7306301676aff9eb78ccbb227bbb708b30bf79c6e05a69914e9",
+      "text": "docx",
+      "text_file": "text/221/221172/102340.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221172/102340"
+    },
+    {
+      "attachment_id": 102341,
+      "bytes": 77045,
+      "fetched": "2026-12-10T07:10:06+00:00",
+      "name": "ga_fireside_surrender (Attachment A).docx",
+      "sha256": "dff6092753861e1d19eaf3889d23c144addaf16330f3836fa2ce54112f654a4a",
+      "text": "docx",
+      "text_file": "text/221/221172/102341.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221172/102341"
+    },
+    {
+      "attachment_id": 102342,
+      "bytes": 1208874,
+      "fetched": "2026-12-10T07:10:08+00:00",
+      "name": "221172.pdf",
+      "sha256": "bd18cf61b62ef9c65bf80cdd58a410728a740e6833eda5ba9c3b4d44013a0aa5",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221172/102342"
+    }
+  ],
+  "dockets": [
+    25471
+  ],
+  "document_id": 221172,
+  "filed_date": "2025-01-28",
+  "read": "2026-12-10"
+}

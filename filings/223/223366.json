@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104599,
+      "bytes": 208846,
+      "fetched": "2026-12-10T06:25:41+00:00",
+      "name": "Securus Order Docket Nos 5750 5915 7-15-25.docx",
+      "sha256": "bdc60cf5635759e81ddbca54f411266a8e1795a5912562939baa3f6fe759074a",
+      "text": "docx",
+      "text_file": "text/223/223366/104599.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223366/104599"
+    },
+    {
+      "attachment_id": 104600,
+      "bytes": 884532,
+      "fetched": "2026-12-10T06:25:42+00:00",
+      "name": "223366.pdf",
+      "sha256": "3270203330c198337d431694ccde2cd1620fdf9d8d0fbd51f102aa28d6df4fea",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223366/104600"
+    }
+  ],
+  "dockets": [
+    5750,
+    5915
+  ],
+  "document_id": 223366,
+  "filed_date": "2025-07-15",
+  "read": "2026-12-10"
+}

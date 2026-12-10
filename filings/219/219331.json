@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100386,
+      "bytes": 192902,
+      "fetched": "2026-12-10T07:55:35+00:00",
+      "name": "glenwood_semi-annual_lifeline_subscriber_report_july_2024.zip",
+      "sha256": "31707b0835ed0c9fb05c69ba46683c95a47b2fafc2d4758a454e31e32e7ba81f",
+      "text": "zip (2 read)",
+      "text_file": "text/219/219331/100386.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219331/100386"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219331,
+  "filed_date": "2024-07-10",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102524,
+      "bytes": 459935,
+      "fetched": "2026-12-10T07:06:43+00:00",
+      "name": "DN37029-221398 DJ24-032_Buford_DIMP_Filed 2-11-2025.pdf",
+      "sha256": "3da5b9efe82f854f87aaefa5f89b3bf74b00417361663127a31ef4c0cceaaf7a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221398/102524"
+    }
+  ],
+  "dockets": [
+    37029
+  ],
+  "document_id": 221398,
+  "filed_date": "2025-02-11",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101680,
+      "bytes": 208091,
+      "fetched": "2026-12-10T07:25:53+00:00",
+      "name": "dkt_55763_winter_27_28_bess_eval_team_list_rev_10.zip",
+      "sha256": "74d1bd0e361918192bd037f3c21f8a6a1fb6a232b9eba5089a0de14c311cb1ca",
+      "text": "zip (3 read)",
+      "text_file": "text/220/220496/101680.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220496/101680"
+    }
+  ],
+  "dockets": [
+    55763
+  ],
+  "document_id": 220496,
+  "filed_date": "2024-11-22",
+  "read": "2026-12-10"
+}

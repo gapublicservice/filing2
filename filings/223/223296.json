@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104526,
+      "bytes": 152039,
+      "fetched": "2026-12-10T06:27:16+00:00",
+      "name": "boomerang_1h25_ga_semiann_subscript_by_criterion_rpt_efiled_070925.pdf",
+      "sha256": "00961ece2a48331955076cfa4421043754ac9e10d6eeffb7cb6f592114747b7a",
+      "text": "pdftotext",
+      "text_file": "text/223/223296/104526.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223296/104526"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 223296,
+  "filed_date": "2025-07-09",
+  "read": "2026-12-10"
+}

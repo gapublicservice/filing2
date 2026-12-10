@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106598,
+      "bytes": 605125,
+      "fetched": "2026-12-10T05:41:42+00:00",
+      "name": "ga-semiannual_cust_rpt_by_pgm_ending_december_2025_redacted_-_2026-02-04.pdf",
+      "sha256": "6a346b4a9dc3a5d94909fe882039a5fc88c607713cfed916e97746a2773a6885",
+      "text": "pdftotext",
+      "text_file": "text/225/225319/106598.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225319/106598"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225319,
+  "filed_date": "2026-02-04",
+  "read": "2026-12-10"
+}

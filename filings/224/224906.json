@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106139,
+      "bytes": 233196,
+      "fetched": "2026-12-10T05:50:58+00:00",
+      "name": "56293 Order Approving Motion to Stay and Amended PSO Dec 2025.docx",
+      "sha256": "a138f71e54cae0d36c561581ff38c036d6336115a44460fc799bf408d3448731",
+      "text": "docx",
+      "text_file": "text/224/224906/106139.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224906/106139"
+    },
+    {
+      "attachment_id": 106140,
+      "bytes": 724870,
+      "fetched": "2026-12-10T05:51:00+00:00",
+      "name": "224906_0001.pdf",
+      "sha256": "b8afb05d1005cf8df71aa5ee7aa03d7bc8dfb73ef5e7f649c7f05640b2dc04db",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224906/106140"
+    }
+  ],
+  "dockets": [
+    56293
+  ],
+  "document_id": 224906,
+  "filed_date": "2025-12-18",
+  "read": "2026-12-10"
+}

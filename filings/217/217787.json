@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98959,
+      "bytes": 768026,
+      "fetched": "2026-12-10T08:28:26+00:00",
+      "name": "DN37069-217787 DL23-005 Millen Viol Rpt Civil Penalty LOC Filed 3-1-2024.pdf",
+      "sha256": "68cc7acff1d679c8fbf89db5e94f75d92b35b5e11dcd23d618a4b3fd4214d081",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217787/98959"
+    }
+  ],
+  "dockets": [
+    37069
+  ],
+  "document_id": 217787,
+  "filed_date": "2024-03-01",
+  "read": "2026-12-10"
+}

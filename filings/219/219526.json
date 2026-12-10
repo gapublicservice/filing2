@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100584,
+      "bytes": 1043361,
+      "fetched": "2026-12-10T07:51:00+00:00",
+      "name": "dkt_44160_44161_ihm_q2_2024_pd.zip",
+      "sha256": "3bd079b0f5044303e424d7df736d41b5596f43a037f7e2c50f43bcf68d10c493",
+      "text": "zip (3 read; 2 trade-secret-marked files skipped)",
+      "text_file": "text/219/219526/100584.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219526/100584"
+    }
+  ],
+  "dockets": [
+    44160,
+    44161
+  ],
+  "document_id": 219526,
+  "filed_date": "2024-08-02",
+  "read": "2026-12-10"
+}

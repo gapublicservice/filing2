@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98243,
+      "bytes": 114456,
+      "fetched": "2026-12-10T08:43:59+00:00",
+      "name": "vri_ga_psc_withdrawal.pdf",
+      "sha256": "f4571ded401a2748b476723431a0244cbdea7763d2ad1c0040794db2c910b5c5",
+      "text": "pdftotext",
+      "text_file": "text/217/217019/98243.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217019/98243"
+    }
+  ],
+  "dockets": [
+    41362,
+    41363
+  ],
+  "document_id": 217019,
+  "filed_date": "2024-01-10",
+  "read": "2026-12-10"
+}

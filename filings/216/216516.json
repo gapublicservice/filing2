@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97722,
+      "bytes": 509695,
+      "fetched": "2026-12-10T08:57:36+00:00",
+      "name": "25471_-_fireside_response_to_20th_set_of_drs_nov__29_2023.pdf",
+      "sha256": "9803e75d0a30eab86e778434adeb538165e6171ca357e6d3dbd9fe4e103d214b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216516/97722"
+    }
+  ],
+  "dockets": [
+    25471
+  ],
+  "document_id": 216516,
+  "filed_date": "2023-11-29",
+  "read": "2026-12-10"
+}

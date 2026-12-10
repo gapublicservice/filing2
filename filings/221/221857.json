@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102983,
+      "bytes": 212904,
+      "fetched": "2026-12-10T06:57:17+00:00",
+      "name": "combined_public_communications_llc_contact_and_escalation_update.pdf",
+      "sha256": "bcdab027ed3f965ceea3dae2dc5ea5ab81b57288fbf6df67644f763c7684c9d4",
+      "text": "pdftotext",
+      "text_file": "text/221/221857/102983.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221857/102983"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221857,
+  "filed_date": "2025-03-17",
+  "read": "2026-12-10"
+}

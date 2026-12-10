@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104293,
+      "bytes": 16866855,
+      "fetched": "2026-12-10T06:32:31+00:00",
+      "name": "gaapplication_adad_061024-completed_signed-1.pdf",
+      "sha256": "c4fa079ed77a14558c3ba69f899056e37ed349c44d5f1ee429504793d6465a76",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/223/223037/104293.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223037/104293"
+    }
+  ],
+  "dockets": [
+    56264
+  ],
+  "document_id": 223037,
+  "filed_date": "2025-06-17",
+  "read": "2026-12-10"
+}

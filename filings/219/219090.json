@@ -1,0 +1,27 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100115,
+      "bytes": 1026213,
+      "fetched": "2026-12-10T08:01:17+00:00",
+      "name": "lumen_-_project_laser_-_georgia_application_-_6_17_2024.pdf",
+      "sha256": "47ede49995c5b3906c31dbe0b91a303f61479b7708b409ac6d8542653f343c63",
+      "text": "pdftotext",
+      "text_file": "text/219/219090/100115.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219090/100115"
+    }
+  ],
+  "dockets": [
+    6215,
+    7511,
+    8180,
+    8558,
+    10049,
+    10466,
+    12978
+  ],
+  "document_id": 219090,
+  "filed_date": "2024-06-17",
+  "read": "2026-12-10"
+}

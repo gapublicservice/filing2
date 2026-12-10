@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100678,
+      "bytes": 5728937,
+      "fetched": "2026-12-10T07:48:45+00:00",
+      "name": "winter_2027_2028_bess_rfp_final_approved_documents_-_transmittal_letter_-_executed.zip",
+      "sha256": "070a252227ec4dac24febca9e087eff5002611ba8bb1d825a5c3c9a12431bca7",
+      "text": "not read yet: zip (7 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/219/219617/100678.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219617/100678"
+    }
+  ],
+  "dockets": [
+    55763
+  ],
+  "document_id": 219617,
+  "filed_date": "2024-08-09",
+  "read": "2026-12-10"
+}

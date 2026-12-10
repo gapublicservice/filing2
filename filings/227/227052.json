@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108349,
+      "bytes": 275788,
+      "fetched": "2026-12-10T05:05:31+00:00",
+      "name": "DN 43510 Jeff Davis County Project Final Order.docx",
+      "sha256": "b4541e90ba57b0634b718d6adc9a5d3488ca28ba0b3712b9e41bc0ceb8a359b1",
+      "text": "docx",
+      "text_file": "text/227/227052/108349.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227052/108349"
+    },
+    {
+      "attachment_id": 108541,
+      "bytes": 1615141,
+      "fetched": "2026-12-10T05:05:33+00:00",
+      "name": "227052.pdf",
+      "sha256": "75d1801ce1ac14d696910e12fbeb34472137acfc9d9806cd1ee0c8266f3215c6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227052/108541"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 227052,
+  "filed_date": "2026-06-29",
+  "read": "2026-12-10"
+}

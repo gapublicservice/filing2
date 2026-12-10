@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107977,
+      "bytes": 435939,
+      "fetched": "2026-12-10T05:13:10+00:00",
+      "name": "camden_year_31_final.pdf",
+      "sha256": "89a9232d7c4c1d1fe08d372e13a11ee7f2b15ee4b592bf50ca11d568c6aa032b",
+      "text": "pdftotext",
+      "text_file": "text/226/226723/107977.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226723/107977"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 226723,
+  "filed_date": "2026-05-27",
+  "read": "2026-12-10"
+}

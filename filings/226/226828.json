@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108167,
+      "bytes": 1257906,
+      "fetched": "2026-12-10T05:10:38+00:00",
+      "name": "hart_caf-icc_state_filing_2026_pd.zip",
+      "sha256": "24b2694faf00b74422a130ccdebca6b1c2fc7b60bd99171297ff2bfd63460727",
+      "text": "not read yet: zip (1 read; 6 not read: 6 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/226/226828/108167.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226828/108167"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 226828,
+  "filed_date": "2026-06-09",
+  "read": "2026-12-10"
+}

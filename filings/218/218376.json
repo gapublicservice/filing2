@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99427,
+      "bytes": 66048,
+      "fetched": "2026-12-10T08:16:50+00:00",
+      "name": "55636 DFI Georgia LLC 04-16-2024.docx.doc",
+      "sha256": "81011d5b949af2d3220081fd70ecaa2aa0fecf7349f13ec7da4df8208417eab1",
+      "text": "doc (antiword)",
+      "text_file": "text/218/218376/99427.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218376/99427"
+    },
+    {
+      "attachment_id": 99428,
+      "bytes": 1446549,
+      "fetched": "2026-12-10T08:16:51+00:00",
+      "name": "218376.pdf",
+      "sha256": "d1ed181b06a5022b0d005dc088c624a241ec3b3e61ebf583a1311654db2094c7",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218376/99428"
+    }
+  ],
+  "dockets": [
+    55636
+  ],
+  "document_id": 218376,
+  "filed_date": "2024-04-16",
+  "read": "2026-12-10"
+}

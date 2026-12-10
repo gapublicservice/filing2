@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107065,
+      "bytes": 110000,
+      "fetched": "2026-12-10T05:32:57+00:00",
+      "name": "custom_teleconnect_gax2602.pdf",
+      "sha256": "05e5d6c479e92e9a15df161e472a4adef802a485e6b10eb43aba85305f680dd8",
+      "text": "pdftotext",
+      "text_file": "text/225/225748/107065.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225748/107065"
+    }
+  ],
+  "dockets": [
+    15184
+  ],
+  "document_id": 225748,
+  "filed_date": "2026-03-11",
+  "read": "2026-12-10"
+}

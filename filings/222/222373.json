@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103547,
+      "bytes": 2283456,
+      "fetched": "2026-12-10T06:46:37+00:00",
+      "name": "letter_certificate_and_pd_corrected_response_-_148th_dr_-_dn_14675_apr25_2025.pdf",
+      "sha256": "818350a38f71796507631fc72a7ed35a2bd9756c49bdb9986cd3a5b02d7a871b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222373/103547"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 222373,
+  "filed_date": "2025-04-25",
+  "read": "2026-12-10"
+}

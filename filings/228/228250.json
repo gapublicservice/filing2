@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109407,
+      "bytes": 1288309,
+      "fetched": "2026-12-10T04:41:46+00:00",
+      "name": "public_disclosure (42).zip",
+      "sha256": "e60b6c560cd28967db849d78db6a800403164d72e30ec8ea907c000468857f4a",
+      "text": "zip (4 read; 4 trade-secret-marked files skipped)",
+      "text_file": "text/228/228250/109407.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228250/109407"
+    },
+    {
+      "attachment_id": 109408,
+      "bytes": 212909,
+      "fetched": "2026-12-10T04:41:47+00:00",
+      "name": "2026-08-31 Cover Letter - Errata of Direct Testimony of Nathan Young.docx",
+      "sha256": "51a7f4c1b1697d1c23e8c2d27ac65abfbd9fef64105fbd986aab519d4e0a200f",
+      "text": "docx",
+      "text_file": "text/228/228250/109408.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228250/109408"
+    },
+    {
+      "attachment_id": 109409,
+      "bytes": 233241,
+      "fetched": "2026-12-10T04:41:49+00:00",
+      "name": "2026-08-31 Cover Letter - Errata of Direct Testimony of Nathan Young.pdf",
+      "sha256": "47f40d82b5ae8c69647a33f746fbfb1138d49614a704141a5857222f2546eb16",
+      "text": "pdftotext",
+      "text_file": "text/228/228250/109409.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228250/109409"
+    }
+  ],
+  "dockets": [
+    57062
+  ],
+  "document_id": 228250,
+  "filed_date": "2026-09-01",
+  "read": "2026-12-10"
+}

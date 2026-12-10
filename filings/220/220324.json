@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101506,
+      "bytes": 152122,
+      "fetched": "2026-12-10T07:31:18+00:00",
+      "name": "ga_contact_information_update_2024-11-04.pdf",
+      "sha256": "d093ff9850c48fe40b7e6ee9bc7a2ca8b7b7890ebcdc9183f255350be97fd7f1",
+      "text": "pdftotext",
+      "text_file": "text/220/220324/101506.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220324/101506"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 220324,
+  "filed_date": "2024-11-04",
+  "read": "2026-12-10"
+}

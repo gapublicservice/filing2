@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108939,
+      "bytes": 878022,
+      "fetched": "2026-12-10T04:52:06+00:00",
+      "name": "57210.pdf",
+      "sha256": "8b23c17b749c44e09badaf2a81b2844207fee4b5ed5f71decda2a70f37873015",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/227/227616/108939.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227616/108939"
+    },
+    {
+      "attachment_id": 110497,
+      "bytes": 1154657,
+      "fetched": "2026-12-10T04:52:07+00:00",
+      "name": "227616 - 57210.pdf",
+      "sha256": "909745e82862e36ff8602906ea7558aef5dd63532b6f60a1ab32b906f8cb85f8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227616/110497"
+    }
+  ],
+  "dockets": [
+    57210
+  ],
+  "document_id": 227616,
+  "filed_date": "2026-08-14",
+  "read": "2026-12-10"
+}

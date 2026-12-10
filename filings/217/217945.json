@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99021,
+      "bytes": 2493705,
+      "fetched": "2026-12-10T08:25:14+00:00",
+      "name": "tpa_foxridge_subdivision_lots_1-4_martin_luther_king_jr_blvd_metter.pdf",
+      "sha256": "0531e058ab183075d850bf4bd5c37c274024aa2d4a7c93bb88db9b128cbd056d",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/217/217945/99021.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217945/99021"
+    }
+  ],
+  "dockets": [
+    55687
+  ],
+  "document_id": 217945,
+  "filed_date": "2024-03-12",
+  "read": "2026-12-10"
+}

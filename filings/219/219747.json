@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100867,
+      "bytes": 228109,
+      "fetched": "2026-12-10T07:45:25+00:00",
+      "name": "2024_late_locate_reponse.pdf",
+      "sha256": "e891e7e996c5b234bea14646bdc84a13aef9676b4016356f6d5a38c6ec4be7c4",
+      "text": "pdftotext",
+      "text_file": "text/219/219747/100867.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219747/100867"
+    }
+  ],
+  "dockets": [
+    45139
+  ],
+  "document_id": 219747,
+  "filed_date": "2024-08-23",
+  "read": "2026-12-10"
+}

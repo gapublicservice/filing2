@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105023,
+      "bytes": 210992,
+      "fetched": "2026-12-10T06:17:41+00:00",
+      "name": "56178 2025 2026 Liberty GSP Order Revising Hearing Date.docx",
+      "sha256": "10923b9a701c59e7cbdbca52c4a202402ec83d03a1d1cc8963aa62a531babd15",
+      "text": "docx",
+      "text_file": "text/223/223740/105023.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223740/105023"
+    },
+    {
+      "attachment_id": 105024,
+      "bytes": 509492,
+      "fetched": "2026-12-10T06:17:42+00:00",
+      "name": "223740.pdf",
+      "sha256": "6683865b95cf7025ea5493812d5f50181928c97502490d29e74d04b4c5c44b4f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223740/105024"
+    }
+  ],
+  "dockets": [
+    56178
+  ],
+  "document_id": 223740,
+  "filed_date": "2025-08-19",
+  "read": "2026-12-10"
+}

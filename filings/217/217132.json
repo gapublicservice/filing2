@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98336,
+      "bytes": 183252,
+      "fetched": "2026-12-10T08:42:09+00:00",
+      "name": "form_555_citizens_-_state_filing.pdf",
+      "sha256": "1cb27077ba830ddc0103937245d3bca4038342da008fae395c759021dd1d7813",
+      "text": "pdftotext",
+      "text_file": "text/217/217132/98336.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217132/98336"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217132,
+  "filed_date": "2024-01-22",
+  "read": "2026-12-10"
+}

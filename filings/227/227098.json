@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108381,
+      "bytes": 260844,
+      "fetched": "2026-12-10T05:04:13+00:00",
+      "name": "july_2026_gng_pricing_documents.zip",
+      "sha256": "a568449da3662b1c620dada2caa69fc854fedab785a054f0ae6ed11b42e44b2e",
+      "text": "zip (2 read)",
+      "text_file": "text/227/227098/108381.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227098/108381"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 227098,
+  "filed_date": "2026-07-02",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110119,
+      "bytes": 170572,
+      "fetched": "2026-12-10T04:14:21+00:00",
+      "name": "211_petition_for_bartow_carroll_gordon_and_haralson_counties-compressed.pdf",
+      "sha256": "faf1ee13eb6569c2e60eec92510c310700ba1d2e84743d511b5681c0c16aea82",
+      "text": "pdftotext",
+      "text_file": "text/229/229213/110119.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229213/110119"
+    }
+  ],
+  "dockets": [
+    4232
+  ],
+  "document_id": 229213,
+  "filed_date": "2026-10-21",
+  "read": "2026-12-10"
+}

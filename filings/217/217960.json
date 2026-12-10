@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99037,
+      "bytes": 114493,
+      "fetched": "2026-12-10T08:24:51+00:00",
+      "name": "2024-03-13_rclec_inc__customer_service_contact_and_escalation_list_2024.pdf",
+      "sha256": "09a96a7c1b09e315309981cdde041e2d626fec0f787d5ad6f85ac3bb4fd5f5dc",
+      "text": "pdftotext",
+      "text_file": "text/217/217960/99037.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217960/99037"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 217960,
+  "filed_date": "2024-03-13",
+  "read": "2026-12-10"
+}

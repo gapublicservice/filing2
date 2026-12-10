@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101074,
+      "bytes": 1965178,
+      "fetched": "2026-12-10T07:40:20+00:00",
+      "name": "mickey_mchenry_3rd_party_agreement.pdf",
+      "sha256": "7660b9f1e310934abf2f16660d1d98ac13ef6c67608fbc05bf9ecad209a4336a",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/219/219946/101074.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219946/101074"
+    }
+  ],
+  "dockets": [
+    55942
+  ],
+  "document_id": 219946,
+  "filed_date": "2024-09-16",
+  "read": "2026-12-10"
+}

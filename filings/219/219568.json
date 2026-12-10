@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100624,
+      "bytes": 43290,
+      "fetched": "2026-12-10T07:50:06+00:00",
+      "name": "stream_ga_monthly_marketer_pricing_-_august_2024.zip",
+      "sha256": "ff1e90c531b2a1c633fc12dd1247befafbffc685e21eb9b8d8c4a58774d14a8e",
+      "text": "zip (2 read)",
+      "text_file": "text/219/219568/100624.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219568/100624"
+    }
+  ],
+  "dockets": [
+    24849
+  ],
+  "document_id": 219568,
+  "filed_date": "2024-07-25",
+  "read": "2026-12-10"
+}

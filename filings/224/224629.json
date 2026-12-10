@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105888,
+      "bytes": 141841,
+      "fetched": "2026-12-10T05:57:42+00:00",
+      "name": "brantley_-_docket_32235_hb_168_local_rate_increase_compliance_filing_2025.zip",
+      "sha256": "bf8d5b69e175dacfe77ad76ca3affe5d371d728235ae03803ba7fbbb55d61f9e",
+      "text": "zip (2 read)",
+      "text_file": "text/224/224629/105888.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224629/105888"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 224629,
+  "filed_date": "2025-11-25",
+  "read": "2026-12-10"
+}

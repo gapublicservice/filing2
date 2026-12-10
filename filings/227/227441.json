@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108700,
+      "bytes": 452451,
+      "fetched": "2026-12-10T04:57:18+00:00",
+      "name": "cneg_q2_26_qrtly_slam_report_public_as_filed.pdf",
+      "sha256": "427db27a5797e1b41b6b380658c7c4aa91cf30ff5df415e5c77ea84d006f9618",
+      "text": "pdftotext",
+      "text_file": "text/227/227441/108700.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227441/108700"
+    }
+  ],
+  "dockets": [
+    25425
+  ],
+  "document_id": 227441,
+  "filed_date": "2026-08-03",
+  "read": "2026-12-10"
+}

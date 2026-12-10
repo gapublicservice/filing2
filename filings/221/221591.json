@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102724,
+      "bytes": 592307,
+      "fetched": "2026-12-10T07:02:49+00:00",
+      "name": "ringsquared_telecom_ga_family_violence_protection_affidavit_efiled_022625.pdf",
+      "sha256": "93a168094b4c3b781125f633f94bc42665177fd5081634e863d8a5edd823d26d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221591/102724"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221591,
+  "filed_date": "2025-02-26",
+  "read": "2026-12-10"
+}

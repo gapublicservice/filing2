@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105951,
+      "bytes": 97488,
+      "fetched": "2026-12-10T05:55:49+00:00",
+      "name": "DKT 55623 - 2024 DG RFP - PPA Deemed Certified Request Transmittal - 2nd Request Executed.pdf",
+      "sha256": "2ca365e757e5e81d09ea55ffd03c8fded42623ee7cbfdc205225bf2cc2f8be93",
+      "text": "pdftotext",
+      "text_file": "text/224/224713/105951.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224713/105951"
+    },
+    {
+      "attachment_id": 105952,
+      "bytes": 112754,
+      "fetched": "2026-12-10T05:55:51+00:00",
+      "name": "DKT 55623 - 2024 DG RFP - PPA Deemed Certified 2nd Request Attachment.pdf",
+      "sha256": "62408edff428d9c9e42c5731f5cdaf2fe470dc8158a6d56ab80f48301a804e6f",
+      "text": "pdftotext",
+      "text_file": "text/224/224713/105952.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224713/105952"
+    }
+  ],
+  "dockets": [
+    55623
+  ],
+  "document_id": 224713,
+  "filed_date": "2025-12-04",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108944,
+      "bytes": 344565,
+      "fetched": "2026-12-10T04:51:51+00:00",
+      "name": "2026_08_14_u_s__telepacific_corp__30-day_state_notification_georgia.pdf",
+      "sha256": "43ef07bf6b298673a48020259d834fd25f8c2833569c84621cbbe187ecbac297",
+      "text": "pdftotext",
+      "text_file": "text/227/227622/108944.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227622/108944"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 227622,
+  "filed_date": "2026-08-14",
+  "read": "2026-12-10"
+}

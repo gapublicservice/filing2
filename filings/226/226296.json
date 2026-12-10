@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107693,
+      "bytes": 513011,
+      "fetched": "2026-12-10T05:21:39+00:00",
+      "name": "dn39970-226296 JB25-021 Bainbridge Insp Rept Filed 4-21-2026.pdf",
+      "sha256": "1327d1c2da9188a530119d0af84d11c34ec666f7c10a9a254ed0ffced6af9271",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226296/107693"
+    }
+  ],
+  "dockets": [
+    39970
+  ],
+  "document_id": 226296,
+  "filed_date": "2026-04-21",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109132,
+      "bytes": 288655,
+      "fetched": "2026-12-10T04:47:25+00:00",
+      "name": "grp_franklin_llc_-_consent_to_change_of_control.zip",
+      "sha256": "ad81dc97ffb1a5aba0fb4a64c4ab295a9f0668ad98d45a628bb5f663e5f61484",
+      "text": "zip (2 read)",
+      "text_file": "text/227/227850/109132.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227850/109132"
+    },
+    {
+      "attachment_id": 109133,
+      "bytes": 128401,
+      "fetched": "2026-12-10T04:47:27+00:00",
+      "name": "GRP Franklin LLC - Consent to Change of Control - Transmittal Letter (2).docx",
+      "sha256": "17f9c33b52ee54a82fe67e52dbf18ecafa52013391f0c9d42985cb4eb60e1eaa",
+      "text": "docx",
+      "text_file": "text/227/227850/109133.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227850/109133"
+    },
+    {
+      "attachment_id": 109134,
+      "bytes": 141014,
+      "fetched": "2026-12-10T04:47:28+00:00",
+      "name": "GRP Franklin LLC - Consent to Change of Control - Transmittal Letter (2).pdf",
+      "sha256": "1e1e27ca09ea948986bb8c5bcd65001d9b7d18d8c21123720c425ef2e9c13631",
+      "text": "pdftotext",
+      "text_file": "text/227/227850/109134.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227850/109134"
+    }
+  ],
+  "dockets": [
+    27488
+  ],
+  "document_id": 227850,
+  "filed_date": "2026-08-20",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106495,
+      "bytes": 89655,
+      "fetched": "2026-12-10T05:43:33+00:00",
+      "name": "waverly_hall_555_docket_36946.zip",
+      "sha256": "840bf9b7364c71c075e81b6ef4d827f44c26b2369beed0dee34407bc5e801058",
+      "text": "zip (2 read)",
+      "text_file": "text/225/225216/106495.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225216/106495"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225216,
+  "filed_date": "2026-01-26",
+  "read": "2026-12-10"
+}

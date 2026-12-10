@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101849,
+      "bytes": 6650451,
+      "fetched": "2026-12-10T07:21:47+00:00",
+      "name": "public_-_nelson-ball_ground_telephone_co_2024_uaf_filing_docket_no_32235.zip",
+      "sha256": "efd032cfb8a7f50b463cf568f6cdc1df2113959a7218040d37ae8db68147b268",
+      "text": "zip (17 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/220/220676/101849.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220676/101849"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 220676,
+  "filed_date": "2024-12-13",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100225,
+      "bytes": 223451,
+      "fetched": "2026-12-10T08:05:59+00:00",
+      "name": "55200- Oral Argument Scheduling Order.docx",
+      "sha256": "301597f479af4f215a0a65bc0265ee63bd2e4cfc7c40bb27fe8154330d52215f",
+      "text": "docx",
+      "text_file": "text/218/218877/100225.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218877/100225"
+    },
+    {
+      "attachment_id": 100262,
+      "bytes": 999276,
+      "fetched": "2026-12-10T08:06:01+00:00",
+      "name": "218877(F).pdf",
+      "sha256": "48ddc52fc9a16ee5dd9d7f087c4413701df700b16e905f3b2565a2f11f2a5a39",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218877/100262"
+    }
+  ],
+  "dockets": [
+    55200
+  ],
+  "document_id": 218877,
+  "filed_date": "2024-05-31",
+  "read": "2026-12-10"
+}

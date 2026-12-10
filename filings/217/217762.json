@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98877,
+      "bytes": 939707,
+      "fetched": "2026-12-10T08:28:56+00:00",
+      "name": "DN 41559 Staff's 16th - Port WentWorth.docx",
+      "sha256": "17a814f2c492edf3125fe36b38fe26f98b992cc5772f4f1e6deb52462dbd2a4d",
+      "text": "docx",
+      "text_file": "text/217/217762/98877.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217762/98877"
+    }
+  ],
+  "dockets": [
+    41559
+  ],
+  "document_id": 217762,
+  "filed_date": "2024-02-29",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103474,
+      "bytes": 182050,
+      "fetched": "2026-12-10T06:47:36+00:00",
+      "name": "im_telecom_ga_etc_quarterly_lifeline_report.pdf",
+      "sha256": "d6411d5da10b1d775a77a19fb2a6e8eb04715183304b251f4dc52e16580148a1",
+      "text": "pdftotext",
+      "text_file": "text/222/222324/103474.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222324/103474"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 222324,
+  "filed_date": "2025-04-17",
+  "read": "2026-12-10"
+}

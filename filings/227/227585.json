@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108886,
+      "bytes": 301570,
+      "fetched": "2026-12-10T04:53:24+00:00",
+      "name": "Simwood.pdf",
+      "sha256": "874583b6760ba3afd0329ef756eed45efbb0fc34a8983ee4f91339f54c999238",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/227/227585/108886.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227585/108886"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 227585,
+  "filed_date": "2026-08-13",
+  "read": "2026-12-10"
+}

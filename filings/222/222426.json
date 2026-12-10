@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103620,
+      "bytes": 575527,
+      "fetched": "2026-12-10T06:45:43+00:00",
+      "name": "DN37049-222426-DL24-007 Eatonton Operator Qual Ins Filed 5-1-2025.pdf",
+      "sha256": "f32e926ac43c47fcba1d5153075c72a7191d3c7c76c718e14f8d9364a237df41",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222426/103620"
+    }
+  ],
+  "dockets": [
+    37049
+  ],
+  "document_id": 222426,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

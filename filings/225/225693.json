@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106955,
+      "bytes": 209799,
+      "fetched": "2026-12-10T05:34:04+00:00",
+      "name": "Docket No. 3 42976 Glenwood 3-3-26.docx",
+      "sha256": "d81f3109ba162a907e04ff58e310acceaa0e3209306ab915decc869ec026a429",
+      "text": "docx",
+      "text_file": "text/225/225693/106955.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225693/106955"
+    },
+    {
+      "attachment_id": 106956,
+      "bytes": 950503,
+      "fetched": "2026-12-10T05:34:06+00:00",
+      "name": "225693.pdf",
+      "sha256": "8819e183b238a25b208c81103f2c3b74f9fc3db3c5ee950ff01f4dd0e44ba345",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225693/106956"
+    }
+  ],
+  "dockets": [
+    3,
+    42976
+  ],
+  "document_id": 225693,
+  "filed_date": "2026-03-05",
+  "read": "2026-12-10"
+}

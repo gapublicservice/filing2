@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105221,
+      "bytes": 447973,
+      "fetched": "2026-12-10T06:13:49+00:00",
+      "name": "DN 41560 Monroe County Project Final Order.docx",
+      "sha256": "a208da97c37f8c15a778ce637a03e3334dc35a2750aa740e4b2866c755d4db61",
+      "text": "docx",
+      "text_file": "text/223/223902/105221.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223902/105221"
+    },
+    {
+      "attachment_id": 105222,
+      "bytes": 1659980,
+      "fetched": "2026-12-10T06:13:50+00:00",
+      "name": "223902.pdf",
+      "sha256": "d3fca6786dc11441ce08e8619c134396e0008ab53b4cdefec1eec9acd9855eac",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223902/105222"
+    }
+  ],
+  "dockets": [
+    41560
+  ],
+  "document_id": 223902,
+  "filed_date": "2025-09-09",
+  "read": "2026-12-10"
+}

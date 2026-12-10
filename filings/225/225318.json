@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106597,
+      "bytes": 260477,
+      "fetched": "2026-12-10T05:41:44+00:00",
+      "name": "ga_q4-25_cover_letter_and_non-usage_report_-_redacted_-_2026-02-04.pdf",
+      "sha256": "dd1e4273bd3c60cbb3272f150cec47efa67cccfd43fe68b7474566ac13a12ab9",
+      "text": "pdftotext",
+      "text_file": "text/225/225318/106597.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225318/106597"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225318,
+  "filed_date": "2026-02-04",
+  "read": "2026-12-10"
+}

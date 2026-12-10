@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106704,
+      "bytes": 2422922,
+      "fetched": "2026-12-10T05:39:33+00:00",
+      "name": "liberty_utilities_peach_state_natural_gas_corp_-_tariffs_as_of_2026-03-01_clean.zip",
+      "sha256": "8aca7714b3081fc43962c8c198a4f821d59df6aff0e74494b5bfff0cf0d55019",
+      "text": "zip (6 read)",
+      "text_file": "text/225/225428/106704.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225428/106704"
+    }
+  ],
+  "dockets": [
+    42959,
+    56709
+  ],
+  "document_id": 225428,
+  "filed_date": "2026-02-16",
+  "read": "2026-12-10"
+}

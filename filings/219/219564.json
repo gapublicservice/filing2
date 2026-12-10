@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100620,
+      "bytes": 431525,
+      "fetched": "2026-12-10T07:50:12+00:00",
+      "name": "ga_power (4).zip",
+      "sha256": "2b32e60dafbd01b03ad1244d606cc9b86306a46013ba2393baba60e58f5d1660",
+      "text": "zip (4 read)",
+      "text_file": "text/219/219564/100620.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219564/100620"
+    }
+  ],
+  "dockets": [
+    44880
+  ],
+  "document_id": 219564,
+  "filed_date": "2024-08-05",
+  "read": "2026-12-10"
+}

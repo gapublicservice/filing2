@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98417,
+      "bytes": 651192,
+      "fetched": "2026-12-10T08:39:49+00:00",
+      "name": "filed_project_condor_toc.pdf",
+      "sha256": "b75185da9f36dbb900718349a8da584e0bb3cdf7aab51c71e408de7e51c7fc6b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217248/98417"
+    }
+  ],
+  "dockets": [
+    1912,
+    4515,
+    41558
+  ],
+  "document_id": 217248,
+  "filed_date": "2024-01-29",
+  "read": "2026-12-10"
+}

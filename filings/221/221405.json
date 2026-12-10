@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102536,
+      "bytes": 531331,
+      "fetched": "2026-12-10T07:06:33+00:00",
+      "name": "DN37036-221405 DL24-020_Cochran_Follow Up_Filed 2-11-2025.pdf",
+      "sha256": "a1fa41a861028b749f2b9beaf6fd282050ad29c8e8541a4aa660138c8c25110b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221405/102536"
+    }
+  ],
+  "dockets": [
+    37036
+  ],
+  "document_id": 221405,
+  "filed_date": "2025-02-11",
+  "read": "2026-12-10"
+}

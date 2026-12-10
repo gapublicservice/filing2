@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101859,
+      "bytes": 730983,
+      "fetched": "2026-12-10T07:21:33+00:00",
+      "name": "pineland_telephone_coop-2024_uaf_application.zip",
+      "sha256": "a54eec869c912f1b9786511f588bcb6c10cdf15740c93bffa3243ed442b9e20a",
+      "text": "not read yet: zip (12 read; 2 not read: 1 scanned PDF, OCR time used up, 1 .xls; 1 trade-secret-marked files skipped)",
+      "text_file": "text/220/220687/101859.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220687/101859"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 220687,
+  "filed_date": "2024-12-13",
+  "read": "2026-12-10"
+}

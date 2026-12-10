@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109554,
+      "bytes": 393728,
+      "fetched": "2026-12-10T04:37:40+00:00",
+      "name": "september_monthly_marketer_pricing_form_-_2026.doc",
+      "sha256": "f777f3c553569df1876bf33c84e9ba31eb97d225d333193c39d1e21662142e5c",
+      "text": "doc (antiword)",
+      "text_file": "text/228/228327/109554.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228327/109554"
+    },
+    {
+      "attachment_id": 109563,
+      "bytes": 206100,
+      "fetched": "2026-12-10T04:37:42+00:00",
+      "name": "september_monthly_marketer_pricing_form_-_2026.pdf",
+      "sha256": "dbac5f3c8bdc4605b42f7a0b2e30d9612a992cebd06cd39326702b3607421095",
+      "text": "pdftotext",
+      "text_file": "text/228/228327/109563.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228327/109563"
+    }
+  ],
+  "dockets": [
+    15969
+  ],
+  "document_id": 228327,
+  "filed_date": "2026-09-08",
+  "read": "2026-12-10"
+}

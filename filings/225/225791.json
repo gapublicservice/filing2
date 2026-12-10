@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107241,
+      "bytes": 492295,
+      "fetched": "2026-12-10T05:31:59+00:00",
+      "name": "DN37049-225791 JS25-038 Eatonton Insp Rept Filed 3-12-2026.pdf",
+      "sha256": "88ae4316e700f33daf7728b3299b981ab7b27db65c75a4adaa0d583b600a6d69",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225791/107241"
+    }
+  ],
+  "dockets": [
+    37049
+  ],
+  "document_id": 225791,
+  "filed_date": "2026-03-12",
+  "read": "2026-12-10"
+}

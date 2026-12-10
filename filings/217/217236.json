@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98405,
+      "bytes": 308983,
+      "fetched": "2026-12-10T08:40:06+00:00",
+      "name": "gafamilyviolenceshelter12624.pdf",
+      "sha256": "c9cfcdd5bd4f0b4fed7ffd31ad22548d3eac2ed3640947efa71f9fda87aa89cf",
+      "text": "pdftotext",
+      "text_file": "text/217/217236/98405.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217236/98405"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 217236,
+  "filed_date": "2024-01-29",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102319,
+      "bytes": 778487,
+      "fetched": "2026-12-10T07:10:36+00:00",
+      "name": "2025-01-27_viasat_carrier_services_inc__fcc_form_555_cover_letter_and_555_filing_ga.pdf",
+      "sha256": "e4458a4ecaecf77c275c1de7c904e3caeef332c20c9b8ff54261112df1f25f4c",
+      "text": "pdftotext",
+      "text_file": "text/221/221144/102319.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221144/102319"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 221144,
+  "filed_date": "2025-01-28",
+  "read": "2026-12-10"
+}

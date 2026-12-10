@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99402,
+      "bytes": 2221128,
+      "fetched": "2026-12-10T08:17:20+00:00",
+      "name": "Krause Application ADAD.pdf",
+      "sha256": "f6b43ba810185ea09bc4b7884a5a2a8d57f9b57a85d015ba6212fb2e419bc4a1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218357/99402"
+    }
+  ],
+  "dockets": [
+    55743
+  ],
+  "document_id": 218357,
+  "filed_date": "2024-04-15",
+  "read": "2026-12-10"
+}

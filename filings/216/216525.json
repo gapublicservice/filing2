@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97754,
+      "bytes": 696217,
+      "fetched": "2026-12-10T08:57:24+00:00",
+      "name": "tpa_943_arnold_rd_fairmount.pdf",
+      "sha256": "c9e56f1731cd9aca27c23bbce7415134e72f3eb2646718a741c67d6d72b97c81",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/216/216525/97754.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216525/97754"
+    }
+  ],
+  "dockets": [
+    55460
+  ],
+  "document_id": 216525,
+  "filed_date": "2023-11-30",
+  "read": "2026-12-10"
+}

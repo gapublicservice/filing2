@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99587,
+      "bytes": 264445,
+      "fetched": "2026-12-10T08:13:57+00:00",
+      "name": "brantley_telephone_company_inc-btc_2023_form_m.pdf",
+      "sha256": "f48777c24a535a2f96c6be5f0ebb05672d1b81fd9d6a23685c0be7c250cf21f1",
+      "text": "pdftotext",
+      "text_file": "text/218/218512/99587.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218512/99587"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 218512,
+  "filed_date": "2024-04-30",
+  "read": "2026-12-10"
+}

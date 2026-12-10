@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102304,
+      "bytes": 198029,
+      "fetched": "2026-12-10T07:10:59+00:00",
+      "name": "bulloch_form_555-state.pdf",
+      "sha256": "238b8b7f6de8ac013efb8ba76d9b4ae70b01057bce73908893dc599b27cc24c3",
+      "text": "pdftotext",
+      "text_file": "text/221/221128/102304.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221128/102304"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 221128,
+  "filed_date": "2025-01-27",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103554,
+      "bytes": 202932,
+      "fetched": "2026-12-10T06:46:33+00:00",
+      "name": "waverly_hall_contact_update_letter_2025.pdf",
+      "sha256": "41a3566dde0f5239e2cae4acbabd866c9d49a4b6a453636553a3eb2e8b8f9863",
+      "text": "pdftotext",
+      "text_file": "text/222/222384/103554.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222384/103554"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222384,
+  "filed_date": "2025-04-28",
+  "read": "2026-12-10"
+}

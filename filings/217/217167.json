@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98469,
+      "bytes": 447787,
+      "fetched": "2026-12-10T08:41:30+00:00",
+      "name": "DN37098-217167 JS23-020 Warner Robins ClearViolLt Filed 1-24-2024.pdf",
+      "sha256": "375c315422a68b665df8830067ec86f1e0057d83c6b382bfd8838f09e065bcf4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217167/98469"
+    }
+  ],
+  "dockets": [
+    37098
+  ],
+  "document_id": 217167,
+  "filed_date": "2024-01-24",
+  "read": "2026-12-10"
+}

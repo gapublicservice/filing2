@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103539,
+      "bytes": 1118209,
+      "fetched": "2026-12-10T06:47:57+00:00",
+      "name": "DN37085-222310 DL24-003 Summerville Comp Insp Filed 4-17-2025(1).pdf",
+      "sha256": "87c30f74415465e2787a4c7e52822117a7eaeae6a67df82d9e5745e665673917",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222310/103539"
+    }
+  ],
+  "dockets": [
+    37085
+  ],
+  "document_id": 222310,
+  "filed_date": "2025-04-17",
+  "read": "2026-12-10"
+}

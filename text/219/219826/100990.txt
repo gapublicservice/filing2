@@ -1,0 +1,674 @@
+===== DKT 44160 & 44161 STF-PIA-7/DRSUM_44160_44161_STF-PIA-7 (stamp).docx =====
+GEORGIA POWER COMPANY
+
+SUMMARY DATA REQUEST RESPONSE TRANSMITTAL
+
+                                  DATE:    September 5, 2024
+
+DOCKET
+SET NUMBER
+RESPONSE NUMBER
+STATUS
+COMMENTS
+44160 & 44161
+STF-PIA-7
+1
+COMPLETE
+NONE
+44160 & 44161
+STF-PIA-7
+2
+COMPLETE
+NONE
+44160 & 44161
+STF-PIA-7
+3
+COMPLETE
+NONE
+44160 & 44161
+STF-PIA-7
+4
+COMPLETE
+NONE
+44160 & 44161
+STF-PIA-7
+5
+COMPLETE
+NONE
+44160 & 44161
+STF-PIA-7
+6
+COMPLETE
+NONE
+44160 & 44161
+STF-PIA-7
+7
+COMPLETE
+NONE
+44160 & 44161
+STF-PIA-7
+8
+COMPLETE
+NONE
+
+
+===== DKT 44160 & 44161 STF-PIA-7/STF-PIA-7-1.docx =====
+STF-PIA-7-1
+
+Question:
+Hatch 1 status 6/26. Explain “Reduced Power Due to Environmental Conditions”.
+Define “Environmental Conditions”.
+What actions were taken to resolve this issue?
+Provide duration of this Environmental Condition.
+Give examples of conditions that could require / cause a Derate, Reactor Trip, Maintenance Outage, or Planned Outage because of Environmental Conditions.
+Response:
+For the Hatch nuclear units, environmental conditions include a general range of weather conditions that can impact the efficiency of the cooling towers, e.g., changes in wind direction, wind speed, humidity/dew point, ambient temperature, and rain. The environmental condition causing operators to reduce reactor power at Hatch Unit 1 on 6/26/24 was from a combination of high ambient temperatures and a sudden shift in wind direction.
+Specific symptom-based guidance governs when operators need to reduce reactor power based on continuously monitored parameters and associated thresholds. The primary parameters monitored on 6/26/24 were condensate temperature and condenser vacuum. In accordance with the symptom-based guidance, once condensate temperature lowered back below a lower procedural threshold, operators were allowed to return Hatch Unit 1 to maximum operating power.
+The conditions to reduce reactor power due to the environmental condition at Hatch Unit 1 on 6/26/24 were met and actions were taken during two distinct time periods. The first occurred at approximately 21:19 on 6/25/24 and lasted for approximately 7 hours 20 minutes. Hatch Unit 1 was derated by approximately 4% to stabilize operating parameters (vacuum). Hatch Unit 1 returned to maximum operating power at 04:39 on 6/26/24. 
+A second derate occurred on 6/26/24 that lasted for approximately 5 hours 8 minutes. The conditions to derate were met and actions taken to reduce power at approximately 17:30 on 6/26/24. Hatch Unit 1 was derated by approximately 2% to stabilize operating parameters (vacuum). Hatch Unit 1 returned to maximum operating power at 22:38 on 6/26/24. 
+Changes in wind direction, wind speed, humidity/dew point, ambient temperature, and rain can result in cooling tower efficiency loss requiring reduced reactor power. Plant Hatch has procedural guidance to address such naturally occurring environmental conditions. Separately, operating procedures are symptom based by design and are written to provide operating guidance to safely and efficiently control the plant.  
+
+
+===== DKT 44160 & 44161 STF-PIA-7/STF-PIA-7-2/STF-PIA-7-2 Attachment.xlsx =====
+----- sheet: 7-2 -----
+Resource Name  Hour End Date  Day of Week  Start HE  End HE  Avg Net Gen (MW)
+Hatch - Hatch 1  JUL 2024  Sat  HE01  HE01  870
+Hatch - Hatch 1  JUL 2024  Sat  HE02  HE02  871
+Hatch - Hatch 1  JUL 2024  Sat  HE03  HE03  871
+Hatch - Hatch 1  JUL 2024  Sat  HE04  HE04  870
+Hatch - Hatch 1  JUL 2024  Sat  HE05  HE05  872
+Hatch - Hatch 1  JUL 2024  Sat  HE06  HE06  874
+Hatch - Hatch 1  JUL 2024  Sat  HE07  HE07  875
+Hatch - Hatch 1  JUL 2024  Sat  HE08  HE08  873
+Hatch - Hatch 1  JUL 2024  Sat  HE09  HE09  873
+Hatch - Hatch 1  JUL 2024  Sat  HE10  HE10  873
+Hatch - Hatch 1  JUL 2024  Sat  HE11  HE11  871
+Hatch - Hatch 1  JUL 2024  Sat  HE12  HE12  872
+Hatch - Hatch 1  JUL 2024  Sat  HE13  HE13  873
+Hatch - Hatch 1  JUL 2024  Sat  HE14  HE14  872
+Hatch - Hatch 1  JUL 2024  Sat  HE15  HE15  872
+Hatch - Hatch 1  JUL 2024  Sat  HE16  HE16  873
+Hatch - Hatch 1  JUL 2024  Sat  HE17  HE17  871
+Hatch - Hatch 1  JUL 2024  Sat  HE18  HE18  873
+Hatch - Hatch 1  JUL 2024  Sat  HE19  HE19  872
+Hatch - Hatch 1  JUL 2024  Sat  HE20  HE20  869
+Hatch - Hatch 1  JUL 2024  Sat  HE21  HE21  868
+Hatch - Hatch 1  JUL 2024  Sat  HE22  HE22  867
+Hatch - Hatch 1  JUL 2024  Sat  HE23  HE23  862
+Hatch - Hatch 1  JUL 2024  Sat  HE24  HE24  866
+Hatch - Hatch 1  JUL 2024  Sun  HE01  HE01  865
+Hatch - Hatch 1  JUL 2024  Sun  HE02  HE02  865
+Hatch - Hatch 1  JUL 2024  Sun  HE03  HE03  867
+Hatch - Hatch 1  JUL 2024  Sun  HE04  HE04  871
+Hatch - Hatch 1  JUL 2024  Sun  HE05  HE05  871
+Hatch - Hatch 1  JUL 2024  Sun  HE06  HE06  871
+Hatch - Hatch 1  JUL 2024  Sun  HE07  HE07  871
+Hatch - Hatch 1  JUL 2024  Sun  HE08  HE08  871
+Hatch - Hatch 1  JUL 2024  Sun  HE09  HE09  872
+Hatch - Hatch 1  JUL 2024  Sun  HE10  HE10  871
+Hatch - Hatch 1  JUL 2024  Sun  HE11  HE11  869
+Hatch - Hatch 1  JUL 2024  Sun  HE12  HE12  869
+Hatch - Hatch 1  JUL 2024  Sun  HE13  HE13  870
+Hatch - Hatch 1  JUL 2024  Sun  HE14  HE14  872
+Hatch - Hatch 1  JUL 2024  Sun  HE15  HE15  870
+Hatch - Hatch 1  JUL 2024  Sun  HE16  HE16  870
+Hatch - Hatch 1  JUL 2024  Sun  HE17  HE17  869
+Hatch - Hatch 1  JUL 2024  Sun  HE18  HE18  868
+Hatch - Hatch 1  JUL 2024  Sun  HE19  HE19  868
+Hatch - Hatch 1  JUL 2024  Sun  HE20  HE20  858
+Hatch - Hatch 1  JUL 2024  Sun  HE21  HE21  847
+Hatch - Hatch 1  JUL 2024  Sun  HE22  HE22  849
+Hatch - Hatch 1  JUL 2024  Sun  HE23  HE23  851
+Hatch - Hatch 1  JUL 2024  Sun  HE24  HE24  857
+Hatch - Hatch 1  JUL 2024  Mon  HE01  HE01  866
+Hatch - Hatch 1  JUL 2024  Mon  HE02  HE02  867
+Hatch - Hatch 1  JUL 2024  Mon  HE03  HE03  869
+Hatch - Hatch 1  JUL 2024  Mon  HE04  HE04  867
+Hatch - Hatch 1  JUL 2024  Mon  HE05  HE05  870
+Hatch - Hatch 1  JUL 2024  Mon  HE06  HE06  868
+Hatch - Hatch 1  JUL 2024  Mon  HE07  HE07  871
+Hatch - Hatch 1  JUL 2024  Mon  HE08  HE08  870
+Hatch - Hatch 1  JUL 2024  Mon  HE09  HE09  870
+Hatch - Hatch 1  JUL 2024  Mon  HE10  HE10  867
+Hatch - Hatch 1  JUL 2024  Mon  HE11  HE11  867
+Hatch - Hatch 1  JUL 2024  Mon  HE12  HE12  867
+Hatch - Hatch 1  JUL 2024  Mon  HE13  HE13  868
+Hatch - Hatch 1  JUL 2024  Mon  HE14  HE14  864
+Hatch - Hatch 1  JUL 2024  Mon  HE15  HE15  862
+Hatch - Hatch 1  JUL 2024  Mon  HE16  HE16  862
+Hatch - Hatch 1  JUL 2024  Mon  HE17  HE17  868
+Hatch - Hatch 1  JUL 2024  Mon  HE18  HE18  862
+Hatch - Hatch 1  JUL 2024  Mon  HE19  HE19  864
+Hatch - Hatch 1  JUL 2024  Mon  HE20  HE20  864
+Hatch - Hatch 1  JUL 2024  Mon  HE21  HE21  866
+Hatch - Hatch 1  JUL 2024  Mon  HE22  HE22  870
+Hatch - Hatch 1  JUL 2024  Mon  HE23  HE23  870
+Hatch - Hatch 1  JUL 2024  Mon  HE24  HE24  869
+Hatch - Hatch 1  JUL 2024  Tue  HE01  HE01  870
+Hatch - Hatch 1  JUL 2024  Tue  HE02  HE02  873
+Hatch - Hatch 1  JUL 2024  Tue  HE03  HE03  871
+Hatch - Hatch 1  JUL 2024  Tue  HE04  HE04  874
+Hatch - Hatch 1  JUL 2024  Tue  HE05  HE05  874
+Hatch - Hatch 1  JUL 2024  Tue  HE06  HE06  872
+Hatch - Hatch 1  JUL 2024  Tue  HE07  HE07  875
+Hatch - Hatch 1  JUL 2024  Tue  HE08  HE08  875
+Hatch - Hatch 1  JUL 2024  Tue  HE09  HE09  871
+Hatch - Hatch 1  JUL 2024  Tue  HE10  HE10  874
+Hatch - Hatch 1  JUL 2024  Tue  HE11  HE11  873
+Hatch - Hatch 1  JUL 2024  Tue  HE12  HE12  870
+Hatch - Hatch 1  JUL 2024  Tue  HE13  HE13  868
+Hatch - Hatch 1  JUL 2024  Tue  HE14  HE14  871
+Hatch - Hatch 1  JUL 2024  Tue  HE15  HE15  863
+Hatch - Hatch 1  JUL 2024  Tue  HE16  HE16  865
+Hatch - Hatch 1  JUL 2024  Tue  HE17  HE17  869
+Hatch - Hatch 1  JUL 2024  Tue  HE18  HE18  867
+Hatch - Hatch 1  JUL 2024  Tue  HE19  HE19  868
+Hatch - Hatch 1  JUL 2024  Tue  HE20  HE20  860
+Hatch - Hatch 1  JUL 2024  Tue  HE21  HE21  864
+Hatch - Hatch 1  JUL 2024  Tue  HE22  HE22  865
+Hatch - Hatch 1  JUL 2024  Tue  HE23  HE23  868
+Hatch - Hatch 1  JUL 2024  Tue  HE24  HE24  870
+Hatch - Hatch 1  JUL 2024  Wed  HE01  HE01  869
+Hatch - Hatch 1  JUL 2024  Wed  HE02  HE02  868
+Hatch - Hatch 1  JUL 2024  Wed  HE03  HE03  872
+Hatch - Hatch 1  JUL 2024  Wed  HE04  HE04  868
+Hatch - Hatch 1  JUL 2024  Wed  HE05  HE05  868
+Hatch - Hatch 1  JUL 2024  Wed  HE06  HE06  871
+Hatch - Hatch 1  JUL 2024  Wed  HE07  HE07  870
+Hatch - Hatch 1  JUL 2024  Wed  HE08  HE08  869
+Hatch - Hatch 1  JUL 2024  Wed  HE09  HE09  869
+Hatch - Hatch 1  JUL 2024  Wed  HE10  HE10  868
+Hatch - Hatch 1  JUL 2024  Wed  HE11  HE11  867
+Hatch - Hatch 1  JUL 2024  Wed  HE12  HE12  867
+Hatch - Hatch 1  JUL 2024  Wed  HE13  HE13  867
+Hatch - Hatch 1  JUL 2024  Wed  HE14  HE14  868
+Hatch - Hatch 1  JUL 2024  Wed  HE15  HE15  866
+Hatch - Hatch 1  JUL 2024  Wed  HE16  HE16  864
+Hatch - Hatch 1  JUL 2024  Wed  HE17  HE17  865
+Hatch - Hatch 1  JUL 2024  Wed  HE18  HE18  871
+Hatch - Hatch 1  JUL 2024  Wed  HE19  HE19  873
+Hatch - Hatch 1  JUL 2024  Wed  HE20  HE20  872
+Hatch - Hatch 1  JUL 2024  Wed  HE21  HE21  872
+Hatch - Hatch 1  JUL 2024  Wed  HE22  HE22  872
+Hatch - Hatch 1  JUL 2024  Wed  HE23  HE23  873
+Hatch - Hatch 1  JUL 2024  Wed  HE24  HE24  879
+Hatch - Hatch 1  JUL 2024  Thu  HE01  HE01  877
+Hatch - Hatch 1  JUL 2024  Thu  HE02  HE02  874
+Hatch - Hatch 1  JUL 2024  Thu  HE03  HE03  874
+Hatch - Hatch 1  JUL 2024  Thu  HE04  HE04  871
+Hatch - Hatch 1  JUL 2024  Thu  HE05  HE05  874
+Hatch - Hatch 1  JUL 2024  Thu  HE06  HE06  876
+Hatch - Hatch 1  JUL 2024  Thu  HE07  HE07  873
+Hatch - Hatch 1  JUL 2024  Thu  HE08  HE08  874
+Hatch - Hatch 1  JUL 2024  Thu  HE09  HE09  871
+Hatch - Hatch 1  JUL 2024  Thu  HE10  HE10  867
+Hatch - Hatch 1  JUL 2024  Thu  HE11  HE11  865
+Hatch - Hatch 1  JUL 2024  Thu  HE12  HE12  869
+Hatch - Hatch 1  JUL 2024  Thu  HE13  HE13  871
+Hatch - Hatch 1  JUL 2024  Thu  HE14  HE14  870
+Hatch - Hatch 1  JUL 2024  Thu  HE15  HE15  865
+Hatch - Hatch 1  JUL 2024  Thu  HE16  HE16  865
+Hatch - Hatch 1  JUL 2024  Thu  HE17  HE17  865
+Hatch - Hatch 1  JUL 2024  Thu  HE18  HE18  865
+Hatch - Hatch 1  JUL 2024  Thu  HE19  HE19  866
+Hatch - Hatch 1  JUL 2024  Thu  HE20  HE20  868
+Hatch - Hatch 1  JUL 2024  Thu  HE21  HE21  869
+Hatch - Hatch 1  JUL 2024  Thu  HE22  HE22  869
+Hatch - Hatch 1  JUL 2024  Thu  HE23  HE23  870
+Hatch - Hatch 1  JUL 2024  Thu  HE24  HE24  875
+Hatch - Hatch 1  JUL 2024  Fri  HE01  HE01  873
+Hatch - Hatch 1  JUL 2024  Fri  HE02  HE02  871
+Hatch - Hatch 1  JUL 2024  Fri  HE03  HE03  873
+Hatch - Hatch 1  JUL 2024  Fri  HE04  HE04  871
+Hatch - Hatch 1  JUL 2024  Fri  HE05  HE05  871
+Hatch - Hatch 1  JUL 2024  Fri  HE06  HE06  871
+Hatch - Hatch 1  JUL 2024  Fri  HE07  HE07  871
+Hatch - Hatch 1  JUL 2024  Fri  HE08  HE08  870
+Hatch - Hatch 1  JUL 2024  Fri  HE09  HE09  868
+Hatch - Hatch 1  JUL 2024  Fri  HE10  HE10  868
+Hatch - Hatch 1  JUL 2024  Fri  HE11  HE11  869
+Hatch - Hatch 1  JUL 2024  Fri  HE12  HE12  865
+Hatch - Hatch 1  JUL 2024  Fri  HE13  HE13  870
+Hatch - Hatch 1  JUL 2024  Fri  HE14  HE14  866
+Hatch - Hatch 1  JUL 2024  Fri  HE15  HE15  868
+Hatch - Hatch 1  JUL 2024  Fri  HE16  HE16  870
+Hatch - Hatch 1  JUL 2024  Fri  HE17  HE17  872
+Hatch - Hatch 1  JUL 2024  Fri  HE18  HE18  875
+Hatch - Hatch 1  JUL 2024  Fri  HE19  HE19  872
+Hatch - Hatch 1  JUL 2024  Fri  HE20  HE20  871
+Hatch - Hatch 1  JUL 2024  Fri  HE21  HE21  875
+Hatch - Hatch 1  JUL 2024  Fri  HE22  HE22  870
+Hatch - Hatch 1  JUL 2024  Fri  HE23  HE23  869
+Hatch - Hatch 1  JUL 2024  Fri  HE24  HE24  874
+Hatch - Hatch 1  JUL 2024  Sat  HE01  HE01  873
+Hatch - Hatch 1  JUL 2024  Sat  HE02  HE02  876
+Hatch - Hatch 1  JUL 2024  Sat  HE03  HE03  877
+Hatch - Hatch 1  JUL 2024  Sat  HE04  HE04  877
+Hatch - Hatch 1  JUL 2024  Sat  HE05  HE05  878
+Hatch - Hatch 1  JUL 2024  Sat  HE06  HE06  878
+Hatch - Hatch 1  JUL 2024  Sat  HE07  HE07  876
+Hatch - Hatch 1  JUL 2024  Sat  HE08  HE08  876
+Hatch - Hatch 1  JUL 2024  Sat  HE09  HE09  874
+Hatch - Hatch 1  JUL 2024  Sat  HE10  HE10  873
+Hatch - Hatch 1  JUL 2024  Sat  HE11  HE11  875
+Hatch - Hatch 1  JUL 2024  Sat  HE12  HE12  870
+Hatch - Hatch 1  JUL 2024  Sat  HE13  HE13  872
+Hatch - Hatch 1  JUL 2024  Sat  HE14  HE14  875
+Hatch - Hatch 1  JUL 2024  Sat  HE15  HE15  871
+Hatch - Hatch 1  JUL 2024  Sat  HE16  HE16  869
+Hatch - Hatch 1  JUL 2024  Sat  HE17  HE17  873
+Hatch - Hatch 1  JUL 2024  Sat  HE18  HE18  872
+Hatch - Hatch 1  JUL 2024  Sat  HE19  HE19  872
+Hatch - Hatch 1  JUL 2024  Sat  HE20  HE20  874
+Hatch - Hatch 1  JUL 2024  Sat  HE21  HE21  875
+Hatch - Hatch 1  JUL 2024  Sat  HE22  HE22  874
+Hatch - Hatch 1  JUL 2024  Sat  HE23  HE23  874
+Hatch - Hatch 1  JUL 2024  Sat  HE24  HE24  873
+Hatch - Hatch 1  JUL 2024  Sun  HE01  HE01  873
+Hatch - Hatch 1  JUL 2024  Sun  HE02  HE02  871
+Hatch - Hatch 1  JUL 2024  Sun  HE03  HE03  872
+Hatch - Hatch 1  JUL 2024  Sun  HE04  HE04  874
+Hatch - Hatch 1  JUL 2024  Sun  HE05  HE05  877
+Hatch - Hatch 1  JUL 2024  Sun  HE06  HE06  874
+Hatch - Hatch 1  JUL 2024  Sun  HE07  HE07  875
+Hatch - Hatch 1  JUL 2024  Sun  HE08  HE08  876
+Hatch - Hatch 1  JUL 2024  Sun  HE09  HE09  878
+Hatch - Hatch 1  JUL 2024  Sun  HE10  HE10  876
+Hatch - Hatch 1  JUL 2024  Sun  HE11  HE11  876
+Hatch - Hatch 1  JUL 2024  Sun  HE12  HE12  875
+Hatch - Hatch 1  JUL 2024  Sun  HE13  HE13  873
+Hatch - Hatch 1  JUL 2024  Sun  HE14  HE14  871
+Hatch - Hatch 1  JUL 2024  Sun  HE15  HE15  866
+Hatch - Hatch 1  JUL 2024  Sun  HE16  HE16  869
+Hatch - Hatch 1  JUL 2024  Sun  HE17  HE17  872
+Hatch - Hatch 1  JUL 2024  Sun  HE18  HE18  872
+Hatch - Hatch 1  JUL 2024  Sun  HE19  HE19  871
+Hatch - Hatch 1  JUL 2024  Sun  HE20  HE20  830
+Hatch - Hatch 1  JUL 2024  Sun  HE21  HE21  771
+Hatch - Hatch 1  JUL 2024  Sun  HE22  HE22  721
+Hatch - Hatch 1  JUL 2024  Sun  HE23  HE23  644
+Hatch - Hatch 1  JUL 2024  Sun  HE24  HE24  633
+Hatch - Hatch 1  JUL 2024  Mon  HE01  HE01  597
+Hatch - Hatch 1  JUL 2024  Mon  HE02  HE02  570
+Hatch - Hatch 1  JUL 2024  Mon  HE03  HE03  448
+Hatch - Hatch 1  JUL 2024  Mon  HE04  HE04  437
+Hatch - Hatch 1  JUL 2024  Mon  HE05  HE05  408
+Hatch - Hatch 1  JUL 2024  Mon  HE06  HE06  396
+Hatch - Hatch 1  JUL 2024  Mon  HE07  HE07  382
+Hatch - Hatch 1  JUL 2024  Mon  HE08  HE08  338
+Hatch - Hatch 1  JUL 2024  Mon  HE09  HE09  288
+Hatch - Hatch 1  JUL 2024  Mon  HE10  HE10  286
+Hatch - Hatch 1  JUL 2024  Mon  HE11  HE11  240
+Hatch - Hatch 1  JUL 2024  Mon  HE12  HE12  194
+Hatch - Hatch 1  JUL 2024  Mon  HE13  HE13  196
+Hatch - Hatch 1  JUL 2024  Mon  HE14  HE14  194
+Hatch - Hatch 1  JUL 2024  Mon  HE15  HE15  197
+Hatch - Hatch 1  JUL 2024  Mon  HE16  HE16  203
+Hatch - Hatch 1  JUL 2024  Mon  HE17  HE17  203
+Hatch - Hatch 1  JUL 2024  Mon  HE18  HE18  207
+Hatch - Hatch 1  JUL 2024  Mon  HE19  HE19  207
+Hatch - Hatch 1  JUL 2024  Mon  HE20  HE20  217
+Hatch - Hatch 1  JUL 2024  Mon  HE21  HE21  221
+Hatch - Hatch 1  JUL 2024  Mon  HE22  HE22  225
+Hatch - Hatch 1  JUL 2024  Mon  HE23  HE23  229
+Hatch - Hatch 1  JUL 2024  Mon  HE24  HE24  232
+Hatch - Hatch 1  JUL 2024  Tue  HE01  HE01  238
+Hatch - Hatch 1  JUL 2024  Tue  HE02  HE02  226
+Hatch - Hatch 1  JUL 2024  Tue  HE03  HE03  229
+Hatch - Hatch 1  JUL 2024  Tue  HE04  HE04  231
+Hatch - Hatch 1  JUL 2024  Tue  HE05  HE05  238
+Hatch - Hatch 1  JUL 2024  Tue  HE06  HE06  239
+Hatch - Hatch 1  JUL 2024  Tue  HE07  HE07  243
+Hatch - Hatch 1  JUL 2024  Tue  HE08  HE08  243
+Hatch - Hatch 1  JUL 2024  Tue  HE09  HE09  247
+Hatch - Hatch 1  JUL 2024  Tue  HE10  HE10  248
+Hatch - Hatch 1  JUL 2024  Tue  HE11  HE11  250
+Hatch - Hatch 1  JUL 2024  Tue  HE12  HE12  252
+Hatch - Hatch 1  JUL 2024  Tue  HE13  HE13  239
+Hatch - Hatch 1  JUL 2024  Tue  HE14  HE14  241
+Hatch - Hatch 1  JUL 2024  Tue  HE15  HE15  241
+Hatch - Hatch 1  JUL 2024  Tue  HE16  HE16  246
+Hatch - Hatch 1  JUL 2024  Tue  HE17  HE17  270
+Hatch - Hatch 1  JUL 2024  Tue  HE18  HE18  306
+Hatch - Hatch 1  JUL 2024  Tue  HE19  HE19  306
+Hatch - Hatch 1  JUL 2024  Tue  HE20  HE20  257
+Hatch - Hatch 1  JUL 2024  Tue  HE21  HE21  205
+Hatch - Hatch 1  JUL 2024  Tue  HE22  HE22  172
+Hatch - Hatch 1  JUL 2024  Tue  HE23  HE23  142
+Hatch - Hatch 1  JUL 2024  Tue  HE24  HE24  94
+Hatch - Hatch 1  JUL 2024  Wed  HE01  HE01  -22
+Hatch - Hatch 1  JUL 2024  Wed  HE02  HE02  -23
+Hatch - Hatch 1  JUL 2024  Wed  HE03  HE03  -22
+Hatch - Hatch 1  JUL 2024  Wed  HE04  HE04  -23
+Hatch - Hatch 1  JUL 2024  Wed  HE05  HE05  -21
+Hatch - Hatch 1  JUL 2024  Wed  HE06  HE06  -23
+Hatch - Hatch 1  JUL 2024  Wed  HE07  HE07  -22
+Hatch - Hatch 1  JUL 2024  Wed  HE08  HE08  -22
+Hatch - Hatch 1  JUL 2024  Wed  HE09  HE09  -23
+Hatch - Hatch 1  JUL 2024  Wed  HE10  HE10  -20
+Hatch - Hatch 1  JUL 2024  Wed  HE11  HE11  -24
+Hatch - Hatch 1  JUL 2024  Wed  HE12  HE12  -21
+Hatch - Hatch 1  JUL 2024  Wed  HE13  HE13  -24
+Hatch - Hatch 1  JUL 2024  Wed  HE14  HE14  -23
+Hatch - Hatch 1  JUL 2024  Wed  HE15  HE15  -24
+Hatch - Hatch 1  JUL 2024  Wed  HE16  HE16  -22
+Hatch - Hatch 1  JUL 2024  Wed  HE17  HE17  -23
+Hatch - Hatch 1  JUL 2024  Wed  HE18  HE18  -22
+Hatch - Hatch 1  JUL 2024  Wed  HE19  HE19  -22
+Hatch - Hatch 1  JUL 2024  Wed  HE20  HE20  -21
+Hatch - Hatch 1  JUL 2024  Wed  HE21  HE21  -22
+Hatch - Hatch 1  JUL 2024  Wed  HE22  HE22  -23
+Hatch - Hatch 1  JUL 2024  Wed  HE23  HE23  -23
+Hatch - Hatch 1  JUL 2024  Wed  HE24  HE24  -22
+Hatch - Hatch 1  JUL 2024  Thu  HE01  HE01  -22
+Hatch - Hatch 1  JUL 2024  Thu  HE02  HE02  -22
+Hatch - Hatch 1  JUL 2024  Thu  HE03  HE03  -22
+Hatch - Hatch 1  JUL 2024  Thu  HE04  HE04  -22
+Hatch - Hatch 1  JUL 2024  Thu  HE05  HE05  -23
+Hatch - Hatch 1  JUL 2024  Thu  HE06  HE06  -20
+Hatch - Hatch 1  JUL 2024  Thu  HE07  HE07  -23
+Hatch - Hatch 1  JUL 2024  Thu  HE08  HE08  -23
+Hatch - Hatch 1  JUL 2024  Thu  HE09  HE09  -22
+Hatch - Hatch 1  JUL 2024  Thu  HE10  HE10  -23
+Hatch - Hatch 1  JUL 2024  Thu  HE11  HE11  -22
+Hatch - Hatch 1  JUL 2024  Thu  HE12  HE12  -24
+Hatch - Hatch 1  JUL 2024  Thu  HE13  HE13  -21
+Hatch - Hatch 1  JUL 2024  Thu  HE14  HE14  -23
+Hatch - Hatch 1  JUL 2024  Thu  HE15  HE15  -23
+Hatch - Hatch 1  JUL 2024  Thu  HE16  HE16  -21
+Hatch - Hatch 1  JUL 2024  Thu  HE17  HE17  -23
+Hatch - Hatch 1  JUL 2024  Thu  HE18  HE18  -22
+Hatch - Hatch 1  JUL 2024  Thu  HE19  HE19  59
+Hatch - Hatch 1  JUL 2024  Thu  HE20  HE20  115
+Hatch - Hatch 1  JUL 2024  Thu  HE21  HE21  151
+Hatch - Hatch 1  JUL 2024  Thu  HE22  HE22  174
+Hatch - Hatch 1  JUL 2024  Thu  HE23  HE23  190
+Hatch - Hatch 1  JUL 2024  Thu  HE24  HE24  216
+Hatch - Hatch 1  JUL 2024  Fri  HE01  HE01  273
+Hatch - Hatch 1  JUL 2024  Fri  HE02  HE02  300
+Hatch - Hatch 1  JUL 2024  Fri  HE03  HE03  357
+Hatch - Hatch 1  JUL 2024  Fri  HE04  HE04  390
+Hatch - Hatch 1  JUL 2024  Fri  HE05  HE05  400
+Hatch - Hatch 1  JUL 2024  Fri  HE06  HE06  400
+Hatch - Hatch 1  JUL 2024  Fri  HE07  HE07  419
+Hatch - Hatch 1  JUL 2024  Fri  HE08  HE08  477
+Hatch - Hatch 1  JUL 2024  Fri  HE09  HE09  482
+Hatch - Hatch 1  JUL 2024  Fri  HE10  HE10  479
+Hatch - Hatch 1  JUL 2024  Fri  HE11  HE11  527
+Hatch - Hatch 1  JUL 2024  Fri  HE12  HE12  626
+Hatch - Hatch 1  JUL 2024  Fri  HE13  HE13  620
+Hatch - Hatch 1  JUL 2024  Fri  HE14  HE14  653
+Hatch - Hatch 1  JUL 2024  Fri  HE15  HE15  740
+Hatch - Hatch 1  JUL 2024  Fri  HE16  HE16  775
+Hatch - Hatch 1  JUL 2024  Fri  HE17  HE17  805
+Hatch - Hatch 1  JUL 2024  Fri  HE18  HE18  803
+Hatch - Hatch 1  JUL 2024  Fri  HE19  HE19  811
+Hatch - Hatch 1  JUL 2024  Fri  HE20  HE20  821
+Hatch - Hatch 1  JUL 2024  Fri  HE21  HE21  835
+Hatch - Hatch 1  JUL 2024  Fri  HE22  HE22  840
+Hatch - Hatch 1  JUL 2024  Fri  HE23  HE23  831
+Hatch - Hatch 1  JUL 2024  Fri  HE24  HE24  819
+Hatch - Hatch 1  JUL 2024  Sat  HE01  HE01  807
+Hatch - Hatch 1  JUL 2024  Sat  HE02  HE02  798
+Hatch - Hatch 1  JUL 2024  Sat  HE03  HE03  789
+Hatch - Hatch 1  JUL 2024  Sat  HE04  HE04  779
+Hatch - Hatch 1  JUL 2024  Sat  HE05  HE05  770
+Hatch - Hatch 1  JUL 2024  Sat  HE06  HE06  763
+Hatch - Hatch 1  JUL 2024  Sat  HE07  HE07  753
+Hatch - Hatch 1  JUL 2024  Sat  HE08  HE08  750
+Hatch - Hatch 1  JUL 2024  Sat  HE09  HE09  741
+Hatch - Hatch 1  JUL 2024  Sat  HE10  HE10  738
+Hatch - Hatch 1  JUL 2024  Sat  HE11  HE11  728
+Hatch - Hatch 1  JUL 2024  Sat  HE12  HE12  727
+Hatch - Hatch 1  JUL 2024  Sat  HE13  HE13  725
+Hatch - Hatch 1  JUL 2024  Sat  HE14  HE14  719
+Hatch - Hatch 1  JUL 2024  Sat  HE15  HE15  716
+Hatch - Hatch 1  JUL 2024  Sat  HE16  HE16  714
+Hatch - Hatch 1  JUL 2024  Sat  HE17  HE17  714
+Hatch - Hatch 1  JUL 2024  Sat  HE18  HE18  712
+Hatch - Hatch 1  JUL 2024  Sat  HE19  HE19  709
+Hatch - Hatch 1  JUL 2024  Sat  HE20  HE20  707
+Hatch - Hatch 1  JUL 2024  Sat  HE21  HE21  638
+Hatch - Hatch 1  JUL 2024  Sat  HE22  HE22  683
+Hatch - Hatch 1  JUL 2024  Sat  HE23  HE23  758
+Hatch - Hatch 1  JUL 2024  Sat  HE24  HE24  823
+Hatch - Hatch 1  JUL 2024  Sun  HE01  HE01  863
+Hatch - Hatch 1  JUL 2024  Sun  HE02  HE02  872
+Hatch - Hatch 1  JUL 2024  Sun  HE03  HE03  879
+Hatch - Hatch 1  JUL 2024  Sun  HE04  HE04  879
+Hatch - Hatch 1  JUL 2024  Sun  HE05  HE05  876
+Hatch - Hatch 1  JUL 2024  Sun  HE06  HE06  878
+Hatch - Hatch 1  JUL 2024  Sun  HE07  HE07  876
+Hatch - Hatch 1  JUL 2024  Sun  HE08  HE08  875
+Hatch - Hatch 1  JUL 2024  Sun  HE09  HE09  871
+Hatch - Hatch 1  JUL 2024  Sun  HE10  HE10  873
+Hatch - Hatch 1  JUL 2024  Sun  HE11  HE11  869
+Hatch - Hatch 1  JUL 2024  Sun  HE12  HE12  871
+Hatch - Hatch 1  JUL 2024  Sun  HE13  HE13  871
+Hatch - Hatch 1  JUL 2024  Sun  HE14  HE14  868
+Hatch - Hatch 1  JUL 2024  Sun  HE15  HE15  874
+Hatch - Hatch 1  JUL 2024  Sun  HE16  HE16  869
+Hatch - Hatch 1  JUL 2024  Sun  HE17  HE17  869
+Hatch - Hatch 1  JUL 2024  Sun  HE18  HE18  869
+Hatch - Hatch 1  JUL 2024  Sun  HE19  HE19  868
+Hatch - Hatch 1  JUL 2024  Sun  HE20  HE20  866
+Hatch - Hatch 1  JUL 2024  Sun  HE21  HE21  869
+Hatch - Hatch 1  JUL 2024  Sun  HE22  HE22  867
+Hatch - Hatch 1  JUL 2024  Sun  HE23  HE23  870
+Hatch - Hatch 1  JUL 2024  Sun  HE24  HE24  871
+----- sheet: 7-3d -----
+Resource Name  Hour End Date  Day of Week  Start HE  End HE  Avg Net Gen (MW)
+Vogtle - Vogtle 2  JUN 2024  Thu  HE01  HE01  1,169
+Vogtle - Vogtle 2  JUN 2024  Thu  HE02  HE02  1,171
+Vogtle - Vogtle 2  JUN 2024  Thu  HE03  HE03  1,171
+Vogtle - Vogtle 2  JUN 2024  Thu  HE04  HE04  1,172
+Vogtle - Vogtle 2  JUN 2024  Thu  HE05  HE05  1,175
+Vogtle - Vogtle 2  JUN 2024  Thu  HE06  HE06  1,172
+Vogtle - Vogtle 2  JUN 2024  Thu  HE07  HE07  1,173
+Vogtle - Vogtle 2  JUN 2024  Thu  HE08  HE08  1,172
+Vogtle - Vogtle 2  JUN 2024  Thu  HE09  HE09  1,168
+Vogtle - Vogtle 2  JUN 2024  Thu  HE10  HE10  1,166
+Vogtle - Vogtle 2  JUN 2024  Thu  HE11  HE11  1,166
+Vogtle - Vogtle 2  JUN 2024  Thu  HE12  HE12  1,164
+Vogtle - Vogtle 2  JUN 2024  Thu  HE13  HE13  1,165
+Vogtle - Vogtle 2  JUN 2024  Thu  HE14  HE14  1,164
+Vogtle - Vogtle 2  JUN 2024  Thu  HE15  HE15  1,163
+Vogtle - Vogtle 2  JUN 2024  Thu  HE16  HE16  1,162
+Vogtle - Vogtle 2  JUN 2024  Thu  HE17  HE17  1,164
+Vogtle - Vogtle 2  JUN 2024  Thu  HE18  HE18  1,160
+Vogtle - Vogtle 2  JUN 2024  Thu  HE19  HE19  1,161
+Vogtle - Vogtle 2  JUN 2024  Thu  HE20  HE20  1,113
+Vogtle - Vogtle 2  JUN 2024  Thu  HE21  HE21  989
+Vogtle - Vogtle 2  JUN 2024  Thu  HE22  HE22  863
+Vogtle - Vogtle 2  JUN 2024  Thu  HE23  HE23  739
+Vogtle - Vogtle 2  JUN 2024  Thu  HE24  HE24  597
+Vogtle - Vogtle 2  JUN 2024  Fri  HE01  HE01  447
+Vogtle - Vogtle 2  JUN 2024  Fri  HE02  HE02  304
+Vogtle - Vogtle 2  JUN 2024  Fri  HE03  HE03  169
+Vogtle - Vogtle 2  JUN 2024  Fri  HE04  HE04  -50
+Vogtle - Vogtle 2  JUN 2024  Fri  HE05  HE05  -48
+Vogtle - Vogtle 2  JUN 2024  Fri  HE06  HE06  -48
+Vogtle - Vogtle 2  JUN 2024  Fri  HE07  HE07  -49
+Vogtle - Vogtle 2  JUN 2024  Fri  HE08  HE08  -48
+Vogtle - Vogtle 2  JUN 2024  Fri  HE09  HE09  -48
+Vogtle - Vogtle 2  JUN 2024  Fri  HE10  HE10  -49
+Vogtle - Vogtle 2  JUN 2024  Fri  HE11  HE11  -48
+Vogtle - Vogtle 2  JUN 2024  Fri  HE12  HE12  -48
+Vogtle - Vogtle 2  JUN 2024  Fri  HE13  HE13  -48
+Vogtle - Vogtle 2  JUN 2024  Fri  HE14  HE14  -49
+Vogtle - Vogtle 2  JUN 2024  Fri  HE15  HE15  -48
+Vogtle - Vogtle 2  JUN 2024  Fri  HE16  HE16  -49
+Vogtle - Vogtle 2  JUN 2024  Fri  HE17  HE17  -48
+Vogtle - Vogtle 2  JUN 2024  Fri  HE18  HE18  -49
+Vogtle - Vogtle 2  JUN 2024  Fri  HE19  HE19  -49
+Vogtle - Vogtle 2  JUN 2024  Fri  HE20  HE20  -49
+Vogtle - Vogtle 2  JUN 2024  Fri  HE21  HE21  -48
+Vogtle - Vogtle 2  JUN 2024  Fri  HE22  HE22  -49
+Vogtle - Vogtle 2  JUN 2024  Fri  HE23  HE23  -49
+Vogtle - Vogtle 2  JUN 2024  Fri  HE24  HE24  -49
+Vogtle - Vogtle 2  JUN 2024  Sat  HE01  HE01  -49
+Vogtle - Vogtle 2  JUN 2024  Sat  HE02  HE02  -48
+Vogtle - Vogtle 2  JUN 2024  Sat  HE03  HE03  -49
+Vogtle - Vogtle 2  JUN 2024  Sat  HE04  HE04  -49
+Vogtle - Vogtle 2  JUN 2024  Sat  HE05  HE05  -49
+Vogtle - Vogtle 2  JUN 2024  Sat  HE06  HE06  -49
+Vogtle - Vogtle 2  JUN 2024  Sat  HE07  HE07  -48
+Vogtle - Vogtle 2  JUN 2024  Sat  HE08  HE08  -49
+Vogtle - Vogtle 2  JUN 2024  Sat  HE09  HE09  -49
+Vogtle - Vogtle 2  JUN 2024  Sat  HE10  HE10  -48
+Vogtle - Vogtle 2  JUN 2024  Sat  HE11  HE11  -49
+Vogtle - Vogtle 2  JUN 2024  Sat  HE12  HE12  -49
+Vogtle - Vogtle 2  JUN 2024  Sat  HE13  HE13  -48
+Vogtle - Vogtle 2  JUN 2024  Sat  HE14  HE14  -49
+Vogtle - Vogtle 2  JUN 2024  Sat  HE15  HE15  -49
+Vogtle - Vogtle 2  JUN 2024  Sat  HE16  HE16  -48
+Vogtle - Vogtle 2  JUN 2024  Sat  HE17  HE17  -49
+Vogtle - Vogtle 2  JUN 2024  Sat  HE18  HE18  -49
+Vogtle - Vogtle 2  JUN 2024  Sat  HE19  HE19  -48
+Vogtle - Vogtle 2  JUN 2024  Sat  HE20  HE20  -49
+Vogtle - Vogtle 2  JUN 2024  Sat  HE21  HE21  -51
+Vogtle - Vogtle 2  JUN 2024  Sat  HE22  HE22  -50
+Vogtle - Vogtle 2  JUN 2024  Sat  HE23  HE23  -50
+Vogtle - Vogtle 2  JUN 2024  Sat  HE24  HE24  -49
+Vogtle - Vogtle 2  JUN 2024  Sun  HE01  HE01  -50
+Vogtle - Vogtle 2  JUN 2024  Sun  HE02  HE02  -50
+Vogtle - Vogtle 2  JUN 2024  Sun  HE03  HE03  -49
+Vogtle - Vogtle 2  JUN 2024  Sun  HE04  HE04  -50
+Vogtle - Vogtle 2  JUN 2024  Sun  HE05  HE05  -14
+Vogtle - Vogtle 2  JUN 2024  Sun  HE06  HE06  101
+Vogtle - Vogtle 2  JUN 2024  Sun  HE07  HE07  184
+Vogtle - Vogtle 2  JUN 2024  Sun  HE08  HE08  263
+Vogtle - Vogtle 2  JUN 2024  Sun  HE09  HE09  346
+Vogtle - Vogtle 2  JUN 2024  Sun  HE10  HE10  389
+Vogtle - Vogtle 2  JUN 2024  Sun  HE11  HE11  396
+Vogtle - Vogtle 2  JUN 2024  Sun  HE12  HE12  413
+Vogtle - Vogtle 2  JUN 2024  Sun  HE13  HE13  424
+Vogtle - Vogtle 2  JUN 2024  Sun  HE14  HE14  436
+Vogtle - Vogtle 2  JUN 2024  Sun  HE15  HE15  518
+Vogtle - Vogtle 2  JUN 2024  Sun  HE16  HE16  638
+Vogtle - Vogtle 2  JUN 2024  Sun  HE17  HE17  750
+Vogtle - Vogtle 2  JUN 2024  Sun  HE18  HE18  862
+Vogtle - Vogtle 2  JUN 2024  Sun  HE19  HE19  976
+Vogtle - Vogtle 2  JUN 2024  Sun  HE20  HE20  1,060
+Vogtle - Vogtle 2  JUN 2024  Sun  HE21  HE21  1,129
+Vogtle - Vogtle 2  JUN 2024  Sun  HE22  HE22  1,149
+Vogtle - Vogtle 2  JUN 2024  Sun  HE23  HE23  1,148
+Vogtle - Vogtle 2  JUN 2024  Sun  HE24  HE24  1,150
+Vogtle - Vogtle 2  JUN 2024  Mon  HE01  HE01  1,147
+Vogtle - Vogtle 2  JUN 2024  Mon  HE02  HE02  1,150
+Vogtle - Vogtle 2  JUN 2024  Mon  HE03  HE03  1,151
+Vogtle - Vogtle 2  JUN 2024  Mon  HE04  HE04  1,153
+Vogtle - Vogtle 2  JUN 2024  Mon  HE05  HE05  1,155
+Vogtle - Vogtle 2  JUN 2024  Mon  HE06  HE06  1,156
+Vogtle - Vogtle 2  JUN 2024  Mon  HE07  HE07  1,155
+Vogtle - Vogtle 2  JUN 2024  Mon  HE08  HE08  1,155
+Vogtle - Vogtle 2  JUN 2024  Mon  HE09  HE09  1,154
+Vogtle - Vogtle 2  JUN 2024  Mon  HE10  HE10  1,154
+Vogtle - Vogtle 2  JUN 2024  Mon  HE11  HE11  1,155
+Vogtle - Vogtle 2  JUN 2024  Mon  HE12  HE12  1,149
+Vogtle - Vogtle 2  JUN 2024  Mon  HE13  HE13  1,148
+Vogtle - Vogtle 2  JUN 2024  Mon  HE14  HE14  1,149
+Vogtle - Vogtle 2  JUN 2024  Mon  HE15  HE15  1,143
+Vogtle - Vogtle 2  JUN 2024  Mon  HE16  HE16  1,146
+Vogtle - Vogtle 2  JUN 2024  Mon  HE17  HE17  1,145
+Vogtle - Vogtle 2  JUN 2024  Mon  HE18  HE18  1,146
+Vogtle - Vogtle 2  JUN 2024  Mon  HE19  HE19  1,147
+Vogtle - Vogtle 2  JUN 2024  Mon  HE20  HE20  1,149
+Vogtle - Vogtle 2  JUN 2024  Mon  HE21  HE21  1,149
+Vogtle - Vogtle 2  JUN 2024  Mon  HE22  HE22  1,150
+Vogtle - Vogtle 2  JUN 2024  Mon  HE23  HE23  1,155
+Vogtle - Vogtle 2  JUN 2024  Mon  HE24  HE24  1,156
+Vogtle - Vogtle 2  JUN 2024  Tue  HE01  HE01  1,159
+
+===== DKT 44160 & 44161 STF-PIA-7/STF-PIA-7-2/STF-PIA-7-2.docx =====
+STF-PIA-7-2
+
+Question:
+Hatch 1 status from 7/13 to 7/28. Provide hourly net generation (100 percent ownership) during the sixteen-day period (7/13 through 7/28).
+Response:
+Please see STF-PIA-7-2 Attachment. Generation data was collected for hourly (central time) Net Generation for the requested dates. This data provides hourly updates for actual MWe from Hatch Unit 1. Generation reported represents station net totals.  
+
+
+===== DKT 44160 & 44161 STF-PIA-7/STF-PIA-7-3.docx =====
+STF-PIA-7-3
+
+Question:
+Vogtle 2 status from 6/20 to 6/24, EN 57187.
+Describe the reason for this Maintenance Outage.
+Was this Maintenance Outage scheduled or predetermined in any way?
+Why wasn’t this outage given a NRC Event Number?
+Provide hourly net generation (100 percent ownership) during the five-day period (6/20 through 6/24).
+
+Response:
+The Maintenance Outage was needed to repair an oil leak in the Vogtle Unit 2 Loop 3 Main Feedwater Isolation Valve. 
+   
+No.
+
+The nature of the outage did not require an NRC notification and event form.
+
+See STF-PIA-7-2 Attachment. Generation data was collected for hourly (central time) Net Generation for the requested dates. This data provides hourly updates for actual MWe from Vogtle Unit 2. Generation reported represents station net totals. 
+
+
+===== DKT 44160 & 44161 STF-PIA-7/STF-PIA-7-4.docx =====
+STF-PIA-7-4
+
+Question:
+Vogtle 3 status 7/8 to 7/21, EN 57215.
+What was the cause of the control valve failure.
+Was this valve previously identified to be addressed in the future (October/November) refueling outage?
+
+Response:
+The control valve failure was caused by foreign material in the positioner internal pressure regulator.
+
+The valve was part of a planned modification for implementation during the fall refueling outage for Vogtle Unit 3; however, that modification was not related to the direct failure mechanism of the valve for this event.
+
+
+===== DKT 44160 & 44161 STF-PIA-7/STF-PIA-7-5.docx =====
+STF-PIA-7-5
+
+Question:
+Vogtle 4 status 6/5 to 6/11, EN 57164.
+Why was this unit at “approximately 35 percent power” when this event started?
+Was this manual reactor trip necessary due to any automatic safeguards not performing correctly?
+Explain “unexpected response for the turbine run back circuitry following a trip of the main feedwater pump ‘C’”.
+What caused the main feedwater pump trip?
+
+Response:
+The initiating event was a trip of the Main Feedwater Pump “C” that occurred while the unit was at 100 percent reactor power. The manual reactor trip occurred at 35 percent power.
+No. All safety-related systems responded as designed.
+As the Reactor Coolant System (“RCS”) temperature continued to lower, the Rapid Power Reduction (“RPR”) system logic remained active, which inhibited the control rod function by preventing more than one control rod M-Bank from withdrawing for temperature control. The procedure’s sequence was not optimal to efficiently reset the RPR logic and restore control to multiple control rod banks
+The pump trip was due to the high temperature signal on the pump motor stator winding.
+
+
+===== DKT 44160 & 44161 STF-PIA-7/STF-PIA-7-6.docx =====
+STF-PIA-7-6
+
+Question:
+What is “Conservative Operations Alert for Grid Loading”?
+Response:
+A “Conservative Operations Warning (CSO Warning)” is a significant event that is occurring or imminent, which could negatively impact the operation of the Bulk Electric System (e.g., Weather, Power System, EMS Tools, abnormal system flows, etc.). A CSO Warning was in place from 6/20/2024 to 6/27/2024. 
+The term “Conservative Operations Alert for Grid Loading” shown in the notes of the NRC Power Reactor Status Reports webpages refers to the CSO Warning described above and is not a separate event/classification (the same CSO Warning was in effect during the referenced time period).
+
+
+===== DKT 44160 & 44161 STF-PIA-7/STF-PIA-7-7.docx =====
+STF-PIA-7-7
+
+Question:
+What is “Conservative Operations Warning”?
+
+Response:
+See Response to STF-PIA-7-6.  
+
+
+===== DKT 44160 & 44161 STF-PIA-7/STF-PIA-7-8.docx =====
+STF-PIA-7-8
+
+Question:
+Both the Alert and Warning were notes on the NRC Power Reactor Status Reports at one or more units between 6/20/24 and 6/27/24. Define “Conservative Operations”.
+
+Response:
+See Response to STF-PIA-7-6.  
+
+
+===== files in this zip not read =====
+DKT 44160 & 44161 STF-PIA-7/STF-PIA-7 Verification Form.pdf (not read yet: scanned PDF, OCR time for this run used up)

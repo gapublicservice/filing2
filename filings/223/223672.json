@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104952,
+      "bytes": 65057,
+      "fetched": "2026-12-10T06:19:24+00:00",
+      "name": "glenwood_usf_certification_2025.pdf",
+      "sha256": "9950176eb021a98c11013bb48fe2812fc7af5c23349d844fc9203f7ea34d7c86",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223672/104952"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 223672,
+  "filed_date": "2025-08-14",
+  "read": "2026-12-10"
+}

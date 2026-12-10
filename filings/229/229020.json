@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109979,
+      "bytes": 140446,
+      "fetched": "2026-12-10T04:20:42+00:00",
+      "name": "safety_valve_waiver_request--regulatory_request.docx",
+      "sha256": "e3724c0e9928b3840504815dd2ae5db06caaa8e11cf3ba7151365ca6ae8a1f49",
+      "text": "docx",
+      "text_file": "text/229/229020/109979.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229020/109979"
+    }
+  ],
+  "dockets": [
+    57383
+  ],
+  "document_id": 229020,
+  "filed_date": "2026-10-05",
+  "read": "2026-12-10"
+}

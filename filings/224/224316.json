@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105598,
+      "bytes": 209335,
+      "fetched": "2026-12-10T06:05:08+00:00",
+      "name": "6643 Windstream NTI LLC 10-21-2025.docx",
+      "sha256": "43cf4f2f0cb4d6a211cb5e5c4e8934f53292915b575f7f8b4db145107c1f0af2",
+      "text": "docx",
+      "text_file": "text/224/224316/105598.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224316/105598"
+    },
+    {
+      "attachment_id": 105599,
+      "bytes": 318673,
+      "fetched": "2026-12-10T06:05:09+00:00",
+      "name": "224316.pdf",
+      "sha256": "e263a68ffd556c63fd49ad3e403f93fd0d2bf9934b59c9ba83511a10a71e4cff",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224316/105599"
+    }
+  ],
+  "dockets": [
+    6643
+  ],
+  "document_id": 224316,
+  "filed_date": "2025-10-22",
+  "read": "2026-12-10"
+}

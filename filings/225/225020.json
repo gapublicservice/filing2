@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106296,
+      "bytes": 244384,
+      "fetched": "2026-12-10T05:47:45+00:00",
+      "name": "jan_26_lifeline_semi_annual_filing.pdf",
+      "sha256": "2a4e24a423e482feb4cc025bd44b8d171c2b5df658afd364f566d079701c3083",
+      "text": "pdftotext",
+      "text_file": "text/225/225020/106296.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225020/106296"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225020,
+  "filed_date": "2026-01-07",
+  "read": "2026-12-10"
+}

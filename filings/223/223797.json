@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105086,
+      "bytes": 252774,
+      "fetched": "2026-12-10T06:16:28+00:00",
+      "name": "notice_of_filing_independent_auditors_report_cost_cert_statement.pdf",
+      "sha256": "f618a549985c5a017247b0a8d273ffbf706ce30dfa81d939fd299249fe3795d9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223797/105086"
+    }
+  ],
+  "dockets": [
+    42744
+  ],
+  "document_id": 223797,
+  "filed_date": "2025-08-22",
+  "read": "2026-12-10"
+}

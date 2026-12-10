@@ -1,0 +1,63 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109164,
+      "bytes": 69943,
+      "fetched": "2026-12-10T04:47:06+00:00",
+      "name": "57299 GreyStone Power Corporation Order.pdf",
+      "sha256": "5de89b383dbdeb4130029921a0c7b6009d0c2a89d192f871fc01027c98cf06af",
+      "text": "pdftotext",
+      "text_file": "text/227/227957/109164.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227957/109164"
+    },
+    {
+      "attachment_id": 109165,
+      "bytes": 208337,
+      "fetched": "2026-12-10T04:47:07+00:00",
+      "name": "57299 GreyStone Power Corporation Order.docx",
+      "sha256": "e1db006370db91696506a99490964d95484f176c0351cc34c68115d64fa60193",
+      "text": "docx",
+      "text_file": "text/227/227957/109165.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227957/109165"
+    },
+    {
+      "attachment_id": 109166,
+      "bytes": 765794,
+      "fetched": "2026-12-10T04:47:09+00:00",
+      "name": "227957_0001.pdf",
+      "sha256": "7323efc4c101bf14ffe8fd0142d84a2c86491868eefd5f55b876db426b064cf1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227957/109166"
+    },
+    {
+      "attachment_id": 109309,
+      "bytes": 68571,
+      "fetched": "2026-12-10T04:47:10+00:00",
+      "name": "57299 GreyStone Power Corporation Order.pdf",
+      "sha256": "91373a58df6a0b75e49aef95100d659a547e783b39eb4c2c2f801ad14a17cf70",
+      "text": "pdftotext",
+      "text_file": "text/227/227957/109309.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227957/109309"
+    },
+    {
+      "attachment_id": 109310,
+      "bytes": 729368,
+      "fetched": "2026-12-10T04:47:12+00:00",
+      "name": "227957.pdf",
+      "sha256": "bcd52b5b1064e610b728dba249ae0a2fc5cb035997688eb883baf12a5d43207f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227957/109310"
+    }
+  ],
+  "dockets": [
+    57299
+  ],
+  "document_id": 227957,
+  "filed_date": "2026-08-21",
+  "read": "2026-12-10"
+}

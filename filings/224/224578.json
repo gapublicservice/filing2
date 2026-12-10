@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105842,
+      "bytes": 1437989,
+      "fetched": "2026-12-10T05:58:46+00:00",
+      "name": "vero_-_georgia_ga_notice_of_transfer_of_control_toc_11-18-2025.pdf",
+      "sha256": "5c57cf0c5bdb80762f44cbb9e88d022f179161ed141f2d8f148b80c0588d6258",
+      "text": "pdftotext",
+      "text_file": "text/224/224578/105842.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224578/105842"
+    }
+  ],
+  "dockets": [
+    25679,
+    41725
+  ],
+  "document_id": 224578,
+  "filed_date": "2025-11-19",
+  "read": "2026-12-10"
+}

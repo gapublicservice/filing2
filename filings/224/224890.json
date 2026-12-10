@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106110,
+      "bytes": 70144,
+      "fetched": "2026-12-10T05:51:42+00:00",
+      "name": "56668 Brightspeed Fiber Connection LLC 12-16-2025.doc",
+      "sha256": "ecfe8303e3ac8b56c161ab04ec0a7f099f585c073d65c2dddfe831430da03ce2",
+      "text": "doc (antiword)",
+      "text_file": "text/224/224890/106110.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224890/106110"
+    },
+    {
+      "attachment_id": 106111,
+      "bytes": 1472958,
+      "fetched": "2026-12-10T05:51:43+00:00",
+      "name": "224890_0001.pdf",
+      "sha256": "b4c2276803a3118430d1b7a516e6b01a1edf129c682aa56c9dcac4c5ae0771cb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224890/106111"
+    }
+  ],
+  "dockets": [
+    56668
+  ],
+  "document_id": 224890,
+  "filed_date": "2025-12-17",
+  "read": "2026-12-10"
+}

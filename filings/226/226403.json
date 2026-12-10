@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107768,
+      "bytes": 593428,
+      "fetched": "2026-12-10T05:19:19+00:00",
+      "name": "dn37039-226403 jj25-055 cordele dimp insp filed 4-28-2026.pdf",
+      "sha256": "e7e7ee9c56d6a72997b0d419afbef18282d30631dbf0fb03d963d423b2e5cf15",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226403/107768"
+    }
+  ],
+  "dockets": [
+    37039
+  ],
+  "document_id": 226403,
+  "filed_date": "2026-04-28",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100514,
+      "bytes": 613739,
+      "fetched": "2026-12-10T07:52:54+00:00",
+      "name": "washington_emc_financing_cover_letter_cfc_loc_aug_2024.pdf",
+      "sha256": "7f8347922d7b780b0d5b5a2c858dc40e83c3f25df07f1951b8b034914a7d22fc",
+      "text": "pdftotext",
+      "text_file": "text/219/219445/100514.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219445/100514"
+    }
+  ],
+  "dockets": [
+    55865
+  ],
+  "document_id": 219445,
+  "filed_date": "2024-07-23",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107958,
+      "bytes": 183284,
+      "fetched": "2026-12-10T05:13:37+00:00",
+      "name": "dn37030_cairo_operator_response_form_cw25-048_003.pdf",
+      "sha256": "dc8e1960f37d6cf17ca027cb818b507fe4aea95b88393efee9e822385f31bb9c",
+      "text": "pdftotext",
+      "text_file": "text/226/226706/107958.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226706/107958"
+    }
+  ],
+  "dockets": [
+    37030
+  ],
+  "document_id": 226706,
+  "filed_date": "2026-05-22",
+  "read": "2026-12-10"
+}

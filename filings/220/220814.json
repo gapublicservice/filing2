@@ -1,0 +1,24 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102001,
+      "bytes": 359796,
+      "fetched": "2026-12-10T07:18:15+00:00",
+      "name": "dhs-dfcs_psc_invoice_period_10_1_23-9_30_24_v2_updated.pdf",
+      "sha256": "7806860bb928da04f4fe48bceb0640c2db347255e27761b606369b7942eb9193",
+      "text": "pdftotext",
+      "text_file": "text/220/220814/102001.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220814/102001"
+    }
+  ],
+  "dockets": [
+    28320,
+    34432,
+    38703,
+    55356
+  ],
+  "document_id": 220814,
+  "filed_date": "2024-12-31",
+  "read": "2026-12-10"
+}

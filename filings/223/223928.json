@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105254,
+      "bytes": 208513,
+      "fetched": "2026-12-10T06:13:08+00:00",
+      "name": "56376 Sawnee EMC Order.docx",
+      "sha256": "195b450c636121542f768eea795faefb8b072acc9aa8da0567291d71fbb848fd",
+      "text": "docx",
+      "text_file": "text/223/223928/105254.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223928/105254"
+    },
+    {
+      "attachment_id": 105255,
+      "bytes": 762134,
+      "fetched": "2026-12-10T06:13:10+00:00",
+      "name": "223928.pdf",
+      "sha256": "9dd3fedd1549d3b0774f7f42240edf302379a2f00907aa80277b7f434ae3e4c3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223928/105255"
+    }
+  ],
+  "dockets": [
+    56376
+  ],
+  "document_id": 223928,
+  "filed_date": "2025-09-11",
+  "read": "2026-12-10"
+}

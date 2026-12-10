@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108042,
+      "bytes": 6054611,
+      "fetched": "2026-12-10T05:12:10+00:00",
+      "name": "kauneonga_llc_ga_ixc_registration_public_efiled_060126.pdf",
+      "sha256": "9470b02233fc1eca1132ad826a1c81ccc4b7c8fcdb7c71822ccb34d837d221b4",
+      "text": "pdftotext",
+      "text_file": "text/226/226765/108042.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226765/108042"
+    }
+  ],
+  "dockets": [
+    57165
+  ],
+  "document_id": 226765,
+  "filed_date": "2026-06-02",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105471,
+      "bytes": 208897,
+      "fetched": "2026-12-10T06:08:14+00:00",
+      "name": "56508 Slash Pine EMC Order.docx",
+      "sha256": "7130d6109ce661420dc5ac4b2cd8929e0f04542ea599278d7758ce4e6150ece6",
+      "text": "docx",
+      "text_file": "text/224/224175/105471.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224175/105471"
+    },
+    {
+      "attachment_id": 105472,
+      "bytes": 740044,
+      "fetched": "2026-12-10T06:08:16+00:00",
+      "name": "224175.pdf",
+      "sha256": "d0371d2935916c34fb13ce0019d4f866a0507c06ee25d3e827a0402fb283a841",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224175/105472"
+    }
+  ],
+  "dockets": [
+    56508
+  ],
+  "document_id": 224175,
+  "filed_date": "2025-10-08",
+  "read": "2026-12-10"
+}

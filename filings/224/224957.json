@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106192,
+      "bytes": 558190,
+      "fetched": "2026-12-10T05:49:37+00:00",
+      "name": "bainbridgeresponse-56377.pdf",
+      "sha256": "bbc0b23143f39270c15c54dc79d7f168453da2d3db6ad7b7104f6e1bae726f1d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224957/106192"
+    }
+  ],
+  "dockets": [
+    56377
+  ],
+  "document_id": 224957,
+  "filed_date": "2025-12-30",
+  "read": "2026-12-10"
+}

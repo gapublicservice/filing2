@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108403,
+      "bytes": 207859,
+      "fetched": "2026-12-10T05:03:42+00:00",
+      "name": "40167 Inteletel LLC 07-07-2026.docx",
+      "sha256": "42b008d79003f3c57b3a132459a01e09d2e8cd870353f2b3a04c8f60bb3643b7",
+      "text": "docx",
+      "text_file": "text/227/227119/108403.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227119/108403"
+    },
+    {
+      "attachment_id": 108404,
+      "bytes": 312495,
+      "fetched": "2026-12-10T05:03:43+00:00",
+      "name": "227119.pdf",
+      "sha256": "1a8d455f65aa8b7bc9b7949210007a887697c7c18d307c2423b5598b398d4c1f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227119/108404"
+    }
+  ],
+  "dockets": [
+    40167
+  ],
+  "document_id": 227119,
+  "filed_date": "2026-07-07",
+  "read": "2026-12-10"
+}

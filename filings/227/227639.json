@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108979,
+      "bytes": 216761,
+      "fetched": "2026-12-10T04:50:52+00:00",
+      "name": "ipes_30day_1434_883k_georgia.pdf",
+      "sha256": "496e5f7630fc86aea00bc6c2597ad09e02a98981415b32aba6debd270ad793e7",
+      "text": "pdftotext",
+      "text_file": "text/227/227639/108979.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227639/108979"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 227639,
+  "filed_date": "2026-08-17",
+  "read": "2026-12-10"
+}

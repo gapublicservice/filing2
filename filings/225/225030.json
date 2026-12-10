@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106311,
+      "bytes": 6394493,
+      "fetched": "2026-12-10T05:47:27+00:00",
+      "name": "ess_500_rfp.zip",
+      "sha256": "5efbc033e3070390d9720a3291d634572b3bcb3197a435cf029dd4b49ae6ad30",
+      "text": "not read yet: zip (7 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/225/225030/106311.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225030/106311"
+    }
+  ],
+  "dockets": [
+    56139
+  ],
+  "document_id": 225030,
+  "filed_date": "2026-01-08",
+  "read": "2026-12-10"
+}

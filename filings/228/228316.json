@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109540,
+      "bytes": 333262,
+      "fetched": "2026-12-10T04:38:18+00:00",
+      "name": "town_squares_georgia_quarterly_2q26_spreadsheet.xlsx",
+      "sha256": "e31cb33e1d550c6bb5a56581c20e7f76f63801878487b8c47563a0715c3d8c0c",
+      "text": "xlsx",
+      "text_file": "text/228/228316/109540.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228316/109540"
+    }
+  ],
+  "dockets": [
+    41840
+  ],
+  "document_id": 228316,
+  "filed_date": "2026-09-08",
+  "read": "2026-12-10"
+}

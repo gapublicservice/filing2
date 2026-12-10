@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98308,
+      "bytes": 342274,
+      "fetched": "2026-12-10T08:42:38+00:00",
+      "name": "PSC Cover Letter - Irwin EMC 2024.pdf",
+      "sha256": "41e94df5a4fcd2ad189124a3baa763b1d1ccb8213a1a86b55d45b949e00c80a2",
+      "text": "pdftotext",
+      "text_file": "text/217/217108/98308.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217108/98308"
+    }
+  ],
+  "dockets": [
+    55517
+  ],
+  "document_id": 217108,
+  "filed_date": "2024-01-18",
+  "read": "2026-12-10"
+}

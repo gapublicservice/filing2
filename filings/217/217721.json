@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98839,
+      "bytes": 8020762,
+      "fetched": "2026-12-10T08:30:00+00:00",
+      "name": "tpa_631_pittman_road_ranger.pdf",
+      "sha256": "04b8406631eed2d520c6371d7120b0801e695e43f921f98c09a6b385da6d9f66",
+      "text": "pdftotext",
+      "text_file": "text/217/217721/98839.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217721/98839"
+    }
+  ],
+  "dockets": [
+    55629
+  ],
+  "document_id": 217721,
+  "filed_date": "2024-02-27",
+  "read": "2026-12-10"
+}

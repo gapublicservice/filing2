@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103664,
+      "bytes": 53060,
+      "fetched": "2026-12-10T06:43:35+00:00",
+      "name": "DN56172 Specialized Assistance Order.docx",
+      "sha256": "6ac2ab582b529419bcafd1ba21afca3457ad70c23bb49b1e08f62e1634c4ad4b",
+      "text": "docx",
+      "text_file": "text/222/222536/103664.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222536/103664"
+    },
+    {
+      "attachment_id": 103667,
+      "bytes": 903891,
+      "fetched": "2026-12-10T06:43:36+00:00",
+      "name": "222536.pdf",
+      "sha256": "c0c36b8bb4d04793a5e0e3e1824320e417c493aff8e51c8da984a99fefe2e243",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222536/103667"
+    }
+  ],
+  "dockets": [
+    56172
+  ],
+  "document_id": 222536,
+  "filed_date": "2025-05-06",
+  "read": "2026-12-10"
+}

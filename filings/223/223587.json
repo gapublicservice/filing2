@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104893,
+      "bytes": 2079269,
+      "fetched": "2026-12-10T06:20:52+00:00",
+      "name": "testimony_and_ltr_filing_56177.zip",
+      "sha256": "4223db5ec3fbe1ee397b0739c1c099a2ae222b6a907931d014cffb216428aa15",
+      "text": "not read yet: zip (0 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/223/223587/104893.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223587/104893"
+    }
+  ],
+  "dockets": [
+    56177
+  ],
+  "document_id": 223587,
+  "filed_date": "2025-08-08",
+  "read": "2026-12-10"
+}

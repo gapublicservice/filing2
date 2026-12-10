@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108985,
+      "bytes": 46543,
+      "fetched": "2026-12-10T04:50:42+00:00",
+      "name": "2026 Q2 Solar Report - Cover Letter PD (stamp).docx",
+      "sha256": "ea11f8e133e82a50fbae394dbe80239ff2a2f8fa5b633c88e2ff36c945ab6cdf",
+      "text": "docx",
+      "text_file": "text/227/227643/108985.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227643/108985"
+    },
+    {
+      "attachment_id": 108986,
+      "bytes": 1372710,
+      "fetched": "2026-12-10T04:50:44+00:00",
+      "name": "dkt_40161_solar_const_monitoring_q2_2026_pd.zip",
+      "sha256": "8c254adad1e7421da9e6bb585150d69ca578bf667b342ea5c64381037e34e4ac",
+      "text": "not read yet: zip (3 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/227/227643/108986.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227643/108986"
+    },
+    {
+      "attachment_id": 108987,
+      "bytes": 69888,
+      "fetched": "2026-12-10T04:50:45+00:00",
+      "name": "2026 Q2 Solar Report - Cover Letter PD (stamp).pdf",
+      "sha256": "03ce045733dddddc6701a02697a0166686c88da21092dc44ce3f99dd87495c17",
+      "text": "pdftotext",
+      "text_file": "text/227/227643/108987.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227643/108987"
+    }
+  ],
+  "dockets": [
+    40161
+  ],
+  "document_id": 227643,
+  "filed_date": "2026-08-17",
+  "read": "2026-12-10"
+}

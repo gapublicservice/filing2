@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105930,
+      "bytes": 316824,
+      "fetched": "2026-12-10T05:56:21+00:00",
+      "name": "blueridgecommlettaccessreform-local_benchmark_1225-1.pdf",
+      "sha256": "9043833635d0b61fb39723ec183cca2c4a000ad7f5b7224a2e1870ee20308159",
+      "text": "pdftotext",
+      "text_file": "text/224/224692/105930.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224692/105930"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 224692,
+  "filed_date": "2025-12-02",
+  "read": "2026-12-10"
+}

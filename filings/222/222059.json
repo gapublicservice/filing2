@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103219,
+      "bytes": 3122613,
+      "fetched": "2026-12-10T06:53:36+00:00",
+      "name": "application_adad_pioneer_military_credit.pdf",
+      "sha256": "08c85b70a90eb96f6e9a046ca101f89008e1939785813a329e44ce94220a2da9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222059/103219"
+    }
+  ],
+  "dockets": [
+    56173
+  ],
+  "document_id": 222059,
+  "filed_date": "2025-03-28",
+  "read": "2026-12-10"
+}

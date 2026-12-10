@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103542,
+      "bytes": 1437043,
+      "fetched": "2026-12-10T06:46:48+00:00",
+      "name": "DN37094-222364 JB25-002 Trion Response Form Filed 4-22-2025.pdf",
+      "sha256": "979bd501f63367b1b5060d4ff3c7299a000948f042817ff12ef4bc224f4dc30a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222364/103542"
+    }
+  ],
+  "dockets": [
+    37094
+  ],
+  "document_id": 222364,
+  "filed_date": "2025-04-22",
+  "read": "2026-12-10"
+}

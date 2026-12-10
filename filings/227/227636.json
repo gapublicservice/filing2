@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108971,
+      "bytes": 907098,
+      "fetched": "2026-12-10T04:50:58+00:00",
+      "name": "ga_adad_oct26_completed_app_-_tmone_llc.pdf",
+      "sha256": "caf3d4bbeba0a516d8aef83ca1fd47e6130edfcc1f96fdc8d6481f1f0377089a",
+      "text": "pdftotext",
+      "text_file": "text/227/227636/108971.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227636/108971"
+    }
+  ],
+  "dockets": [
+    55928
+  ],
+  "document_id": 227636,
+  "filed_date": "2026-08-14",
+  "read": "2026-12-10"
+}

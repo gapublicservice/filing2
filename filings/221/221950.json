@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103048,
+      "bytes": 476642,
+      "fetched": "2026-12-10T06:55:16+00:00",
+      "name": "ymax_communications_corp_contact_and_escalation_information_update.pdf",
+      "sha256": "c84659f99aa703aa67f6d71cf54c9fba461dec0113fbaf0e18837a188f14d56e",
+      "text": "pdftotext",
+      "text_file": "text/221/221950/103048.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221950/103048"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221950,
+  "filed_date": "2025-03-21",
+  "read": "2026-12-10"
+}

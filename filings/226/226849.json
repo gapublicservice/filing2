@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108191,
+      "bytes": 1952544,
+      "fetched": "2026-12-10T05:10:14+00:00",
+      "name": "ga_ctc_communications_name_change_06_11_26.pdf",
+      "sha256": "392e1c9d9235206a14f46c9006febb0b1736f7204880f19f70e3aa76f6b2d1be",
+      "text": "pdftotext",
+      "text_file": "text/226/226849/108191.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226849/108191"
+    }
+  ],
+  "dockets": [
+    5891
+  ],
+  "document_id": 226849,
+  "filed_date": "2026-06-12",
+  "read": "2026-12-10"
+}

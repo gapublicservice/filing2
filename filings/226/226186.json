@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107522,
+      "bytes": 4673947,
+      "fetched": "2026-12-10T05:23:39+00:00",
+      "name": "Exhibit A.pdf",
+      "sha256": "0e0853429303377965b76d7203070e7f7172404c913f5f7a45ad98e76d773207",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226186/107522"
+    },
+    {
+      "attachment_id": 107523,
+      "bytes": 231750,
+      "fetched": "2026-12-10T05:23:39+00:00",
+      "name": "29305 41099 30296 Houston CWSP and Cert Amendment Order.docx",
+      "sha256": "e26bda379db1b516016a1adc1ea23ded0bbceaaab0d611a2b009ee41782028c4",
+      "text": "docx",
+      "text_file": "text/226/226186/107523.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226186/107523"
+    },
+    {
+      "attachment_id": 107524,
+      "bytes": 7251088,
+      "fetched": "2026-12-10T05:23:41+00:00",
+      "name": "226186.pdf",
+      "sha256": "0e977518662a68296fa13dade5b90a63f4d643005b0156cd22c64b320737d623",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226186/107524"
+    }
+  ],
+  "dockets": [
+    29305,
+    30296,
+    41099
+  ],
+  "document_id": 226186,
+  "filed_date": "2026-04-13",
+  "read": "2026-12-10"
+}

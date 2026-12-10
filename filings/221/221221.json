@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102391,
+      "bytes": 216096,
+      "fetched": "2026-12-10T07:09:17+00:00",
+      "name": "DN 15326 FINAL ORDER.Approving AGL Waiver. 01.30.25.docx",
+      "sha256": "2ee2ff025bdab0d681f55921ea7ae6be9064ade8c6b0b6dca4816744f25ca9e8",
+      "text": "docx",
+      "text_file": "text/221/221221/102391.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221221/102391"
+    },
+    {
+      "attachment_id": 102392,
+      "bytes": 1518137,
+      "fetched": "2026-12-10T07:09:18+00:00",
+      "name": "221221.pdf",
+      "sha256": "ab799df9fcbc6b04d31633d39db478c0eecfb82c95f2eead09cd13fe8f93b62d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221221/102392"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 221221,
+  "filed_date": "2025-01-30",
+  "read": "2026-12-10"
+}

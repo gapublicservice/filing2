@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99870,
+      "bytes": 47870,
+      "fetched": "2026-12-10T08:07:22+00:00",
+      "name": "55752 Colquittt EMC Order.docx",
+      "sha256": "6f507146704bf57e9344dd1aea5d0a759e121fa04365eeba01c9977a7cbfcafd",
+      "text": "docx",
+      "text_file": "text/218/218807/99870.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218807/99870"
+    },
+    {
+      "attachment_id": 99871,
+      "bytes": 689395,
+      "fetched": "2026-12-10T08:07:24+00:00",
+      "name": "218807.pdf",
+      "sha256": "986c29c0cb217400ee89b82df5f075dae719b8b2a0af80b5ab54bc7538c6e6d6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218807/99871"
+    }
+  ],
+  "dockets": [
+    55752
+  ],
+  "document_id": 218807,
+  "filed_date": "2024-05-24",
+  "read": "2026-12-10"
+}

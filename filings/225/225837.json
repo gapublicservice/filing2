@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107117,
+      "bytes": 719404,
+      "fetched": "2026-12-10T05:30:53+00:00",
+      "name": "godaddy_contact_information_update_-_ixc_osp_inmate.pdf",
+      "sha256": "11174564d9f2d1f35b28aa2bd5bca53695976fa6142891cf0ab0ed3fdb90a245",
+      "text": "pdftotext",
+      "text_file": "text/225/225837/107117.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225837/107117"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225837,
+  "filed_date": "2026-03-13",
+  "read": "2026-12-10"
+}

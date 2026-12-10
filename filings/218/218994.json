@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100023,
+      "bytes": 2982310,
+      "fetched": "2026-12-10T08:03:24+00:00",
+      "name": "reply_to_srr_response_to_joint_notice_of_intent_to_reply.pdf",
+      "sha256": "7781a7516fbe3656441a1efd3525eda58c36e4558f8b373c3aab6ff0e6551af7",
+      "text": "pdftotext",
+      "text_file": "text/218/218994/100023.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218994/100023"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 218994,
+  "filed_date": "2024-06-10",
+  "read": "2026-12-10"
+}

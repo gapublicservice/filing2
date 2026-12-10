@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103009,
+      "bytes": 565138,
+      "fetched": "2026-12-10T06:56:05+00:00",
+      "name": "Operator Response Form Gas Department.pdf",
+      "sha256": "81925e25883d04bdff47fbfa80843487572c92cb6ca19f500d63567c331c13dc",
+      "text": "pdftotext",
+      "text_file": "text/221/221910/103009.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221910/103009"
+    }
+  ],
+  "dockets": [
+    37035
+  ],
+  "document_id": 221910,
+  "filed_date": "2025-03-20",
+  "read": "2026-12-10"
+}

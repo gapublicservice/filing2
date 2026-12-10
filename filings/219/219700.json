@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100775,
+      "bytes": 356264,
+      "fetched": "2026-12-10T07:46:49+00:00",
+      "name": "filing_for_ga_access_metroethernet.pdf",
+      "sha256": "5924b7792a1062d4556e8b6bff4188ad2118153b072101af35234c5f75750b60",
+      "text": "pdftotext",
+      "text_file": "text/219/219700/100775.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219700/100775"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 219700,
+  "filed_date": "2024-08-16",
+  "read": "2026-12-10"
+}

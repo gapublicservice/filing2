@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106772,
+      "bytes": 4846112,
+      "fetched": "2026-12-10T05:38:00+00:00",
+      "name": "redacted_ga_ixc_application_-_lts_telecommunications_services_usa_inc.pdf",
+      "sha256": "b53e5413a00466191ffa97d8e905c17f8d5d697ead6eae49be8bda1bb8c347a5",
+      "text": "pdftotext",
+      "text_file": "text/225/225494/106772.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225494/106772"
+    }
+  ],
+  "dockets": [
+    56904
+  ],
+  "document_id": 225494,
+  "filed_date": "2026-02-19",
+  "read": "2026-12-10"
+}

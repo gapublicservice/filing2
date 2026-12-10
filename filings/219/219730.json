@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100839,
+      "bytes": 771569,
+      "fetched": "2026-12-10T07:45:49+00:00",
+      "name": "application_to_amend_cpcn.zip",
+      "sha256": "9b669d935f56277a3270b27e47a893b7f776e4a357e51020ddde2d326bf1453e",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/219/219730/100839.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219730/100839"
+    }
+  ],
+  "dockets": [
+    29309,
+    30300
+  ],
+  "document_id": 219730,
+  "filed_date": "2024-08-21",
+  "read": "2026-12-10"
+}

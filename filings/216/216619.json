@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97827,
+      "bytes": 79360,
+      "fetched": "2026-12-10T08:55:18+00:00",
+      "name": "Docket 55398 Chickamauga Telephone Corporation Tariff December 5 2023.doc",
+      "sha256": "936a456e75974b94ab43110165c4139445982e79b338936cd4c68710a7196ce9",
+      "text": "doc (antiword)",
+      "text_file": "text/216/216619/97827.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216619/97827"
+    },
+    {
+      "attachment_id": 97828,
+      "bytes": 328361,
+      "fetched": "2026-12-10T08:55:19+00:00",
+      "name": "216619.pdf",
+      "sha256": "a957875fab9ec0f1757c768874131beb7b4c6e16007cb173204bfa0633a06449",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216619/97828"
+    }
+  ],
+  "dockets": [
+    55398
+  ],
+  "document_id": 216619,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

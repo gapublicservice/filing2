@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100751,
+      "bytes": 4179395,
+      "fetched": "2026-12-10T07:47:15+00:00",
+      "name": "ga_adad_may23_completed_app.pdf",
+      "sha256": "f70f15bbb960ac85da1b9142566597aded413a3f362585916dda7af600e60132",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219679/100751"
+    }
+  ],
+  "dockets": [
+    55928
+  ],
+  "document_id": 219679,
+  "filed_date": "2024-08-15",
+  "read": "2026-12-10"
+}

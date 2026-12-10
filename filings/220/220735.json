@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101915,
+      "bytes": 1009146,
+      "fetched": "2026-12-10T07:20:14+00:00",
+      "name": "carroll_emc_2025_rates_-_public_disclosure.zip",
+      "sha256": "a35c74aa712c78dd478714307ed1576e41d970ac6208ae58ae1ad27d2879640b",
+      "text": "zip (9 read)",
+      "text_file": "text/220/220735/101915.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220735/101915"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 220735,
+  "filed_date": "2024-12-17",
+  "read": "2026-12-10"
+}

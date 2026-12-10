@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102714,
+      "bytes": 148362,
+      "fetched": "2026-12-10T07:03:04+00:00",
+      "name": "filed_petition_for_waiver_deadline_-_terraverde.pdf",
+      "sha256": "a6ce0e83b94854124cdb5eb73b6d8c1da9c042d3ae3b99197df97c84821e6b0d",
+      "text": "pdftotext",
+      "text_file": "text/221/221581/102714.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221581/102714"
+    }
+  ],
+  "dockets": [
+    55268
+  ],
+  "document_id": 221581,
+  "filed_date": "2025-02-26",
+  "read": "2026-12-10"
+}

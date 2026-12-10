@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104912,
+      "bytes": 208584,
+      "fetched": "2026-12-10T06:20:25+00:00",
+      "name": "Docket 56194 Nelson-Ball Ground Order for Signature.docx",
+      "sha256": "62d7b2278fe1b9288b52d171c807e76879621a661e3aa73d98b4b759b35de94d",
+      "text": "docx",
+      "text_file": "text/223/223615/104912.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223615/104912"
+    },
+    {
+      "attachment_id": 104913,
+      "bytes": 307411,
+      "fetched": "2026-12-10T06:20:26+00:00",
+      "name": "223615.pdf",
+      "sha256": "74d8c3b084389727b181850ba72ee1514006b36f4329890c93a07a4d1322eee7",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223615/104913"
+    }
+  ],
+  "dockets": [
+    56194
+  ],
+  "document_id": 223615,
+  "filed_date": "2025-08-11",
+  "read": "2026-12-10"
+}

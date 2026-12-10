@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106573,
+      "bytes": 47715,
+      "fetched": "2026-12-10T05:42:15+00:00",
+      "name": "DN 43820 Staff's 23rd Set of DRs.docx",
+      "sha256": "d55bf5c6930b2b8c9ca539427a6b87e450d6fbb718899de1e5bad408793a94b8",
+      "text": "docx",
+      "text_file": "text/225/225289/106573.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225289/106573"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 225289,
+  "filed_date": "2026-02-02",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104323,
+      "bytes": 299477,
+      "fetched": "2026-12-10T06:31:53+00:00",
+      "name": "2025-06_20_prefiled_rebuttal_testimony_of_robert_benjamin_ben_boucher.pdf",
+      "sha256": "d52c4cb6bb41509b4985f5c54424978798de06b64e321f4e821956e5a6504af8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223065/104323"
+    }
+  ],
+  "dockets": [
+    55973
+  ],
+  "document_id": 223065,
+  "filed_date": "2025-06-20",
+  "read": "2026-12-10"
+}

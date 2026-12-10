@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109797,
+      "bytes": 68096,
+      "fetched": "2026-12-10T04:25:19+00:00",
+      "name": "57309 Network Infrastructure 09-15-2026.doc",
+      "sha256": "19a7753323ea51dacc5f84e1620f1d8240a48a9f2b1bbf2cf6e66ef03bc7eb0b",
+      "text": "doc (antiword)",
+      "text_file": "text/228/228907/109797.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228907/109797"
+    },
+    {
+      "attachment_id": 109798,
+      "bytes": 1445928,
+      "fetched": "2026-12-10T04:25:26+00:00",
+      "name": "228907.pdf",
+      "sha256": "8b906b9d5639f6f0100219c3fa055d5e4b2c4580c1baeff886ebee38112fe4e8",
+      "text": "ocr (tesseract; 4 pages)",
+      "text_file": "text/228/228907/109798.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228907/109798"
+    }
+  ],
+  "dockets": [
+    57309
+  ],
+  "document_id": 228907,
+  "filed_date": "2026-09-22",
+  "read": "2026-12-10"
+}

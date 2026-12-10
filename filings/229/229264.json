@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110157,
+      "bytes": 214517,
+      "fetched": "2026-12-10T04:12:36+00:00",
+      "name": "55931.Cov Ltr.4th.zip",
+      "sha256": "22b44d43e3c0586ff835531ba13ddda87c0f0391f729d14f68381aca2e82af85",
+      "text": "zip (2 read)",
+      "text_file": "text/229/229264/110157.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229264/110157"
+    }
+  ],
+  "dockets": [
+    55931
+  ],
+  "document_id": 229264,
+  "filed_date": "2026-10-26",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,64 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97628,
+      "bytes": 214394,
+      "fetched": "2026-12-10T08:59:37+00:00",
+      "name": "order 55239_X.docx",
+      "sha256": "471793154128cb8ee93d6141b72c5e6ecdb7eb9e0824f8e923491bba53580b59",
+      "text": "docx",
+      "text_file": "text/216/216427/97628.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216427/97628"
+    },
+    {
+      "attachment_id": 97629,
+      "bytes": 16540,
+      "fetched": "2026-12-10T08:59:39+00:00",
+      "name": "order 55239_X_att1.xlsx",
+      "sha256": "81b9155086c6eacb6c216e540390f5b3bd6fd534e8e4d0a1b934ea89de1ee26b",
+      "text": "xlsx",
+      "text_file": "text/216/216427/97629.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216427/97629"
+    },
+    {
+      "attachment_id": 97630,
+      "bytes": 12824,
+      "fetched": "2026-12-10T08:59:40+00:00",
+      "name": "order 55239_X_att2.xlsx",
+      "sha256": "f99c0df9ff48da5afced2e9b2053b07ee88e687b737d5ac56188ab9e25b37ded",
+      "text": "xlsx",
+      "text_file": "text/216/216427/97630.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216427/97630"
+    },
+    {
+      "attachment_id": 97631,
+      "bytes": 22325,
+      "fetched": "2026-12-10T08:59:42+00:00",
+      "name": "order 55239_X_att3.xlsx",
+      "sha256": "2aecd4a1a96ffc40d5ecfe606363a0558683b5dabace116104561ae74fc920a5",
+      "text": "xlsx",
+      "text_file": "text/216/216427/97631.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216427/97631"
+    },
+    {
+      "attachment_id": 97632,
+      "bytes": 11076111,
+      "fetched": "2026-12-10T08:59:44+00:00",
+      "name": "216427.pdf",
+      "sha256": "97d5d891d30a923512cbcd31b393e0c2466d386891d390bceabe70881cd7c54c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216427/97632"
+    }
+  ],
+  "dockets": [
+    55239
+  ],
+  "document_id": 216427,
+  "filed_date": "2023-11-17",
+  "read": "2026-12-10"
+}

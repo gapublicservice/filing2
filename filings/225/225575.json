@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106839,
+      "bytes": 445485,
+      "fetched": "2026-12-10T05:36:36+00:00",
+      "name": "customer-service-contact-information-company-contact-escalation-list_anpi.pdf",
+      "sha256": "e89843aa6a12355ba6f0d1cd36f3eae04febac26764c3522e007e15d3ae99fd4",
+      "text": "pdftotext",
+      "text_file": "text/225/225575/106839.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225575/106839"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225575,
+  "filed_date": "2026-02-25",
+  "read": "2026-12-10"
+}

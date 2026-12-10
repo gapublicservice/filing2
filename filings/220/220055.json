@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101234,
+      "bytes": 508788,
+      "fetched": "2026-12-10T07:37:21+00:00",
+      "name": "gas_south_motion_to_withdraw_from_nexera_energy_certificate.zip",
+      "sha256": "70caa4266552e0be8c350eebe1aff8011354cc53e64248c708b17d62280e5326",
+      "text": "zip (2 read)",
+      "text_file": "text/220/220055/101234.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220055/101234"
+    }
+  ],
+  "dockets": [
+    55516
+  ],
+  "document_id": 220055,
+  "filed_date": "2024-09-27",
+  "read": "2026-12-10"
+}

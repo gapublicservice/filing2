@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107501,
+      "bytes": 95326,
+      "fetched": "2026-12-10T05:23:59+00:00",
+      "name": "request_for_commission_approval_of_gpcs_consent_for_delegation_of_operational_responsibility_for_the_1mw_upson_ppa.zip",
+      "sha256": "889258b2a0d7b4bf42a1798324845a3944315e01a63d0e02ce065c78c048aff3",
+      "text": "zip (2 read)",
+      "text_file": "text/226/226165/107501.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226165/107501"
+    }
+  ],
+  "dockets": [
+    16573
+  ],
+  "document_id": 226165,
+  "filed_date": "2026-04-09",
+  "read": "2026-12-10"
+}

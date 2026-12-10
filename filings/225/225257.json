@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106524,
+      "bytes": 1611744,
+      "fetched": "2026-12-10T05:43:01+00:00",
+      "name": "tempotelecom_ga_py25_fcc_555_efiled_012926.pdf",
+      "sha256": "5da5b915ad1c0731aff4e4b690a4f93db9b5e8fcb9bab8a79a2825a0dd7522d3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225257/106524"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225257,
+  "filed_date": "2026-01-29",
+  "read": "2026-12-10"
+}

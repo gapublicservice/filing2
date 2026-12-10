@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102602,
+      "bytes": 321113,
+      "fetched": "2026-12-10T07:04:57+00:00",
+      "name": "dkt_44160_community_solar_q4_2024.zip",
+      "sha256": "c62c443f58b5d77838a340d8043816dd29d9aaf2f2f18f97429e4ba76799c736",
+      "text": "zip (3 read)",
+      "text_file": "text/221/221489/102602.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221489/102602"
+    }
+  ],
+  "dockets": [
+    44160
+  ],
+  "document_id": 221489,
+  "filed_date": "2025-02-17",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109476,
+      "bytes": 62499,
+      "fetched": "2026-12-10T04:38:50+00:00",
+      "name": "psc_compliance_report_15296u_august_2026_true_natural_gas_public_disclosure.zip",
+      "sha256": "39d8d2b663a70f2fe519c63103794eeb361eebe02ccd8950142d4ab30de035cb",
+      "text": "zip (2 read; 1 not read: 1 .xls)",
+      "text_file": "text/228/228288/109476.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228288/109476"
+    },
+    {
+      "attachment_id": 109477,
+      "bytes": 70144,
+      "fetched": "2026-12-10T04:38:52+00:00",
+      "name": "Cover Letter August 2026 SQM Compliance Report.doc",
+      "sha256": "9620c7ee21e5caadbf88ea6a24da0d654c8a9e27d751406088a8666a8b10fc04",
+      "text": "doc (antiword)",
+      "text_file": "text/228/228288/109477.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228288/109477"
+    },
+    {
+      "attachment_id": 109478,
+      "bytes": 76450,
+      "fetched": "2026-12-10T04:38:53+00:00",
+      "name": "Cover Letter August 2026 SQM Compliance Report.pdf",
+      "sha256": "78bd319bab7ea31d765fab0ef9830af0e5f0fd2d44a54789e2a3b42513a32dd7",
+      "text": "pdftotext",
+      "text_file": "text/228/228288/109478.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228288/109478"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 228288,
+  "filed_date": "2026-09-03",
+  "read": "2026-12-10"
+}

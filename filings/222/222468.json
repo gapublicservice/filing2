@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103585,
+      "bytes": 3390959,
+      "fetched": "2026-12-10T06:44:51+00:00",
+      "name": "dcb_dark_fiber_ga_clec_application_redacted_redacted.pdf",
+      "sha256": "e39a1a79ff687965e09663a5d8a4fa5d474fee5879589fadac30ac5c233f436a",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/222/222468/103585.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222468/103585"
+    }
+  ],
+  "dockets": [
+    56216
+  ],
+  "document_id": 222468,
+  "filed_date": "2025-05-02",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107349,
+      "bytes": 709145,
+      "fetched": "2026-12-10T05:27:06+00:00",
+      "name": "correct_solutions_llc_contact_and_escalation_information_update.pdf",
+      "sha256": "feada48d0fe16d9311355ffb613ab647d87f332a223914d1d6320988ba6bc2b1",
+      "text": "pdftotext",
+      "text_file": "text/226/226015/107349.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226015/107349"
+    }
+  ],
+  "dockets": [
+    14232,
+    36343
+  ],
+  "document_id": 226015,
+  "filed_date": "2026-03-26",
+  "read": "2026-12-10"
+}

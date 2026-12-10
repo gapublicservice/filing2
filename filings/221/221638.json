@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102813,
+      "bytes": 904791,
+      "fetched": "2026-12-10T07:01:40+00:00",
+      "name": "DN37020-221638 JJ24-031 Albany Abandonment Insp Filed 2-27-2025.pdf",
+      "sha256": "00ab229627cba9f90e70d85ea893a41007ec3a12ee4bc9ae23145da3f14133b5",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221638/102813"
+    }
+  ],
+  "dockets": [
+    37020
+  ],
+  "document_id": 221638,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100444,
+      "bytes": 290777,
+      "fetched": "2026-12-10T07:54:21+00:00",
+      "name": "dkt_55268_all-source_capacity_rfp_12th_rev_cop_team_list.zip",
+      "sha256": "28a5724241e16682d84ed0a246445b7f0c28a229e7fdd02e8e08fde778f752a8",
+      "text": "zip (3 read)",
+      "text_file": "text/219/219389/100444.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219389/100444"
+    }
+  ],
+  "dockets": [
+    55268
+  ],
+  "document_id": 219389,
+  "filed_date": "2024-07-16",
+  "read": "2026-12-10"
+}

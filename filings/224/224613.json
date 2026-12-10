@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105871,
+      "bytes": 140980,
+      "fetched": "2026-12-10T05:58:06+00:00",
+      "name": "econ_1_-_glynn_county.zip",
+      "sha256": "bc909290979a227d23a76f0020844e50fd217910909f34f086fa94d57dbea875",
+      "text": "zip (3 read)",
+      "text_file": "text/224/224613/105871.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224613/105871"
+    }
+  ],
+  "dockets": [
+    41559
+  ],
+  "document_id": 224613,
+  "filed_date": "2025-11-21",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109145,
+      "bytes": 795616,
+      "fetched": "2026-12-10T04:47:16+00:00",
+      "name": "pd_town_square_sqm_report_for_july_2026.zip",
+      "sha256": "e02b0f40d74f5354c284d8de0aa100d5513d6fb171bafda735b1b53fd4f02901",
+      "text": "zip (4 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/227/227939/109145.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227939/109145"
+    },
+    {
+      "attachment_id": 109146,
+      "bytes": 46592,
+      "fetched": "2026-12-10T04:47:18+00:00",
+      "name": "Sallie Tanner filing Ltr.doc",
+      "sha256": "ae3a98b78cc8c92722b9994b10ec05ab4711d7c9b6b6bc51313e21805266c9bf",
+      "text": "doc (antiword)",
+      "text_file": "text/227/227939/109146.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227939/109146"
+    },
+    {
+      "attachment_id": 109147,
+      "bytes": 60719,
+      "fetched": "2026-12-10T04:47:19+00:00",
+      "name": "Sallie Tanner filing Ltr.pdf",
+      "sha256": "f03e991f4c6b5b0a2468f00c2fb6f101d1a2cb946b3c1367edc0d6ce8d7c55f3",
+      "text": "pdftotext",
+      "text_file": "text/227/227939/109147.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227939/109147"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 227939,
+  "filed_date": "2026-08-17",
+  "read": "2026-12-10"
+}

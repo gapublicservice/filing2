@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99129,
+      "bytes": 453324,
+      "fetched": "2026-12-10T08:23:10+00:00",
+      "name": "DN37054-218047 JS23-023 Ft Valley NoViolRpt Filed 3-19-2024.pdf",
+      "sha256": "bc0db444b78a002c463eef2cb916fde215525d45090d33e2eac246241d4dab4a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218047/99129"
+    }
+  ],
+  "dockets": [
+    37054
+  ],
+  "document_id": 218047,
+  "filed_date": "2024-03-19",
+  "read": "2026-12-10"
+}

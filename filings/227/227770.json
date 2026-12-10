@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109138,
+      "bytes": 672708,
+      "fetched": "2026-12-10T04:49:50+00:00",
+      "name": "56181 2023 CARES Supplemental IE Final Report cover letter (2).pdf",
+      "sha256": "a9968d181d7e7759fcb4cea60b330c327ff53895bcb5b54fd7e2b56ae0c6859e",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/227/227770/109138.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227770/109138"
+    },
+    {
+      "attachment_id": 109139,
+      "bytes": 1736039,
+      "fetched": "2026-12-10T04:49:51+00:00",
+      "name": "GPC US CARES 2023 T1 IE Final Report - Public Disclosure.pdf",
+      "sha256": "2b46fbdc00b0e08eb4686cb08b60aa89efcbab8901cd41d05fd4f4be63f56985",
+      "text": "pdftotext",
+      "text_file": "text/227/227770/109139.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227770/109139"
+    }
+  ],
+  "dockets": [
+    56181
+  ],
+  "document_id": 227770,
+  "filed_date": "2026-08-17",
+  "read": "2026-12-10"
+}

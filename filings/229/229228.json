@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110134,
+      "bytes": 1052538,
+      "fetched": "2026-12-10T04:14:19+00:00",
+      "name": "cobb_county_government_request_to_claim_311.pdf",
+      "sha256": "a5fe1d06de9e16f925a91bc0fddc65917cc60dbaba49431a6adeef6052215d5d",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "text/229/229228/110134.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229228/110134"
+    }
+  ],
+  "dockets": [
+    27825
+  ],
+  "document_id": 229228,
+  "filed_date": "2026-10-22",
+  "read": "2026-12-10"
+}

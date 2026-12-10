@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102619,
+      "bytes": 2081060,
+      "fetched": "2026-12-10T07:04:36+00:00",
+      "name": "calltower_inc__ga_clec_application_02152025.pdf",
+      "sha256": "b0d295b09071e2219a89fec3e612045f8baca037ff2c316737cb9e6e95ec32af",
+      "text": "pdftotext",
+      "text_file": "text/221/221503/102619.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221503/102619"
+    }
+  ],
+  "dockets": [
+    56102
+  ],
+  "document_id": 221503,
+  "filed_date": "2025-02-17",
+  "read": "2026-12-10"
+}

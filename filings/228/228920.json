@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109811,
+      "bytes": 4920386,
+      "fetched": "2026-12-10T04:24:48+00:00",
+      "name": "psc_public_rate_disclosure.pdf",
+      "sha256": "b9f57ec362493f15b699c3627170a9be2dfa0dae43a98e30347f2636126caad7",
+      "text": "ocr (tesseract; 72 pages)",
+      "text_file": "text/228/228920/109811.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228920/109811"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 228920,
+  "filed_date": "2026-09-22",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100817,
+      "bytes": 67072,
+      "fetched": "2026-12-10T07:46:25+00:00",
+      "name": "15479 ComSouth Telecommunications LLC 08-20-24.doc",
+      "sha256": "7c3f6343107b240941538d877e51eb493acbafc1f1b56558a3df4f90b0da14de",
+      "text": "doc (antiword)",
+      "text_file": "text/219/219714/100817.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219714/100817"
+    },
+    {
+      "attachment_id": 100818,
+      "bytes": 1031255,
+      "fetched": "2026-12-10T07:46:27+00:00",
+      "name": "219714.pdf",
+      "sha256": "c660172c687760542ea23f30fa5ee92ff9a1fdf06f9528c95d8d6e4585fb10de",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219714/100818"
+    }
+  ],
+  "dockets": [
+    15479
+  ],
+  "document_id": 219714,
+  "filed_date": "2024-08-20",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109187,
+      "bytes": 1443883,
+      "fetched": "2026-12-10T04:46:22+00:00",
+      "name": "57197 Order Certificate of Authority to Provide CLEC Services.pdf",
+      "sha256": "d9030f7a98ae672bb7615add1282537779400cb137bc3b53569db9184ef919e7",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/227/227969/109187.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227969/109187"
+    }
+  ],
+  "dockets": [
+    57197
+  ],
+  "document_id": 227969,
+  "filed_date": "2026-08-24",
+  "read": "2026-12-10"
+}

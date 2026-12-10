@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107518,
+      "bytes": 730986,
+      "fetched": "2026-12-10T05:23:48+00:00",
+      "name": "uniti_fiber_gulfco_llc_contact_information_update-ixc-osp-inmate.pdf",
+      "sha256": "f20b967b84318c9a82542e3122bd0f8edbe1aa3c1210f8ac91ef05c4da95351d",
+      "text": "pdftotext",
+      "text_file": "text/226/226182/107518.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226182/107518"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 226182,
+  "filed_date": "2026-04-10",
+  "read": "2026-12-10"
+}

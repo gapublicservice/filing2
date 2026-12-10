@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103840,
+      "bytes": 85070,
+      "fetched": "2026-12-10T06:40:41+00:00",
+      "name": "DN 9574 SouthStar GNG Slamming Report 1Q2025_PDD.docx",
+      "sha256": "aadf30818aa52f2bd65ec9c31573eaf8704c313d803c5410dc5f014c50987b2a",
+      "text": "docx",
+      "text_file": "text/222/222667/103840.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222667/103840"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 222667,
+  "filed_date": "2025-05-15",
+  "read": "2026-12-10"
+}

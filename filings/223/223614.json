@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104910,
+      "bytes": 208530,
+      "fetched": "2026-12-10T06:20:28+00:00",
+      "name": "Docket 56192 Blue Ridge Order for Signature.docx",
+      "sha256": "bfe631e38df5500ed8dde666f0917e7e58d342dfd3c05711ee2231c05d23454e",
+      "text": "docx",
+      "text_file": "text/223/223614/104910.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223614/104910"
+    },
+    {
+      "attachment_id": 104911,
+      "bytes": 304957,
+      "fetched": "2026-12-10T06:20:29+00:00",
+      "name": "223614.pdf",
+      "sha256": "2e41473f75d9e7869a775ef46ebde98954b6f9ad310f90fcf51eb520554aa819",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223614/104911"
+    }
+  ],
+  "dockets": [
+    56192
+  ],
+  "document_id": 223614,
+  "filed_date": "2025-08-11",
+  "read": "2026-12-10"
+}

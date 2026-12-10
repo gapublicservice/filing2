@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105173,
+      "bytes": 239397,
+      "fetched": "2026-12-10T06:14:53+00:00",
+      "name": "56258 - Winter BESS Certification Order.docx",
+      "sha256": "b85455730de1eb27352105a95cfabd479df6743b8a1ea4902513d6677f2137a1",
+      "text": "docx",
+      "text_file": "text/223/223862/105173.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223862/105173"
+    },
+    {
+      "attachment_id": 105174,
+      "bytes": 1198455,
+      "fetched": "2026-12-10T06:14:55+00:00",
+      "name": "Attachment A - 56258 Stipulation Final PD - Fully Executed.pdf",
+      "sha256": "a10457ab865c318ea33105a4095cedd915c824ee8e1e65c7a4e727355976080f",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/223/223862/105174.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223862/105174"
+    },
+    {
+      "attachment_id": 105175,
+      "bytes": 2933021,
+      "fetched": "2026-12-10T06:14:57+00:00",
+      "name": "223862.pdf",
+      "sha256": "0578f1e20612aaca27d80868380e029ab06fa284170adc2cd45508732badbc72",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223862/105175"
+    }
+  ],
+  "dockets": [
+    56258
+  ],
+  "document_id": 223862,
+  "filed_date": "2025-09-04",
+  "read": "2026-12-10"
+}

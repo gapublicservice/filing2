@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99212,
+      "bytes": 178541,
+      "fetched": "2026-12-10T08:20:21+00:00",
+      "name": "2024_customer_service_contact_escalation_filing_-_southern_fiber_worx_llc_106791635_1.pdf",
+      "sha256": "0574108661ea90812f793893f9da48784f8f0d6cf0180df73782c8b3f658c934",
+      "text": "pdftotext",
+      "text_file": "text/218/218205/99212.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218205/99212"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 218205,
+  "filed_date": "2024-04-01",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105846,
+      "bytes": 148257,
+      "fetched": "2026-12-10T05:58:40+00:00",
+      "name": "ga_psc_notification_of_change_in_regulatory_contact_11-14-25_signed.pdf",
+      "sha256": "b51f7632eff7a50b1b62d47d15cfc03818f9201c6ad64ff26dcabc9a427ef78d",
+      "text": "pdftotext",
+      "text_file": "text/224/224582/105846.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224582/105846"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 224582,
+  "filed_date": "2025-11-19",
+  "read": "2026-12-10"
+}

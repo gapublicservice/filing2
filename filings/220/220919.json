@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102100,
+      "bytes": 351196,
+      "fetched": "2026-12-10T07:15:39+00:00",
+      "name": "gpc_request_to_include_alternate_cod_in_all_source_rfp_submission_refresh_-_docket_55268.zip",
+      "sha256": "7795434822e73314ddc710291f8749bddfd2360fb5513852a43eddf0a0735bb8",
+      "text": "zip (2 read)",
+      "text_file": "text/220/220919/102100.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220919/102100"
+    }
+  ],
+  "dockets": [
+    55268
+  ],
+  "document_id": 220919,
+  "filed_date": "2025-01-09",
+  "read": "2026-12-10"
+}

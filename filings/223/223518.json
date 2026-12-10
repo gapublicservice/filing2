@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104750,
+      "bytes": 87522,
+      "fetched": "2026-12-10T06:22:11+00:00",
+      "name": "dn_12897_helps_monthly_reporting_july_2025.zip",
+      "sha256": "b8df5775047866cf4887f6672b240d3656b403a52e171800c3c5d4bf36977097",
+      "text": "zip (2 read)",
+      "text_file": "text/223/223518/104750.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223518/104750"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 223518,
+  "filed_date": "2025-08-04",
+  "read": "2026-12-10"
+}

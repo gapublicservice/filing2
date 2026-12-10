@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102234,
+      "bytes": 391944,
+      "fetched": "2026-12-10T07:12:29+00:00",
+      "name": "touchtone_ga_family_violence_shelter_2025_notarized.pdf",
+      "sha256": "949c183511c6ab837a2d44e297ffc62760b80724f545f5d271f1525c189e7873",
+      "text": "pdftotext",
+      "text_file": "text/221/221056/102234.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221056/102234"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221056,
+  "filed_date": "2025-01-21",
+  "read": "2026-12-10"
+}

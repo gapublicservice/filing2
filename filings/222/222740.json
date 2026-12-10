@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103910,
+      "bytes": 334484,
+      "fetched": "2026-12-10T06:38:43+00:00",
+      "name": "plant_telecom-level3_amd1_to_ica.pdf",
+      "sha256": "d5f457186959f78a1aa527132f577cc637a454ee750266846a07de6272734c86",
+      "text": "pdftotext",
+      "text_file": "text/222/222740/103910.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222740/103910"
+    }
+  ],
+  "dockets": [
+    39911
+  ],
+  "document_id": 222740,
+  "filed_date": "2025-05-20",
+  "read": "2026-12-10"
+}

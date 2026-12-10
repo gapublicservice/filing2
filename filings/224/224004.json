@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105319,
+      "bytes": 219523,
+      "fetched": "2026-12-10T06:11:40+00:00",
+      "name": "little_ocmulgee_emc_cfc_loc_sept_2025.pdf",
+      "sha256": "c3a0544acbbc6f3fa23e8039b89d4d33cb2029e894d341107e30824e59837b53",
+      "text": "pdftotext",
+      "text_file": "text/224/224004/105319.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224004/105319"
+    }
+  ],
+  "dockets": [
+    56521
+  ],
+  "document_id": 224004,
+  "filed_date": "2025-09-18",
+  "read": "2026-12-10"
+}

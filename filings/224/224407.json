@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105684,
+      "bytes": 207573,
+      "fetched": "2026-12-10T06:02:47+00:00",
+      "name": "56630 Coastal EMC Order.docx",
+      "sha256": "8505767a4f96c09878e54e7062b049c39a3804372219fddcc46557f060e25a8a",
+      "text": "docx",
+      "text_file": "text/224/224407/105684.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224407/105684"
+    },
+    {
+      "attachment_id": 105685,
+      "bytes": 744525,
+      "fetched": "2026-12-10T06:02:48+00:00",
+      "name": "224407.pdf",
+      "sha256": "a665e0a83aa3d907fbb0da8632fc4728bae42929863e1924d31c240496ba4726",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224407/105685"
+    }
+  ],
+  "dockets": [
+    56630
+  ],
+  "document_id": 224407,
+  "filed_date": "2025-11-04",
+  "read": "2026-12-10"
+}

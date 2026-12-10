@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103984,
+      "bytes": 5291508,
+      "fetched": "2026-12-10T06:37:33+00:00",
+      "name": "city_of_cartersville_prefiled_direct_testimony_and_exhibits.zip",
+      "sha256": "decb6bf303ff247e0840283817061b69d7997281a5678b40f343ade69db4db5d",
+      "text": "not read yet: zip (2 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222785/103984.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222785/103984"
+    }
+  ],
+  "dockets": [
+    55973
+  ],
+  "document_id": 222785,
+  "filed_date": "2025-05-23",
+  "read": "2026-12-10"
+}

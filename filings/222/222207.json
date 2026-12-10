@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103390,
+      "bytes": 375038,
+      "fetched": "2026-12-10T06:50:15+00:00",
+      "name": "public_disclosure_dn_24849_stream_georgia_response_to_staffs_28th_set_of_data_requests_4-8-25.zip",
+      "sha256": "adfcc7f795d8fd23ba4e1387c871c27e209ab731653db26e8814fb17a37ac74f",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222207/103390.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222207/103390"
+    }
+  ],
+  "dockets": [
+    24849
+  ],
+  "document_id": 222207,
+  "filed_date": "2025-04-08",
+  "read": "2026-12-10"
+}

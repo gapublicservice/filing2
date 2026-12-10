@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106421,
+      "bytes": 10776885,
+      "fetched": "2026-12-10T05:45:18+00:00",
+      "name": "pd_houston_cwspapplication.zip",
+      "sha256": "e5ba298eafe8c16a66ff3b431625bf4927060ce786bf7334ab86f8b3e8fa0a0d",
+      "text": "not read yet: zip (3 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/225/225126/106421.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225126/106421"
+    }
+  ],
+  "dockets": [
+    29305,
+    41099
+  ],
+  "document_id": 225126,
+  "filed_date": "2026-01-15",
+  "read": "2026-12-10"
+}

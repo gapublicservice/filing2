@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108663,
+      "bytes": 168648,
+      "fetched": "2026-12-10T04:57:34+00:00",
+      "name": "irwin_emc_financing_rus_july_2026_57157.pdf",
+      "sha256": "789e0f45e788b778e5044f2904cd1b1694819750f4df9382315ea33a014b617f",
+      "text": "pdftotext",
+      "text_file": "text/227/227425/108663.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227425/108663"
+    }
+  ],
+  "dockets": [
+    57157
+  ],
+  "document_id": 227425,
+  "filed_date": "2026-07-31",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101029,
+      "bytes": 355376,
+      "fetched": "2026-12-10T07:42:06+00:00",
+      "name": "fully_executed_psc_ga_usf_certification_2_20_24.pdf",
+      "sha256": "0bd04d22349765d92d3ff5280c9ccda448cb608dcbd4eb56f713b1d163051638",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219872/101029"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219872,
+  "filed_date": "2024-09-11",
+  "read": "2026-12-10"
+}

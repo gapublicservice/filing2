@@ -1,0 +1,23 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100264,
+      "bytes": 87756,
+      "fetched": "2026-12-10T07:58:39+00:00",
+      "name": "bibb_co__waiver_request_of_80_foot_rule_501962190_3.zip",
+      "sha256": "0cb6ddae6119f0a2f81490e7f58afe0274ea195814555084d3f51ae6b5bc978c",
+      "text": "zip (2 read)",
+      "text_file": "text/219/219201/100264.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219201/100264"
+    }
+  ],
+  "dockets": [
+    29323,
+    30333,
+    30701
+  ],
+  "document_id": 219201,
+  "filed_date": "2024-07-01",
+  "read": "2026-12-10"
+}

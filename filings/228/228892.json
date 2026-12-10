@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109783,
+      "bytes": 31442,
+      "fetched": "2026-12-10T04:25:39+00:00",
+      "name": "3__dn_37369_28th_set_q2_cy_2026_public_copy.xlsx",
+      "sha256": "7fdd9b2cd70d1d7ff35bf9d6d3308d0277c8279ff66410a756a381bca0968d9a",
+      "text": "xlsx",
+      "text_file": "text/228/228892/109783.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228892/109783"
+    }
+  ],
+  "dockets": [
+    37369
+  ],
+  "document_id": 228892,
+  "filed_date": "2026-09-21",
+  "read": "2026-12-10"
+}

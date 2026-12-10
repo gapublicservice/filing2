@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102354,
+      "bytes": 146201,
+      "fetched": "2026-12-10T07:09:48+00:00",
+      "name": "trenton_family_violence_affidavit_2025.zip",
+      "sha256": "9fb7cb00b3bba5de5c32775be7471bb2716363036b39ee9768a36db813cc789e",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/221/221183/102354.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221183/102354"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221183,
+  "filed_date": "2025-01-29",
+  "read": "2026-12-10"
+}

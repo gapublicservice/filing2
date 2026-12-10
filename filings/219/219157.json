@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100215,
+      "bytes": 293848,
+      "fetched": "2026-12-10T07:59:44+00:00",
+      "name": "progressive_year_29_aup_report.pdf",
+      "sha256": "0d6aba4468b0a848ab4ba8f4452849eb597fe58cd910323072641de47ab97b84",
+      "text": "pdftotext",
+      "text_file": "text/219/219157/100215.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219157/100215"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 219157,
+  "filed_date": "2024-06-24",
+  "read": "2026-12-10"
+}

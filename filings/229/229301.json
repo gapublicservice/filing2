@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110284,
+      "bytes": 477912,
+      "fetched": "2026-12-10T04:09:18+00:00",
+      "name": "DN37074-229301-JJ25-051 Ocilla DIMP insp filed 10-29-2026.pdf",
+      "sha256": "f7266137b399352f09196130fb749ee4ab6556f6a5065dcbea79054b6d2fc574",
+      "text": "ocr (tesseract; 8 pages)",
+      "text_file": "text/229/229301/110284.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229301/110284"
+    }
+  ],
+  "dockets": [
+    37074
+  ],
+  "document_id": 229301,
+  "filed_date": "2026-10-29",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99130,
+      "bytes": 2361451,
+      "fetched": "2026-12-10T08:23:11+00:00",
+      "name": "DN37055-218046 JS23-024 Grantville Clear-ContViolRpt Filed 3-19-2024.pdf",
+      "sha256": "5991ada4bb98140b5f92ecca10e2e41b3746d49e18066692c2db7f92b9ac8bcd",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218046/99130"
+    }
+  ],
+  "dockets": [
+    37055
+  ],
+  "document_id": 218046,
+  "filed_date": "2024-03-19",
+  "read": "2026-12-10"
+}

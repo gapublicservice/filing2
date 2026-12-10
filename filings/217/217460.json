@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98631,
+      "bytes": 507040,
+      "fetched": "2026-12-10T08:35:03+00:00",
+      "name": "DN37617-217460 DC23-029 Souther Co NoViol Filed 2-13-2024.pdf",
+      "sha256": "2243481c9edbd10d1a34d6830b0f1a4f3fa6a75fdb14bd57cfa07ba9333db286",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217460/98631"
+    }
+  ],
+  "dockets": [
+    37617
+  ],
+  "document_id": 217460,
+  "filed_date": "2024-02-13",
+  "read": "2026-12-10"
+}

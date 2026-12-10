@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103421,
+      "bytes": 3210836,
+      "fetched": "2026-12-10T06:49:15+00:00",
+      "name": "accent_sugarloaf_apts-_3_party_agreement-1.pdf",
+      "sha256": "f8e863dab1cc5e097ed06fbdc5e6ecd4e23bc15adf13a9f32f08c3501212f42f",
+      "text": "pdftotext",
+      "text_file": "text/222/222248/103421.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222248/103421"
+    }
+  ],
+  "dockets": [
+    56186
+  ],
+  "document_id": 222248,
+  "filed_date": "2025-04-11",
+  "read": "2026-12-10"
+}

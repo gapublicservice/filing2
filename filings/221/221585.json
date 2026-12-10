@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102718,
+      "bytes": 598715,
+      "fetched": "2026-12-10T07:02:58+00:00",
+      "name": "new_horizons_ga_family_violence_protection_affidavit_efiled_022625.pdf",
+      "sha256": "698f24c956bab4869d2ec48ec22bc34cc8e591d7d9c7d9c76b80f11beb5738c5",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221585/102718"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221585,
+  "filed_date": "2025-02-26",
+  "read": "2026-12-10"
+}

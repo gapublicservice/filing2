@@ -1,0 +1,41 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97914,
+      "bytes": 263071,
+      "fetched": "2026-12-10T08:51:44+00:00",
+      "name": "Final Proposed Order Adopting Stipulation.docx",
+      "sha256": "335c3761caaf1043bd8c5d1166d411b7412fba503e4a48031e7438f34c6dd19b",
+      "text": "docx",
+      "text_file": "text/216/216707/97914.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216707/97914"
+    },
+    {
+      "attachment_id": 97915,
+      "bytes": 409168,
+      "fetched": "2026-12-10T08:51:46+00:00",
+      "name": "Prudence Cover Recommended Order.pdf",
+      "sha256": "40b5cf0d51605cb6cd6c34911a546dbdfb4a4ce6360c46ffea34b0f0dda34811",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216707/97915"
+    },
+    {
+      "attachment_id": 97916,
+      "bytes": 966107,
+      "fetched": "2026-12-10T08:51:47+00:00",
+      "name": "COS Prudence Recommended Order.pdf",
+      "sha256": "8ca9e77760b3e68b542d6053508f96acb949e294d0b5fd3f4297001de7053eb0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216707/97916"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 216707,
+  "filed_date": "2023-12-11",
+  "read": "2026-12-10"
+}

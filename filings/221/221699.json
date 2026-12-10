@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102869,
+      "bytes": 897002,
+      "fetched": "2026-12-10T07:00:09+00:00",
+      "name": "DN37093-221699 JS24-040 Tri-County Operator Qualification Insp Filed 3-5-2025.pdf",
+      "sha256": "6761a6c7ae6ef9588f72c6e26e8cc7fc4198cb941c9b43cf8b7ea6643a3f57fb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221699/102869"
+    }
+  ],
+  "dockets": [
+    37093
+  ],
+  "document_id": 221699,
+  "filed_date": "2025-03-05",
+  "read": "2026-12-10"
+}

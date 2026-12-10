@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107639,
+      "bytes": 242829,
+      "fetched": "2026-12-10T05:20:08+00:00",
+      "name": "atc_-_2025_form_m_signed-1.pdf",
+      "sha256": "f4f37fbd4f1982c0808ab4b9f221bb49d49953f487039bcd7333d03e8805ef41",
+      "text": "pdftotext",
+      "text_file": "text/226/226360/107639.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226360/107639"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 226360,
+  "filed_date": "2026-04-24",
+  "read": "2026-12-10"
+}

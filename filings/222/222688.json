@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103860,
+      "bytes": 1791848,
+      "fetched": "2026-12-10T06:40:07+00:00",
+      "name": "binder1_opeeration_response_and_monticello_work_order.pdf",
+      "sha256": "2b86a397367b82042044eaa0c6296db783e7e0682df238a7f4d70e2aeef36caa",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222688/103860"
+    }
+  ],
+  "dockets": [
+    37071
+  ],
+  "document_id": 222688,
+  "filed_date": "2025-05-16",
+  "read": "2026-12-10"
+}

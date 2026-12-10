@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108248,
+      "bytes": 80596,
+      "fetched": "2026-12-10T05:08:51+00:00",
+      "name": "dkt_56181_cares_2023_certification_application_fee.zip",
+      "sha256": "30836c2630adced16d1643256d82a3264e617f0fa75ee1b408cd7941bbaa2fec",
+      "text": "zip (2 read)",
+      "text_file": "text/226/226898/108248.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226898/108248"
+    }
+  ],
+  "dockets": [
+    56181
+  ],
+  "document_id": 226898,
+  "filed_date": "2026-06-17",
+  "read": "2026-12-10"
+}

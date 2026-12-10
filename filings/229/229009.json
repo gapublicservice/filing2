@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109930,
+      "bytes": 230315,
+      "fetched": "2026-12-10T04:20:50+00:00",
+      "name": "quincy_commlettrresvoiceincrease120126.pdf",
+      "sha256": "c57ec9dd2b5672c43be9cceaff4875ff3428b0d9704b27f99222348f5515857c",
+      "text": "pdftotext",
+      "text_file": "text/229/229009/109930.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229009/109930"
+    }
+  ],
+  "dockets": [
+    57374
+  ],
+  "document_id": 229009,
+  "filed_date": "2026-10-02",
+  "read": "2026-12-10"
+}

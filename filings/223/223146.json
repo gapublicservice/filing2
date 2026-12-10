@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104423,
+      "bytes": 448391,
+      "fetched": "2026-12-10T06:30:12+00:00",
+      "name": "DN37065-223146 JJ24-053 Louisville DIMP Insp Filed 6-26-2025.pdf",
+      "sha256": "74fd311b620dca2ec08680bb87f396234fde4fb00d62a156f82e1f6f26a58a61",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223146/104423"
+    }
+  ],
+  "dockets": [
+    37065
+  ],
+  "document_id": 223146,
+  "filed_date": "2025-06-26",
+  "read": "2026-12-10"
+}

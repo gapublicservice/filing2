@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98552,
+      "bytes": 343252,
+      "fetched": "2026-12-10T08:36:42+00:00",
+      "name": "habersham_psc_cover_letter.pdf",
+      "sha256": "7215b250251b8f84da3f1e8f80102ee07ea986a488a4e6c7caa1c8c3004e1346",
+      "text": "pdftotext",
+      "text_file": "text/217/217372/98552.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217372/98552"
+    }
+  ],
+  "dockets": [
+    55579
+  ],
+  "document_id": 217372,
+  "filed_date": "2024-02-07",
+  "read": "2026-12-10"
+}

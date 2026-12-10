@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103518,
+      "bytes": 578939,
+      "fetched": "2026-12-10T06:48:07+00:00",
+      "name": "DN37040-222303 DJ24-023 Covington DIMP Insp Filed 4-17-2025.pdf",
+      "sha256": "90d508cdec66137b959899a3b361f1c4a6d82ce899ac5e2b902ecdcf8f938ecf",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222303/103518"
+    }
+  ],
+  "dockets": [
+    37040
+  ],
+  "document_id": 222303,
+  "filed_date": "2025-04-17",
+  "read": "2026-12-10"
+}

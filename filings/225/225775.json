@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107078,
+      "bytes": 220409,
+      "fetched": "2026-12-10T05:32:21+00:00",
+      "name": "calltower_ga_annual_contact_list_2026.pdf",
+      "sha256": "485062ef1792a4a1d60fcbd981673a4f7e774e6f0625fad109ee094613863f33",
+      "text": "pdftotext",
+      "text_file": "text/225/225775/107078.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225775/107078"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225775,
+  "filed_date": "2026-03-12",
+  "read": "2026-12-10"
+}

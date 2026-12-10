@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108483,
+      "bytes": 503720,
+      "fetched": "2026-12-10T05:01:12+00:00",
+      "name": "gas_south_billing_sqm_report_june_2026_-_pd.zip",
+      "sha256": "50d81292a7efe20008eb1faabcfc531d1dd28b9a1a5335f5791f2ac1706f3e94",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/227/227235/108483.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227235/108483"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 227235,
+  "filed_date": "2026-07-14",
+  "read": "2026-12-10"
+}

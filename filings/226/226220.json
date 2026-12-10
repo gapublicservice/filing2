@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107538,
+      "bytes": 1051204,
+      "fetched": "2026-12-10T05:23:18+00:00",
+      "name": "letter_and_certificate_-_152nd_dr_-_dn_14675_apr14_2026.zip",
+      "sha256": "c98f81ecd066196ce76e6a74e6e3f8546b70f9fa5e1774777e93458a8b542e6c",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/226/226220/107538.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226220/107538"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 226220,
+  "filed_date": "2026-04-14",
+  "read": "2026-12-10"
+}

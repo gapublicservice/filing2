@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98515,
+      "bytes": 662419,
+      "fetched": "2026-12-10T08:38:22+00:00",
+      "name": "DN37024-217307 AT23-034 AGL NOA Filed 2-2-2024.pdf",
+      "sha256": "e26cdc4a97c882c85bcc47d04c61993a2ded1a30e4ec2243e29d328f94304744",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217307/98515"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 217307,
+  "filed_date": "2024-02-02",
+  "read": "2026-12-10"
+}

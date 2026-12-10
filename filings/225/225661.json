@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106976,
+      "bytes": 381801,
+      "fetched": "2026-12-10T05:34:43+00:00",
+      "name": "DN38220-225661 JB25-044 Columbus State Univ Insp Rept Filed 3-3-2026.pdf",
+      "sha256": "1a34162e407664ba988cadfc1afabc989c033a9aa2324d85562f62d623bc33df",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225661/106976"
+    }
+  ],
+  "dockets": [
+    38220
+  ],
+  "document_id": 225661,
+  "filed_date": "2026-03-03",
+  "read": "2026-12-10"
+}

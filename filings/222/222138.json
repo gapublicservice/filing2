@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103305,
+      "bytes": 207992,
+      "fetched": "2026-12-10T06:51:36+00:00",
+      "name": "38536 RCLEC Inc 04-01-2025.docx",
+      "sha256": "3f2d13626c79c429207b85a3e997a90ba666cc35d8d6238a7a4c9eb0e7db5406",
+      "text": "docx",
+      "text_file": "text/222/222138/103305.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222138/103305"
+    },
+    {
+      "attachment_id": 103306,
+      "bytes": 313470,
+      "fetched": "2026-12-10T06:51:37+00:00",
+      "name": "222138.pdf",
+      "sha256": "c226c6108042c1c988b0d18315d14a17e4ce54a05dcf8232b385d26117473fe0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222138/103306"
+    }
+  ],
+  "dockets": [
+    38536
+  ],
+  "document_id": 222138,
+  "filed_date": "2025-04-01",
+  "read": "2026-12-10"
+}

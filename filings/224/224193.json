@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105499,
+      "bytes": 387711,
+      "fetched": "2026-12-10T06:07:43+00:00",
+      "name": "56258.IE Report Filing Ltr.pdf",
+      "sha256": "35a61bf26a7188864d526b218e81bb28aa4ac50d28fb1d95f59cb222eb3a1b3a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224193/105499"
+    },
+    {
+      "attachment_id": 105500,
+      "bytes": 929234,
+      "fetched": "2026-12-10T06:07:44+00:00",
+      "name": "56258 - GPC WINTER BESS IE FINAL REPORT - PUBLIC.pdf",
+      "sha256": "5a2e53655b12ef23bcadfd18ed8c6442c3311f5b6ca5a734be7045277d465737",
+      "text": "pdftotext",
+      "text_file": "text/224/224193/105500.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224193/105500"
+    }
+  ],
+  "dockets": [
+    56258
+  ],
+  "document_id": 224193,
+  "filed_date": "2025-10-09",
+  "read": "2026-12-10"
+}

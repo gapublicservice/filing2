@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104289,
+      "bytes": 2342838,
+      "fetched": "2026-12-10T06:32:35+00:00",
+      "name": "2025_chickamauga_caf_icc_state_filing_redacted.pdf",
+      "sha256": "39898ca76cf40a23e8af2f0e9e2eb4223747e0ac7d9dffa1fcaacf9b6e7e36b4",
+      "text": "pdftotext",
+      "text_file": "text/223/223031/104289.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223031/104289"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 223031,
+  "filed_date": "2025-06-17",
+  "read": "2026-12-10"
+}

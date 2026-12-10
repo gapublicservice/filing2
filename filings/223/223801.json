@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105090,
+      "bytes": 610716,
+      "fetched": "2026-12-10T06:16:22+00:00",
+      "name": "supplemental_responses_to_staffs_51st_drs.zip",
+      "sha256": "ef8fd720b9b33b783346548d1df30a5f93da0e99c4e93770776ab336d0a099a1",
+      "text": "zip (4 read)",
+      "text_file": "text/223/223801/105090.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223801/105090"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 223801,
+  "filed_date": "2025-08-25",
+  "read": "2026-12-10"
+}

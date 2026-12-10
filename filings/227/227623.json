@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108945,
+      "bytes": 3364914,
+      "fetched": "2026-12-10T04:51:47+00:00",
+      "name": "docket_41559_econ-1_quarterly_report_08142026.zip",
+      "sha256": "03d55a63547bd1cc41748992cdfd8753affd016f0b61116ba1e39fbd82d2183e",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/227/227623/108945.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227623/108945"
+    },
+    {
+      "attachment_id": 108953,
+      "bytes": 104448,
+      "fetched": "2026-12-10T04:51:47+00:00",
+      "name": "Docket 41559 ECON-1 Cover Letter.doc",
+      "sha256": "f81bd0556d42e06078dd59b278d8ebaff99507abc30157897f0fb404f051778b",
+      "text": "doc (antiword)",
+      "text_file": "text/227/227623/108953.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227623/108953"
+    },
+    {
+      "attachment_id": 108954,
+      "bytes": 129239,
+      "fetched": "2026-12-10T04:51:49+00:00",
+      "name": "Docket 41559 ECON-1 Cover Letter.pdf",
+      "sha256": "0e16e1dbe10e6a9bbc80faf46c5790177ab0f4416011e2ef4d404db59eb3f7d9",
+      "text": "pdftotext",
+      "text_file": "text/227/227623/108954.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227623/108954"
+    }
+  ],
+  "dockets": [
+    41559
+  ],
+  "document_id": 227623,
+  "filed_date": "2026-08-14",
+  "read": "2026-12-10"
+}

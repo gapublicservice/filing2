@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109727,
+      "bytes": 902961,
+      "fetched": "2026-12-10T04:26:44+00:00",
+      "name": "2026-09-16_public_disclosure_pga_filing_545214128_1.zip",
+      "sha256": "64e2b8b4b1f0fd217f98e6a3fc5315589366b67d7fd1e027430ddcb08ae95af8",
+      "text": "zip (4 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/228/228445/109727.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228445/109727"
+    },
+    {
+      "attachment_id": 109730,
+      "bytes": 150069,
+      "fetched": "2026-12-10T04:26:44+00:00",
+      "name": "2026-09-16 Cover Letter - PGA Filing(545214128.1).pdf",
+      "sha256": "1de56525db7fdf855b4e1d3b9a14ec2dac02527cac415319ce2bd0bdb44fa20b",
+      "text": "pdftotext",
+      "text_file": "text/228/228445/109730.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228445/109730"
+    }
+  ],
+  "dockets": [
+    57062
+  ],
+  "document_id": 228445,
+  "filed_date": "2026-09-16",
+  "read": "2026-12-10"
+}

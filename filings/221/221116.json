@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102297,
+      "bytes": 33280,
+      "fetched": "2026-12-10T07:11:09+00:00",
+      "name": "air_voice_wireless_llc_-_etc_carrier_lifeline_subscriber_count.xls",
+      "sha256": "e4fc2a82825c66cdc024e050cf9645f6575008ed674062ed05793c86ead428c5",
+      "text": "not read: .xls",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221116/102297"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 221116,
+  "filed_date": "2025-01-24",
+  "read": "2026-12-10"
+}

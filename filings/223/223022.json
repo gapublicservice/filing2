@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104275,
+      "bytes": 319359,
+      "fetched": "2026-12-10T06:32:47+00:00",
+      "name": "docket_no__31647_nicor_inc__acquisition_synergy_savings.zip",
+      "sha256": "a6fe96eb28dabaf1ca0b4eb05fed9157ff6d415add6a253e814d2cccdf5a81af",
+      "text": "zip (2 read)",
+      "text_file": "text/223/223022/104275.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223022/104275"
+    }
+  ],
+  "dockets": [
+    31647
+  ],
+  "document_id": 223022,
+  "filed_date": "2025-06-16",
+  "read": "2026-12-10"
+}

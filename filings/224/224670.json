@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105911,
+      "bytes": 1256008,
+      "fetched": "2026-12-10T05:56:45+00:00",
+      "name": "joint_petition_-_2025_rate_case_-_december_paper_hearing.pdf",
+      "sha256": "d8aaf1dd632ef607cfdb4369ac97e626308e61505d6b15be8b97f3581255288d",
+      "text": "pdftotext",
+      "text_file": "text/224/224670/105911.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224670/105911"
+    }
+  ],
+  "dockets": [
+    43453
+  ],
+  "document_id": 224670,
+  "filed_date": "2025-11-26",
+  "read": "2026-12-10"
+}

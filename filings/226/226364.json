@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107641,
+      "bytes": 343864,
+      "fetched": "2026-12-10T05:20:02+00:00",
+      "name": "agls_withdrawal_gilmer_county_project_537714096_1.zip",
+      "sha256": "d0266fb5f020bb1a72c8e6e020bef200d766e57dbbfdfd7025be263e0bcaa5ed",
+      "text": "zip (2 read)",
+      "text_file": "text/226/226364/107641.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226364/107641"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 226364,
+  "filed_date": "2026-04-24",
+  "read": "2026-12-10"
+}

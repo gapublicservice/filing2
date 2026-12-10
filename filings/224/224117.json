@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105411,
+      "bytes": 282016,
+      "fetched": "2026-12-10T06:09:38+00:00",
+      "name": "carroll_emc_usda_rus_work_plan_loan_sept_2025.pdf",
+      "sha256": "d9655f981b0ea75b4ee02f8fe9aa776bdd8eaa95f0f57d0b2331233f804ecaf3",
+      "text": "pdftotext",
+      "text_file": "text/224/224117/105411.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224117/105411"
+    }
+  ],
+  "dockets": [
+    56587
+  ],
+  "document_id": 224117,
+  "filed_date": "2025-10-01",
+  "read": "2026-12-10"
+}

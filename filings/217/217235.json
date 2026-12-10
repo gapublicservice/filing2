@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98404,
+      "bytes": 193165,
+      "fetched": "2026-12-10T08:40:08+00:00",
+      "name": "hart_tel_-_2024_-_form_555-_state_filing.pdf",
+      "sha256": "36cd225991cb099c24f578628f30b6dbcec63b8c2bd63d7b2c3f04b2500b542f",
+      "text": "pdftotext",
+      "text_file": "text/217/217235/98404.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217235/98404"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217235,
+  "filed_date": "2024-01-29",
+  "read": "2026-12-10"
+}

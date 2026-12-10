@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109313,
+      "bytes": 166366,
+      "fetched": "2026-12-10T04:44:03+00:00",
+      "name": "telmate_georgia_tariff_8-27-2026.pdf",
+      "sha256": "c57299c1b852c92f3ed8d55f00745ae913857ed7626a03f57785f48a65e1bf5c",
+      "text": "pdftotext",
+      "text_file": "text/228/228183/109313.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228183/109313"
+    }
+  ],
+  "dockets": [
+    32493
+  ],
+  "document_id": 228183,
+  "filed_date": "2026-08-27",
+  "read": "2026-12-10"
+}

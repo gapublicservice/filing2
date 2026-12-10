@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102286,
+      "bytes": 71168,
+      "fetched": "2026-12-10T07:11:21+00:00",
+      "name": "56024 ExteNet LVS LLC 1-23-25.doc",
+      "sha256": "2e6c1bcd073d964ec2df9304d5d834be98065d2bcdf89801fbeca7145e5311d1",
+      "text": "doc (antiword)",
+      "text_file": "text/221/221096/102286.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221096/102286"
+    },
+    {
+      "attachment_id": 102287,
+      "bytes": 1459524,
+      "fetched": "2026-12-10T07:11:23+00:00",
+      "name": "221096.pdf",
+      "sha256": "0175b08fdc2fc52d83af7cd44462efd033e5647f8fa4d86175c47eac33bfffe6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221096/102287"
+    }
+  ],
+  "dockets": [
+    56024
+  ],
+  "document_id": 221096,
+  "filed_date": "2025-01-23",
+  "read": "2026-12-10"
+}

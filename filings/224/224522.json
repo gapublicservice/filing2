@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105779,
+      "bytes": 915124,
+      "fetched": "2026-12-10T06:00:22+00:00",
+      "name": "bess_3rd_quarterly_construction_monitoring_pd_final.zip",
+      "sha256": "789cceb5fddd5713865ff0eb3c6f9506402277f1327dc036bab253a7f5b7e4d0",
+      "text": "zip (1 read)",
+      "text_file": "text/224/224522/105779.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224522/105779"
+    }
+  ],
+  "dockets": [
+    56143
+  ],
+  "document_id": 224522,
+  "filed_date": "2025-11-14",
+  "read": "2026-12-10"
+}

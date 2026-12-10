@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108116,
+      "bytes": 1035830,
+      "fetched": "2026-12-10T05:11:35+00:00",
+      "name": "brantley_2026_caf_icc_state_filing_public_disclosure.zip",
+      "sha256": "897fa85d5840396fa16fc330678f40b7426f3c3cdf5938ff8fc0ed99e5cfade9",
+      "text": "not read yet: zip (3 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/226/226787/108116.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226787/108116"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 226787,
+  "filed_date": "2026-06-04",
+  "read": "2026-12-10"
+}

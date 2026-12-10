@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104460,
+      "bytes": 232460,
+      "fetched": "2026-12-10T06:28:26+00:00",
+      "name": "quincy_commlettdisconacctretention0703255.pdf",
+      "sha256": "c09b6daa318f421aa2409e3b6f409c34e23b812902e702f7e781b781e1b1cf1f",
+      "text": "pdftotext",
+      "text_file": "text/223/223225/104460.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223225/104460"
+    }
+  ],
+  "dockets": [
+    56297
+  ],
+  "document_id": 223225,
+  "filed_date": "2025-07-03",
+  "read": "2026-12-10"
+}

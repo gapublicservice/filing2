@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100227,
+      "bytes": 223634,
+      "fetched": "2026-12-10T07:59:27+00:00",
+      "name": "44880- Order Suspending Hearing date FINAL.docx",
+      "sha256": "a953fe82b2504296ad34565c5e5a9ce2497382b94047c437d80cb64fc8092972",
+      "text": "docx",
+      "text_file": "text/219/219167/100227.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219167/100227"
+    },
+    {
+      "attachment_id": 100228,
+      "bytes": 77413,
+      "fetched": "2026-12-10T07:59:29+00:00",
+      "name": "219167.pdf",
+      "sha256": "fddad76b58c716b5e14fb44f3778012c1a2d5b89b48c920d4810502562e2874d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219167/100228"
+    }
+  ],
+  "dockets": [
+    44880
+  ],
+  "document_id": 219167,
+  "filed_date": "2024-06-25",
+  "read": "2026-12-10"
+}

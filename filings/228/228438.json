@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109712,
+      "bytes": 70450,
+      "fetched": "2026-12-10T04:26:55+00:00",
+      "name": "public_disclosure_-_scana_-_dn_15296_-_sqm_-_august_2026_report_-_dereg.zip",
+      "sha256": "ea1feed645bb991b9ee28e33ccd3129d1569608f49909a48d972668e6161f5c2",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/228/228438/109712.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228438/109712"
+    },
+    {
+      "attachment_id": 109715,
+      "bytes": 39681,
+      "fetched": "2026-12-10T04:26:56+00:00",
+      "name": "Filing Letter - SCANA - DN 15296 - SQM - August 2026 Report - REG .pdf",
+      "sha256": "ad9de68548b7df099284f91887d4f93cf9d2e713796859fe1056081d9e0bb2e7",
+      "text": "pdftotext",
+      "text_file": "text/228/228438/109715.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228438/109715"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 228438,
+  "filed_date": "2026-09-15",
+  "read": "2026-12-10"
+}

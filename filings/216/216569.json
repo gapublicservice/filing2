@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97797,
+      "bytes": 546243,
+      "fetched": "2026-12-10T08:56:27+00:00",
+      "name": "scana_energy_docket_no__55356.zip",
+      "sha256": "8c84e5c4668ac3692e8f880cd00547d6921bb3c974b00d1da328caa6c49f1bb3",
+      "text": "not read yet: zip (3 read; 1 not read: 1 scanned PDF, OCR time used up; 2 trade-secret-marked files skipped)",
+      "text_file": "text/216/216569/97797.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216569/97797"
+    }
+  ],
+  "dockets": [
+    55356
+  ],
+  "document_id": 216569,
+  "filed_date": "2023-12-04",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100247,
+      "bytes": 173515,
+      "fetched": "2026-12-10T07:58:59+00:00",
+      "name": "30_day_voip_submission_ga (1).pdf",
+      "sha256": "5ef0ba75e15979732347bfc0a771d69dcb32fc0e2449b015925f097fd2f744cd",
+      "text": "pdftotext",
+      "text_file": "text/219/219187/100247.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219187/100247"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 219187,
+  "filed_date": "2024-06-27",
+  "read": "2026-12-10"
+}

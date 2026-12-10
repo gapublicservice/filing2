@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104359,
+      "bytes": 5342597,
+      "fetched": "2026-12-10T06:31:30+00:00",
+      "name": "uniti_fiber_gulfco_llc_clec_application.zip",
+      "sha256": "e7ad10077f06fcb15ae1baaa7faff6e7b89ccaf5ca4fe84d98d9409e07c3b831",
+      "text": "zip (1 read)",
+      "text_file": "text/223/223090/104359.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223090/104359"
+    }
+  ],
+  "dockets": [
+    56275
+  ],
+  "document_id": 223090,
+  "filed_date": "2025-06-24",
+  "read": "2026-12-10"
+}

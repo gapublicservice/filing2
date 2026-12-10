@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102917,
+      "bytes": 742644,
+      "fetched": "2026-12-10T06:58:26+00:00",
+      "name": "pd_town_square_sqm_compliance_filing.zip",
+      "sha256": "2659761c234295cb1c65f17a68e590ea8b7bee48af1a5dd14085079e4942cee0",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/221/221792/102917.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221792/102917"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 221792,
+  "filed_date": "2025-03-11",
+  "read": "2026-12-10"
+}

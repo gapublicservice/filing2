@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99966,
+      "bytes": 498507,
+      "fetched": "2026-12-10T08:05:05+00:00",
+      "name": "DN37088-218917 JH23-011 Tallapoosa Implementation Inspect Filed 6-3-2024.pdf",
+      "sha256": "222b6293969636e7327bd8fb02f35781666e7b96bc7720f0b3068e1f5d95ea3a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218917/99966"
+    }
+  ],
+  "dockets": [
+    37088
+  ],
+  "document_id": 218917,
+  "filed_date": "2024-06-03",
+  "read": "2026-12-10"
+}

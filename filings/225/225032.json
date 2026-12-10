@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106313,
+      "bytes": 8439340,
+      "fetched": "2026-12-10T05:47:23+00:00",
+      "name": "3pa_eastman_gpc_ev_charging_station.pdf",
+      "sha256": "eed30af48516b7adc895733caafa76a5ffe87db64ada0a87396bad45df1b47b0",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/225/225032/106313.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225032/106313"
+    }
+  ],
+  "dockets": [
+    56769
+  ],
+  "document_id": 225032,
+  "filed_date": "2026-01-08",
+  "read": "2026-12-10"
+}

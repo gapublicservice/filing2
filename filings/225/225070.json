@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106361,
+      "bytes": 12121,
+      "fetched": "2026-12-10T05:46:36+00:00",
+      "name": "fcc_form_555_2025-220394-143001477_260109154504-certified.pdf",
+      "sha256": "d0b27092ade50e29617f9a6d76a318237a684877db4195c30e0e09c1af9398cb",
+      "text": "pdftotext",
+      "text_file": "text/225/225070/106361.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225070/106361"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225070,
+  "filed_date": "2026-01-13",
+  "read": "2026-12-10"
+}

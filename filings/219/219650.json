@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100723,
+      "bytes": 125440,
+      "fetched": "2026-12-10T07:47:54+00:00",
+      "name": "DN 42953 Staff's 18th Set of DRs - 6-moths ending June 2024 CENNAT.doc",
+      "sha256": "2c24b8639152f9f1d94f48e2fc1164a5e8a70b1e0f2704697e4cadf99f15538f",
+      "text": "doc (antiword)",
+      "text_file": "text/219/219650/100723.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219650/100723"
+    }
+  ],
+  "dockets": [
+    42953
+  ],
+  "document_id": 219650,
+  "filed_date": "2024-08-14",
+  "read": "2026-12-10"
+}

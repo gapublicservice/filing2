@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99576,
+      "bytes": 63488,
+      "fetched": "2026-12-10T08:14:21+00:00",
+      "name": "statement_of_confidentiality_and_affidavit_2.doc",
+      "sha256": "99058752be3643ae194d639d1133591efa51f310ccfc3ab3a3209f067177b503",
+      "text": "doc (antiword)",
+      "text_file": "text/218/218488/99576.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218488/99576"
+    }
+  ],
+  "dockets": [
+    4822
+  ],
+  "document_id": 218488,
+  "filed_date": "2024-04-26",
+  "read": "2026-12-10"
+}

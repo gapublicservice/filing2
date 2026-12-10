@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99952,
+      "bytes": 506392,
+      "fetched": "2026-12-10T08:05:22+00:00",
+      "name": "DN37024-218904 JJ23-047 AGL Construction Inspect Filed 6-3-2024.pdf",
+      "sha256": "de1f89f95279aab37d3f4bda8c23093e492120789f5f532a4b41675793f6ed64",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218904/99952"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 218904,
+  "filed_date": "2024-06-03",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,54 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108853,
+      "bytes": 32989,
+      "fetched": "2026-12-10T04:54:09+00:00",
+      "name": "Net Sales Q2 2025 Cover ltrh.docx",
+      "sha256": "4ab3862499148647bf2353117de63162c8cc307173c249a2bd31a644828bfe66",
+      "text": "docx",
+      "text_file": "text/227/227549/108853.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227549/108853"
+    },
+    {
+      "attachment_id": 108854,
+      "bytes": 403563,
+      "fetched": "2026-12-10T04:54:10+00:00",
+      "name": "net_sales_q2_2026.zip",
+      "sha256": "672c4c4c1f160990e297efa9ccae5d24d68e1e31e8717098dc9de7cc1e54a791",
+      "text": "zip (5 read)",
+      "text_file": "text/227/227549/108854.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227549/108854"
+    },
+    {
+      "attachment_id": 108855,
+      "bytes": 47545,
+      "fetched": "2026-12-10T04:54:11+00:00",
+      "name": "Net Sales Q2 2025 Cover ltrh.pdf",
+      "sha256": "b6e8fb6b5abbc27ec263777c24e83edb17928c60baa00d9d82a0351a37ad74a4",
+      "text": "pdftotext",
+      "text_file": "text/227/227549/108855.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227549/108855"
+    },
+    {
+      "attachment_id": 108875,
+      "bytes": 46142,
+      "fetched": "2026-12-10T04:54:13+00:00",
+      "name": "Net Sales Q2 2025 Cover ltrh.pdf",
+      "sha256": "43fcc993211b3e6d1d280e8bfa7dcf6b51b9b18d28a24fcebfc7d4c4360b086b",
+      "text": "pdftotext",
+      "text_file": "text/227/227549/108875.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227549/108875"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 227549,
+  "filed_date": "2026-08-11",
+  "read": "2026-12-10"
+}

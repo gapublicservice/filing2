@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105312,
+      "bytes": 213508,
+      "fetched": "2026-12-10T06:11:41+00:00",
+      "name": "DN 56375 Final Order Approving General Gas Delivery Service Under G-12 Rate Schedule.docx",
+      "sha256": "c060a1d5a348883028f2151e738fb1e285ac91f49e8a670808399298e1abe2c0",
+      "text": "docx",
+      "text_file": "text/224/224001/105312.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224001/105312"
+    },
+    {
+      "attachment_id": 105313,
+      "bytes": 687946,
+      "fetched": "2026-12-10T06:11:43+00:00",
+      "name": "224001.pdf",
+      "sha256": "8753ecb8bf187272afb8746876c859e766afd4ad544231499afdafcde5daafe4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224001/105313"
+    }
+  ],
+  "dockets": [
+    56375
+  ],
+  "document_id": 224001,
+  "filed_date": "2025-09-17",
+  "read": "2026-12-10"
+}

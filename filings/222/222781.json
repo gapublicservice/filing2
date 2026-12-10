@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103980,
+      "bytes": 1998774,
+      "fetched": "2026-12-10T06:37:39+00:00",
+      "name": "2025-05_23_prefiled_direct_testimony_of_chad_prater_filed_on_behalf_of_petitioner_the_city_of_carterville_ga.pdf",
+      "sha256": "dd333c2d1c1c36030491d86d1ae9fd6cca14cd92bb0e643004fefa6eb0db5a51",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222781/103980"
+    }
+  ],
+  "dockets": [
+    55973
+  ],
+  "document_id": 222781,
+  "filed_date": "2025-05-23",
+  "read": "2026-12-10"
+}

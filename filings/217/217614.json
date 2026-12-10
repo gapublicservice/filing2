@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98751,
+      "bytes": 137390,
+      "fetched": "2026-12-10T08:32:30+00:00",
+      "name": "QF23-98 REDI3 Tift Boyd Final.pdf",
+      "sha256": "8fab461972487c64fc537dbf10bcb1d9174e269fd98e9353b3b88730ff74f656",
+      "text": "pdftotext",
+      "text_file": "text/217/217614/98751.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217614/98751"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 217614,
+  "filed_date": "2024-02-19",
+  "read": "2026-12-10"
+}

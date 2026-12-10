@@ -1,0 +1,24 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107215,
+      "bytes": 763530,
+      "fetched": "2026-12-10T05:28:34+00:00",
+      "name": "digitalbridge_group_inc__fiber_assetco_et_al__georgia_transfer_of_control_notification.pdf",
+      "sha256": "c23feaf0fdb378df3b33a792302a06f909be0654958d3735eb98233641124edb",
+      "text": "pdftotext",
+      "text_file": "text/225/225935/107215.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225935/107215"
+    }
+  ],
+  "dockets": [
+    25677,
+    33613,
+    56279,
+    56314
+  ],
+  "document_id": 225935,
+  "filed_date": "2026-03-19",
+  "read": "2026-12-10"
+}

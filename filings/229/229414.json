@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110334,
+      "bytes": 2413787,
+      "fetched": "2026-12-10T04:05:20+00:00",
+      "name": "independent_accountants_report_w_cost_certification_statement_-_greystone_power_greystone_connect.pdf",
+      "sha256": "8bfe94fc1ab1393d6cc564f2e1dd0a22bd0401883cc28ee02af695f0f7eb30d4",
+      "text": "ocr (tesseract; 7 pages)",
+      "text_file": "text/229/229414/110334.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229414/110334"
+    }
+  ],
+  "dockets": [
+    42744
+  ],
+  "document_id": 229414,
+  "filed_date": "2026-11-12",
+  "read": "2026-12-10"
+}

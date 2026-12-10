@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98218,
+      "bytes": 1035199,
+      "fetched": "2026-12-10T08:44:29+00:00",
+      "name": "brantley_-_2024_-_fcc_form_555_final_copy_for_state_filing.pdf",
+      "sha256": "3acc0b1f22e5aef60b7e2aabd796b5ecea316bc7688afc4f2921f34dca62b0e6",
+      "text": "pdftotext",
+      "text_file": "text/216/216997/98218.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216997/98218"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 216997,
+  "filed_date": "2024-01-10",
+  "read": "2026-12-10"
+}

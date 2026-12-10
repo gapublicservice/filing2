@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105642,
+      "bytes": 305596,
+      "fetched": "2026-12-10T06:04:14+00:00",
+      "name": "2025-10_29_prefiled_direct_expert_testimony_of_greg_rupert_filed_on_behalf_of_petitioner_the_city_of_cartersville_ga.pdf",
+      "sha256": "01c98517084edaa072474845eb0019722b18afa783f710ef527d3b4746e40f4c",
+      "text": "pdftotext",
+      "text_file": "text/224/224350/105642.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224350/105642"
+    }
+  ],
+  "dockets": [
+    55973
+  ],
+  "document_id": 224350,
+  "filed_date": "2025-10-29",
+  "read": "2026-12-10"
+}

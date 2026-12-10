@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101595,
+      "bytes": 980607,
+      "fetched": "2026-12-10T07:29:41+00:00",
+      "name": "12897_hopeworks_monthly_report_ending_7-31-2024.zip",
+      "sha256": "747c21d79bc6bbd85b0424a7146ab924d90522943c9850a22a1153d0cfbb9f61",
+      "text": "zip (2 read)",
+      "text_file": "text/220/220404/101595.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220404/101595"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 220404,
+  "filed_date": "2024-11-14",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100876,
+      "bytes": 5722508,
+      "fetched": "2026-12-10T07:45:12+00:00",
+      "name": "compliance_filing_-_all-source_rfp_docket_no__55763 (1).zip",
+      "sha256": "eeca37aba7b24920316b3b460ca903281b404d0cf7ae2b52b49806fd73c8169d",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/219/219761/100876.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219761/100876"
+    }
+  ],
+  "dockets": [
+    55763
+  ],
+  "document_id": 219761,
+  "filed_date": "2024-08-23",
+  "read": "2026-12-10"
+}

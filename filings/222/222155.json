@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103326,
+      "bytes": 2494246,
+      "fetched": "2026-12-10T06:51:12+00:00",
+      "name": "lake_society_b_-_3_party_agreement.pdf",
+      "sha256": "93f487395566c458e55c33277213f749579fc65ba6bf31fcfef128b57203c742",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/222/222155/103326.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222155/103326"
+    }
+  ],
+  "dockets": [
+    56175
+  ],
+  "document_id": 222155,
+  "filed_date": "2025-04-02",
+  "read": "2026-12-10"
+}

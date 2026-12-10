@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106056,
+      "bytes": 180891,
+      "fetched": "2026-12-10T05:52:52+00:00",
+      "name": "ga_dn_usf_unclaimed_customer_deposits_12_15_2025.pdf",
+      "sha256": "4f40aabe0024e740be572cb4ad5f81aff18d416c093c01025dff35a99895dfcb",
+      "text": "pdftotext",
+      "text_file": "text/224/224846/106056.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224846/106056"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 224846,
+  "filed_date": "2025-12-16",
+  "read": "2026-12-10"
+}

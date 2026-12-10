@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110271,
+      "bytes": 1659893,
+      "fetched": "2026-12-10T04:08:31+00:00",
+      "name": "DN-37053-229307-JJ25-036 Fort Gaines Follow up insp filed 10-29-2026.pdf",
+      "sha256": "48bfe26e98ee4a8dda311836ee6de74df4af40c50f17e39787dd5fbe5bea04db",
+      "text": "ocr (tesseract; 31 pages)",
+      "text_file": "text/229/229307/110271.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229307/110271"
+    }
+  ],
+  "dockets": [
+    37053
+  ],
+  "document_id": 229307,
+  "filed_date": "2026-10-29",
+  "read": "2026-12-10"
+}

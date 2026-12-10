@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106523,
+      "bytes": 574660,
+      "fetched": "2026-12-10T05:43:02+00:00",
+      "name": "form_556_toombs_livingston_plus_acceptance.pdf",
+      "sha256": "941c717b6b02f83032df440b0346214d842f25dcafdc4f6104d09ae7c4b29cd3",
+      "text": "pdftotext",
+      "text_file": "text/225/225256/106523.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225256/106523"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 225256,
+  "filed_date": "2026-01-29",
+  "read": "2026-12-10"
+}

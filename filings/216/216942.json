@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98163,
+      "bytes": 159265,
+      "fetched": "2026-12-10T08:46:02+00:00",
+      "name": "win_voip_number_notification_letter_ga.pdf",
+      "sha256": "80e6bb99dac658268fdda5036eedf862e17042370fe894f93ec6e337504db63d",
+      "text": "pdftotext",
+      "text_file": "text/216/216942/98163.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216942/98163"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 216942,
+  "filed_date": "2024-01-04",
+  "read": "2026-12-10"
+}

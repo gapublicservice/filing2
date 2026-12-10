@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98981,
+      "bytes": 1686437,
+      "fetched": "2026-12-10T08:26:32+00:00",
+      "name": "tpa_1969_whooping_creek_ch_rd_carrollton.pdf",
+      "sha256": "125a42ae3323635d4bf1c7792b44d7af04025799f518ad1cd543263227a86234",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217878/98981"
+    }
+  ],
+  "dockets": [
+    55682
+  ],
+  "document_id": 217878,
+  "filed_date": "2024-03-07",
+  "read": "2026-12-10"
+}

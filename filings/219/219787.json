@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100940,
+      "bytes": 469320,
+      "fetched": "2026-12-10T07:44:31+00:00",
+      "name": "green_mountain_energy_company_dr_45199_response_3rd_set_-_public.zip",
+      "sha256": "07ea93b7264925fb69bafbba8d434e93b6576c1fc53617017f910d3f75892bd7",
+      "text": "zip (2 read; 1 not read: 1 .pptx)",
+      "text_file": "text/219/219787/100940.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219787/100940"
+    }
+  ],
+  "dockets": [
+    45199
+  ],
+  "document_id": 219787,
+  "filed_date": "2024-08-29",
+  "read": "2026-12-10"
+}

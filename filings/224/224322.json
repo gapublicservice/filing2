@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105608,
+      "bytes": 102471,
+      "fetched": "2026-12-10T06:04:53+00:00",
+      "name": "georgia_business_net_telecommunication_llc__ga_contact_and_escalation_information_update_2023.pdf",
+      "sha256": "ef25ba5bd02444cc920bf4425c56d9f2bc4295f4a56330837abedb6e0f1b5120",
+      "text": "pdftotext",
+      "text_file": "text/224/224322/105608.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224322/105608"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 224322,
+  "filed_date": "2025-10-22",
+  "read": "2026-12-10"
+}

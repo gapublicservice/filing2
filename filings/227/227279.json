@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108519,
+      "bytes": 254970,
+      "fetched": "2026-12-10T05:00:19+00:00",
+      "name": "oasis_infrastructure_group_llc_commission_letter_07162026.pdf",
+      "sha256": "2a9e9f187f3e8b00785fc6206ffea41cebfc4e1fb26556579f1ba783f94468d2",
+      "text": "pdftotext",
+      "text_file": "text/227/227279/108519.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227279/108519"
+    }
+  ],
+  "dockets": [
+    5750,
+    5915
+  ],
+  "document_id": 227279,
+  "filed_date": "2026-07-17",
+  "read": "2026-12-10"
+}

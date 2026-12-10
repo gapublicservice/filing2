@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109241,
+      "bytes": 1626353,
+      "fetched": "2026-12-10T04:44:58+00:00",
+      "name": "56677 Notice of Hearing and Procedural and Scheduling Order.pdf",
+      "sha256": "d9d23fd8841e0864a3c4ca2395647bfeb0df444e9f1aa46be2d4d833770543ef",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/228/228091/109241.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228091/109241"
+    },
+    {
+      "attachment_id": 110512,
+      "bytes": 1532178,
+      "fetched": "2026-12-10T04:45:00+00:00",
+      "name": "228091 - 56677.pdf",
+      "sha256": "9ef367fedaf1635e3cac5fdf2762d84d72b537f2d7dce2169bb604ae90561235",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228091/110512"
+    }
+  ],
+  "dockets": [
+    56677
+  ],
+  "document_id": 228091,
+  "filed_date": "2026-08-25",
+  "read": "2026-12-10"
+}

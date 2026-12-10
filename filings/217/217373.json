@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98553,
+      "bytes": 2131350,
+      "fetched": "2026-12-10T08:36:40+00:00",
+      "name": "tpa_422_tarpley_ave_-_bowdon_-_1_25_24.pdf",
+      "sha256": "7d9adc2d51fb5f42601016d0d32fff60fed7c998becc7abaa3e0d39f06646a9c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217373/98553"
+    }
+  ],
+  "dockets": [
+    55580
+  ],
+  "document_id": 217373,
+  "filed_date": "2024-02-07",
+  "read": "2026-12-10"
+}

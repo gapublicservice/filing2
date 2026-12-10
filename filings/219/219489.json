@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100558,
+      "bytes": 4027012,
+      "fetched": "2026-12-10T07:51:51+00:00",
+      "name": "tpa_4750_highway_20_conyers.pdf",
+      "sha256": "61019485b344226d7dd290831eaeb4ee9f0e2094d56dd276b143c86c20c73a36",
+      "text": "pdftotext",
+      "text_file": "text/219/219489/100558.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219489/100558"
+    }
+  ],
+  "dockets": [
+    55868
+  ],
+  "document_id": 219489,
+  "filed_date": "2024-07-29",
+  "read": "2026-12-10"
+}

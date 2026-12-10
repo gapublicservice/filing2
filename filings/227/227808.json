@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109064,
+      "bytes": 43831,
+      "fetched": "2026-12-10T04:48:54+00:00",
+      "name": "DN 9536 Staffs 72nd Set of DRs - 6 months ending June 2026-SCANA.docx",
+      "sha256": "8a66b9bebfa1cab9e1211e43d483160aa9fb250ba9e275ff27736fa5c2a2485c",
+      "text": "docx",
+      "text_file": "text/227/227808/109064.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227808/109064"
+    },
+    {
+      "attachment_id": 109068,
+      "bytes": 197470,
+      "fetched": "2026-12-10T04:48:55+00:00",
+      "name": "DN 9536 Staffs 72nd Set of DRs - 6 months ending June 2026-SCANA.pdf",
+      "sha256": "34a37a075745b575963336c6c9feb186921a0626016b3cd03f4af2a6c593e398",
+      "text": "pdftotext",
+      "text_file": "text/227/227808/109068.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227808/109068"
+    }
+  ],
+  "dockets": [
+    9536
+  ],
+  "document_id": 227808,
+  "filed_date": "2026-08-19",
+  "read": "2026-12-10"
+}

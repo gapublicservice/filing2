@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100614,
+      "bytes": 13795678,
+      "fetched": "2026-12-10T07:50:22+00:00",
+      "name": "dkt_2663_operating_report_q2_2024.zip",
+      "sha256": "095c2cb046177813e70fca5809fbdc0ac4e0729972d3d2678813c06171508db3",
+      "text": "zip (35 read)",
+      "text_file": "text/219/219554/100614.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219554/100614"
+    }
+  ],
+  "dockets": [
+    2663
+  ],
+  "document_id": 219554,
+  "filed_date": "2024-08-05",
+  "read": "2026-12-10"
+}

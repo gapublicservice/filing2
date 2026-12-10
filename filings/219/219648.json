@@ -1,0 +1,75 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100716,
+      "bytes": 249156,
+      "fetched": "2026-12-10T07:47:57+00:00",
+      "name": "Consent Order Regulated Provider of Natural Gas for 2024-2026 FINAL.docx",
+      "sha256": "61bef9a52606fef3ced4bc5a5a26f110b781f5f41777a1d377de3a4e1d6f1a37",
+      "text": "docx",
+      "text_file": "text/219/219648/100716.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219648/100716"
+    },
+    {
+      "attachment_id": 100717,
+      "bytes": 106496,
+      "fetched": "2026-12-10T07:47:58+00:00",
+      "name": "Exhibit A G1 Terms and Conditions Final.doc",
+      "sha256": "5b292116594002f3de742e97a30bba69f93cafc3825a44165a9372695fb71101",
+      "text": "doc (antiword)",
+      "text_file": "text/219/219648/100717.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219648/100717"
+    },
+    {
+      "attachment_id": 100718,
+      "bytes": 70144,
+      "fetched": "2026-12-10T07:48:00+00:00",
+      "name": "Exhibit B G1 Disclosure Statement Final.doc",
+      "sha256": "1207b384581904ae9654282101a76ac1693181d72af85ecffdab2fb48b6db8c6",
+      "text": "doc (antiword)",
+      "text_file": "text/219/219648/100718.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219648/100718"
+    },
+    {
+      "attachment_id": 100719,
+      "bytes": 113664,
+      "fetched": "2026-12-10T07:48:01+00:00",
+      "name": "Exhibit C G2 Terms and Conditions Final.doc",
+      "sha256": "7fefd4ead5bca21dfbb58e8ac02fcc4ffb37be5ae1295290cc43be660688b657",
+      "text": "doc (antiword)",
+      "text_file": "text/219/219648/100719.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219648/100719"
+    },
+    {
+      "attachment_id": 100720,
+      "bytes": 70144,
+      "fetched": "2026-12-10T07:48:03+00:00",
+      "name": "Exhibit D G2 Disclosure Statement Final.doc",
+      "sha256": "fb22ea4b2c4802b2039c317f83b34d4ae81103b22b757351d12765ed4ac03cf8",
+      "text": "doc (antiword)",
+      "text_file": "text/219/219648/100720.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219648/100720"
+    },
+    {
+      "attachment_id": 100722,
+      "bytes": 22521177,
+      "fetched": "2026-12-10T07:48:05+00:00",
+      "name": "219648.pdf",
+      "sha256": "d097de943dda4bc090f4f1fdb676e6f2593c22f13652350049ed5588e3710b92",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219648/100722"
+    }
+  ],
+  "dockets": [
+    55356
+  ],
+  "document_id": 219648,
+  "filed_date": "2024-08-14",
+  "read": "2026-12-10"
+}

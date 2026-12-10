@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99058,
+      "bytes": 33280,
+      "fetched": "2026-12-10T08:24:01+00:00",
+      "name": "gpsc_cover_letter_-_mwga_-_docket_14232.doc",
+      "sha256": "44d359027e9d965189301e84c08ca80dc46f9699ffa16a1fb76ef1acac6d8919",
+      "text": "doc (antiword)",
+      "text_file": "text/218/218005/99058.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218005/99058"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 218005,
+  "filed_date": "2024-03-15",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104404,
+      "bytes": 197436,
+      "fetched": "2026-12-10T06:29:36+00:00",
+      "name": "mgag_elberton_hart_co_application.zip",
+      "sha256": "cb1b7dac72e79ed6cad04fdf4471a81adde32509f7542c8751421a43095523cf",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/223/223177/104404.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223177/104404"
+    }
+  ],
+  "dockets": [
+    56292
+  ],
+  "document_id": 223177,
+  "filed_date": "2024-01-18",
+  "read": "2026-12-10"
+}

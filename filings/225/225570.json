@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106834,
+      "bytes": 587945,
+      "fetched": "2026-12-10T05:36:43+00:00",
+      "name": "chickamauga_yr_31_uaf_staffs_1st_set_of_data_req_pd.zip",
+      "sha256": "5b057ec3736925bfe5088513a8264d3bce7af0c2b5d3adc82e859594ac55c911",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225570/106834.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225570/106834"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 225570,
+  "filed_date": "2026-02-25",
+  "read": "2026-12-10"
+}

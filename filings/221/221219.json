@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102390,
+      "bytes": 1841665,
+      "fetched": "2026-12-10T07:09:20+00:00",
+      "name": "tpa_599_antioch_rd_lula.pdf",
+      "sha256": "794bc60100386e2342ad59a21cd103d4edfe389898e3dd3ed8805bf4e39deac9",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/221/221219/102390.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221219/102390"
+    }
+  ],
+  "dockets": [
+    56076
+  ],
+  "document_id": 221219,
+  "filed_date": "2025-01-30",
+  "read": "2026-12-10"
+}

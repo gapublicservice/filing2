@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98872,
+      "bytes": 231407,
+      "fetched": "2026-12-10T08:29:02+00:00",
+      "name": "DN 55516 NES Georgia Final Order 2-29-2024.docx",
+      "sha256": "1dd579e9ac62eb6f4eb7196d81b655b0338f8b1e660e9fd3c6e38d3f0eae92f4",
+      "text": "docx",
+      "text_file": "text/217/217759/98872.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217759/98872"
+    },
+    {
+      "attachment_id": 98873,
+      "bytes": 3849224,
+      "fetched": "2026-12-10T08:29:04+00:00",
+      "name": "217759.pdf",
+      "sha256": "a39981210e40a9282632831ad468f7e28c5074253fa6815b3bf3287b70e8864c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217759/98873"
+    }
+  ],
+  "dockets": [
+    55516
+  ],
+  "document_id": 217759,
+  "filed_date": "2024-02-29",
+  "read": "2026-12-10"
+}

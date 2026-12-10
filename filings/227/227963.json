@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109173,
+      "bytes": 395569,
+      "fetched": "2026-12-10T04:46:34+00:00",
+      "name": "public_disclosure (59).zip",
+      "sha256": "69e529692268487e70abc0fb871946494e7f6441cc82279e56244a70e728b753",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/227/227963/109173.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227963/109173"
+    },
+    {
+      "attachment_id": 109179,
+      "bytes": 104448,
+      "fetched": "2026-12-10T04:46:36+00:00",
+      "name": "Docket 43820 Cover Letter.doc",
+      "sha256": "2157a845ee35acac7845834807fc5781ab431783d6d00d9fc0aea156eb44c885",
+      "text": "doc (antiword)",
+      "text_file": "text/227/227963/109179.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227963/109179"
+    },
+    {
+      "attachment_id": 109180,
+      "bytes": 127812,
+      "fetched": "2026-12-10T04:46:37+00:00",
+      "name": "Docket 43820 Cover Letter.pdf",
+      "sha256": "2bd7dcf58dd6ec5f9c43b0dd262345e08eeee05b3dc675634b1d76c06cc497da",
+      "text": "pdftotext",
+      "text_file": "text/227/227963/109180.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227963/109180"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 227963,
+  "filed_date": "2026-08-24",
+  "read": "2026-12-10"
+}

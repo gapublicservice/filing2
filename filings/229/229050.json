@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109992,
+      "bytes": 573669,
+      "fetched": "2026-12-10T04:18:56+00:00",
+      "name": "DN37047-229050_JJ25-012_Douglas_DIMP Insp_Filed10-6-2026.pdf",
+      "sha256": "f7b37041ad2d01234550808a6e732ccbae01a0b8e2ea54bd3eab4b4f56d563eb",
+      "text": "ocr (tesseract; 9 pages)",
+      "text_file": "text/229/229050/109992.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229050/109992"
+    }
+  ],
+  "dockets": [
+    37047
+  ],
+  "document_id": 229050,
+  "filed_date": "2026-10-06",
+  "read": "2026-12-10"
+}

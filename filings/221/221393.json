@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102539,
+      "bytes": 572403,
+      "fetched": "2026-12-10T07:06:51+00:00",
+      "name": "DN37072-221393 JS24-024_Moultrie_199 Insp_Filed 2-11-2025.pdf",
+      "sha256": "1de72dccc3ca7ed47e6610cea3a9d85674a11e91ec9233a599fcadc260bc7a80",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221393/102539"
+    }
+  ],
+  "dockets": [
+    37072
+  ],
+  "document_id": 221393,
+  "filed_date": "2025-02-11",
+  "read": "2026-12-10"
+}

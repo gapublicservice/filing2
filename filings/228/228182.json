@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109312,
+      "bytes": 2653814,
+      "fetched": "2026-12-10T04:44:05+00:00",
+      "name": "revised_-_georgia_dn_57062_exhibits_and_supplemental_drs_-_public_disclosure.zip",
+      "sha256": "46ca3de16f4823942e2b9d4ab78f00bc32e321c9f86b20c573a73c049f28aecb",
+      "text": "zip (8 read; 4 trade-secret-marked files skipped)",
+      "text_file": "text/228/228182/109312.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228182/109312"
+    },
+    {
+      "attachment_id": 109314,
+      "bytes": 393767,
+      "fetched": "2026-12-10T04:44:06+00:00",
+      "name": "Transmittal Letter and Cert of Service .pdf",
+      "sha256": "d844010eaba08e0f82c809306f27c53a0b2c74fc86ebfc814939aedaffaf8384",
+      "text": "pdftotext",
+      "text_file": "text/228/228182/109314.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228182/109314"
+    }
+  ],
+  "dockets": [
+    57062
+  ],
+  "document_id": 228182,
+  "filed_date": "2026-08-27",
+  "read": "2026-12-10"
+}

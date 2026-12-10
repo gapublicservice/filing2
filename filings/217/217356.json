@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98536,
+      "bytes": 209949,
+      "fetched": "2026-12-10T08:37:03+00:00",
+      "name": "55487 Impact Telecom LLC 02-06-2024.docx",
+      "sha256": "e85a3a574ba15fb8f988ee1a852311b8a064967be10eceea1b7fd2325fb9e2b3",
+      "text": "docx",
+      "text_file": "text/217/217356/98536.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217356/98536"
+    },
+    {
+      "attachment_id": 98537,
+      "bytes": 691523,
+      "fetched": "2026-12-10T08:37:04+00:00",
+      "name": "217356.pdf",
+      "sha256": "73f949243c4ee9c0186f3e14dfdbb698fee9f77a5a077a266e49fd6b35ed43f7",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217356/98537"
+    }
+  ],
+  "dockets": [
+    55487
+  ],
+  "document_id": 217356,
+  "filed_date": "2024-02-06",
+  "read": "2026-12-10"
+}

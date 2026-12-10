@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108212,
+      "bytes": 897867,
+      "fetched": "2026-12-10T05:09:41+00:00",
+      "name": "planters_-_caf-icc_state_filing_2026.zip",
+      "sha256": "7dd0761b252367367729a0b1bfa60e34fbb771d91d642d04eba59b2ca79a224a",
+      "text": "not read yet: zip (3 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/226/226868/108212.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226868/108212"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 226868,
+  "filed_date": "2026-06-15",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104304,
+      "bytes": 69632,
+      "fetched": "2026-12-10T06:32:14+00:00",
+      "name": "56216 DCB Dark Fiber LLC 06-03-25.doc",
+      "sha256": "3f1a214ca9f225a30bf95a4963f87bbb03119939acaf504b66f8fea7b48562a1",
+      "text": "doc (antiword)",
+      "text_file": "text/223/223045/104304.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223045/104304"
+    },
+    {
+      "attachment_id": 104305,
+      "bytes": 1456027,
+      "fetched": "2026-12-10T06:32:16+00:00",
+      "name": "223045.pdf",
+      "sha256": "a745ac1b71f293c6879ba56703b8d69d9435736a591f3ab01d26efb37f998a86",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223045/104305"
+    }
+  ],
+  "dockets": [
+    56216
+  ],
+  "document_id": 223045,
+  "filed_date": "2025-06-18",
+  "read": "2026-12-10"
+}

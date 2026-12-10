@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106901,
+      "bytes": 438271,
+      "fetched": "2026-12-10T05:35:11+00:00",
+      "name": "bcm_one_inc__contact_and_escalation_information_update (1).pdf",
+      "sha256": "a8a8901bcfa50fda8db252c26340bab8d7382b73b4a6c94e176d9d121f84ada3",
+      "text": "pdftotext",
+      "text_file": "text/225/225641/106901.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225641/106901"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225641,
+  "filed_date": "2026-03-02",
+  "read": "2026-12-10"
+}

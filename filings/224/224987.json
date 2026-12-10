@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106248,
+      "bytes": 102185,
+      "fetched": "2026-12-10T05:48:47+00:00",
+      "name": "Public Service - Transmittal Letter HB 168 Compliance Filing 1-5-2026.docx",
+      "sha256": "09eb7f2d0e65685c777f133593cb9307c5541d683ad84c508cbe5b4208e2bfd2",
+      "text": "docx",
+      "text_file": "text/224/224987/106248.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224987/106248"
+    },
+    {
+      "attachment_id": 106249,
+      "bytes": 52919,
+      "fetched": "2026-12-10T05:48:48+00:00",
+      "name": "Public Service - Local Tariff Revised Pages HB 168 - 2025 (01012026 Updates).docx",
+      "sha256": "e4e818aec962d549ea2c1ab4f89a06b791599db36ac383b54b32a928ca126e47",
+      "text": "docx",
+      "text_file": "text/224/224987/106249.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224987/106249"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 224987,
+  "filed_date": "2026-01-06",
+  "read": "2026-12-10"
+}

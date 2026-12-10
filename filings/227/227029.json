@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108331,
+      "bytes": 232452,
+      "fetched": "2026-12-10T05:05:57+00:00",
+      "name": "ga_intletel_as_filed.pdf",
+      "sha256": "df575a91e1f5779e3b4ee571edf7940daa006c5424d93bb40d9ea40ab544d57b",
+      "text": "pdftotext",
+      "text_file": "text/227/227029/108331.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227029/108331"
+    }
+  ],
+  "dockets": [
+    40167
+  ],
+  "document_id": 227029,
+  "filed_date": "2026-06-25",
+  "read": "2026-12-10"
+}

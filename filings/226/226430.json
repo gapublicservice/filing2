@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107719,
+      "bytes": 189675,
+      "fetched": "2026-12-10T05:18:49+00:00",
+      "name": "dn37023_city_of_ashburn_operator_response_form_jj25-039.pdf",
+      "sha256": "720826dfd303a55d777e3149358b1cc65538ed07007743ac93971e89c6028e1d",
+      "text": "pdftotext",
+      "text_file": "text/226/226430/107719.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226430/107719"
+    }
+  ],
+  "dockets": [
+    37023
+  ],
+  "document_id": 226430,
+  "filed_date": "2026-04-30",
+  "read": "2026-12-10"
+}

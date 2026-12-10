@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108645,
+      "bytes": 958572,
+      "fetched": "2026-12-10T04:58:54+00:00",
+      "name": "docket_no__26978_-_notice_of_pro_forma_reorganization_of_network_innovations_llc.pdf",
+      "sha256": "69d58878d7ee3e883620d8bda9399438bb2d92d1d13c3427533e41c1878bfe0e",
+      "text": "pdftotext",
+      "text_file": "text/227/227363/108645.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227363/108645"
+    }
+  ],
+  "dockets": [
+    26978
+  ],
+  "document_id": 227363,
+  "filed_date": "2026-07-29",
+  "read": "2026-12-10"
+}

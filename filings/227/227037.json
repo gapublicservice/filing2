@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108335,
+      "bytes": 941438,
+      "fetched": "2026-12-10T05:05:51+00:00",
+      "name": "vcs_ga_2026_etc_recertification.pdf",
+      "sha256": "9e290b16f8912c6b0079629a3fb695181b941a7fa061e285a83a9f0fc8ce4730",
+      "text": "pdftotext",
+      "text_file": "text/227/227037/108335.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227037/108335"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 227037,
+  "filed_date": "2026-06-25",
+  "read": "2026-12-10"
+}

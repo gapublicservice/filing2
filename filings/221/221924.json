@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103022,
+      "bytes": 40937,
+      "fetched": "2026-12-10T06:55:50+00:00",
+      "name": "14675 Constellation 105th Set.docx",
+      "sha256": "9e829dec35c5e84646f0d26cea740614331767219279a3996bf4f2862b9366ba",
+      "text": "docx",
+      "text_file": "text/221/221924/103022.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221924/103022"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 221924,
+  "filed_date": "2025-03-20",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105928,
+      "bytes": 138579,
+      "fetched": "2026-12-10T05:56:24+00:00",
+      "name": "ringgold_petition_to_intervene.zip",
+      "sha256": "5e5dd57b29c637de0091a23c8e8c6bb80ce17317e59b573667754b6445ba4d71",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/224/224690/105928.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224690/105928"
+    }
+  ],
+  "dockets": [
+    43453
+  ],
+  "document_id": 224690,
+  "filed_date": "2025-12-01",
+  "read": "2026-12-10"
+}

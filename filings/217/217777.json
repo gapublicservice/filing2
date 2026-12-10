@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98954,
+      "bytes": 488861,
+      "fetched": "2026-12-10T08:28:40+00:00",
+      "name": "DN37058-217777 DL23-021 Hawkinsville NoViol Filed 3-1-2024.pdf",
+      "sha256": "153d4ffbf0cc91678b309693decfd7066ad0778aee1138923d65a8fa5992060c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217777/98954"
+    }
+  ],
+  "dockets": [
+    37058
+  ],
+  "document_id": 217777,
+  "filed_date": "2024-03-01",
+  "read": "2026-12-10"
+}

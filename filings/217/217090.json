@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98302,
+      "bytes": 218168,
+      "fetched": "2026-12-10T08:42:47+00:00",
+      "name": "dkt_11949_plt_perf_-_nov_2023.zip",
+      "sha256": "8318f04997b8789623b50de381f0b841ccaf3b0e119aebd20d3a1a40b4c2f81d",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/217/217090/98302.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217090/98302"
+    }
+  ],
+  "dockets": [
+    11949
+  ],
+  "document_id": 217090,
+  "filed_date": "2024-01-17",
+  "read": "2026-12-10"
+}

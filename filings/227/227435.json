@@ -1,0 +1,19 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108675,
+      "bytes": 890663,
+      "fetched": "2026-12-10T04:57:24+00:00",
+      "name": "att_ga_and_new_horizons_filed.pdf",
+      "sha256": "383a476e19901e49338897ff04ce13211d01722bbee2994d96172904f68e96bd",
+      "text": "pdftotext",
+      "text_file": "text/227/227435/108675.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227435/108675"
+    }
+  ],
+  "dockets": [],
+  "document_id": 227435,
+  "filed_date": "2026-08-03",
+  "read": "2026-12-10"
+}

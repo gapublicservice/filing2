@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109658,
+      "bytes": 230983,
+      "fetched": "2026-12-10T04:29:32+00:00",
+      "name": "dn_15296_marketer_sqm_compliance_report.zip",
+      "sha256": "eff6a450216f583eeaaee229bbc8fa61f3c304b0713d10657e47926f173aa160",
+      "text": "zip (3 read)",
+      "text_file": "text/228/228401/109658.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228401/109658"
+    },
+    {
+      "attachment_id": 109662,
+      "bytes": 67862,
+      "fetched": "2026-12-10T04:29:34+00:00",
+      "name": "Fuel Georgia SQM Compliance Report Transmittal August 2026 (1).pdf",
+      "sha256": "72a2a1b3971c810c81e3553f095e5cf5e33de55dea5769cacde20419b4aa51c9",
+      "text": "pdftotext",
+      "text_file": "text/228/228401/109662.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228401/109662"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 228401,
+  "filed_date": "2026-09-11",
+  "read": "2026-12-10"
+}

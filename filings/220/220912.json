@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102093,
+      "bytes": 50662,
+      "fetched": "2026-12-10T07:15:53+00:00",
+      "name": "tds_021722_update_1_8_2025.docx",
+      "sha256": "7ab054eeae61074ba89af959427a815b7fb834824429fed9aeb2d04521d0f433",
+      "text": "docx",
+      "text_file": "text/220/220912/102093.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220912/102093"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 220912,
+  "filed_date": "2025-01-09",
+  "read": "2026-12-10"
+}

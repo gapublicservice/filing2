@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107205,
+      "bytes": 775731,
+      "fetched": "2026-12-10T05:28:59+00:00",
+      "name": "public_-_blue_ridge_telephone_co_-_2025_uaf_docketno_32235-staff_second_set_of_dr.zip",
+      "sha256": "6e6d78669acd999e7a5590290c7ee1752f62e3509008dd90609a5d1b24475c42",
+      "text": "zip (3 read)",
+      "text_file": "text/225/225919/107205.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225919/107205"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 225919,
+  "filed_date": "2026-03-18",
+  "read": "2026-12-10"
+}

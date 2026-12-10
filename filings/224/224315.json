@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105597,
+      "bytes": 17142918,
+      "fetched": "2026-12-10T06:05:11+00:00",
+      "name": "TEDP RFP.pdf",
+      "sha256": "acef85c8bc0ef00a6d50b48a2c7f7f0d45dde572de6569f872326491c6afce4b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224315/105597"
+    }
+  ],
+  "dockets": [
+    44669
+  ],
+  "document_id": 224315,
+  "filed_date": "2025-10-22",
+  "read": "2026-12-10"
+}

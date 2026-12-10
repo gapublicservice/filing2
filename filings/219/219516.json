@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100572,
+      "bytes": 218581,
+      "fetched": "2026-12-10T07:51:13+00:00",
+      "name": "Railroad Condemnation Order Setting Time Limits.docx",
+      "sha256": "cbdba2bc4555721fbced6b9c665c0544b93e9c67b2e00622ee99048c0a6182c0",
+      "text": "docx",
+      "text_file": "text/219/219516/100572.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219516/100572"
+    },
+    {
+      "attachment_id": 100573,
+      "bytes": 563851,
+      "fetched": "2026-12-10T07:51:15+00:00",
+      "name": "219516.pdf",
+      "sha256": "3704880b3516047ae13e1bc6d0ed840df1f50ffaef8b38209ee2ef6cd0a96523",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219516/100573"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 219516,
+  "filed_date": "2024-07-31",
+  "read": "2026-12-10"
+}

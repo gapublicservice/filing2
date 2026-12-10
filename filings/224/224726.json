@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105976,
+      "bytes": 113029,
+      "fetched": "2026-12-10T05:55:25+00:00",
+      "name": "ws_kinetic_abs_ga_llc_supplement_letter_4899-4299-9166_2.pdf",
+      "sha256": "def6f1bffe2aebdbe10f9c9c7bbbe82798870fadec0fb93015826fa348b34676",
+      "text": "pdftotext",
+      "text_file": "text/224/224726/105976.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224726/105976"
+    }
+  ],
+  "dockets": [
+    3,
+    12815,
+    38898,
+    38899,
+    56471
+  ],
+  "document_id": 224726,
+  "filed_date": "2025-12-05",
+  "read": "2026-12-10"
+}

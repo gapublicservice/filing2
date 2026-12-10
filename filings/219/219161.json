@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100219,
+      "bytes": 1413888,
+      "fetched": "2026-12-10T07:59:38+00:00",
+      "name": "psc_compliance_report_15296-u_may_2024_fuel_georgia_pd.zip",
+      "sha256": "4e4ffd66d260368c4d280e8fceeaa98d16ab7f4b6d1ca355be50886f6f991965",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/219/219161/100219.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219161/100219"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 219161,
+  "filed_date": "2024-06-24",
+  "read": "2026-12-10"
+}

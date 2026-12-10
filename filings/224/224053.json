@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105379,
+      "bytes": 136489,
+      "fetched": "2026-12-10T06:10:37+00:00",
+      "name": "quincy_commlettbusvoicebundlepromo100125.pdf",
+      "sha256": "77f5165c2a022d48b4eaaf1e979b57aa83d48694686523537b0776be79f683e9",
+      "text": "pdftotext",
+      "text_file": "text/224/224053/105379.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224053/105379"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 224053,
+  "filed_date": "2025-09-24",
+  "read": "2026-12-10"
+}

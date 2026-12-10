@@ -1,0 +1,54 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108882,
+      "bytes": 183741,
+      "fetched": "2026-12-10T04:53:31+00:00",
+      "name": "cares_2025_certification_-_notice_of_intent_for_joint_panel.zip",
+      "sha256": "8c49922f87c97fae864d02874774eefaeabcea80f005960ec8362e3d79fb528f",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/227/227582/108882.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227582/108882"
+    },
+    {
+      "attachment_id": 108892,
+      "bytes": 183741,
+      "fetched": "2026-12-10T04:53:32+00:00",
+      "name": "cares_2025_certification_-_notice_of_intent_for_joint_panel.zip",
+      "sha256": "8c49922f87c97fae864d02874774eefaeabcea80f005960ec8362e3d79fb528f",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/227/227582/108892.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227582/108892"
+    },
+    {
+      "attachment_id": 108893,
+      "bytes": 48862,
+      "fetched": "2026-12-10T04:53:34+00:00",
+      "name": "CARES 2025 Certification - Notice of Intent for Joint Panel - Executed (1).pdf",
+      "sha256": "1ccf1899d81907f19d24c25784e9935cb28fa33b0c9af70ae9aa083ade12a735",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/227/227582/108893.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227582/108893"
+    },
+    {
+      "attachment_id": 108895,
+      "bytes": 183741,
+      "fetched": "2026-12-10T04:53:36+00:00",
+      "name": "cares_2025_certification_-_notice_of_intent_for_joint_panel.zip",
+      "sha256": "8c49922f87c97fae864d02874774eefaeabcea80f005960ec8362e3d79fb528f",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/227/227582/108895.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227582/108895"
+    }
+  ],
+  "dockets": [
+    57154
+  ],
+  "document_id": 227582,
+  "filed_date": "2026-08-13",
+  "read": "2026-12-10"
+}

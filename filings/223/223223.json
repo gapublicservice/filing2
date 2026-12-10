@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104458,
+      "bytes": 228467,
+      "fetched": "2026-12-10T06:28:29+00:00",
+      "name": "camden_commlettdisconsuspensionofsrv070325.pdf",
+      "sha256": "1ac497db5a374151bb47c710738c4f3c0f30bdd776d1d52bb9990f4de1799d7b",
+      "text": "pdftotext",
+      "text_file": "text/223/223223/104458.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223223/104458"
+    }
+  ],
+  "dockets": [
+    56295
+  ],
+  "document_id": 223223,
+  "filed_date": "2025-07-03",
+  "read": "2026-12-10"
+}

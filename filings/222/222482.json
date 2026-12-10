@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103804,
+      "bytes": 568177,
+      "fetched": "2026-12-10T06:44:29+00:00",
+      "name": "DN37038-222482 DC24-013 Commerce Comp Insp Filed 5-1-2025.pdf",
+      "sha256": "8803f2eb61fc28433ce4401c9d120d1d0ca208bd8f9050f84f521a912d719028",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222482/103804"
+    }
+  ],
+  "dockets": [
+    37038
+  ],
+  "document_id": 222482,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

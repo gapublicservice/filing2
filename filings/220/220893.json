@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102074,
+      "bytes": 153848,
+      "fetched": "2026-12-10T07:16:25+00:00",
+      "name": "georgia_semi_annual_lifeline_subscriber_report_dec_2024_final.pdf",
+      "sha256": "c6b23363d87ff1375b55abb8a950aa3cefe2a443cfe200c6e48ff8ba3ec366f8",
+      "text": "pdftotext",
+      "text_file": "text/220/220893/102074.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220893/102074"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 220893,
+  "filed_date": "2025-01-08",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107742,
+      "bytes": 424039,
+      "fetched": "2026-12-10T05:18:29+00:00",
+      "name": "dc_blox_llc_-_ga_contact_and_escalation_info_update.pdf",
+      "sha256": "07c1955a637b36047a078dde8da252e9a09d478c421440f2b31e1fb7245dcbd0",
+      "text": "pdftotext",
+      "text_file": "text/226/226455/107742.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226455/107742"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 226455,
+  "filed_date": "2026-05-04",
+  "read": "2026-12-10"
+}

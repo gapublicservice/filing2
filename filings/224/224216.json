@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105523,
+      "bytes": 78991,
+      "fetched": "2026-12-10T06:07:11+00:00",
+      "name": "2025_10_13_gngs_notice_of_contribution.zip",
+      "sha256": "31c0e417a88d39b4eb002f25735c5ef3eac246e2ee8ce87f5bb9b8b0fb727583",
+      "text": "zip (2 read)",
+      "text_file": "text/224/224216/105523.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224216/105523"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 224216,
+  "filed_date": "2025-10-14",
+  "read": "2026-12-10"
+}

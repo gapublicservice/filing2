@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100372,
+      "bytes": 595120,
+      "fetched": "2026-12-10T07:55:53+00:00",
+      "name": "gapsc_lifeline_final_july24_eletter.pdf",
+      "sha256": "4ecdaa8f4d7edf1645feb6add219c7997eb3a64bd1b2cbe8c0ac0814a9218759",
+      "text": "pdftotext",
+      "text_file": "text/219/219312/100372.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219312/100372"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219312,
+  "filed_date": "2024-07-09",
+  "read": "2026-12-10"
+}

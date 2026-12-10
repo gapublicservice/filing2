@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107377,
+      "bytes": 102823,
+      "fetched": "2026-12-10T05:26:39+00:00",
+      "name": "bt_communications_sales_llc_ga_contact_and_escalation_information_update.pdf",
+      "sha256": "d3bc3cd719fe27b26fe989b43145d55451cceb8128dc6fbc41fbed9fc592f70e",
+      "text": "pdftotext",
+      "text_file": "text/226/226043/107377.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226043/107377"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 226043,
+  "filed_date": "2026-03-30",
+  "read": "2026-12-10"
+}

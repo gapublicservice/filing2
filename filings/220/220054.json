@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101233,
+      "bytes": 2474977,
+      "fetched": "2026-12-10T07:37:27+00:00",
+      "name": "2025_annual_econ-1_rider.zip",
+      "sha256": "170cf5314293a055a64126cb0a8946cd86bb48265098dfdd6f87aefe90834b4f",
+      "text": "zip (6 read)",
+      "text_file": "text/220/220054/101233.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220054/101233"
+    }
+  ],
+  "dockets": [
+    41559
+  ],
+  "document_id": 220054,
+  "filed_date": "2024-10-01",
+  "read": "2026-12-10"
+}

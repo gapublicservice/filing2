@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107566,
+      "bytes": 478709,
+      "fetched": "2026-12-10T05:22:37+00:00",
+      "name": "cares_dg_and_cir_program_compliance_filing.zip",
+      "sha256": "607af4434ccc4d27a8951c97ba4e5a1841782d46bb7796997bbd9ac858170850",
+      "text": "not read yet: zip (5 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/226/226251/107566.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226251/107566"
+    }
+  ],
+  "dockets": [
+    44847
+  ],
+  "document_id": 226251,
+  "filed_date": "2026-04-16",
+  "read": "2026-12-10"
+}

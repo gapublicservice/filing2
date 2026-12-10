@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106091,
+      "bytes": 3102039,
+      "fetched": "2026-12-10T05:52:12+00:00",
+      "name": "response_to_dn_42959_staffs_32nd_set_of_discovery.zip",
+      "sha256": "b7fd595f9fc9d1edda70f07ebd3689dad9fe10405f5a5c41db61944a518b2dd8",
+      "text": "zip (5 read)",
+      "text_file": "text/224/224880/106091.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224880/106091"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 224880,
+  "filed_date": "2025-12-17",
+  "read": "2026-12-10"
+}

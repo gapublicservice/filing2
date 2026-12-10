@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103559,
+      "bytes": 327314,
+      "fetched": "2026-12-10T06:46:28+00:00",
+      "name": "2024 NB TCWG Final.pdf",
+      "sha256": "6b3f92fc74e5559e190bb004ebf94cf5b2f9cb93b0304529efdebc29275f4c05",
+      "text": "pdftotext",
+      "text_file": "text/222/222392/103559.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222392/103559"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 222392,
+  "filed_date": "2025-04-29",
+  "read": "2026-12-10"
+}

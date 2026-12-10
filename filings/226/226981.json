@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108311,
+      "bytes": 5863672,
+      "fetched": "2026-12-10T05:07:02+00:00",
+      "name": "voyant_solutions_ga_clec_application_6-24-2026.pdf",
+      "sha256": "6999c87169f4eb3ca0f1ece1e16ee99023efb82331da9f5792b3ba8e87f8186a",
+      "text": "pdftotext",
+      "text_file": "text/226/226981/108311.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226981/108311"
+    }
+  ],
+  "dockets": [
+    57218
+  ],
+  "document_id": 226981,
+  "filed_date": "2026-06-24",
+  "read": "2026-12-10"
+}

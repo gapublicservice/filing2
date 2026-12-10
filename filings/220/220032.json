@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101208,
+      "bytes": 343065,
+      "fetched": "2026-12-10T07:37:59+00:00",
+      "name": "cfc_cover_letter_-_oemc_fiber_-_09_20_2024.pdf",
+      "sha256": "f463badc6c8123b58bf6b1757cdc86a9c47907cabfbe76d878d78cda82a878f3",
+      "text": "pdftotext",
+      "text_file": "text/220/220032/101208.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220032/101208"
+    }
+  ],
+  "dockets": [
+    55954
+  ],
+  "document_id": 220032,
+  "filed_date": "2024-09-26",
+  "read": "2026-12-10"
+}

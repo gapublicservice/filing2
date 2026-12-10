@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106751,
+      "bytes": 207916,
+      "fetched": "2026-12-10T05:38:30+00:00",
+      "name": "30108 CBTS Technology Solutions LLC 02-18-2026.docx",
+      "sha256": "92b54904009d9bcbc09c0932c2f396b1aa23f2c5f1e1d18c36519654c7d78cb9",
+      "text": "docx",
+      "text_file": "text/225/225473/106751.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225473/106751"
+    },
+    {
+      "attachment_id": 106752,
+      "bytes": 326149,
+      "fetched": "2026-12-10T05:38:32+00:00",
+      "name": "225473.pdf",
+      "sha256": "a5747f88f88f67badabcba779b03e37f47f81aae85511a0ebfb798a3350d1dba",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225473/106752"
+    }
+  ],
+  "dockets": [
+    30108
+  ],
+  "document_id": 225473,
+  "filed_date": "2026-02-18",
+  "read": "2026-12-10"
+}

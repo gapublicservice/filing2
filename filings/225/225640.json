@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106900,
+      "bytes": 439369,
+      "fetched": "2026-12-10T05:35:12+00:00",
+      "name": "fusion_cloud_services_llc_contact_and_escalation_information_update (1).pdf",
+      "sha256": "2537a35a35c194c1a650c872cd6f9f5e66b05e179dc47f63fe895ed917f72d9c",
+      "text": "pdftotext",
+      "text_file": "text/225/225640/106900.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225640/106900"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225640,
+  "filed_date": "2026-03-02",
+  "read": "2026-12-10"
+}

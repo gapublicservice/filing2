@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100671,
+      "bytes": 218260,
+      "fetched": "2026-12-10T07:48:53+00:00",
+      "name": "55763 - Winter 2027_2028 BESS RFP Order.docx",
+      "sha256": "9ae780f7586e9b4d640d81aef7ddbb51786280bf327b783850213f7d9f5de96c",
+      "text": "docx",
+      "text_file": "text/219/219611/100671.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219611/100671"
+    },
+    {
+      "attachment_id": 100672,
+      "bytes": 2384106,
+      "fetched": "2026-12-10T07:48:54+00:00",
+      "name": "219611.pdf",
+      "sha256": "63322c3aa1f4d475504aab4d0e44ffac27b1e05099731ec7383f5130b3348bfd",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219611/100672"
+    }
+  ],
+  "dockets": [
+    55763
+  ],
+  "document_id": 219611,
+  "filed_date": "2024-08-08",
+  "read": "2026-12-10"
+}

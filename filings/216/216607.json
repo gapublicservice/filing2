@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97813,
+      "bytes": 102906,
+      "fetched": "2026-12-10T08:55:39+00:00",
+      "name": "QF23-105 REDI3 Whitfield Cooper FINAL.pdf",
+      "sha256": "6de280ad7a27451e6c093b53ee8e8aa87cb6477e10ffbc30661277fb1d56d830",
+      "text": "pdftotext",
+      "text_file": "text/216/216607/97813.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216607/97813"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216607,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

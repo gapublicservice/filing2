@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99403,
+      "bytes": 523238,
+      "fetched": "2026-12-10T08:17:24+00:00",
+      "name": "DN45147-218354 GUFPA PSC24-26375 Hargray of GA Motion Extension Filed 4-15-2024.pdf",
+      "sha256": "30dac225b02884cede0593480305b3b1f03b4f358ef48607282c18dc5ae78b44",
+      "text": "pdftotext",
+      "text_file": "text/218/218354/99403.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218354/99403"
+    },
+    {
+      "attachment_id": 99404,
+      "bytes": 492224,
+      "fetched": "2026-12-10T08:17:26+00:00",
+      "name": "Hargray Q4 late locate data.pdf",
+      "sha256": "25a67de29be657a406dd1dc36501257e163425d166950954bc2911aa3327b038",
+      "text": "pdftotext",
+      "text_file": "text/218/218354/99404.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218354/99404"
+    }
+  ],
+  "dockets": [
+    45147
+  ],
+  "document_id": 218354,
+  "filed_date": "2024-04-15",
+  "read": "2026-12-10"
+}

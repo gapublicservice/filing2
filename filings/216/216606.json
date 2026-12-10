@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97812,
+      "bytes": 102726,
+      "fetched": "2026-12-10T08:55:40+00:00",
+      "name": "QF23-104 REDI3 Pierce Eunice FINAL.pdf",
+      "sha256": "4bb7954143ee85614222436e6139873dde2d4399fe504ae4b546570532f083f0",
+      "text": "pdftotext",
+      "text_file": "text/216/216606/97812.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216606/97812"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216606,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

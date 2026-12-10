@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109761,
+      "bytes": 472323,
+      "fetched": "2026-12-10T04:26:18+00:00",
+      "name": "xoom_energy_georgia_llc_40797_response_to_30th_set_-public_disclosure.zip",
+      "sha256": "fe23f7b085c431811a3603b5b2c5dbfee59309eebb50341df3ac3201dcd989c3",
+      "text": "zip (2 read; 1 not read: 1 .pptx)",
+      "text_file": "text/228/228849/109761.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228849/109761"
+    },
+    {
+      "attachment_id": 109762,
+      "bytes": 59153,
+      "fetched": "2026-12-10T04:26:19+00:00",
+      "name": "1 - XOOM Energy Georgia LLC - Cover Letter Response to Data Request.pdf",
+      "sha256": "844654d8c2fc1fa9d637a9b8190c36e34d0a0e66bedc18a0eefea57aafd65cf9",
+      "text": "pdftotext",
+      "text_file": "text/228/228849/109762.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228849/109762"
+    }
+  ],
+  "dockets": [
+    40797
+  ],
+  "document_id": 228849,
+  "filed_date": "2026-09-18",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107769,
+      "bytes": 585607,
+      "fetched": "2026-12-10T05:19:17+00:00",
+      "name": "dn37039-226404 jj25-060 cordele operator qualification inspection filed 4-28-2026.pdf",
+      "sha256": "702bf0e25adced002675a204141b27d69dbfd730bf0499cf3193777e6a138966",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226404/107769"
+    }
+  ],
+  "dockets": [
+    37039
+  ],
+  "document_id": 226404,
+  "filed_date": "2026-04-28",
+  "read": "2026-12-10"
+}

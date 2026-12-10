@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104573,
+      "bytes": 33280,
+      "fetched": "2026-12-10T06:26:14+00:00",
+      "name": "amerimex_communications_corp_etc_carrier_subscriber_count-_2025.xls",
+      "sha256": "8093efffaa6a0a3883378a0cc1972af38b5f248628eecc54ad442dd3a4e051fa",
+      "text": "not read: .xls",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223344/104573"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 223344,
+  "filed_date": "2025-07-14",
+  "read": "2026-12-10"
+}

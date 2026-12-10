@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100501,
+      "bytes": 1031843,
+      "fetched": "2026-12-10T07:53:05+00:00",
+      "name": "anpi_business_llc_georgia_notice_to_discontinue_services.pdf",
+      "sha256": "1ca64c917b50659c40dd24fdbbe83fec60896a63c0c0b0e1b3172bd224aae376",
+      "text": "pdftotext",
+      "text_file": "text/219/219438/100501.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219438/100501"
+    }
+  ],
+  "dockets": [
+    19272
+  ],
+  "document_id": 219438,
+  "filed_date": "2024-07-22",
+  "read": "2026-12-10"
+}

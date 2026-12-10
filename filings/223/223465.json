@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104684,
+      "bytes": 1460879,
+      "fetched": "2026-12-10T06:23:27+00:00",
+      "name": "zayo_project_jigsaw_-_georgia_ga_zayo_ns_clec_application_filed_7-24-25.pdf",
+      "sha256": "922a38460d1f29f9a5d7fd26d285e0eaaae7020f1b30108b4e7aa0ea3319f0ff",
+      "text": "pdftotext",
+      "text_file": "text/223/223465/104684.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223465/104684"
+    }
+  ],
+  "dockets": [
+    56314
+  ],
+  "document_id": 223465,
+  "filed_date": "2025-07-24",
+  "read": "2026-12-10"
+}

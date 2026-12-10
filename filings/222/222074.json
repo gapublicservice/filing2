@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103234,
+      "bytes": 239857,
+      "fetched": "2026-12-10T06:53:16+00:00",
+      "name": "ga_contact_information_update_vld_2025.pdf",
+      "sha256": "cdc97e532603855ecce25028a144667016a49aaf0064c725f08e475c6ea2c93f",
+      "text": "pdftotext",
+      "text_file": "text/222/222074/103234.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222074/103234"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222074,
+  "filed_date": "2025-03-31",
+  "read": "2026-12-10"
+}

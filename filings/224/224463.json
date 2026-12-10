@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107807,
+      "bytes": 572744,
+      "fetched": "2026-12-10T06:01:33+00:00",
+      "name": "Docket 56666 - Request for Transfer Matthews Road - From GPC to Colquitt EMC.pdf",
+      "sha256": "b821a3bf2162a3c52b4ce307b6fec5160a4d2fc334d5d30683f68e5e223cb572",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/224/224463/107807.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224463/107807"
+    }
+  ],
+  "dockets": [
+    56666
+  ],
+  "document_id": 224463,
+  "filed_date": "2025-11-10",
+  "read": "2026-12-10"
+}

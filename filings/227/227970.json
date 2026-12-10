@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109188,
+      "bytes": 939312,
+      "fetched": "2026-12-10T04:46:21+00:00",
+      "name": "15122 Order Amendment to Certificate.pdf",
+      "sha256": "7adcf5da89296a37bc22c039f824c1149d92a36b996695d66e7f92439c93ca7d",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/227/227970/109188.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227970/109188"
+    }
+  ],
+  "dockets": [
+    15122
+  ],
+  "document_id": 227970,
+  "filed_date": "2026-08-24",
+  "read": "2026-12-10"
+}

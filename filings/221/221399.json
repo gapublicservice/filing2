@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102518,
+      "bytes": 471570,
+      "fetched": "2026-12-10T07:06:42+00:00",
+      "name": "DN37028-221399 DJ24-040_Bowman_DIMP_Filed 2-11-2025.pdf",
+      "sha256": "6ad866eca481ba2efa87614fbd054edf8f380e15e66bf05323c501a55e51bc10",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221399/102518"
+    }
+  ],
+  "dockets": [
+    37028
+  ],
+  "document_id": 221399,
+  "filed_date": "2025-02-11",
+  "read": "2026-12-10"
+}

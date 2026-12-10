@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109427,
+      "bytes": 51688,
+      "fetched": "2026-12-10T04:40:59+00:00",
+      "name": "xoom_energy_georgia_llcs_sqm_report_-_2026_public_disclosure (4).zip",
+      "sha256": "399632b67e38ed6a1f02c0ce1c7a4c36d5947df877bf0e7624e6fe66b6fdec2c",
+      "text": "zip (2 read)",
+      "text_file": "text/228/228264/109427.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228264/109427"
+    },
+    {
+      "attachment_id": 109433,
+      "bytes": 41536,
+      "fetched": "2026-12-10T04:41:01+00:00",
+      "name": "XOOM GA SQM Cover Ltr..docx",
+      "sha256": "d2981113ca089a04058d460a50407dab423a8349039933212908d873297cd334",
+      "text": "docx",
+      "text_file": "text/228/228264/109433.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228264/109433"
+    },
+    {
+      "attachment_id": 109434,
+      "bytes": 42785,
+      "fetched": "2026-12-10T04:41:02+00:00",
+      "name": "XOOM GA SQM Cover Ltr..pdf",
+      "sha256": "f56743e63803819d5b690acfa676344e5669e5c8801d48a14e2d9c650d9cd55e",
+      "text": "pdftotext",
+      "text_file": "text/228/228264/109434.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228264/109434"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 228264,
+  "filed_date": "2026-09-01",
+  "read": "2026-12-10"
+}

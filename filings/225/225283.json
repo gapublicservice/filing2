@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106568,
+      "bytes": 1337142,
+      "fetched": "2026-12-10T05:42:23+00:00",
+      "name": "bulloch_cellular_4th_quarter_2025_trs_contribution_form.pdf",
+      "sha256": "6e21837fe6c9e9bfd065599c2e57cb58704adf1173f819c5dee9a8f9a856a9fa",
+      "text": "pdftotext",
+      "text_file": "text/225/225283/106568.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225283/106568"
+    }
+  ],
+  "dockets": [
+    44669
+  ],
+  "document_id": 225283,
+  "filed_date": "2026-01-30",
+  "read": "2026-12-10"
+}

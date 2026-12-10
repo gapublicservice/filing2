@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99420,
+      "bytes": 210886,
+      "fetched": "2026-12-10T08:16:59+00:00",
+      "name": "55743 Friends of Judge Rachel Krause 04-16-2024.docx",
+      "sha256": "de018945abdfd90b2082246b890bfceece86f81c3312ad68e3769643bca2959c",
+      "text": "docx",
+      "text_file": "text/218/218371/99420.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218371/99420"
+    },
+    {
+      "attachment_id": 99422,
+      "bytes": 636313,
+      "fetched": "2026-12-10T08:17:00+00:00",
+      "name": "218371f.pdf",
+      "sha256": "8c29796e71842af2230d291f5a73318f5388ff5deeb5e631967eb3a01bb57c1a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218371/99422"
+    }
+  ],
+  "dockets": [
+    55743
+  ],
+  "document_id": 218371,
+  "filed_date": "2024-04-16",
+  "read": "2026-12-10"
+}

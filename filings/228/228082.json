@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109232,
+      "bytes": 2424504,
+      "fetched": "2026-12-10T04:45:07+00:00",
+      "name": "15398 OQ Protocol 9 Inspection GM25-030.pdf",
+      "sha256": "d7efe61eff13ad3f8fe5b1e5c569e799acf116974d29796daa2abed0381ece1c",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/228/228082/109232.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228082/109232"
+    }
+  ],
+  "dockets": [
+    15398
+  ],
+  "document_id": 228082,
+  "filed_date": "2026-08-25",
+  "read": "2026-12-10"
+}

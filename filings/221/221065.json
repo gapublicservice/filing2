@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102243,
+      "bytes": 569375,
+      "fetched": "2026-12-10T07:12:17+00:00",
+      "name": "stf-24-1_supplemental.zip",
+      "sha256": "4daa6ddab87357228ab31c015dba67a047b2b9f7b0d76c815569f5b3a64bfea2",
+      "text": "zip (5 read)",
+      "text_file": "text/221/221065/102243.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221065/102243"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 221065,
+  "filed_date": "2025-01-21",
+  "read": "2026-12-10"
+}

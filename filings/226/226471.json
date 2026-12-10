@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107778,
+      "bytes": 1066485,
+      "fetched": "2026-12-10T05:17:59+00:00",
+      "name": "psc_annual_cam_2025_fuel_georiga_public_disclosure.zip",
+      "sha256": "6d409a66202be0d823c64089c16b3fc7fea037e9c0cb0e5cb2a4f0faded1ade1",
+      "text": "not read yet: zip (0 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/226/226471/107778.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226471/107778"
+    }
+  ],
+  "dockets": [
+    42953
+  ],
+  "document_id": 226471,
+  "filed_date": "2026-05-05",
+  "read": "2026-12-10"
+}

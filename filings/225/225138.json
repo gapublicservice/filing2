@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106437,
+      "bytes": 229070,
+      "fetched": "2026-12-10T05:45:02+00:00",
+      "name": "ess_500_rfp_6th_revised_eval_team_list.zip",
+      "sha256": "5d8fb37f8867fd4b523362e42cc1b616e1d03f28ac9ea7e526bc2a98d5aeb555",
+      "text": "zip (4 read)",
+      "text_file": "text/225/225138/106437.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225138/106437"
+    }
+  ],
+  "dockets": [
+    56139
+  ],
+  "document_id": 225138,
+  "filed_date": "2026-01-16",
+  "read": "2026-12-10"
+}

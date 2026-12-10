@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105479,
+      "bytes": 209062,
+      "fetched": "2026-12-10T06:08:04+00:00",
+      "name": "Revised 56521 Little Ocmulgee EMC Order.docx",
+      "sha256": "878f78edfe25fd9886cef82caae747e1b286120bf9f3dd0ac2d1425079c52860",
+      "text": "docx",
+      "text_file": "text/224/224179/105479.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224179/105479"
+    },
+    {
+      "attachment_id": 105480,
+      "bytes": 750202,
+      "fetched": "2026-12-10T06:08:05+00:00",
+      "name": "224179.pdf",
+      "sha256": "51344369aceb6fb55ee1908ce43379ab2a8827c979394db2d4864f32c1471820",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224179/105480"
+    }
+  ],
+  "dockets": [
+    56521
+  ],
+  "document_id": 224179,
+  "filed_date": "2025-10-08",
+  "read": "2026-12-10"
+}

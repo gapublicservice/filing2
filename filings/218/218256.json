@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99296,
+      "bytes": 208247,
+      "fetched": "2026-12-10T08:19:18+00:00",
+      "name": "55652 Altamaha EMC Order.docx",
+      "sha256": "c3c2d2061a93f0cf541904e0b0fa834e0b5b49c5242012d86b4c418b13515cdd",
+      "text": "docx",
+      "text_file": "text/218/218256/99296.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218256/99296"
+    },
+    {
+      "attachment_id": 99297,
+      "bytes": 795145,
+      "fetched": "2026-12-10T08:19:20+00:00",
+      "name": "218256.pdf",
+      "sha256": "83da213f7572cb2657dd7454793940ca354c4024c1be4b6609280be04ea1e91f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218256/99297"
+    }
+  ],
+  "dockets": [
+    55652
+  ],
+  "document_id": 218256,
+  "filed_date": "2024-04-04",
+  "read": "2026-12-10"
+}

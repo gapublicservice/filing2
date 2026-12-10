@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104592,
+      "bytes": 2641794,
+      "fetched": "2026-12-10T06:26:07+00:00",
+      "name": "07 2025 PGA Public Disclosure - Revised Customer Counts.zip",
+      "sha256": "dc26abe99adc80272b2aeb3ed4b070532eb26b5537fdbf1f62d23aad5cf14025",
+      "text": "zip (3 read; 6 trade-secret-marked files skipped)",
+      "text_file": "text/223/223351/104592.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223351/104592"
+    }
+  ],
+  "dockets": [
+    55650,
+    56178
+  ],
+  "document_id": 223351,
+  "filed_date": "2025-07-15",
+  "read": "2026-12-10"
+}

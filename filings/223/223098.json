@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104369,
+      "bytes": 1747500,
+      "fetched": "2026-12-10T06:31:15+00:00",
+      "name": "fiber_assetco_llc_-_georgia_ga_clec_application.pdf",
+      "sha256": "b24a93695082eed0a3e3be38ffdce2089638df1847b2d2aa2dc654ef9bfd8445",
+      "text": "pdftotext",
+      "text_file": "text/223/223098/104369.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223098/104369"
+    }
+  ],
+  "dockets": [
+    56279
+  ],
+  "document_id": 223098,
+  "filed_date": "2025-06-25",
+  "read": "2026-12-10"
+}

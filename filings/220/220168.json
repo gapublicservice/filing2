@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101315,
+      "bytes": 1365148,
+      "fetched": "2026-12-10T07:34:56+00:00",
+      "name": "responses_to_staffs_18th_dr.zip",
+      "sha256": "9e50ff7c1e7128c31be3b8ec395b2f04ffb4a3db6e7c1a9f238c24dbbbb44a2c",
+      "text": "zip (5 read)",
+      "text_file": "text/220/220168/101315.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220168/101315"
+    }
+  ],
+  "dockets": [
+    41559
+  ],
+  "document_id": 220168,
+  "filed_date": "2024-10-11",
+  "read": "2026-12-10"
+}

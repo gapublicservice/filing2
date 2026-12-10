@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104635,
+      "bytes": 1169637,
+      "fetched": "2026-12-10T06:24:45+00:00",
+      "name": "lagrange_comp_insp_response_js24-012_071725.pdf",
+      "sha256": "dc50549a9ee206ff0375e54b07427a22b905e337de5d7a077fd0063e0e3ae68f",
+      "text": "pdftotext",
+      "text_file": "text/223/223402/104635.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223402/104635"
+    }
+  ],
+  "dockets": [
+    37062
+  ],
+  "document_id": 223402,
+  "filed_date": "2025-07-17",
+  "read": "2026-12-10"
+}

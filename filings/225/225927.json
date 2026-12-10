@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107213,
+      "bytes": 5279478,
+      "fetched": "2026-12-10T05:28:48+00:00",
+      "name": "3_e_magnolia_dr__tri-party_agreement.pdf",
+      "sha256": "11101c7fbff46717f875fed0e59acccbee8c766cc72bd929f013181369c987ed",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/225/225927/107213.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225927/107213"
+    }
+  ],
+  "dockets": [
+    57021
+  ],
+  "document_id": 225927,
+  "filed_date": "2026-03-19",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102543,
+      "bytes": 278115,
+      "fetched": "2026-12-10T07:06:13+00:00",
+      "name": "pembroke_tel_year_30_uaf_data_request-public_disclosure.zip",
+      "sha256": "bfdb55e892f3135f6bce44c7fa9d29a98d6222d0d8b264f3316988e1d7848d73",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/221/221426/102543.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221426/102543"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 221426,
+  "filed_date": "2025-02-12",
+  "read": "2026-12-10"
+}

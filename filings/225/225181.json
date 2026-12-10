@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106468,
+      "bytes": 207926,
+      "fetched": "2026-12-10T05:44:14+00:00",
+      "name": "29343 Broadvox-CLEC LLC 01-21-2026.docx",
+      "sha256": "110372d5974cee77dbc9edb1e82075bd4179992fa1309ba572c18316b0130eae",
+      "text": "docx",
+      "text_file": "text/225/225181/106468.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225181/106468"
+    },
+    {
+      "attachment_id": 106469,
+      "bytes": 318375,
+      "fetched": "2026-12-10T05:44:16+00:00",
+      "name": "225181.pdf",
+      "sha256": "21a15c3ca87f96bf201ca38f20963742c17b9c7836694ad7390be8055b1abbf8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225181/106469"
+    }
+  ],
+  "dockets": [
+    29343
+  ],
+  "document_id": 225181,
+  "filed_date": "2026-01-21",
+  "read": "2026-12-10"
+}

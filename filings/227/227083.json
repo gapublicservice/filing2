@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108366,
+      "bytes": 625438,
+      "fetched": "2026-12-10T05:04:34+00:00",
+      "name": "att_ga_and_al-call_filed.pdf",
+      "sha256": "6fc8ae3a56921ad727dc5ee3702f1f7269bfc139924c0008f81fcba8c3629e2f",
+      "text": "pdftotext",
+      "text_file": "text/227/227083/108366.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227083/108366"
+    }
+  ],
+  "dockets": [
+    24899
+  ],
+  "document_id": 227083,
+  "filed_date": "2026-07-02",
+  "read": "2026-12-10"
+}

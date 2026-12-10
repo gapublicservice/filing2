@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102511,
+      "bytes": 542529,
+      "fetched": "2026-12-10T07:06:21+00:00",
+      "name": "public_-_nelson-ball_ground_telephone_co_2024_uaf_docketno_32235-staff_first_set_of_dr.zip",
+      "sha256": "8b1da1bf76af9196e0451e5900cbcf96373cd53183294b2c611cd32d9483b6bd",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/221/221416/102511.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221416/102511"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 221416,
+  "filed_date": "2025-02-11",
+  "read": "2026-12-10"
+}

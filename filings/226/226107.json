@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107443,
+      "bytes": 1308471,
+      "fetched": "2026-12-10T05:25:15+00:00",
+      "name": "comsouth_telecom_annual_report_cy25_redacted.zip",
+      "sha256": "663b414607e39433cd6070ba45c88e0ec62b202a8f44df6f09e70608bb737750",
+      "text": "zip (3 read)",
+      "text_file": "text/226/226107/107443.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226107/107443"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 226107,
+  "filed_date": "2026-04-02",
+  "read": "2026-12-10"
+}

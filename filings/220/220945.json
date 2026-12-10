@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102125,
+      "bytes": 229647,
+      "fetched": "2026-12-10T07:15:02+00:00",
+      "name": "250110-georgia_force_majeure_declaration_winter_storm_cora.pdf",
+      "sha256": "230e2ab6657ef55a8da54379d092e92bb72ad0f576e814c0a2eff3dac11c4c05",
+      "text": "pdftotext",
+      "text_file": "text/220/220945/102125.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220945/102125"
+    }
+  ],
+  "dockets": [
+    7892
+  ],
+  "document_id": 220945,
+  "filed_date": "2025-01-10",
+  "read": "2026-12-10"
+}

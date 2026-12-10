@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102867,
+      "bytes": 2946100,
+      "fetched": "2026-12-10T07:00:08+00:00",
+      "name": "DN37080-221700 JJ24-022 Shellman DIMP Insp Filed 3-5-2025.pdf",
+      "sha256": "576434a70c2b575bb351d02c4ca2e10950409710fb6bbf1456fdc9cdacd43ddb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221700/102867"
+    }
+  ],
+  "dockets": [
+    37080
+  ],
+  "document_id": 221700,
+  "filed_date": "2025-03-05",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105190,
+      "bytes": 5648279,
+      "fetched": "2026-12-10T06:14:34+00:00",
+      "name": "stipulation (2).zip",
+      "sha256": "f5e81f0c330ac31983c232976d54777163e680b660e1f392997ec02af5d77d9a",
+      "text": "zip (5 read)",
+      "text_file": "text/223/223870/105190.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223870/105190"
+    }
+  ],
+  "dockets": [
+    56177
+  ],
+  "document_id": 223870,
+  "filed_date": "2025-09-04",
+  "read": "2026-12-10"
+}

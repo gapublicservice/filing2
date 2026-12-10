@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97977,
+      "bytes": 618139,
+      "fetched": "2026-12-10T08:50:28+00:00",
+      "name": "pdd-dn9574_southstar_gngs_response_to_staffs_59th_drs.zip",
+      "sha256": "947dc90a73f2a93610289ed40a36501894712fb2d71ee839fa55e6f357a67c2b",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/216/216765/97977.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216765/97977"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 216765,
+  "filed_date": "2023-12-15",
+  "read": "2026-12-10"
+}

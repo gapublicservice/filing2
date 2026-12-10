@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97626,
+      "bytes": 61297,
+      "fetched": "2026-12-10T08:59:46+00:00",
+      "name": "psc_compliance_report_15296u_october_2023_tng_publ_discl.zip",
+      "sha256": "536ba370fba9948a066a6885ecfaad541d2692581b3fe410f721d1d1c79d1e2a",
+      "text": "zip (2 read; 1 not read: 1 .xls)",
+      "text_file": "text/216/216425/97626.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216425/97626"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 216425,
+  "filed_date": "2023-11-17",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100495,
+      "bytes": 3139498,
+      "fetched": "2026-12-10T07:53:07+00:00",
+      "name": "american_dark_fiber_llc_ga_clec_application_exhibits_docket_no__55728 (1).pdf",
+      "sha256": "bf6e65836f4e247b1c8c3b99b9e26b28e0a7eaac296d03d2cea87e7406c65772",
+      "text": "pdftotext",
+      "text_file": "text/219/219436/100495.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219436/100495"
+    }
+  ],
+  "dockets": [
+    55728
+  ],
+  "document_id": 219436,
+  "filed_date": "2024-07-22",
+  "read": "2026-12-10"
+}

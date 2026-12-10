@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105697,
+      "bytes": 43450,
+      "fetched": "2026-12-10T06:02:33+00:00",
+      "name": "dn_12897_helps_october_2025_report.zip",
+      "sha256": "1a4a619b651370660883c07649264d72c52398fa9db219207777e14b6353e82a",
+      "text": "zip (3 read)",
+      "text_file": "text/224/224413/105697.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224413/105697"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 224413,
+  "filed_date": "2025-11-05",
+  "read": "2026-12-10"
+}

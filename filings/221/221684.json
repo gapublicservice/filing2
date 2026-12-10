@@ -1,0 +1,33 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102821,
+      "bytes": 221107,
+      "fetched": "2026-12-10T07:00:32+00:00",
+      "name": "29324 30702 Order Approving Amend AGL Cert Cobb CWSP March 2025.docx",
+      "sha256": "b59551759b4ba772b8de36829f3ce305bea219ceb0d9114889f98a6dffc262eb",
+      "text": "docx",
+      "text_file": "text/221/221684/102821.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221684/102821"
+    },
+    {
+      "attachment_id": 102826,
+      "bytes": 4393903,
+      "fetched": "2026-12-10T07:00:33+00:00",
+      "name": "221684(f).pdf",
+      "sha256": "f434afb6929903ba910af1e8ee20e7b0e9878b74d9bfcf0f1bf7d73a5296343b",
+      "text": "pdftotext",
+      "text_file": "text/221/221684/102826.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221684/102826"
+    }
+  ],
+  "dockets": [
+    29324,
+    30702
+  ],
+  "document_id": 221684,
+  "filed_date": "2025-03-04",
+  "read": "2026-12-10"
+}

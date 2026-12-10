@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100024,
+      "bytes": 583856,
+      "fetched": "2026-12-10T08:03:09+00:00",
+      "name": "DN45147-219000 GUFPA PSC 24-26375 Hargray of Georgia LLC_Req Extension of Time Filed 6-10-2024.pdf",
+      "sha256": "3764f07187ff8c1827d258cc982412ca35a56b5741355857a4453ed0a6878696",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219000/100024"
+    },
+    {
+      "attachment_id": 100366,
+      "bytes": 583423,
+      "fetched": "2026-12-10T08:03:11+00:00",
+      "name": "DN45147-219000 GUFPA PSC 24-26375 Hargray of Georgia LLC_Revised 2nd Req Extension of Time Filed 6-10-2024.pdf",
+      "sha256": "fc7f34082bd348d56c3da57b2f0db7b1f2a9ba758aec674f1f298637b00dd790",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219000/100366"
+    }
+  ],
+  "dockets": [
+    45147
+  ],
+  "document_id": 219000,
+  "filed_date": "2024-06-10",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100269,
+      "bytes": 212148,
+      "fetched": "2026-12-10T07:58:20+00:00",
+      "name": "55787 Flint EMC Order.docx",
+      "sha256": "32a1d21803aa21d5faac40d906f6a29618d924045d005f08d61ea5f705f63cec",
+      "text": "docx",
+      "text_file": "text/219/219212/100269.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219212/100269"
+    },
+    {
+      "attachment_id": 100270,
+      "bytes": 756267,
+      "fetched": "2026-12-10T07:58:22+00:00",
+      "name": "219212.pdf",
+      "sha256": "74cfe59d48fca0df5e0ce8ebb47c2a3b85986d1b332861f5ed0e2ccc41fbb5c6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219212/100270"
+    }
+  ],
+  "dockets": [
+    55787
+  ],
+  "document_id": 219212,
+  "filed_date": "2024-07-01",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105856,
+      "bytes": 256903,
+      "fetched": "2026-12-10T05:58:25+00:00",
+      "name": "DN 42959 Staff 30th Set of DRs - Required.docx",
+      "sha256": "df54abf32a53f3ec82a39b42b6a6cac1856af6b48006e54d1bda76f55b79f826",
+      "text": "docx",
+      "text_file": "text/224/224597/105856.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224597/105856"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 224597,
+  "filed_date": "2025-11-20",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99289,
+      "bytes": 209315,
+      "fetched": "2026-12-10T08:19:21+00:00",
+      "name": "ORDER DN 42959 Liberty Tariff Revisions 850.docx",
+      "sha256": "d9ec53b718873339ee13549f78230cbc99a0ee217b9f78a8c847b1aac86b22e7",
+      "text": "docx",
+      "text_file": "text/218/218255/99289.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218255/99289"
+    },
+    {
+      "attachment_id": 99290,
+      "bytes": 45211,
+      "fetched": "2026-12-10T08:19:23+00:00",
+      "name": "Attachment A Liberty Utilities (Peach State Natural Gas) Corp - Tariffs 850 Optional.docx",
+      "sha256": "8b8339028000a2a3562aa61b8442abd62b27dcad650a0b057d99bc370cd80450",
+      "text": "docx",
+      "text_file": "text/218/218255/99290.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218255/99290"
+    },
+    {
+      "attachment_id": 99293,
+      "bytes": 2010652,
+      "fetched": "2026-12-10T08:19:25+00:00",
+      "name": "218255.pdf",
+      "sha256": "9236dfb0c1dba6710fe2831a76f13cc560bb4f974b17656eafa2ccf52b6ed277",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218255/99293"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 218255,
+  "filed_date": "2024-04-04",
+  "read": "2026-12-10"
+}

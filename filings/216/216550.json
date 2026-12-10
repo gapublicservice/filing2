@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97780,
+      "bytes": 96776,
+      "fetched": "2026-12-10T08:56:53+00:00",
+      "name": "knology_-_docket_32235_hb_168_local_rate_increase_compliance_filing_12-1-23.zip",
+      "sha256": "45477afe36779cd297f7b01e03caaf2514efc21e7275abb3e0a489f2cc9ad1fe",
+      "text": "zip (2 read)",
+      "text_file": "text/216/216550/97780.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216550/97780"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 216550,
+  "filed_date": "2023-12-01",
+  "read": "2026-12-10"
+}

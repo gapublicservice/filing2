@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103208,
+      "bytes": 446874,
+      "fetched": "2026-12-10T06:53:51+00:00",
+      "name": "wholesale_carrier_services_inc__contact_and_escalation_information_update.pdf",
+      "sha256": "7f31630a75ad24d7f52b40b93368e530ce0cce46f50efe85926927d8d37b969b",
+      "text": "pdftotext",
+      "text_file": "text/222/222048/103208.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222048/103208"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222048,
+  "filed_date": "2025-03-27",
+  "read": "2026-12-10"
+}

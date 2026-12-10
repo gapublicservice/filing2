@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106048,
+      "bytes": 297448,
+      "fetched": "2026-12-10T05:53:04+00:00",
+      "name": "public_disclosure_dn_15326_sses_annual_unclaimed_customer_deposit_report_2025.zip",
+      "sha256": "a3b125a2c4d9f8f9f3dc6e18a4adbf78f257cf7fd0abbb2fdb8ddf644b9fc7ef",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/224/224838/106048.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224838/106048"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 224838,
+  "filed_date": "2025-12-15",
+  "read": "2026-12-10"
+}

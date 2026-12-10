@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108556,
+      "bytes": 312708,
+      "fetched": "2026-12-10T04:59:36+00:00",
+      "name": "2026_psc_filing_rates.pdf",
+      "sha256": "94fb7f38dc934487ae7d71eba18a3bc7108d05846c5a8c88fa8d628a7f841b8c",
+      "text": "pdftotext",
+      "text_file": "text/227/227319/108556.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227319/108556"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 227319,
+  "filed_date": "2026-07-23",
+  "read": "2026-12-10"
+}

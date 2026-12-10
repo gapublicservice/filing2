@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106335,
+      "bytes": 903705,
+      "fetched": "2026-12-10T05:46:56+00:00",
+      "name": "tempotelecom_ga_2h25_semiann_subscript_by_criterion_rpt_efiled_011226.pdf",
+      "sha256": "7ee7a54eb6d9f219bf4307413ef3f7fba04ca29e814876bc894f555673def2c0",
+      "text": "pdftotext",
+      "text_file": "text/225/225055/106335.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225055/106335"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225055,
+  "filed_date": "2026-01-12",
+  "read": "2026-12-10"
+}

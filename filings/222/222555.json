@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103717,
+      "bytes": 122331,
+      "fetched": "2026-12-10T06:43:09+00:00",
+      "name": "letter_to_gpsc_pdf.docx",
+      "sha256": "cb7b57ee194ceb76b067d1260dcdb71a21c7af0004d5149cd911aeb01d3ff9c1",
+      "text": "docx",
+      "text_file": "text/222/222555/103717.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222555/103717"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 222555,
+  "filed_date": "2025-05-08",
+  "read": "2026-12-10"
+}

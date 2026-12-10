@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106038,
+      "bytes": 477789,
+      "fetched": "2026-12-10T05:53:25+00:00",
+      "name": "public_-_dn_45199_green_mountain_energy_companys_response_to_staffs_8th_set.zip",
+      "sha256": "76abbf858fe0ffcd4ed9da79a02ca8eac9a4e7200c4c7a7d908c9e6538795eb3",
+      "text": "zip (2 read; 1 not read: 1 .pptx)",
+      "text_file": "text/224/224826/106038.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224826/106038"
+    }
+  ],
+  "dockets": [
+    45199
+  ],
+  "document_id": 224826,
+  "filed_date": "2025-12-15",
+  "read": "2026-12-10"
+}

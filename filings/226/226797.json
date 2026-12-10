@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108130,
+      "bytes": 427813,
+      "fetched": "2026-12-10T05:11:20+00:00",
+      "name": "psc_fin_tech_q1_2026_public_disclosure.zip",
+      "sha256": "d42c928097b1797bcbd61f10b5fe75606d7a22d27cc12fbe154da9e790631e52",
+      "text": "zip (2 read)",
+      "text_file": "text/226/226797/108130.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226797/108130"
+    }
+  ],
+  "dockets": [
+    15969
+  ],
+  "document_id": 226797,
+  "filed_date": "2026-06-05",
+  "read": "2026-12-10"
+}

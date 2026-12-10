@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102375,
+      "bytes": 263298,
+      "fetched": "2026-12-10T07:09:30+00:00",
+      "name": "20250129_ga_family_violence_letter_-_securus-1.pdf",
+      "sha256": "13798b09730db2ada650989dadc43202ce91075e1910cc4e7a8783e16774c319",
+      "text": "pdftotext",
+      "text_file": "text/221/221196/102375.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221196/102375"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221196,
+  "filed_date": "2025-01-29",
+  "read": "2026-12-10"
+}

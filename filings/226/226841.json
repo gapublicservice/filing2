@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108183,
+      "bytes": 983157,
+      "fetched": "2026-12-10T05:10:23+00:00",
+      "name": "trenton_caf-icc_state_filing_2026_pd.zip",
+      "sha256": "f6dc9558b1eb91fd1a44f92d5afb419fbb3d5eb79e5d9b24c53f8b02356a4196",
+      "text": "not read yet: zip (1 read; 6 not read: 6 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/226/226841/108183.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226841/108183"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 226841,
+  "filed_date": "2026-06-10",
+  "read": "2026-12-10"
+}

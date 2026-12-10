@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104422,
+      "bytes": 565604,
+      "fetched": "2026-12-10T06:30:09+00:00",
+      "name": "DN37084-223148 DJ24-025 Sugar Hill DIMP Insp Filed 6-26-2025.pdf",
+      "sha256": "240f8223167dda126c640ee35028d060f1b6f4b9bdede16f32bb2f91a06e096c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223148/104422"
+    }
+  ],
+  "dockets": [
+    37084
+  ],
+  "document_id": 223148,
+  "filed_date": "2025-06-26",
+  "read": "2026-12-10"
+}

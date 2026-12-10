@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100311,
+      "bytes": 748671,
+      "fetched": "2026-12-10T07:57:04+00:00",
+      "name": "docket_37024_response_to_nopv_jj23-037_07032024.zip",
+      "sha256": "e32aae9ed8dfab7d513d0407fec88c086c4dc7a360842ddf6454ec6b46638d56",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/219/219264/100311.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219264/100311"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 219264,
+  "filed_date": "2024-07-03",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100636,
+      "bytes": 27621,
+      "fetched": "2026-12-10T07:49:48+00:00",
+      "name": "dn_15296_southstar_energy_gng_final_revised_nopr-oral_argument.docx",
+      "sha256": "ca45ad2b58869cbc55b17e4c53fe07f72cc875db37d8767f8a33841e11fcc464",
+      "text": "docx",
+      "text_file": "text/219/219580/100636.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219580/100636"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 219580,
+  "filed_date": "2024-08-06",
+  "read": "2026-12-10"
+}

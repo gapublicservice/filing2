@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102876,
+      "bytes": 444829,
+      "fetched": "2026-12-10T06:59:21+00:00",
+      "name": "amerimex_communications_corp__dba_safetynet_wireless_contact_and_escalation_information_update-clecilec.pdf",
+      "sha256": "35795756fc7c226b41b95f0b264acece889000d08af29460cd847bc93dbab5fd",
+      "text": "pdftotext",
+      "text_file": "text/221/221736/102876.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221736/102876"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221736,
+  "filed_date": "2025-03-06",
+  "read": "2026-12-10"
+}

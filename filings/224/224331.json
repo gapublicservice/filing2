@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105623,
+      "bytes": 814115,
+      "fetched": "2026-12-10T06:04:33+00:00",
+      "name": "20251023_ga_stl_advice_letter_and_trf.pdf",
+      "sha256": "8282bc95da9f20515faffe1a412f7130901360f0935ee66cf4d8e764dd5605c3",
+      "text": "pdftotext",
+      "text_file": "text/224/224331/105623.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224331/105623"
+    }
+  ],
+  "dockets": [
+    56662
+  ],
+  "document_id": 224331,
+  "filed_date": "2025-10-23",
+  "read": "2026-12-10"
+}

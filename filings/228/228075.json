@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109225,
+      "bytes": 2364407,
+      "fetched": "2026-12-10T04:45:24+00:00",
+      "name": "37076 199 Inspection GM25-049.pdf",
+      "sha256": "371fb14c039b03424b431e07de30c34c8c004e45cefabcfa75d5610991ba3428",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/228/228075/109225.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228075/109225"
+    }
+  ],
+  "dockets": [
+    37076
+  ],
+  "document_id": 228075,
+  "filed_date": "2026-08-25",
+  "read": "2026-12-10"
+}

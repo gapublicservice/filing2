@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105364,
+      "bytes": 309461,
+      "fetched": "2026-12-10T06:10:52+00:00",
+      "name": "2nd_q_2025_docket_55516_6st_set_dr_public.xlsx",
+      "sha256": "33d7914153985af39dd7b8e4c23f017b5f86c7688ab8b50871817cb65947f4fc",
+      "text": "xlsx",
+      "text_file": "text/224/224042/105364.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224042/105364"
+    }
+  ],
+  "dockets": [
+    55516
+  ],
+  "document_id": 224042,
+  "filed_date": "2025-09-22",
+  "read": "2026-12-10"
+}

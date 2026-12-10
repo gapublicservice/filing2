@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102988,
+      "bytes": 143150,
+      "fetched": "2026-12-10T06:57:12+00:00",
+      "name": "2025_lumos_fiber_of_ga_annual_cust_serv_contact_info_filing_in_docket_14232.pdf",
+      "sha256": "838596e49616f2ccd6dbfaf967219e6c184ab89107852a04d0176760208f9e79",
+      "text": "pdftotext",
+      "text_file": "text/221/221864/102988.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221864/102988"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221864,
+  "filed_date": "2025-03-18",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102226,
+      "bytes": 102232,
+      "fetched": "2026-12-10T07:12:40+00:00",
+      "name": "fiberlight_change_of_address_notice_1_19_2025_ga_psc.pdf",
+      "sha256": "6a5daba95d2783e8315afc584b314429ad0b704e76af8206fbabcc796e563b13",
+      "text": "pdftotext",
+      "text_file": "text/221/221048/102226.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221048/102226"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221048,
+  "filed_date": "2025-01-21",
+  "read": "2026-12-10"
+}

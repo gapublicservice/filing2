@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100100,
+      "bytes": 2525485,
+      "fetched": "2026-12-10T08:01:39+00:00",
+      "name": "planters_2024_caf_icc_trp_summary_for_usac_docket_36946_public_disclosure.zip",
+      "sha256": "d4ec19886482708a6a9336f628e2553599105f7bf0751537b22b5e1d436f40bd",
+      "text": "not read yet: zip (2 read; 2 not read: 2 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/219/219077/100100.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219077/100100"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219077,
+  "filed_date": "2024-06-14",
+  "read": "2026-12-10"
+}

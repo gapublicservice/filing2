@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98518,
+      "bytes": 490508,
+      "fetched": "2026-12-10T08:38:18+00:00",
+      "name": "DN37085-217310 AT23-022 Summerville NoViolLtr Filed 2-2-2024.pdf",
+      "sha256": "53434e56aec28893421e41390edd6da5b76650960e7dfc41ad6ee6069c7a5919",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217310/98518"
+    }
+  ],
+  "dockets": [
+    37085
+  ],
+  "document_id": 217310,
+  "filed_date": "2024-02-02",
+  "read": "2026-12-10"
+}

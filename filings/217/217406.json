@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98578,
+      "bytes": 744315,
+      "fetched": "2026-12-10T08:35:57+00:00",
+      "name": "pineland_telephone_cooperative_response_-_staffs_first_set_of_data_requests_docket_32235_year_29_public_disclosure.zip",
+      "sha256": "f28ea75361073753b9839d5ab4f5b05c9ecada32dc4c5e5f574b13c60d040344",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/217/217406/98578.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217406/98578"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 217406,
+  "filed_date": "2024-02-09",
+  "read": "2026-12-10"
+}

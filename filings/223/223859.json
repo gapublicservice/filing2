@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105167,
+      "bytes": 245624,
+      "fetched": "2026-12-10T06:15:02+00:00",
+      "name": "DKT 56181 CARES 2023 Certification Final Order.docx",
+      "sha256": "d8048044e9b0162837f767a7bd737191b7cd1e3c864576ddada0aa26d458a6ad",
+      "text": "docx",
+      "text_file": "text/223/223859/105167.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223859/105167"
+    },
+    {
+      "attachment_id": 105168,
+      "bytes": 3260608,
+      "fetched": "2026-12-10T06:15:04+00:00",
+      "name": "223859.pdf",
+      "sha256": "0318e15cf8ea06f3a49f0a344cd3cfb0db1e708917ddf13da3c85f6be5bcd874",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223859/105168"
+    },
+    {
+      "attachment_id": 105172,
+      "bytes": 83592,
+      "fetched": "2026-12-10T06:15:05+00:00",
+      "name": "Attachment A - 56181 CARES 2023 Certification Stipulation - Final - Fully Executed.pdf",
+      "sha256": "4ef2c0ecfcaf9b3a2d6cf3c8e284ffe0d2a4bc4e1a3e0913c8178a558941fec4",
+      "text": "pdftotext",
+      "text_file": "text/223/223859/105172.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223859/105172"
+    }
+  ],
+  "dockets": [
+    56181
+  ],
+  "document_id": 223859,
+  "filed_date": "2025-09-04",
+  "read": "2026-12-10"
+}

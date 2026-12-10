@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104619,
+      "bytes": 395022,
+      "fetched": "2026-12-10T06:25:00+00:00",
+      "name": "DN 56293 AXPO LLC Notice of Incompletion - Final.docx",
+      "sha256": "b20337a917029a3444af45c7d346789af3ea5435fb179657a98866d6923794c1",
+      "text": "docx",
+      "text_file": "text/223/223394/104619.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223394/104619"
+    }
+  ],
+  "dockets": [
+    56293
+  ],
+  "document_id": 223394,
+  "filed_date": "2025-07-17",
+  "read": "2026-12-10"
+}

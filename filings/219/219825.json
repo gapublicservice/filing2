@@ -1,0 +1,23 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100989,
+      "bytes": 49664,
+      "fetched": "2026-12-10T07:43:04+00:00",
+      "name": "gas_authority_gville_hville_obj_expedited_review_final.doc",
+      "sha256": "ffc3a2d97e1485bcde661c390d661c4a56e27825d4545483aaefc5fd9fc6d7b4",
+      "text": "doc (antiword)",
+      "text_file": "text/219/219825/100989.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219825/100989"
+    }
+  ],
+  "dockets": [
+    29309,
+    30300,
+    41159
+  ],
+  "document_id": 219825,
+  "filed_date": "2024-09-05",
+  "read": "2026-12-10"
+}

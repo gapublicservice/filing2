@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98580,
+      "bytes": 530827,
+      "fetched": "2026-12-10T08:35:54+00:00",
+      "name": "progressive_rural_tel_coopyr_29_uaf_staffs_first_set_of_data_requests_docket_32235_public_disclosure.zip",
+      "sha256": "49796b0d05caa13a05801107d18805a928db34c94939810514e2de4e7aec34d6",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/217/217408/98580.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217408/98580"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 217408,
+  "filed_date": "2024-02-09",
+  "read": "2026-12-10"
+}

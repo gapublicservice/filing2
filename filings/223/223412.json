@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104645,
+      "bytes": 112050,
+      "fetched": "2026-12-10T06:24:32+00:00",
+      "name": "operator_response_form_cairo_jj25-002.zip",
+      "sha256": "133865c0b1374237f5491383fafdd9fa12f5a659d53e1561154954842ee638e4",
+      "text": "zip (1 read; 12 not read: 12 .xls)",
+      "text_file": "text/223/223412/104645.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223412/104645"
+    }
+  ],
+  "dockets": [
+    37030
+  ],
+  "document_id": 223412,
+  "filed_date": "2025-07-21",
+  "read": "2026-12-10"
+}

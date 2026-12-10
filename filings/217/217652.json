@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98792,
+      "bytes": 206846,
+      "fetched": "2026-12-10T08:31:31+00:00",
+      "name": "Docket 55539 Nelson Ball Ground Tariff Order February 20 2024.docx",
+      "sha256": "5bab7e5a8901ca4c7a5cee7483aeb038b097f98eefd4be1386857d253b5ed3b3",
+      "text": "docx",
+      "text_file": "text/217/217652/98792.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217652/98792"
+    },
+    {
+      "attachment_id": 98793,
+      "bytes": 329512,
+      "fetched": "2026-12-10T08:31:33+00:00",
+      "name": "217652.pdf",
+      "sha256": "73ba519d9d95845f7b008055a0ac654da34154e10b8b314bd994b9f66fb71de2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217652/98793"
+    }
+  ],
+  "dockets": [
+    55539
+  ],
+  "document_id": 217652,
+  "filed_date": "2024-02-20",
+  "read": "2026-12-10"
+}

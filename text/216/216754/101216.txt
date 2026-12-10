@@ -1,0 +1,1495 @@
+===== Darien - Tab 1 - Earnings Report - 2023 UAF.xlsx =====
+----- sheet: Earnings Report -----
+Darien Telephone Company
+RATE OF RETURN DEVELOPMENT
+YEAR-ENDING 06/30/23
+NET OPERATING INCOME AND RATE OF RETURN ON RATE BASE CALCULATION
+(1)    (2)    (3)
+NET OPERATING INCOME DEVELOPMENT    Subject To    Total    Total
+Source  Separations    Interstate    Intrastate    chk digit
+OPERATING REVENUES
+1  Local Service  Net Operating Income, Ln 1  1,888,567.84        1,888,567.84    0
+2  Access Charges  Net Operating Income, Ln 2, 3  4,471,596.38    4,446,013.48    25,582.90    0.00
+3  LD Messages  Net Operating Income, Ln 5  0        0    0
+4  Billing & Collection  Net Operating Income, Ln 6, 7  27,890.63    12,863.55    15,027.08    0
+5  Other Miscellaneous Revenue  Net Operating Income, Ln 8  80,767.38        80,767.38    0
+6  Less: Uncollectibles  Net Operating Income, Ln 11  8,471.81    102.93    8,368.88    0
+7  Total Regulated Operating Revenue  Ln 1+Ln 2+Ln 3+Ln 4+Ln 5-Ln 6  6,460,350.42    4,458,774.10    2,001,576.32    0
+OPERATING EXPENSES                0
+8  Plant Specific  Net Operating Income, Ln 20  3,140,967.61    1,788,775    1,352,192.61    0
+9  Plant Non-Specific  Net Operating Income, Ln 21,22,23  758,548.13    444,541    314,007.13    0
+10  Depreciation & Amortization  Net Operating Income, Ln 29  1,673,586.62    960,512    713,074.62    0
+11  Customer Operations  Net Operating Income, Ln 33  1,171,425.02    445,277    726,148.02    0
+12  Corporate Operations  Net Operating Income, Ln 36  1,907,383.80    1,004,838    902,545.80  YES  0
+13  Total Operating Expenses  Ln 8+Ln 9+Ln 10+Ln 11+Ln 12  8,651,911.18    4,643,943    4,007,968.18  -251,581.79  0
+OPERATING TAXES
+14  Federal Income Tax -Booked  Net Operating Income, Ln 38,39,40  -2,323.80    523,737.92    -526,061.72    0
+15  Adjustment to Booked FIT  If Taxes are Imputed, Ln 16-Ln 14  -650,147.38    -635,924.24    -14,223.14    -0.00
+16  Imputed FIT @ %  (Ln 7-Ln 13-Ln24-Ln21-(Op Inc Ln48))* Rate + Amortization of Excess ADFIT  -652,471.18    -112,186.32    -540,284.86    0
+17  Adjustment to Imputed FIT  If Taxes are per book, Ln 14-Ln 16  0    0    0    0
+18  Booked - Imputed FIT (Net of Adj)    0    0    0    0
+19  State Income Tax -Booked  Net Operating Income, Ln 41,42  -6,905.26    126,052.43    -132,957.69    0
+20  Adjustment to Booked SIT  If Taxes are Imputed, Ln 21-Ln 19  -131,924.50    -139,545.38    7,620.88    -0.00
+21  Imputed SIT @ %  (Ln 7-Ln 14-Ln24-(Op Inc. Ln48))* Rate  -138,829.76    -13,492.94    -125,336.81    0
+22  Adjustment to Imputed SIT  If Taxes are per book, Ln 14-Ln 16  0    0    0    0
+23  Booked - Imputed SIT (Net of Adj)    0    0    0    0
+24  Other Taxes  Net Operating Income, Ln 43,44,45  136,765.49    0    136,765.49    0
+25  Total Booked Operating Taxes  Ln 14+Ln 15+Ln 19+Ln 20+ Ln 24  -654,535    -125,679    -528,856    0
+26  Total Imputed Operating Taxes  Ln 14+Ln 15+Ln 19+Ln 20+ Ln 24  -654,535    -125,679    -528,856    0
+NET OPERATING INCOME
+27  Net Operating Income (NOI)  Ln 7 - Ln 13 - Ln 25  -1,537,026    -59,489.90    -1,477,535.86    -0.24
+28  N.O.I. Adjustment  Net Operating Income, Ln 56,57  -63,530.51    -63,530.51    0    0
+29  Adjusted Net Operating Income (NOI)  Ln 27 + Ln 28  -1,600,556.51    -123,020.41    -1,477,535.86    -0.24
+RATE OF RETURN ON RATE BASE CALCULATION    As of End of Period
+RATE BASE
+30  Land & Support  Rate Base Development, Ln 3  4,988,141.18    2,843,555    2,144,586.18    0
+31  Central Office Equipment  Rate Base Development, Ln 14  8,968,051.35    4,943,298    4,024,753.35    0
+32  Info. Orig. & Term. Equip.  Rate Base Development, Ln 20  0    0    0    0
+33  Cable & Wire Facilities  Rate Base Development, Ln 31  30,130,413.44    17,339,812    12,790,601.44    0
+34  Other Investment  Rate Base Development, Ln 34, 35  0    0    0    0
+35  Total Plant in Service  Ln 30 - Ln 34  44,086,605.97    25,126,665    18,959,940.97    0
+36  Accumulated Depreciation  Rate Base Development, Ln 46  38,645,058.22    22,000,786.22    16,644,271.99    0
+37  Net Plant in Service  Ln 35 - Ln 36  5,441,547.76    3,125,878.78    2,315,668.98    0
+38  Plant Held for Future Use  Rate Base Development, Ln 47  0    0    0    0
+39  Plant Under Construction  Rate Base Development, Ln 48  1,342,311.29    765,202.00    577,109.29    0
+40  RTB Class B Stock  Rate Base Development, Ln 49  0    0    0    0
+41  Prepayments  Rate Base Development, Ln 50  150,597.07    85,849.82    64,747.25    0
+42  Materials & Supplies  Rate Base Development, Ln 51  322,495.15    185,593.38    136,901.77    0
+43  Cash Working Capital  Cash Working Capital Develop Ln 3  310,140.13    182,528.39    127,611.74    0
+44  Deferred Income taxes  Rate Base Development, Ln 54  985,094.07    561,556.81    423,537.25    0
+45  Customer Deposits  Rate Base Development, Ln 55  0    0    0    0
+46  Rate Base  Ln 37 + Ln 38-43, - Ln 44 - Ln 45  6,581,997.33    3,783,495.55    2,798,501.78    0
+47  Rate of Return on Rate Base  Ln 29 / Ln 46  -0.24    -0.03    -0.53    0.32
+Jurisdictional Allocation of Book Taxes and Imputation of FIT and SIT (Do Not Print)
+Revenue    6,460,350.42    4,458,774.10    2,001,576.32
+Expenses    8,651,911.18    4,643,943    4,007,968.18
+Other Taxes    136,765.49    0    136,765.49
+Fixed Charges    86,104.31    49,491    36,613.31
+Taxable Income    -2,414,430.56    -234,659.90    -2,179,770.66
+% Distribution of Taxable Income    NA    NA    NA  <--Changed because of Negative Taxable Income.
+% Distribution of Plant in Service    1    0.57    0.43
+Fit on Taxable Income    100,852.20    582,537.92    -481,685.72  <--Changed because of Negative Taxable Income.
+FIT on Plant in Service    -103,176    -58,800.00    -44,376.00  <--Includes amortization of Excess ADFIT from TCJA effective 1/1/18.
+Total FIT    -2,323.80    523,737.92    -526,061.72
+SIT on Taxable Income    -6,905.26    126,052.43    -132,957.69  <--Changed because of Negative Taxable Income.
+SIT on Plant in Service    0    0    0
+Total SIT    -6,905.26    126,052.43    -132,957.69
+Imputed FIT on Taxable Income    -652,471.18    -112,186.32    -540,284.86  <--Includes amortization of Excess ADFIT from TCJA effective 1/1/18.
+Imputed SIT on Taxable Income    -138,829.76    -13,492.94    -125,336.81
+----- sheet: ROE CALC. -----
+Darien Telephone Company
+RATE OF RETURN DEVELOPMENT
+YEAR-ENDING 06/30/23
+COST OF CAPITAL STRUCTURE & RETURN ON EQUITY CALCULATION
+ACTUAL COST OF CAPITAL - TOTAL COMPANY
+Weighted
+Amount  % Total  Rate  Cost Rate
+1  Short Term Debt  Rate Base, Ln 56  0  0  0.05  0
+2  Long Term Debt  Rate Base, Ln 59  3,071,904  0.20  0.04  0.01
+3  Other  Rate Base, Ln 53  0  0  0.07  0
+4  Equity  Rate Base, Ln 64  12,053,291.02  0.80  -0.32  -0.25
+5  Total Capital    15,125,195.02  1    -0.24
+ACTUAL COST OF CAPITAL - INTRASTATE ONLY
+Weighted
+Amount  % Total  Rate  Cost Rate
+1  Short Term Debt  Rate Base, Ln 56  0  0  0.05  0
+2  Long Term Debt  Rate Base, Ln 59  3,071,904  0.20  0.04  0.01
+3  Other  Rate Base, Ln 53  0  0  0.07  0
+4  Equity  Rate Base, Ln 64  12,053,291.02  0.80  -0.67  -0.54
+5  Total Capital    15,125,195.02  1    -0.53
+ALLOWED CAPITAL STRUCTURE - INTRASTATE
+Weighted
+Amount  % Total  Rate  Cost Rate
+1  Short Term Debt  Rate Base, Ln 56  0  0  0.05  0
+2  Long Term Debt  Rate Base, Ln 59  3,071,904  0.20  0.04  0.01
+3  Other  Rate Base, Ln 53  0  0  0.07  0
+4  Equity  Rate Base, Ln 64  12,053,291.02  0.80  0.09  0.07
+5  Total Capital    15,125,195.02  1    0.08
+REVENUE REQUIREMENT CALCULATION
+1  Rate Base (Adjusted Rate Base)    Earnings Report, Ln 46      2,798,501.78
+2  Allowed Rate of Return on Rate Base    Per GA PSC    Capped  0.08
+3  Net Operating Income Requirement    Line 1 x Ln 2      223,880.14
+4  Net Operating Income Available (Imputed Adjusted NOI)    Earnings Report, Ln 29      -1,477,535.86
+5  Operating Income Excess (Deficiency)    Ln 4 - Ln 3      -1,701,416.00
+6  Income Expansion Factor    1-SIT-FIT+FITxSIT      0.71
+7  Revenue Excess (Deficiency)    Ln 5 / Ln 6      -2,379,619.66
+----- sheet: Rate Base Dev. Current Yr -----
+Darien Telephone Company
+RATE OF RETURN DEVELOPMENT  DEVELOPMENT OF TOTAL COMPANY RATE BASE
+YEAR-ENDING 06/30/23
+CALCULATION OF RATE BASE: 1=AVERAGE, 2= YEAR END  2
+CURRENT YEAR - 6/30/23
+PLANT IN SERVICE    BALANCE  LESS:  OTHER  SUBJECT TO  INTERSTATE
+ACCT  PER BOOK  NON-REG.  ADJUST  SEPARATIONS  ALLOCATION %
+1  LAND  2,108  498,849.93  -77,439  0  421,410.93
+2  OTHER SUPPORT  2,109  5,405,912.25  -839,182  0  4,566,730.25
+3  TOTAL LAND & OTHER SUPPORT  2,110  5,904,762.18  -916,621  0  4,988,141.18  0.57
+4    2,211  0  0  0  0
+5  - DIGITAL SWITCH  2,212  2,345,369.03  -246,240  0  2,099,129.03
+6  - ELECTROMECHANICAL SW  2,215  0  0  0  0
+7  - OTHER SWITCH  2,216  0  0  0  0
+8  - OTHER SWITCH  2,217  0  0  0  0
+9  CENTRAL OFFICE - TOTAL SWITCH  2,210  2,345,369.03  -246,240  0  2,099,129.03
+10  CENTRAL OFFICE - OPERATOR SYS  2,220  0  0  0  0
+11  - RADIO  2,231  240,485.48  -1,621  0  238,864.48
+12  - CIRCUIT  2,232  7,342,604.84  -712,547  0  6,630,057.84
+13  CENTRAL OFFICE - TOTAL TRANS.  2,230  7,583,090.32  -714,168  0  6,868,922.32
+14  TOTAL CENTRAL OFFICE EQUIP    9,928,459.35  -960,408  0  8,968,051.35  0.55        Row 360 Park 36 Track
+15  STATION APPARATUS  2,311  0  0  0  0
+16  CUSTOMER PREMISE WIRING  2,321  0  0  0  0
+17  LARGE PBX  2,341  0  0  0  0
+18  PUBLIC TELEPHONE EQUIPMENT  2,351  0  0  0  0
+19  OTHER TERMINAL EQUIPMENT  2,362  2,000  -2,000  0  0
+20  TOTAL ORIG/TERM EQUIP  2,310  2,000  -2,000  0  0  0
+21  POLES  2,411  0  0  0  0
+22  TOWERS  2,412  0  0  0  0
+23  AERIAL CABLE  2,421  0  0  0  0
+24  UNDERGROUND CABLE  2,422  17,251.65  0  0  17,251.65
+25  BURIED CABLE  2,423  32,459,653.29  -2,615,209.95  0  29,844,443.34
+26  SUBMARINE CABLE  2,424  0  0  0  0
+27  DEEP SEA CABLE  2,425  0  0  0  0
+28  INTRABUILDING CABLE  2,426  0  0  0  0
+29  AERIAL WIRE  2,431  641.86  0  0  641.86
+30  CONDUIT SYSTEM  2,441  268,076.59  0  0  268,076.59
+31  TOTAL CABLE AND WIRE  2,410  32,745,623.39  -2,615,209.95  0  30,130,413.44  0.58        Row 363 Park 36 Track
+32  CAPITAL LEASES  2,681  0  0  0  0
+33  LEASE HOLD IMPROVEMENTS  2,682  0  0  0  0
+34  TOTAL AMORTIZABLE ASSETS  2,680  0  0  0  0  0
+35  INTANGIBLES  2,690  228,627.47  0  -228,627.47  0  0.57
+36  TOTAL PLANT IN SERVICE  2,001  48,809,472.39  -4,494,238.95  -228,627.47  44,086,605.97  0.57        Row 365 Park 36 Track
+BALANCE  LESS:  OTHER  SUBJECT TO  INTERSTATE
+ACCUMULATED DEPRECIATION AND AMORT  ACCT  PER BOOK  NON-REG.  ADJUST  SEPARATIONS  ALLOCATION %
+3100-
+37  OTHER SUPPORT  2,109  5,103,779.08  -792,281  0  4,311,498.08
+38  CENTRAL OFFICE - TOTAL SWITCH  2,210  2,345,369.03  -246,240  0  2,099,129.03
+39  CENTRAL OFFICE - OPERATOR SYS  2,220  0  0  0  0
+40  CENTRAL OFFICE - TOTAL TRANS.  2,230  7,186,788.24  -677,157  0  6,509,631.24
+41  TOTAL ORIG/TERM EQUIP  2,310  2,000  -2,000  0  0
+42  TOTAL CABLE AND WIRE  2,410  27,946,520.34  -2,221,720.47  0  25,724,799.87
+43  CAPITAL LEASES  2,681  0  0  0  0
+44  LEASE HOLD IMPROVEMENTS  2,682  0  0  0  0
+45  INTANGIBLES  2,690  228,627.47  0  -228,627.47  0
+46  TOTAL ACCUMULATED DEP. And AMORT  3100  42,813,084.16  -3,939,398.47  -228,627.47  38,645,058.22  0.57        Row 391 Park 36 Track
+47  PROPERTY HELD FOR FUTURE USE  2,002  0  0  0  0  0.57
+48  PLANT UNDER CONSTRUCTION  2,003  1,425,399.94  -83,088.65  0  1,342,311.29  0.57
+49  RTB CLASS B STOCK  1,402  52,050  -52,050  0  0  0.57
+50  PREPAYMENTS  1280-  150,597.07  0  0  150,597.07  0.57
+1,330
+51  MATERIALS & SUPPLIES  1,220  322,495.15  0  0  322,495.15  0.58
+52  CASH WORKING CAPITAL    310,140.13  0  0  310,140.13  Calculated
+53  CUSTOMER DEPOSITS  4,040  0  0  0  0  0.57
+55  DEFERRED INCOME TAXES  4,340  0  -181,020.93  1,166,115  985,094.07  0.57        Row 396 Park 36 Track
+56  TOTAL RATE BASE    8,257,070.52  -508,958.19  -1,166,115  6,581,997.33
+Other Balance Sheet Accounts:
+57  SHORT TERM DEBT  4,020  0  0  0  0
+58  CURRENT MATURITIES - LTD  4,050  81,376.24  0  0  81,376.24
+59  LONG TERM DEBT  4,200  2,990,527.76  0  0  2,990,527.76
+60  TOTAL LONG TERM DEBT  4,500  3,071,904  0  0  3,071,904
+61  COMMON STOCK  4,510  18,700  0  0  18,700
+62  ADDITIONAL PAID-IN CAPITAL  4,520  0  0  0  0
+63  OTHER CAPITAL  4,540  0  0  0  0
+64  RETAINED EARNINGS  4,550  12,034,591.02  0  0  12,034,591.02
+65  TOTAL COMMON EQUITY  4,500  12,053,291.02  0  0  12,053,291.02
+----- sheet: Rate Base Adjusts. -----
+Darien Telephone Company
+RATE OF RETURN DEVELOPMENT
+YEAR-ENDING 06/30/23
+RATE BASE ADJUSTMENTS
+DEBIT  CREDIT
+Current Year
+Non-Regulated
+1  1,406          52,050
+1,402            52,050
+To remove items not includable in the ratebase.
+2  3100-2423          197,418
+1,406          34,244.56
+2,423            231,662.56
+To remove non-regulated leased fiber investment and reserve, per C&W Non-reg Adjustments worksheet.
+3  3100-2423          208,588
+1,406          36,182.05
+2,423            244,770.05
+To remove directly assigned CATV fiber, per OSP study.
+4  3100-2423          13,798
+1,406          2,393.02
+2,423            16,191.02
+To remove directly assigned non-reg video fiber, per OSP study.
+5  3100-2423          13,950
+1,406          6,013
+2,423            19,963
+To remove a portion of FTTH investment and reserve associated with non-regulated activities, per OSP study.
+6  3100-2423          1,787,966.47
+1,406          314,656.84
+2,423            2,102,623.32
+To remove a portion of HFC investment and reserve associated with non-regulated activities, per OSP study.
+7  3100-2212          1,758
+3100-2231          1,513
+3100-2232          596,705
+1,406          32,699
+2,212            1,758
+2,231            1,621
+2,232            629,296
+To remove fiber optic equipment associated with CATV, per OSP study.
+8  3100-2212          2,865
+3100-2232          76,784
+1,406          4,194
+2,212            2,865
+2,232            80,978
+To remove fiber optic equipment associated with deregulated video, per OSP study.
+9  3100-2212          241,617
+3100-2232          2,155
+1,406          118
+2,212            241,617
+2,232            2,273
+To remove voicemail investment and reserve, per OSP study.
+10  3100-2112          180,127
+3100-2114          94,082
+3100-2115          3,829
+3100-2116          22,048
+3100-2121          370,333
+3100-2122          33,180
+3100-2123          7,626
+3100-2124          81,056
+1,406          124,340
+2,111            77,439
+2,112            180,127
+2,114            94,082
+2,115            3,829
+2,116            22,048
+2,121            370,333
+2,122            42,845
+2,123            7,626
+2,124            118,292
+To remove a portion of joint use assets associated with non-regulated activities.
+11  4,340          181,020.93          4340 Amount after Other Adjustments  Gen Allocation %
+Disallow            181,020.93        1,166,115  0.16  181,020.93
+To remove a portion of non-reg deferred income tax.
+12  3100-2362          2,000
+2,362            2,000
+To remove non-regulated investment.
+13  1,406          83,088.65
+2,003            83,088.65
+To remove non-regulated, per Form M.
+Other
+14  D.M. Vickers          945,320
+4,340            945,320
+To record auditor prepared deferred tax liability (as-if a C-Corp).
+15  D.M. Vickers          788,262
+4,340            788,262
+To normalize regulatory adjustment of 4340
+16  4,340          567,467
+Disallow            567,467
+To amortize regulatory adjustment of 4340
+17  3,600          228,627.47
+Disallow          0
+2,690            228,627.47
+To net amortization.
+Prior Year
+Non-Regulated
+1  1,406          47,050
+1,402            47,050
+To remove items not includable in the ratebase.
+2  3100-2423          190,178
+1,406          40,776
+2,423            230,954
+To remove non-regulated leased fiber investment and reserve, per C&W Non-reg Adjustments worksheet.
+3  3100-2423          202,135
+1,406          43,340
+2,423            245,475
+To remove directly assigned CATV fiber, per OSP study.
+4  3100-2423          13,390
+1,406          2,871
+2,423            16,261
+To remove directly assigned non-reg video fiber, per OSP study.
+5  3100-2423          4,161
+1,406          2,173
+2,423            6,334
+To remove a portion of FTTH investment and reserve associated with non-regulated activities, per OSP study.
+6  3100-2423          1,743,600
+1,406          428,110
+2,423            2,171,710
+To remove a portion of HFC investment and reserve associated with non-regulated activities, per OSP study.
+7  3100-2212          670
+3100-2231          1,116
+3100-2232          382,564
+1,406          19,451
+2,212            670
+2,231            1,116
+2,232            402,015
+To remove fiber optic equipment associated with CATV, per OSP study.
+8  3100-2212          3,181
+3100-2232          77,143
+1,406          3,922
+2,212            3,181
+2,232            81,065
+To remove fiber optic equipment associated with deregulated video, per OSP study.
+9  3100-2212          242,535
+3100-2232          2,402
+1,406          122
+2,212            242,535
+2,232            2,524
+To remove voicemail investment and reserve, per OSP study.
+10  3100-2112          168,219
+3100-2114          99,874
+3100-2115          4,198
+3100-2116          24,177
+3100-2121          277,250
+3100-2122          35,038
+3100-2123          8,362
+3100-2124          68,951
+1,406          81,101
+2,111            58,274
+2,112            190,359
+2,114            100,561
+2,115            4,198
+2,116            24,177
+2,121            277,250
+2,122            35,038
+2,123            8,362
+2,124            68,951
+To remove a portion of joint use assets associated with non-regulated activities.
+11  4,340          229,349.44
+Disallow            229,349.44
+To remove a portion of non-reg deferred income tax.
+12  3100-2362          2,000
+2,362            2,000
+To remove non-regulated investment.
+Other
+13  D.M. Vickers          1,023,558
+4,340            1,023,558
+To record auditor prepared deferred tax liability (as-if a C-Corp).
+14  D.M. Vickers          788,262
+4,340            788,262
+To normalize regulatory adjustment of 4340
+15  4,340          464,291
+Disallow            464,291
+To amortize regulatory adjustment of 4340
+16  3,500          174,791.27
+Disallow          53,836.20
+2,690            228,627.47
+To net amortization.
+----- sheet: Rate Base Dev.  Prior Year -----
+Darien Telephone Company
+RATE OF RETURN DEVELOPMENT  DEVELOPMENT OF TOTAL COMPANY RATE BASE
+YEAR-ENDING 06/30/23
+NOT USED IN RATE BASE CALCULATION
+PRIOR YEAR - 6/30/22
+PLANT IN SERVICE    BALANCE  LESS:  OTHER  SUBJECT TO
+ACCT  PER BOOK  NON-REG.  ADJUST  SEPARATIONS
+1  LAND  2,108  498,849.93  -58,274  0  440,575.93
+2  OTHER SUPPORT  2,109  4,918,893.27  -708,896  0  4,209,997.27
+3  TOTAL LAND & OTHER SUPPORT  2,110  5,417,743.20  -767,170  0  4,650,573.20
+4  CENTRAL OFFICE - ANALOG SWITCH  2,211  0  0  0  0
+5  - DIGITAL SWITCH  2,212  2,345,369.03  -246,386  0  2,098,983.03
+6  - ELECTROMECHANICAL SW  2,215  0  0  0  0
+7  - OTHER SWITCH  2,216  0  0  0  0
+8  - OTHER SWITCH  2,217  0  0  0  0
+9  CENTRAL OFFICE - TOTAL SWITCH  2,210  2,345,369.03  -246,386  0  2,098,983.03
+10  CENTRAL OFFICE - OPERATOR SYS  2,220  0  0  0  0
+11  - RADIO  2,231  206,931.25  -1,116  0  205,815.25
+12  - CIRCUIT  2,232  6,960,701.36  -485,604  0  6,475,097.36
+13  CENTRAL OFFICE - TOTAL TRANS.  2,230  7,167,632.61  -486,720  0  6,680,912.61
+14  TOTAL CENTRAL OFFICE EQUIP    9,513,001.64  -733,106  0  8,779,895.64
+15  STATION APPARATUS  2,311  0  0  0  0
+16  CUSTOMER PREMISE WIRING  2,321  0  0  0  0
+17  LARGE PBX  2,341  0  0  0  0
+18  PUBLIC TELEPHONE EQUIPMENT  2,351  0  0  0  0
+19  OTHER TERMINAL EQUIPMENT  2,362  2,000  -2,000  0  0
+20  TOTAL ORIG/TERM EQUIP  2,310  2,000  -2,000  0  0
+21  POLES  2,411  0  0  0  0
+22  TOWERS  2,412  0  0  0  0
+23  AERIAL CABLE  2,421  0  0  0  0
+24  UNDERGROUND CABLE  2,422  17,251.65  0  0  17,251.65
+25  BURIED CABLE  2,423  32,247,830.94  -2,670,734  0  29,577,096.94
+26  SUBMARINE CABLE  2,424  0  0  0  0
+27  DEEP SEA CABLE  2,425  0  0  0  0
+28  INTRABUILDING CABLE  2,426  0  0  0  0
+29  AERIAL WIRE  2,431  641.86  0  0  641.86
+30  CONDUIT SYSTEM  2,441  268,076.59  0  0  268,076.59
+31  TOTAL CABLE AND WIRE  2,410  32,533,801.04  -2,670,734  0  29,863,067.04
+32  CAPITAL LEASES  2,681  0  0  0  0
+33  LEASE HOLD IMPROVEMENTS  2,682  0  0  0  0
+34  TOTAL AMORTIZABLE ASSETS  2,680  0  0  0  0
+35  INTANGIBLES  2,690  228,627.47  0  -228,627.47  0
+36  TOTAL PLANT IN SERVICE  2,001  47,695,173.35  -4,173,010  -228,627.47  43,293,535.88
+BALANCE  BALANCE  BALANCE  SUBJECT TO
+ACCUMULATED DEPRECIATION AND AMORT  ACCT  PER BOOK  PER BOOK  PER BOOK  SEPARATIONS
+3100-
+37  OTHER SUPPORT  2,109  4,779,935.87  -686,069  0  4,093,866.87
+38  CENTRAL OFFICE - TOTAL SWITCH  2,210  2,345,369.03  -246,386  0  2,098,983.03
+39  CENTRAL OFFICE - OPERATOR SYS  2,220  0  0  0  0
+40  CENTRAL OFFICE - TOTAL TRANS.  2,230  6,830,853.99  -463,225  0  6,367,628.99
+41  TOTAL ORIG/TERM EQUIP  2,310  2,000  -2,000  0  0
+42  TOTAL CABLE AND WIRE  2,410  26,838,670.69  -2,153,464  0  24,685,206.69
+43  CAPITAL LEASES  2,681  0  0  0  0
+44  LEASE HOLD IMPROVEMENTS  2,682  0  0  0  0
+45  INTANGIBLES  2,690  202,226.51  0  -174,791.27  27,435.24
+46  TOTAL ACCUMULATED DEP. And AMORT  3100  40,999,056.09  -3,551,144  -174,791.27  37,273,120.82
+47  PROPERTY HELD FOR FUTURE USE  2,002  0  0  0  0
+48  PLANT UNDER CONSTRUCTION  2,003  1,499,769.95  0  0  1,499,769.95
+49  RTB CLASS B STOCK  1,402  47,050  -47,050  0  0
+50  PREPAYMENTS  1280-  145,753.98  0  0  145,753.98
+1,330
+51  MATERIALS & SUPPLIES  1,220  203,634.24  0  0  203,634.24
+52  CASH WORKING CAPITAL    283,999.85  0  0  283,999.85
+53  CUSTOMER DEPOSITS  4,040  0  0  0  0
+54  DEFERRED INCOME TAXES  4,340  0  -229,349.44  1,347,529  1,118,179.56
+55  TOTAL RATE BASE    8,876,325.28  -439,566.56  -1,401,365.20  7,035,393.52
+Other Balance Sheet Accounts:
+56  SHORT TERM DEBT  4,020  0  0  0  0
+57  CURRENT MATURITIES - LTD  4,050  78,289.48  0  0  78,289.48
+58  LONG TERM DEBT  4,200  3,119,941.87  0  0  3,119,941.87
+59  TOTAL LONG TERM DEBT  4,500  3,198,231.35  0  0  3,198,231.35
+60  COMMON STOCK  4,510  18,700  0  0  18,700
+61  ADDITIONAL PAID-IN CAPITAL  4,520  0  0  0  0
+62  OTHER CAPITAL  4,540  0  0  0  0
+63  RETAINED EARNINGS  4,550  12,734,465.87  0  0  12,734,465.87
+64  TOTAL COMMON EQUITY  4,500  12,753,165.87  0  0  12,753,165.87
+----- sheet: CWC -----
+Darien Telephone Company
+RATE OF RETURN DEVELOPMENT
+YEAR-ENDING 06/30/23
+CALCULATION OF CASH WORKING CAPITAL (CWC)
+1.  CASH OPERATING EXPENSES    SOURCE      Total Company  Interstate  Intrastate
+A. Total Operating Expenses    Net Income Development, Ln 37      8,903,492.97  4,643,943  4,259,549.97
+B. Depreciation & Amortization    Net Income Development, Ln 29      1,673,586.62  960,512  713,074.62
+C. Fixed Charges    Net Income Development, Ln 48      86,104.31  49,491  36,613.31
+D. Cash Operating Federal Income Taxes    Net Income Development, Ln 38, Ln 39      100,852.20  582,537.92  -481,685.72
+E. Cash Operating State & Local Taxes    Net Income Development, Ln 41      -6,905.26  126,052.43  -132,957.69
+F. Other Operating Taxes    Net Income Development, Ln 43, Ln 44, Ln 45      136,765.49  0  136,765.49
+G. Total Cash Operating Expenses    (a-b+c+d+e+f)      7,546,723.09  4,441,512.35  3,105,210.74
+2.  % LAG    FCC Default      0.04  0.04  0.04
+3.  TOTAL CASH WORKING CAPITAL          310,140.13  182,528.39  127,611.74
+----- sheet: Net Income Dev.  -----
+Darien Telephone Company
+RATE OF RETURN DEVELOPMENT
+YEAR-ENDING 06/30/23
+DEVELOPMENT OF NET OPERATING INCOME
+BALANCE  NON REG  OTHER  ADJUST FED  SUBJECT TO
+OPERATING REVENUES  ACCOUNT  PER BOOK  ADJUST  ADJUST  HCL REVENUE  SEPARATIONS
+1  LOCAL REVENUE  5000  3,028,961.12  -129,035.32  -1,964,811.96  953,454  1,888,567.84
+2  INTERSTATE ACCESS REVENUE  5081-5083  5,399,467.48  0  0  -953,454  4,446,013.48
+(INCLUDING USF HCL REVENUES)
+3  INTRASTATE ACCESS REVENUE  5084  25,582.90  0  0    25,582.90
+4  FEDERAL USF HIGH COST LOOP REV.    953,454  0  0    953,454
+5  LONG DISTANCE NETWORK SERVICES  5100  0  0  0    0
+6  INTERSTATE BILLING AND COLLECTION  5271  12,863.55  0  0    12,863.55
+7  INTRASTATE BILLING AND COLLECTION  5272  15,027.08  0  0    15,027.08
+8  OTHER MISC REVENUES  5200  113,093.03  0  -32,325.65    80,767.38
+9  TOTAL MISCELLANEOUS REVENUES  5,200  140,983.66  0  -32,325.65    108,658.01
+10  NON REGULATED REVENUES  5,260  140,899.54  -140,899.54      0
+11  UNCOLLECTIBLES - Total  5300  8,471.81  0  0    8,471.81
+Uncollectibles - Interstate (included in Ln 11)    102.93  0  0    102.93
+12  TOTAL OPERATING REVENUES    8,744,366.51  -269,934.86  -1,997,137.61  0  6,460,350.42
+BALANCE  NON REG  OTHER  SUBJECT TO  INTERSTATE
+OPERATING EXPENSES AND TAXES  ACCOUNT  PER BOOK  ADJUST  ADJUST  SEPARATIONS  ALLOCATION %
+PER 2022 TCS
+13  NETWORK SUPPORT EXPENSE  6,110  32,574.40  -5,057  0  27,517.40
+14  GENERAL SUPPORT EXPENSE  6,120  1,426,222.77  -221,399  0  1,204,823.77
+15  C.O. SWITCHING EXPENSE  6,210  133,752.36  -14,042  0  119,710.36
+16  C.O. OPERATOR EXPENSE  6,220  0  0  0  0
+17  C.O. TRANSMISSION EXPENSE  6,230  414,353.10  -40,096  0  374,257.10
+18  INFOR. ORIG. & TERM. EXPENSE  6,310  337,770.91  -337,770.91  0  0
+19  CABLE & WIRE FACILITIES EXPENSE  6,410  1,603,337.98  -188,679  0  1,414,658.98
+20  TOTAL PLANT SPECIFIC EXPENSE  6,999  3,948,011.52  -807,043.91  0  3,140,967.61  0.57      Line 128 Park 36 Track
+21  OTHER PROPERTY & EQPT EXPENSE  6,510  0  0  0  0  0.57      Line 129 Park 36 Track
+22  NETWORK OPERATIONS EXPENSE  6,530  635,222.14  0  0  635,222.14  0.57      Line 130 Park 36 Track
+23  ACCESS EXPENSE  6,540  123,325.99  0  0  123,325.99  0.67      Line 131a
+24  DEPRECIATION EXPENSE  6,561  1,885,052.62  -211,466  0  1,673,586.62  0.57      Line 138 Park 36 Track
+25  DEP. EXPENSE OTHER PROPERTY  6,562  0  0  0  0  0.57      Line 132 Park 36 Track
+26  AMORTIZATION EXP - TANGIBLE  6,563  0  0  0  0  0.57
+27  AMORTIZATION EXP - INTANGIBLE  6,564  0  0  0  0  0.57
+28  AMORTIZATION EXP - ACQUISITION  6,565  0  0  0  0  0.57
+29  DEPRECIATION & AMORTIZATION EXP  6,560  1,885,052.62  -211,466  0  1,673,586.62
+30  TOTAL PLANT NON-SPFC OPER EXP  6,599  2,643,600.75  -211,466  0  2,432,134.75
+BALANCE  NON REG  OTHER  ADJUST FED  SUBJECT TO
+OPERATING EXPENSES (CON'T)  ACCOUNT  PER BOOK  ADJUST  ADJUST  HCL REVENUE  SEPARATIONS
+31  MARKETING EXPENSE  6,610  65,881.10  0  -2,539.33  63,341.77
+32  SERVICE EXPENSE  6,620  1,140,408.90  0  -32,325.65  1,108,083.25
+33  TOTAL CUSTOMER OPERATIONS EXP  6,699  1,206,290  0  -34,864.98  1,171,425.02  0.38      Line 174 Park 36 Track
+34  EXECUTIVE EXPENSE  6,710  647,361.79  0  0  647,361.79
+35  GENERAL & ADMINISTRATION EXPENSE  6,720  1,530,011.80  0  -18,408  1,511,603.80
+36  TOTAL CORPORATE OPERATIONS EXP  6,799  2,177,373.59  0  -18,408  2,158,965.59  0.53      Line 181 Park 36 Track
+37  TOTAL OPERATING EXPENSES    9,975,275.86  -1,018,509.91  -53,272.98  8,903,492.97
+38  INVESTMENT TAX CREDIT (ENTER AS NEG)  7,210  0  0  0  0
+39  FEDERAL INCOME TAX  7,220  0  0  100,852.20  100,852.20
+40  FEDERAL INCOME TAX (DEFERRED)  7,250  0  0  -103,176  -103,176
+41  STATE INCOME TAX  7,230  0  0  -6,905.26  -6,905.26
+42  STATE INCOME TAX (DEFERRED)  7,250  0  0  0  0
+43  AD VALOREM TAX  7,240  0  0  0  0  0.58      Line 186 Park 36 Track
+44  GROSS RECEIPTS TAX  7,240  136,765.49  0  0  136,765.49  0
+45  PSC FEES  7,240  0  0  0  0  0
+46  TOTAL OPERATING TAXES  7,200  136,765.49  0  -9,229.06  127,536.43
+47  NET OPERATING INCOME    -1,367,674.84  748,575.05  -1,934,635.57  -2,553,735.36
+Additional Items:
+48  FIXED CHARGES  7,500  134,080.77  -47,976.46  0  86,104.31  0.57      Line 200 Park 36 Track
+49  FIT / SIT Methodology (1=Imputed, 2=Per Book)  1
+50  FIT IMPUTED AT:  0.24    As Developed on "Sub S Tax Tab" Line 23
+51  SIT IMPUTED AT:  0.06  0  (non funded debt)
+52  SHORT TERM DEBT RATE:  0.05  Comments
+53  LONG TERM DEBT RATE:  0.04  Comments  Imputed per Weighted Average Cost of Debt
+54  CUSTOMER DEPOSIT RATE:  0.07  Comments  Per GA PSC
+55  AUTHORIZED ROE:  0.09  Source:  Per 11/2018 GA PSC Order
+56  Net Operating Income (NOI) Adjustment - Interstate  -63,530.51  Note: Must be computed after Tax if taxes apply.
+57  Net Operating Income (NOI) Adjustment - Intrastate  0  Note: Must be computed after Tax if taxes apply.
+Corp. Cap Factor  1.32
+58.  Access Lines at 12/31/22  2,510
+59.  Allowed Executive Expense: ($200,000 + Ln 58 x $78)  395,780    Calculation of USF Corporate Cap:      FCC Formula:
+60.  Base Executive Expense Per Study  647,361.79
+61.  Is Executive Cap Exceeded ?  YES  Under 6,000 Lps  ( 42.337 - (.00328 x Ln 65)) x Ln65 x "Corp CAP factor"      1,984,722
+62  Amount Removed from UAF Application:  -251,581.79    (63,000 / Ln 65 ) x Ln 65 x 12 (mo) x "Corp CAP Factor"      995,431.25
+63  Executive Expense for UAF Application:  395,780    (Use Higher of Above)      1,984,722
+64  USF 1.3 Loops @ 12/31/2021  4,611
+65  Total USF Loops @ 12/31/2021  4,622  6,000 to 17,886  ((117,990 / Ln65) + 3.007)) x Ln 65 x 12 (mo) x "Corp CAP factor"      2,083,901.08
+(Ln 58 Does not include CBOL Lines Per GA PSC Decision 9/2022)
+(Ln 64 and Ln 65 Include CBOL Lines Per 2018 FCC Order)    Over 17,886  (9.562 x Ln 65 x 12) * "Corp CAP factor"      698,312.14
+Value Selected Based on Access Line Size:      1,984,722
+Total Removal Under Exec Cap:  -251,581.79    Base Corporate Expense Per Filing:      2,158,965.59
+Total Removal Under FCC Cap:  -174,243.59
+Greatest Reduction: FCC vs. Exec:  -251,581.79    Reduction Based on USF Corporate Cap      -174,243.59
+Is Corporate or Executive Cap Exceeded ?  YES
+----- sheet: Net Income Adjustments -----
+Darien Telephone Company
+RATE OF RETURN DEVELOPMENT
+YEAR-ENDING 06/30/23        Revenue and Expense Adjustments
+DEBIT  CREDIT
+Non-Regulated Adjustments
+1  7,990            337,770.91
+6,362              337,770.91
+6,561  Direct            0
+To remove non-regulated expenses, per trial balance and Form M.
+2  7,990            0
+6,728              0
+To remove deregulated property expense, per trial balance
+2  7,990            271,978
+6,561  2,112            31,572
+6,561  2,114            6,259
+6,561  2,121            1,033
+6,561  2,122            0
+6,561  2,123            0
+6,561  2,124            6,658
+6,112              5,057
+6,114              0
+6,121              69,043
+6,122              0
+6,123              6,399
+6,124              145,957
+To remove non-regulated expenses, per joint use allocation worksheet.
+3  7,990            1,350
+6,561  2,423            550
+6,423              800
+To remove non-regulated video fiber expense, per C&W Non-reg Adjustments worksheet.
+4  7,990            20,406
+6,561  2,423            8,316
+6,423              12,090
+To remove non-regulated CATV fiber expense, per C&W Non-reg Adjustments worksheet.
+5  7,990            19,313
+6,561  2,423            7,870
+6,423              11,443
+To remove non-regulated leased fiber expense, per C&W Non-reg Adjustments worksheet.
+6  7,990            2,062
+6,561  2,423            1,019
+6,423              1,043
+To remove a portion of FTTH expense associated with non-regulated activities, per OSP study.
+7  7,990            272,064
+6,561  2,423            108,761
+6,423              163,303
+To remove a portion of HFC expense associated with non-regulated activities, per C&W Non-reg Adjustments worksheet.
+8  7,990            9,200
+6,561  2,212            0
+6,561  2,232            4,481
+6,212              163
+6,232              4,556
+To remove non-regulated video expense, per COE Non-reg Adjustments worksheet.
+9  7,990            70,386
+6,561  2,212            0
+6,561  2,231            53
+6,561  2,232            34,821
+6,212              100
+6,231              9
+6,232              35,403
+To remove non-regulated CATV expense, per COE Non-reg Adjustments worksheet.
+10  7,990            14,033
+6,561  2,212            0
+6,561  2,232            126
+6,212              13,779
+6,232              128
+To remove non-regulated voicemail expense, per COE Non-reg Adjustments worksheet.
+11  5,001            16,914.32
+7,990              16,914.32
+To remove non-regulated voice mail revenues.
+12  5,050            112,121.00
+7,990              112,121.00
+To remove non-regulated revenues.
+13  5,280            140,899.54
+7,990              140,899.54
+To remove non-regulated revenues.
+14  7,990            47,976.46
+7,500              47,976.46      0.64
+To remove non-operating portion of fixed charges.
+16  7,990            0
+6,423              0
+To remove non-regulated expense, per trial baalnce
+Other Adjustments
+TC  Sep Factor
+1  5,000      0  1      0
+5,081      0  0      0
+7,340        1    0
+To reflect AFUDC using Revenue Offset Method.
+1  5,001.30            1,964,811.96
+Record Only              1,964,811.96
+To remove UAF Revenues received during test period.
+2  5,200            32,325.65
+6,622              32,325.65
+To net directory expense with directory revenue, per the TB.
+3  7,990            20,947.33
+6,121              0
+6,124              0
+6,232              0
+6,362              0
+6,423              0
+6,534              0
+6,611              2,539.33
+6,711              0
+6,721              0
+6,728              18,408
+To remove excludable expenses, per auditors.
+4.  7,220            100,852.20
+7,230              6,905.26
+7,990              93,946.94
+To include taxes applicable to S-Corps, per Tax Worksheet
+5.  7,250            0
+7,990              0
+To include deferred taxes, per As-IF C-Corp.
+5.  7,990            103,176
+7,250              103,176
+Amortize 12 months Excess ADFIT for July 2019-Jun 2020.
+----- sheet: N.O.I Adj. -----
+Darien Telephone Company
+RATE OF RETURN DEVELOPMENT
+YEAR-ENDING 06/30/23
+Calculation of Prior Period Interstate NOI Adjustment
+1. Revenue Booked in YE 6/30/23 for Prior Periods:
+a  2021 Original Cost Study, July 2022      461,165    461,165
+b  2021 Cost Study Revision, Dec 2022      -5,332    -5,332
+c
+d  Total          455,833
+2. YE 6/30/23 Revenue Booked in Other Periods:
+a  2022 Original Cost Study, July 2023      730,439  0.50  365,219.50
+b            0
+c
+d  Total          365,219.50
+3. NOI Adjustment Calculation:
+a  Remove Revenue From YE 6/30/23 Associated w/ Other periods        (Ln 1 d)  -455,833
+b  Add Revenue to YE 6/30/23 Booked in other Periods        (Ln 2 c)  365,219.50
+c  Gross Addition (reduction) of YE 06/30/23 Revenues        (3a + 3b)  -90,613.50
+d  Income Tax Effect of Add' Rev. @ FIT + SIT        (3c-3b)*FIT & SIT  -27,082.99
+e  Net Operating Income Adjustment - Net of Tax        (3c - 3d)  -63,530.51
+----- sheet: Sub S Tax -----
+NECA REPORTING GUIDELINE 3.1 ATTACHMENT A for 2020
+W O R K S H E E T F O R D E T E R M I N I N G
+T H E E S T I M A T E D E F F E C T I V E
+F E D E R A L I N C O M E T A X R A T E
+FOR ENTITIES NOT SUBJECT TO A CORPORATE FEDERAL INCOME TAX
+Study Area: Darien Telephone Company      Attachment A produces two results. The ETR-A16 Cost Study worksheet produces a tax rate for interstate
+tax allowance calculation, based on stand-alone regulatory operations. The ETR-A16 HCL worksheet
+calculates a total tax expense for USF. A minimal amount of input is required (blue shaded cells). It is
+designed to calculate the federal income tax expense. State income tax expense must be
+separately calculated for individual owners. See additional input instructions.
+1  TOTAL COMPANY AVERAGE NET INVESTMENT (Earnings Report - Ln 46)            6,581,997.33
+2  TOTAL COMPANY RATE OF RETURN (Max Authorized)            0.08
+3  RETURN (LN 1 x LN 2)            526,559.79
+4  FIT INCOME ADJUSTMENTS (Fixed Charges)            86,104.31
+5  INVESTMENT TAX CREDIT AMORTIZATION (NECA Allocator)            103,176
+6  Taxable Income before 20% pass through deduction            337,279.47
+(See notes 3 & 4)
+6a  Pass Through Deduction (1- Deduction %)        1  1  0.80  0.80  0.80  0.80  Total  Ownership %
+Shareholder A  Shareholder B  Shareholder  Shareholder  Shareholder  Shareholder  Shareholder  Check
+7  AFTER TAX ADJ INCOME (Lines 3-4-5)        168,639.74  168,639.74  0  0  0  0  337,279.47
+(Input)    Ownership  0.50  0.50          1  0
+8  FEDERAL INCOME TAX        50,426.01  50,426.01  0  0  0  0  100,852.02
+8a  TAXABLE INCOME Before Pass Through Deduction        219,065.75  219,065.75  0  0  0  0  438,131.50
+9  TAXABLE INCOME (LINE 6 + LINE 7) * Pass Through %        219,066  219,066  0  0  0  0  438,132
+10  FIT ON $0 to $10275 @ 0.1        1,027.50  1,027.50  0  0  0  0  2,055
+11  FIT ON $10275 to $41775 @ 0.12        3,780  3,780  0  0  0  0  7,560
+12  FIT ON $41775 to $89075 @ 0.22        10,406  10,406  0  0  0  0  20,812
+13  FIT ON $89075 to $170050 @ 0.24        19,434  19,434  0  0  0  0  38,868
+14  FIT ON $170050 to $215950 @ 0.32        14,688  14,688  0  0  0  0  29,376
+15  FIT ON $215950 to $539900 @ 0.35        1,090.60  1,090.60  0  0  0  0  2,181.20
+16  FIT ON $539900 to $ @ 0.37        0  0  0  0  0  0  0
+17  TOTAL FIT BEFORE TAX CREDITS (LINES 10 to 15)        50,426.10  50,426.10  0  0  0  0  100,852.20
+18  ESTIMATED EFFECTIVE FIT RATE (LINE 16/LINE 8a)        0.23  0.23  0  0  0  0  0.23
+Note (1)  Total company refers to total regulated operations.
+Note (2)  Blended Cost Study Rate
+Note (3)  Additional shareholders can be added in columns N -BR.
+Note (4)  If total is not 100% and red, check ownership % entries.
+Note (5)  Due to complexity in determining individual shareholder's maximum taxable deduction, this worksheet assumes the full 20% deduction applies. Input may be changed but documention may be required
+IRS  IRS  IRS  BRACKET
+RATE  FROM  TO  CHANGE  Gross Up Tax
+0.10  0  10,275  0  1,027.50  1,027.50  0  0  0  0  2,055
+0.12  10,275  41,775  31,500  3,780  3,780  0  0  0  0  7,560
+0.22  41,775  89,075  47,300  10,406  10,406  0  0  0  0  20,812
+0.24  89,075  170,050  80,975  19,434  19,434  0  0  0  0  19,434
+0.32  170,050  215,950  45,900  14,688  14,688  0  0  0  0  29,376
+0.35  215,950  539,900  323,950  1,090.51  1,090.51  0  0  0  0  2,181.02
+0.37  539,900      0  0  0  0  0  0  0
+Total  50,426.01  50,426.01  0  0  0  0  100,852.02
+GROSS UP Rates
+G/Up @ 1  G/Up @ 1  G/Up @ 0.8  G/Up @ 0.8  G/Up @ 0.8  G/Up @ 0.8
+0.11  0.11  0.09  0.09  0.09  0.09
+0.14  0.14  0.11  0.11  0.11  0.11
+0.28  0.28  0.21  0.21  0.21  0.21
+0.32  0.32  0.24  0.24  0.24  0.24
+0.47  0.47  0.34  0.34  0.34  0.34
+0.54  0.54  0.39  0.39  0.39  0.39
+0.59  0.59  0.42  0.42  0.42  0.42
+max brack tax  max brack tax  max brack tax  max brack tax  max brack tax  max brack tax
+1,027.50  1,027.50  1,027.50  1,027.50  1,027.50  1,027.50
+3,780  3,780  3,780  3,780  3,780  3,780
+10,406  10,406  10,406  10,406  10,406  10,406
+19,434  19,434  19,434  19,434  19,434  19,434
+14,688  14,688  14,688  14,688  14,688  14,688
+113,382.50  113,382.50  113,382.50  113,382.50  113,382.50  113,382.50
+1,027.50  1,027.50  1,027.50  1,027.50  1,027.50  1,027.50
+4,807.50  4,807.50  4,807.50  4,807.50  4,807.50  4,807.50
+15,213.50  15,213.50  15,213.50  15,213.50  15,213.50  15,213.50
+34,647.50  34,647.50  34,647.50  34,647.50  34,647.50  34,647.50
+49,335.50  49,335.50  49,335.50  49,335.50  49,335.50  49,335.50
+162,718  162,718  162,718  162,718  162,718  162,718
+Breakpoints  Breakpoints  Breakpoints  Breakpoints  Breakpoints  Breakpoints
+9,247.50  9,247.50  11,816.25  11,816.25  11,816.25  11,816.25
+27,720.00  27,720.00  35,595  35,595  35,595  35,595
+36,894  36,894  48,719.00  48,719.00  48,719.00  48,719.00
+61,541  61,541  81,784.75  81,784.75  81,784.75  81,784.75
+31,212.00  31,212.00  42,687  42,687  42,687  42,687
+210,567.50  210,567.50  291,555.00  291,555.00  291,555.00  291,555.00
+Gross up  Gross up  Gross up  Gross up  Gross up  Gross up
+Breakpoints  Breakpoints  Breakpoints  Breakpoints  Breakpoints  Breakpoints
+9,247.50  9,247.50  11,816.25  11,816.25  11,816.25  11,816.25
+36,967.50  36,967.50  47,411.25  47,411.25  47,411.25  47,411.25
+73,861.50  73,861.50  96,130.25  96,130.25  96,130.25  96,130.25
+135,402.50  135,402.50  177,915  177,915  177,915  177,915
+166,614.50  166,614.50  220,602  220,602  220,602  220,602
+377,182  377,182  512,157.00  512,157.00  512,157.00  512,157.00
+tax @  tax @  tax @  tax @  tax @  tax @
+Break  Break  Break  Break  Break  Break
+1,027.50  1,027.50  1,027.50  1,027.50  1,027.50  1,027.50
+3,780  3,780  3,780  3,780  3,780  3,780
+10,406  10,406  10,406  10,406  10,406  10,406
+19,434  19,434  19,434  19,434  19,434  19,434
+14,688  14,688  14,688.00  14,688.00  14,688.00  14,688.00
+113,382.50  113,382.50  113,382.50  113,382.50  113,382.50  113,382.50
+total tax  total tax  total tax  total tax  total tax  total tax
+1,027.50  1,027.50  1,027.50  1,027.50  1,027.50  1,027.50
+4,807.50  4,807.50  4,807.50  4,807.50  4,807.50  4,807.50
+15,213.50  15,213.50  15,213.50  15,213.50  15,213.50  15,213.50
+34,647.50  34,647.50  34,647.50  34,647.50  34,647.50  34,647.50
+49,335.50  49,335.50  49,335.50  49,335.50  49,335.50  49,335.50
+162,718  162,718  162,718  162,718  162,718  162,718
+Development of Average FIT Rate
+Days in Period  Total Days  Allocation
+19.  6/30/23 Rate As Calculated above:                    0.23
+20  Number of Days in 6 Months ending 6/30/2023 Per IRS            181  365  0.50    0.11
+21.  6/30/22 FIT Rate Used in the Prior UAF Filing:  (Input)                  0.25
+22.  Number of Days in 6 Months ending 6/30/22 Per IRS            184  365  0.50    0.13
+23.  Weighted Average FIT Rate for YE 6/30/2023            365  365  1    0.24
+
+===== Darien - Tab 2 - Form M - 2023 UAF.pdf =====
+BALANCE SHEET ACCOUNTS                                           DARIEN TELEPHONE COMPANY
+                                                                 (Company)
+FORM M SCHEDULE    B-1                                           Year Ended: June 30, 2023
+Page 1 of 5                                                      (CODE)
+                                                                                           (b)-(d)         (b)-(c)
+ACCOUNT                      ACCOUNT                                   Total              Amount          Amount
+ NO.                                                                  Account            Regulated      NonRegulated
+                                 (a)                                    (b)                  (c)             (d)
+
+                  BALANCE SHEET ACCOUNTS                          $                  $                  $
+          Current Assets
+  1130      Cash                                                        172,260.77         172,260.77           0.00
+  1140      Special Cash Deposits                                             0.00               0.00           0.00
+  1150      Working Cash Advance                                            800.00             800.00           0.00
+  1160      Temporary Investments                                       517,907.12         517,907.12           0.00
+  1180      Telecommunications Accounts Receivable                      790,332.44         790,332.44           0.00
+  1181      Accounts Receivable Allowance - Telecommunications                0.00               0.00           0.00
+  1190      Other Accounts Receivable                                 1,054,051.90       1,054,051.90           0.00
+  1191      Accounts Receivable Allowance - Other                             0.00               0.00           0.00
+  1200      Notes Receivable                                                  0.00               0.00           0.00
+  1201      Notes Receivable Allowance                                        0.00               0.00           0.00
+  1210      Interest & Dividends Receivable                                   0.00               0.00           0.00
+  1220      Inventories                                                 322,495.15         322,495.15           0.00
+  1290      Prepaid Rents                                                     0.00               0.00           0.00
+  1300      Prepaid Taxes                                                     0.00               0.00           0.00
+  1310      Prepaid Insurance                                           150,597.07         150,597.07           0.00
+  1320      Prepaid Directory Expenses                                        0.00               0.00           0.00
+  1330      Other Prepayments                                                 0.00               0.00           0.00
+  1350      Other Current Assets                                              0.00               0.00           0.00
+              TOTAL CURRENT ASSETS                                    3,008,444.45       3,008,444.45           0.00
+          NONCURRENT ASSETS
+  1401      Investments in Affiliated Companies                       1,320,550.71               0.00    1,320,550.71
+  1402      Investments in Nonaffiliated Companies                      228,952.94               0.00      228,952.94
+  1406      Nonregulated Investments                                     11,287.28               0.00       11,287.28
+  1407      Unamortized Debt Issuance Expense                            45,445.89          45,445.89            0.00
+  1408      Sinking Funds                                                     0.00               0.00            0.00
+  1410      Other Noncurrent Assets                                     690,964.16         690,964.16            0.00
+  1437      Deferred Maintenance & Retirements                                0.00               0.00            0.00
+  1438      Deferred Charges                                                  0.00               0.00            0.00
+  1439      Deferred Charges                                                750.00             750.00            0.00
+  1500      Other Jurisdictional Assets - Net                                 0.00               0.00            0.00
+              TOTAL NONCURRENT ASSETS                                 2,297,950.98         737,160.05    1,560,790.93
+
+                                                                                                            Page 7a
+
+BALANCE SHEET ACCOUNTS                                                                                                             DARIEN TELEPHONE COMPANY
+                                                                                                                                   (Company)
+FORM M SCHEDULE       B-1                                                                                                          Year Ended: June 30, 2023
+Page 2 of 5                                                                                                                        (CODE)
+                                                                                                                                                             (f)-(h)          (f)-(g)
+ACCOUNT                        ACCOUNT                          Balance at          Plant             Plant      Transfers &            Balance at          Amount           Amount
+ NO.                                                            07 / 01 / 22        Added            Retired     Adjustments            06 / 30 / 23       Regulated       NonRegulated
+                                    (a)                             (b)              (c)               (d)           (e)                    (f)                (g)              (h)
+            Regulated Plant                                                     $                $               $                  $                  $                   $
+  2001        Telecommunications Plant In Service               47,695,173.35   1,189,538.73     75,239.69                 0.00      48,809,472.39         48,809,472.39            0.00
+  2002        Property Held for Future Telecommunications Use            0.00           0.00          0.00                 0.00               0.00                  0.00            0.00
+  2003        Telecom. Plant Under Construction - Short Term     1,499,769.98           0.00          0.00           (74,370.04)      1,425,399.94          1,342,311.29       83,088.65
+  2004        Telecom. Plant Under Construction - Long Term              0.00           0.00          0.00                 0.00               0.00                  0.00            0.00
+  2005        Telecommunications Plant Adjustment                        0.00           0.00          0.00                 0.00               0.00                  0.00            0.00
+  2006        Nonoperating Plant                                         0.00           0.00          0.00                 0.00               0.00                  0.00            0.00
+  2007        Goodwill                                                   0.00           0.00          0.00                 0.00               0.00                  0.00            0.00
+                TOTAL REGULATED PLANT                           49,194,943.33   1,189,538.73     75,239.69           (74,370.04)    50,234,872.33      50,151,783.68           83,088.65
+
+            Telecommunications Plant in Service
+  2111        Land                                                 498,849.93             0.00        0.00                 0.00           498,849.93          498,849.93            0.00
+  2112        Motor Vehicles                                     1,118,310.00       107,376.37   65,331.26                 0.00         1,160,355.11        1,160,355.11            0.00
+  2113        Aircraft                                                   0.00             0.00        0.00                 0.00                 0.00                0.00            0.00
+  2114        Special Purpose Vehicles                             590,768.41        15,297.09        0.00                 0.00           606,065.50          606,065.50            0.00
+  2115        Garage Work Equipment                                 24,664.08             0.00        0.00                 0.00            24,664.08           24,664.08            0.00
+  2116        Other Work Equipment                                 142,030.77             0.00        0.00                 0.00           142,030.77          142,030.77            0.00
+  2121        Buildings                                          2,383,081.07         8,261.76    5,700.00                 0.00         2,385,642.83        2,385,642.83            0.00
+  2122 .1     Furniture                                            205,841.78        70,161.81        0.00                 0.00           276,003.59          276,003.59            0.00
+  2122 .2     Office Equipment                                      49,126.96             0.00        0.00                 0.00            49,126.96           49,126.96            0.00
+  2123 .1     Office Support Equipment                                   0.00             0.00        0.00                 0.00                 0.00                0.00            0.00
+  2123 .2     Company Communications Equipment                           0.00             0.00        0.00                 0.00                 0.00                0.00            0.00
+  2124        General Purpose Computers                            405,070.20       356,953.21        0.00                 0.00           762,023.41          762,023.41            0.00
+
+
+                Total Land and Support Assets                    5,417,743.20       558,050.24   71,031.26                 0.00         5,904,762.18        5,904,762.18            0.00
+
+            Central Office Switching :
+  2211        Analog Electronic Switching                                0.00             0.00            0.00             0.00                 0.00                0.00            0.00
+  2212        Digital Electronic Switching                       2,345,369.03             0.00            0.00             0.00         2,345,369.03        2,345,369.03            0.00
+  2215        Electromechanical Switching                                0.00             0.00            0.00             0.00                 0.00                0.00            0.00
+  2215 .3     Other Electro-Mechanical Switching                         0.00                0            0.00             0.00                 0.00                0.00            0.00
+  2220        Operator Systems                                           0.00             0.00            0.00             0.00                 0.00                0.00            0.00
+                Total Central Office Switching                   2,345,369.03             0.00            0.00             0.00         2,345,369.03        2,345,369.03            0.00
+
+                                                                                                                                                                               Page 7b
+
+BALANCE SHEET ACCOUNTS                                                                                                                  DARIEN TELEPHONE COMPANY
+                                                                                                                                        (Company)
+FORM M SCHEDULE        B-1                                                                                                              Year Ended: June 30, 2023
+Page 3 of 5                                                                                                                             (CODE)
+                                                                                                                                                                   (f)-(h)          (f)-(g)
+ACCOUNT                          ACCOUNT                                Balance at          Plant             Plant      Transfers &         Balance at           Amount           Amount
+ NO.                                                                    07 / 01 / 22        Added            Retired     Adjustments         06 / 30 / 23        Regulated       NonRegulated
+                                      (a)                                   (b)              (c)               (d)           (e)                 (f)                 (g)              (h)
+            Regulated Plant                                         $                   $                $               $               $                   $                   $
+            Central Office - Transmission
+  2231        Radio Systems                                                206,931.25        33,554.23            0.00           0.00          240,485.48           240,485.48           0.00
+  2231 .1     Satellite and Earth Station Facilities                             0.00             0.00            0.00           0.00                0.00                 0.00           0.00
+  2231 .2     Other Radio Facilities                                             0.00             0.00            0.00           0.00                0.00                 0.00           0.00
+  2232        Circuit Equipment                                          6,960,701.36       381,903.48            0.00           0.00        7,342,604.84         7,342,604.84           0.00
+                 Total Central Office - Transmission                     7,167,632.61       415,457.71            0.00           0.00        7,583,090.32         7,583,090.32           0.00
+
+            Information Origination / Termination
+  2311         Station Apparatus                                                 0.00             0.00            0.00           0.00                 0.00                0.00           0.00
+  2321         Customer Premises Wiring                                          0.00             0.00            0.00           0.00                 0.00                0.00           0.00
+  2341         Large Private Branch Exchange                                     0.00             0.00            0.00           0.00                 0.00                0.00           0.00
+  2351         Public Telephone Terminal Equipment                               0.00             0.00            0.00           0.00                 0.00                0.00           0.00
+  2362         Other Terminal Equipment                                      2,000.00             0.00            0.00           0.00             2,000.00            2,000.00           0.00
+                 Total Information Origination / Termination Asse            2,000.00             0.00            0.00           0.00             2,000.00            2,000.00           0.00
+
+            Cable and Wire Facilities Assets
+  2411        Poles                                                              0.00             0.00           0.00            0.00              0.00                   0.00           0.00
+  2421        Aerial Cable                                                       0.00             0.00           0.00            0.00              0.00                   0.00           0.00
+  2422        Underground Cable                                             17,251.65             0.00           0.00            0.00         17,251.65              17,251.65           0.00
+  2423        Buried Cable                                              32,247,830.94       216,030.78       4,208.43            0.00     32,459,653.29          32,459,653.29           0.00
+  2424        Submarine Cable                                                    0.00             0.00           0.00            0.00              0.00                   0.00           0.00
+  2425        Deep Sea Cable                                                     0.00             0.00           0.00            0.00              0.00                   0.00           0.00
+  2426        Intrabuilding Network Cable                                        0.00             0.00           0.00            0.00              0.00                   0.00           0.00
+  2431        Aerial Wire                                                      641.86             0.00           0.00            0.00            641.86                 641.86           0.00
+  2441        Conduit Systems                                              268,076.59             0.00           0.00            0.00        268,076.59             268,076.59           0.00
+                 Total Cable and Wire Facilities Assets                 32,533,801.04       216,030.78       4,208.43            0.00     32,745,623.39          32,745,623.39           0.00
+
+            Amortizable Assets
+  2681       Capital Leases                                                      0.00             0.00            0.00           0.00                0.00                0.00            0.00
+  2682       Leasehold Improvements                                              0.00             0.00            0.00           0.00                0.00                0.00            0.00
+  2690       Intangibles                                                   228,627.47             0.00            0.00           0.00          228,627.47          228,627.47            0.00
+                 Total Amortizable Assets                                  228,627.47             0.00            0.00           0.00          228,627.47          228,627.47            0.00
+                 Total Telecommunications Plant in Service              47,695,173.35   1,189,538.73     75,239.69               0.00     48,809,472.39          48,809,472.39           0.00
+
+                                                                                                                                                                                     Page 7c
+
+BALANCE SHEET ACCOUNTS                                                         DARIEN TELEPHONE COMPANY
+                                                                               (Company)
+FORM M SCHEDULE     B-1                                                        Year Ended: June 30, 2023
+Page 4 of 5                                                                    (CODE)
+                                                                                                         (b)-(d)           (b)-(c)
+ACCOUNT                         ACCOUNT                                              Total              Amount            Amount
+ NO.                                                                                Account            Regulated       NonRegulated
+                              (a)                                                     (b)                  (c)               (d)
+          Depreciation and Amortization                                         $                  $                    $
+  3100      Acumulated Depreciation                                              42,584,456.69         42,584,456.69           0.00
+  3200      Acumulated Depreciation - Held for Future Telecommunications Use              0.00                  0.00           0.00
+  3300      Acumulated Depreciation - Nonoperating                                        0.00                  0.00           0.00
+  3410      Acumulated Amortization - Capitalized Leases                                  0.00                  0.00           0.00
+  3420      Acumulated Amortization - Leasehold Improvements                              0.00                  0.00           0.00
+  3500      Acumulated Amortization - Intangible                                    228,627.47            228,627.47           0.00
+  3600      Acumulated Amortization - Other                                               0.00                  0.00           0.00
+              Total Depreciation and Amortization                                42,813,084.16         42,813,084.16           0.00
+              Net Plant                                                           7,421,788.17          7,338,699.52      83,088.65
+             Total Assets                                                        12,728,183.60         11,084,304.02    1,643,879.58
+
+          Current Liabilities
+  4010      Accounts Payable                                                         537,628.69          537,628.69            0.00
+  4020      Notes Payable                                                                  0.00               0.00             0.00
+  4030      Advanced Billing and Payments                                            199,479.61          199,479.61            0.00
+  4040      Customers' Deposits                                                            0.00                0.00            0.00
+  4050      Current maturities - Long Term                                            81,376.24           81,376.24            0.00
+  4060      Current Maturities - Capital Leases                                            0.00                0.00            0.00
+  4070      Income Taxes - Accrued                                                         0.00                0.00            0.00
+  4080      Other Taxes - Accrued                                                     60,601.68           60,601.68            0.00
+  4100      Net Current Deferred Operating Income Taxes                                    0.00                0.00            0.00
+  4110      Net Current Deferred Nonoperating Income Taxes                                 0.00                0.00            0.00
+  4120      Other Accrued Liabilities                                                -50,750.29          -50,750.29            0.00
+  4130      Other Current Liabilities                                                  4,825.91            4,825.91            0.00
+               Total Current Liabilities                                             833,161.84          833,161.84            0.00
+          Long-Term Debt
+  4210      Funded debt                                                             2,990,527.76
+  4220      Premium on Long-Term Debt                                                       0.00
+  4230      Discount on Long-Term Debt                                                      0.00
+  4240      Reacquired Debt                                                                 0.00
+  4250      Obligations Under Capital Leases                                                0.00
+  4260      Advances from Affiliated Companies                                              0.00
+  4270      Other Long-Term Debt                                                            0.00
+              Total Long-Term Debt                                                  2,990,527.76
+
+                                                                                                                           Page 7d
+
+BALANCE SHEET ACCOUNTS                                                    DARIEN TELEPHONE COMPANY
+                                                                          (Company)
+FORM M SCHEDULE     B-1                                                   Year Ended: June 30, 2023
+Page 5 of 5                                                               (CODE)
+                                                                                                     (b)-(d)         (b)-(c)
+ACCOUNT                        ACCOUNT                                          Total               Amount          Amount
+ NO.                                                                           Account             Regulated      NonRegulated
+                                   (a)                                           (b)                   (c)             (d)
+
+          Other Liabilities and Deferred Credits                           $                   $                  $
+
+  4310      Other Long-Term Liabilities                                            82,297.05          82,297.05           0.00
+  4320      Unamortized Operating Investment Tax Credits - Net                          0.00               0.00           0.00
+  4330      Unamortized Nonoperating Investment Tax Credits - Net                       0.00               0.00           0.00
+  4340      Net Noncurrent Deferred Operating Income Taxes                              0.00               0.00           0.00
+  4341      Net Deferred Nonoperating Income Tax                                        0.00               0.00           0.00
+  4350      Net Noncurrent Deferred Nonoperating Income Taxes                           0.00               0.00           0.00
+  4360      Other Deferred Credits                                                 77,905.93          77,905.93           0.00
+  4370      Other Jurisdictional Liabilities and Deferred Credits - Net                 0.00               0.00           0.00
+
+              Total Other Liabilities and Deferred Credits - Net                160,202.98           160,202.98           0.00
+
+          Stockholders' Equity
+
+  4510      Capital Stock                                                       18,700.00
+  4520      Additional Paid - In Capital                                             0.00
+  4530      Treasury Stock                                                  -3,309,000.00
+  4540      Other Capital                                                            0.00
+  4550      Retained Earnings                                               12,034,591.02
+
+              Total Stockholders' Equity                                       8,744,291.02
+
+             Total Liabilities and Stockholders' Equity                     12,728,183.60
+                                                                                     0.00
+
+
+            Retained Earnings ( Beginning of The Year )                     12,734,465.87
+
+            Net Income                                                          -351,274.85
+            Dividends Declared ( Debit )                                         348,600.00
+            Miscellaneous ( Debits )
+            Miscellaneous Credits                                                       0.00
+            Retained Earnings ( End of The Year )                           12,034,591.02
+
+INCOME STATEMENT ACCOUNTS                              DARIEN TELEPHONE COMPANY
+                                                       (Company)
+FORM M SCHEDULE   I-1                                  Year Ended: June 30, 2023
+                                                       (CODE)
+
+
+                  This page is no longer being used.
+
+
+                                                                                   Page 33 i
+
+INCOME STATEMENT ACCOUNTS                                                DARIEN TELEPHONE COMPANY
+                                                                         (Company)
+FORM M SCHEDULE    I-1                                                   Year Ended: June 30, 2023
+Page 1 of 8                                                              (CODE)
+                                                                                           ( b )-( d )   ( b )-( c )
+ACCOUNT                          ACCOUNT                                      Total         Amount        Amount
+  NO.                                                                       Account        Regulated   Non-Regulated
+                                     (a)                                       (b)            (c)           (d)
+          INCOME STATEMENT ACCOUNTS                                       $                  $                  $
+          Local Network Services Revenues
+ 5001       Basic Area Revenue                                           $2,911,680.12       $2,894,765.80           $16,914.32
+ 5002       Optional Extended Area Revenue                                         0.00               0.00                 0.00
+ 5003       Cellular Mobile Service Revenue                                        0.00               0.00                 0.00
+ 5004       Other Mobile Service Revenue                                           0.00               0.00                 0.00
+ 5000         Total Basic Local Service Revenue                           $2,911,680.12      $2,894,765.80           $16,914.32
+ 5010       Public Telephone Revenue                                                $0.00              $0.00              $0.00
+ 5040       Local Private Line Revenue                                           5,160.00           5,160.00               0.00
+ 5050       Customer Premises Revenue                                          112,121.00               0.00         112,121.00
+ 5060       Other Local Exchange Revenue                                             0.00               0.00               0.00
+ 5069       Other Local Exchange Revenue Settlements                                 0.00               0.00               0.00
+             Total Local Network Services Revenues                        $3,028,961.12      $2,899,925.80          $129,035.32
+
+          Network Access Services Revenues
+ 5081       End User Revenue                                                  $311,116.90        $311,116.90             $0.00
+ 5082       Switched Access Revenue                                           4,033,331.60       4,033,331.60             0.00
+ 5083       Special Access Revenue                                            1,055,018.98       1,055,018.98             0.00
+ 5084       State Access Revenue                                                 25,582.90          25,582.90             0.00
+ 5080        Total Network Access Revenue                                 $5,425,050.38      $5,425,050.38               $0.00
+
+          Long Distance Network Services Revenues
+ 5100       Long Distance Message Revenue                                           $0.00              $0.00             $0.00
+ 5111       Long Distance Inward-Only Revenue                                       $0.00              $0.00             $0.00
+ 5112       Long Distance Outward-Only Revenue                                       0.00               0.00              0.00
+ 5110         Total Unidirectional Long Distance Revenue                            $0.00              $0.00             $0.00
+ 5121       Subvoice Grade Long Distance Private Network Revenue                    $0.00              $0.00             $0.00
+ 5122       Voice Grade Long Distance Private Network Revenue                        0.00               0.00              0.00
+ 5123       Audio Program Grade Long Distance Private Network Revenue                0.00               0.00              0.00
+ 5124       Video Program Grade Long Distance Private Network Revenue                0.00               0.00              0.00
+ 5125       Digital Transmission Long Distance Private Network Revenue               0.00               0.00              0.00
+ 5126       Long Distance Private Network Switching Revenue                          0.00               0.00              0.00
+
+                                                                                                                    Page 33 a
+
+INCOME STATEMENT ACCOUNTS                                             DARIEN TELEPHONE COMPANY
+                                                                      (Company)
+FORM M SCHEDULE     I-1                                               Year Ended: June 30, 2023
+Page 2 of 8                                                           (CODE)
+                                                                                        ( b )-( d )   ( b )-( c )
+ACCOUNT                            ACCOUNT                                 Total         Amount        Amount
+  NO.                                                                    Account        Regulated   Non-Regulated
+                                      (a)                                   (b)            (c)           (d)
+          Long Distance Network Services Revenues (Continued)          $                 $                 $
+ 5128       Other Long Distance Private Network Revenue                           0.00              0.00              0.00
+ 5129       Other Long Distance Private Network Revenue Settlements               0.00              0.00              0.00
+ 5120         Total Long Distance Private Network Revenue                       $0.00             $0.00             $0.00
+ 5160       Other Long Distance Revenue                                         $0.00             $0.00             $0.00
+ 5169       Other Long Distance Revenue Settlements                              0.00              0.00              0.00
+              Total Long Distance Network Services Revenues                     $0.00             $0.00             $0.00
+
+
+          Miscellaneous Revenues
+ 5230       Directory Revenue                                               $51,136.16        $51,136.16            $0.00
+ 5240       Rent Revenue                                                     29,375.50         29,375.50             0.00
+ 5250       Corporate Operations Revenue                                          0.00              0.00             0.00
+
+ 5261       Special Billing Arrangement Revenue                                   0.00              0.00              0.00
+ 5262       Customer Operations Revenue                                           0.00              0.00              0.00
+ 5263       Plant Operations Revenue                                              0.00              0.00              0.00
+ 5264       Other Incidental Regulated Revenue                               32,581.37         32,581.37              0.00
+ 5269       Other Revenue Settlements                                             0.00              0.00              0.00
+ 5260         Total Miscellaneous Revenue                                  $113,093.03       $113,093.03            $0.00
+ 5270       Carrier Billing and Collection Revenue                          $27,890.63        $27,890.63             $0.00
+ 5280       Nonregulated Operating Revenue                                  140,899.54              0.00        140,899.54
+              Total Miscellaneous Revenues                                 $281,883.20       $140,983.66       $140,899.54
+
+
+          Uncollectible Revenues
+ 5301       Uncollectible Revenue - Telecommunications                       $8,471.81         $8,471.81            $0.00
+ 5302       Uncollectible Revenue - Other                                         0.00              0.00             0.00
+ 5300         Total Uncollectible Revenue                                    $8,471.81         $8,471.81            $0.00
+
+
+              Total Operating Revenues                                 $8,744,366.51     $8,474,431.65         $269,934.86
+
+                                                                                                               Page 33 b
+
+INCOME STATEMENT ACCOUNTS                                                                                                DARIEN TELEPHONE COMPANY
+                                                                                                                         (Company)
+FORM M SCHEDULE    I-1                                                                                                   Year Ended: June 30, 2023
+Page 3 of 8                                                                                                              (CODE)
+                                                                                                                                            ( f )-( h )   ( f )-( g )
+ACCOUNT                   ACCOUNT                        Salaries                                             Other                         Amount         Amount
+  NO.                                                  and Wages            Benefits         Rents          Expenses          Total        Regulated    Non-Regulated
+                               (a)                        (b)                (c)              (d)             (e)              (f)             (g)           (h)
+          Plant Specific Operations Expense            $                $                $              $                 $                 $                 $
+ 6112       Motor Vehicle Expense                           $1,169.15          $400.51          $0.00       $31,004.74         $32,574.40        $32,574.40           $0.00
+            Clearance                                            0.00             0.00           0.00             0.00               0.00              0.00            0.00
+              Net Balance                                   $1,169.15          $400.51          $0.00       $31,004.74         $32,574.40        $32,574.40           $0.00
+ 6113       Aircraft Expense                                   $0.00             $0.00          $0.00            $0.00             $0.00             $0.00            $0.00
+            Clearance                                           0.00              0.00           0.00             0.00              0.00              0.00             0.00
+               Net Balance                                     $0.00             $0.00          $0.00            $0.00             $0.00             $0.00            $0.00
+ 6114       Special Purpose Vehicle Expense                    $0.00             $0.00          $0.00            $0.00             $0.00             $0.00            $0.00
+            Clearance                                           0.00              0.00           0.00             0.00              0.00              0.00             0.00
+              Net Balance                                      $0.00             $0.00          $0.00            $0.00             $0.00             $0.00            $0.00
+ 6115       Garage Work Equipment Expense                      $0.00             $0.00          $0.00            $0.00             $0.00             $0.00            $0.00
+ 6116       Other Work Equipment Expense                       $0.00             $0.00          $0.00            $0.00             $0.00             $0.00            $0.00
+            Clearance                                           0.00              0.00           0.00             0.00              0.00              0.00             0.00
+              Net Balance                                      $0.00             $0.00          $0.00            $0.00             $0.00             $0.00            $0.00
+ 6110         Total Network Support Expense                 $1,169.15          $400.51          $0.00       $31,004.74         $32,574.40        $32,574.40           $0.00
+
+ 6121       Land and Building Expenses                     $37,166.09        $8,333.81          $0.00   $399,265.50           $444,765.40       $444,765.40            $0.00
+ 6122       Furniture and Artwork Expenses                       0.00             0.00           0.00          0.00                 $0.00             $0.00             0.00
+ 6123       Office Equipment Expense                             0.00             0.00           0.00     41,221.01            $41,221.01        $41,221.01             0.00
+ 6124       General Purpose Computers Expense              409,731.83        85,697.96           0.00    444,806.57           $940,236.36       $938,736.36         1,500.00
+ 6120         Total General Support Expenses           $446,897.92          $94,031.77          $0.00   $885,293.08       $1,426,222.77     $1,424,722.77          $1,500.00
+
+ 6211       Analog Electronic Expense                           $0.00             0.00          $0.00             0.00              $0.00             $0.00           $0.00
+ 6212       Digital Electronic Expense                       7,991.12         1,459.83           0.00       124,301.41        $133,752.36        133,752.36            0.00
+ 6215       Electro-mechanical Expense                           0.00             0.00           0.00             0.00              $0.00              0.00            0.00
+ 6210         Total Central Office Switching Expense        $7,991.12        $1,459.83          $0.00   $124,301.41           $133,752.36       $133,752.36           $0.00
+
+ 6220       Operators System Expense                           $0.00             $0.00          $0.00            $0.00             $0.00             $0.00            $0.00
+
+ 6231       Radio Systems Expense                              271.38            86.68           0.00           910.23          $1,268.29          1,268.29             0.00
+ 6232       Circuit Equipment Expense                      162,555.02        35,523.88           0.00       215,005.91        $413,084.81        413,084.81             0.00
+ 6230         Total Central Office Transmission Expense $162,826.40         $35,610.56          $0.00   $215,916.14           $414,353.10       $414,353.10           $0.00
+
+                                                                                                                                                                  Page 33 c
+
+INCOME STATEMENT ACCOUNTS                                                                                            DARIEN TELEPHONE COMPANY
+                                                                                                                     (Company)
+FORM M SCHEDULE    I-1                                                                                               Year Ended: June 30, 2023
+Page 4 of 8                                                                                                          (CODE)
+                                                                                                                                        ( f )-( h )   ( f )-( g )
+ACCOUNT                   ACCOUNT                          Salaries                                       Other                         Amount         Amount
+  NO.                                                    and Wages     Benefits          Rents          Expenses          Total        Regulated    Non-Regulated
+                              (a)                           (b)         (c)               (d)             (e)              (f)             (g)           (h)
+          Plant Specific Operations Expense (Cont.) $            $                   $              $                 $                  $                  $
+ 6311       Station Apparatus Expense                       0.00             $0.00          $0.00            $0.00              $0.00              $0.00              $0.00
+ 6341       Large Private Branch Exchange Expense           0.00              0.00           0.00             0.00               0.00               0.00               0.00
+ 6351       Public Telephone Terminal Equipment Expen       0.00              0.00           0.00           721.28             721.28               0.00             721.28
+ 6362       Other Terminal Equipment Expense          132,807.09         41,445.23           0.00       162,797.31         337,049.63               0.00         337,049.63
+ 6310         Total Information Orig./Term. Expense      $132,807.09    $41,445.23          $0.00   $163,518.59           $337,770.91              $0.00        $337,770.91
+ 6411       Poles Expense                                      $0.00         $0.00          $0.00            $0.00               $0.00              $0.00            $0.00
+ 6421       Aerial Cable Expense                                0.00          0.00           0.00             0.00                0.00               0.00             0.00
+ 6422       Underground Cable Expense                           0.00          0.00           0.00             0.00                0.00               0.00             0.00
+ 6423       Buried Cable Expense                          851,097.60    248,156.17           0.00       504,084.21        1,603,337.98       1,603,337.98             0.00
+ 6424       Submarine Cable Expense                             0.00          0.00           0.00             0.00                0.00               0.00             0.00
+ 6425       Deep Sea Cable Expense                              0.00          0.00           0.00             0.00                0.00               0.00             0.00
+ 6426       Intrabuilding Network Cable Expense                 0.00          0.00           0.00             0.00                0.00               0.00             0.00
+ 6431       Aerial Wire                                         0.00          0.00           0.00             0.00                0.00               0.00             0.00
+ 6441       Conduit Systems Expense                             0.00          0.00           0.00             0.00                0.00               0.00             0.00
+ 6410        Total Cable and Wire Facilities Expense     $851,097.60   $248,156.17          $0.00   $504,084.21       $1,603,337.98      $1,603,337.98               $0.00
+            Total Plant Specific Operations Expense $1,602,789.28      $421,104.07          $0.00 $1,924,118.17       $3,948,011.52      $3,608,740.61          $339,270.91
+          Plant Nonspecific Operations Expense
+ 6511       Prop. Held for Future Telecom. Use Expense         $0.00        $0.00                            $0.00              $0.00              $0.00             $0.00
+ 6512       Provisioning Expense                               $0.00        $0.00                            $0.00              $0.00              $0.00             $0.00
+            Clearance                                           0.00         0.00                             0.00               0.00               0.00              0.00
+              Net Balance                                      $0.00        $0.00                            $0.00              $0.00              $0.00             $0.00
+ 6510         Total Other Prop. Plant & Equip. Expense         $0.00        $0.00                            $0.00              $0.00              $0.00             $0.00
+ 6531       Power Expense                                      $0.00         $0.00                  $110,060.81           $110,060.81        $110,060.81             $0.00
+ 6532       Network Administration Expense                110,524.08     31,395.89           0.00     16,248.20           $161,630.26         161,630.26              0.00
+ 6533       Testing Expense                                     0.00          0.00                         0.00                 $0.00               0.00              0.00
+ 6534       Plant Operations Administration Expense      $193,066.80    $38,432.85                      $19,310.77        $250,810.42        $250,810.42             $0.00
+            Clearance                                           0.00          0.00                            0.00               0.00               0.00              0.00
+              Net Balance                                $193,066.80    $38,432.85                      $19,310.77        $250,810.42        $250,810.42             $0.00
+ 6535       Engineering Expense                           $71,738.23    $13,906.16                      $27,076.26        $112,720.65        $112,720.65             $0.00
+            Clearance                                           0.00          0.00                            0.00               0.00               0.00              0.00
+              Net Balance                                 $71,738.23    $13,906.16                      $27,076.26        $112,720.65        $112,720.65             $0.00
+ 6530         Total Network Operations Expense           $375,329.11    $83,734.90          $0.00   $172,696.04           $635,222.14        $635,222.14             $0.00
+
+                                                                                                                                                                Page 33 d
+
+INCOME STATEMENT ACCOUNTS                                                                                               DARIEN TELEPHONE COMPANY
+                                                                                                                        (Company)
+FORM M SCHEDULE     I-1                                                                                                 Year Ended: June 30, 2023
+Page 5 of 8                                                                                                             (CODE)
+                                                                                                                                           ( f )-( h )   ( f )-( g )
+ACCOUNT                     ACCOUNT                          Salaries                                       Other                          Amount         Amount
+                      NO.                                  and Wages         Benefits         Rents       Expenses           Total        Regulated    Non-Regulated
+                                (a)                           (b)             (c)              (d)          (e)               (f)             (g)           (h)
+          Plant Nonspecific Operations Exp. (Cont.) $                    $                $              $            $             $             $
+ 6540       Access Expense                                       $0.00            $0.00                   $123,325.99   $123,325.99   $123,325.99              $0.00
+ 6561       Depreciation Exp. - Tel. Plant in Service                                                                    $1,885,052.62   $1,885,052.62         $0.00
+ 6562       Deprec. Exp.-Prop. Held for Future Tel. Use                                                                           0.00            0.00          0.00
+ 6563       Amortization Expense - Tangible                                                                                       0.00            0.00          0.00
+ 6564       Amortization Expense - Intangible                                                                                     0.00            0.00          0.00
+ 6565       Amortization Expense - Other                                                                                          0.00            0.00          0.00
+ 6560       Total Depreciation and Amortization Expenses                                                                 $1,885,052.62   $1,885,052.62         $0.00
+
+              Total Plant Nonspecific
+                 Operations Expense                        $375,329.11       $83,734.90          $0.00   $296,022.03     $2,643,600.75   $2,643,600.75         $0.00
+
+
+          Customer Operations Expense
+ 6611       Product Management                              $52,182.12       $10,513.80                      $645.85        $63,341.77     $63,341.77          $0.00
+ 6612       Sales                                                 0.00             0.00                        -25.00           -25.00          $0.00         -25.00
+ 6613       Product Advertising                                   0.00            10.57                      2,553.76         2,564.33           0.00       2,564.33
+ 6610         Total Marketing                               $52,182.12       $10,524.37                     $3,174.61       $65,881.10     $63,341.77      $2,539.33
+
+ 6621       Call Completion Services                             $0.00            $0.00                         $0.00            $0.00           0.00          $0.00
+ 6622       Number Services                                   7,871.64         1,664.51                     22,789.50        32,325.65      32,325.65           0.00
+ 6623       Customer Services                               278,078.54        79,722.33                     55,563.40       413,364.27     413,364.27           0.00
+ 6627       Customer Services - Rev. Acctg.                 542,277.08        80,628.12                     71,813.78       694,718.98     694,718.98           0.00
+                                                                  0.00             0.00                          0.00             0.00           0.00           0.00
+ 6620         Total Services                               $828,227.26   $162,014.96                     $150,166.68     $1,140,408.90   $1,140,408.90         $0.00
+
+             Total Customer Operations Expense             $880,409.38   $172,539.33             $0.00   $153,341.29     $1,206,290.00   $1,203,750.67     $2,539.33
+
+
+          Corporate Operations Expense
+ 6711       Executive                                      $486,317.59   $130,549.77                       $30,494.43      $647,361.79    $647,361.79          $0.00
+ 6712       Planning                                              0.00          0.00                             0.00             0.00           0.00           0.00
+ 6710         Total Executive and Planning                 $486,317.59   $130,549.77                       $30,494.43      $647,361.79    $647,361.79          $0.00
+
+                                                                                                                                                          Page 33 e
+
+INCOME STATEMENT ACCOUNTS                                                                                                 DARIEN TELEPHONE COMPANY
+                                                                                                                          (Company)
+FORM M SCHEDULE     I-1                                                                                                   Year Ended: June 30, 2023
+Page 6 of 8                                                                                                               (CODE)
+                                                                                                                                             ( f )-( h )   ( f )-( g )
+ACCOUNT                     ACCOUNT                          Salaries                                          Other                         Amount         Amount
+                      NO.                                  and Wages           Benefits       Rents          Expenses          Total        Regulated    Non-Regulated
+                              (a)                             (b)               (c)            (d)             (e)              (f)             (g)           (h)
+                                                           $               $              $              $                 $              $              $
+          Corporate Operations Expense (Continued)
+ 6721       Accounting and Finance                 $767,210.26             $105,655.54                   $412,401.95       $1,285,267.75   $1,285,267.75         $0.00
+ 6722       External Relations                        7,738.66                1,732.58                      1,157.12           10,628.36       10,628.36          0.00
+ 6723       Human Resources                             564.05                  114.07                      1,538.48            2,216.60        2,216.60          0.00
+ 6724       Information Management                        0.00                    0.00                          0.00                0.00            0.00          0.00
+ 6725       Legal                                         0.00                    0.00                     20,568.61           20,568.61       20,568.61          0.00
+ 6726       Procurement                                   0.00                    0.00                          0.00                0.00            0.00          0.00
+ 6727       Research and Development                      0.00                    0.00                          0.00                0.00            0.00          0.00
+ 6728       Other General and Administrative              0.00                    0.00                    211,330.48          211,330.48      192,922.48     18,408.00
+ 6720         Total General and Administrative              $775,512.97    $107,502.19           $0.00   $646,996.64       $1,530,011.80   $1,511,603.80    $18,408.00
+
+ 6790       Provision for Uncollectible Notes Receivable                                                          $0.00            $0.00          $0.00          $0.00
+
+             Total Corporate Operations Expense            $1,261,830.56   $238,051.96           $0.00   $677,491.07       $2,177,373.59   $2,158,965.59    $18,408.00
+
+
+             Total Operating Expenses                      $4,120,358.33   $915,430.26           $0.00 $3,050,972.56       $9,975,275.86   $9,615,057.62   $360,218.24
+
+
+             Net Operating Revenues                                                                                       -$1,230,909.35 -$1,140,625.97    -$90,283.38
+
+
+                                                                                                                                                            Page 33 f
+
+INCOME STATEMENT ACCOUNTS                                              DARIEN TELEPHONE COMPANY
+                                                                       (Company)
+FORM M SCHEDULE     I-1                                                Year Ended: June 30, 2023
+Page 7 of 8                                                            (CODE)
+                                                                                         ( b )-( d )   ( b )-( c )
+ACCOUNT                             ACCOUNT                                 Total         Amount        Amount
+                              N0.                                         Account        Regulated   Non-Regulated
+                                      (a)                                    (b)            (c)           (d)
+          Other Operating Income and Expense                            $                 $                  $
+ 7110       Income from Custom Work                                              $0.00              $0.00             $0.00
+ 7130       Return from nonregulated use of Regulated Facilities                  0.00               0.00              0.00
+ 7140       Gains and Losses from Foreign Exchange                                0.00               0.00              0.00
+ 7150       Gains and Losses from Disposition of Land and Artwork                 0.00               0.00              0.00
+ 7160       Other Operating Gains and (Losses)                                    0.00               0.00              0.00
+ 7100         Other Operating Income and Expenses - Net                          $0.00              $0.00             $0.00
+
+          Operating Taxes
+ 7210       Operating Investment Tax Credits                                      $0.00             $0.00             $0.00
+ 7220       Operating Federal Income Taxes                                         0.00              0.00              0.00
+ 7230       Operating State and Local Income Taxes                                 0.00              0.00              0.00
+ 7240       Operating Other Taxes                                            136,765.49        136,765.49              0.00
+ 7250       Provision for Deferred Operating Taxes - Net                           0.00              0.00              0.00
+ 7200         Total Operating Taxes                                         $136,765.49       $136,765.49             $0.00
+
+                                                                       -$1,367,674.84 -$1,277,391.46             -$90,283.38
+
+          NonOperating Income And Expenses
+ 7310       Dividend Income                                                 $4,708.51           $4,708.51           $0.00
+ 7320       Interest Income                                                 32,882.09           32,882.09            0.00
+ 7330       Income from Sinking and Other Funds                                  0.00                0.00            0.00
+ 7340       Allowance for Funds Used During Construction                    27,369.37           27,369.37            0.00
+ 7350       Gains or Losses from the Disposition of Certain Property             0.00                0.00            0.00
+ 7360       Other Nonoperating Income                                    1,332,069.95                0.00    1,332,069.95
+ 7370       Special Charges                                               (246,549.16)        (246,549.16)           0.00
+ 7300         Total NonOperating Income and Expenses - Net             $1,150,480.76      ($181,589.19) $1,332,069.95
+
+          NonOperating Taxes
+ 7410       Nonoperating Investment Tax Credits - Net                            $0.00              $0.00             $0.00
+ 7420       Nonoperating Federal Income Taxes                                     0.00               0.00              0.00
+ 7430       Nonoperating State and Local Income Taxes                             0.00               0.00              0.00
+ 7440       Nonoperating Other Taxes                                              0.00               0.00              0.00
+ 7450       Provision for Deferred Nonoperating Income Taxes - Net                0.00               0.00              0.00
+ 7400         Total NonOperating Taxes                                           $0.00              $0.00             $0.00
+
+                                                                                                                 Page 33 g
+
+INCOME STATEMENT ACCOUNTS                                                              DARIEN TELEPHONE COMPANY
+                                                                                       (Company)
+FORM M SCHEDULE        I-1                                                             Year Ended: June 30, 2023
+Page 8 of 8                                                                            (CODE)
+                                                                                                         ( b )-( d )   ( b )-( c )
+ACCOUNT                                ACCOUNT                                              Total         Amount        Amount
+                                 N0.                                                      Account        Regulated   Non-Regulated
+                                         (a)                                                 (b)            (c)           (d)
+             Interest and Related Items                                                 $                 $                 $
+ 7510           Interest on Funded Debt                                                       $6,009.83         $6,009.83           $0.00
+ 7520           Interest Expense - Capital Leases                                                  0.00              0.00            0.00
+ 7530           Amortization of Debt Issuance Expense                                          5,456.84          5,456.84            0.00
+ 7540           Other Interest Deductions                                                    122,614.10        122,614.10            0.00
+ 7500            Total Interest and Related Items                                           $134,080.77       $134,080.77           $0.00
+
+             Extraordinary Items
+ 7610          Extraordinary Income Credits                                                      $0.00             $0.00            $0.00
+ 7620          Extraordinary Income Charges                                                        0.00              0.00            0.00
+ 7630          Current Income Tax Effect of Extraordinary Items - Net                              0.00              0.00            0.00
+ 7640          Provision for Deferred Income Tax Effect of Extraordinary Items - Net               0.00              0.00            0.00
+ 7600            Total Extraordinary Items                                                       $0.00             $0.00            $0.00
+
+             Jurisdictional Differences and NonRegulated Income
+ 7910          Income Effect of Jurisdictional Ratemaking Differences - Net                      $0.00             $0.00            $0.00
+ 7990          Nonregulated Net Income                                                            0.00              0.00             0.00
+
+
+                 Net Income                                                             ($351,274.85) ($1,593,061.42) $1,241,786.57
+
+
+          Other Information Requested:
+
+             Number of Full-Time Employees as of the End of Year
+
+             Number of Part-Time Employees as of the End of Year
+
+             Total Number of Employees as of the End of Year
+
+             Total Compensation Paid to All Employees for the year
+
+
+                                                                                                                                Page 33 h
+
+
+===== Darien - Tab 5 - Reg vs Non-Reg - 2023 UAF.doc =====
+
+
+Darien Telephone Company, Inc.
+Docket 32235-U
+
+      Subjective support for booking decisions relative to regulated and non-regulated entries, as well as Federal and State Entries.
+
+
+Darien Telephone Company charges direct regulated and non-regulated revenues, assets and expenses to the appropriate sub-accounts for analysis, and all direct non-regulated amounts are removed from the Interstate Cost Study, the Interstate USF filing process, and the UAF model based on a review of the nature of these accounts.  In addition, all assets that are used for both regulated and non-regulated operations are analyzed by JSI, and a proportionate level of the assets and all related operating expenses is removed for study purposes.  The adjustments made for the December 15, 2023 UAF filings are documented in the Earnings model that is included in the filing.
+
+With regard to the proper treatment of Federal and State entries, all revenues are directly assigned to the appropriate jurisdiction based on the nature of those revenues.  Federal High Cost Loop support payments received during the test period are assigned to the Intrastate jurisdiction, in accordance with the traditional ratemaking treatment accorded to these revenues.  In addition, to the extent that Safety Net additive support is received by the Company, these revenues are also assigned to the Intrastate jurisdiction, as that funding mechanism is a by-product of the USF High Cost Loop program.  All rate base and operating expenses are assigned to the Intrastate jurisdiction using the appropriate separations factors as developed in the most recent NECA Interstate Cost Study, in this case the Year Ending December 31, 2022 Annual Study.
+
+
+===== __MACOSX/._Darien - Tab 5 - Reg vs Non-Reg - 2023 UAF.doc =====
+Mac OS X        	2¢ÔATTRÔ˜<˜<com.apple.quarantineq/0083;66fae81c;Safari;120AA409-1E99-42DB-B27C-49EA951A1D74
+
+===== Darien - Tab 7-5 - Local Rates 2023 UAF.docx =====
+Darien Telephone Company, Inc.
+Docket 32235-U
+Local Rates
+
+Darien Telephone Company, Inc. (“Darien”) increased its local tariff rates the maximum allowable under the Commission’s order in Docket No. 32235-U dated November 23, 2010 as follows:
+
+Residence:  (Darien and Sapelo Island exchanges)
+$22.18$1.30$23.48
+
+Residence:  (Eulonia exchange)
+$22.18$1.30$23.48
+
+Business:  (Darien and Sapelo Island exchanges)
+Tariff rate above benchmark
+
+Business:  (Eulonia exchange)
+Tariff rate above benchmark
+
+Rates billed to end user customers were at the maximum allowable rate under Darien’s General Subscriber Services Tariff filed with the Commission.
+
+===== Darien - Transmittal Letter - 2023 UAF.docx =====
+
+
+December 15, 2023
+
+
+VIA ELECTRONIC DELIVERY
+
+
+In Re:Docket No. 32235 – Generic Proceeding to Implement HB 168
+
+
+MS. Sallie K. Tanner
+Executive Secretary
+Georgia Public Service Commission
+244 Washington Street, S.W.
+Atlanta, Georgia 30334
+
+Dear Ms. Tanner:
+
+On behalf of Darien Telephone Company, Inc. (“Company”), please find enclosed a copy of the financial information required for filing a request for High-Cost funding from the Universal Access Fund.  This filing is made in accordance with Commission Rule 515-12-1-.39(4).
+
+In accordance with the process established by the Commission, the Company, a Rate of Return regulated Tier 2 incumbent local exchange carrier, submits the following financial data:
+
+Tab 1Earnings Report
+Tab 2Form M (Balance Sheet and Income Statement) as of June 30, 2023
+Tab 3A copy of the actual 2022 Interstate Cost Study (including jurisdictional separations factors and revenue allocations for the twelve months ending June 30, 2023 from the company’s most recent cost study (12/31/22) submitted to the National Exchange Carrier Association.
+Please note that this information is being filed as a Trade Secret under Section 515-3-1-.11.
+Tab 4Supporting Cost Study workpapers
+Please note that this information is being filed as a Trade Secret under Section 515-3-1-.11.
+Tab 5Subjective support for booking decisions relative to regulated and non-regulated entries, as well as Federal and State entries.
+
+Tab 6Affiliate Transactions
+Please note that this information is being filed as a Trade Secret under Section 515-3-1-.11.
+
+Tab 7Enhanced Filing Requirements
+
+7-1Trial Balances
+Please note that this information is being filed as a Trade Secret under Section 515-3-1-.11.
+7-2Audited Financial Report
+Please note that this information is being filed as a Trade Secret under Section 515-3-1-.11.
+7-3Depreciation Rates
+Please note that this information is being filed as a Trade Secret under Section 515-3-1-.11.
+7-4Cost Allocation Model 
+Please note that this information is being filed as a Trade Secret under Section 515-3-1-.11.
+7-5HB 168 Local Rate Increases
+7-6Broadband Grants
+Please note that this information is being filed as a Trade Secret under Section 515-3-1-.11.
+
+The request for Trade Secret Treatment under 515-3-1-.11 is attached to this letter.
+
+The financial information submitted reflects regulated operations only and is in a form and detail of schedules filed by the Company per their Form M.
+
+Should you have any questions, please do not hesitate to call me at 770-569-2105.
+
+Sincerely,
+
+Bob Ragsdale
+
+Bob Ragsdale
+Manager, – Regulatory Affairs, John Staurulakis, Inc.
+bragsdale@jsitel.com
+
+
+Enclosures
+
+
+cc: Mr. Ken Johnson, Darien Telephone Company, Inc.
+
+
+===== files in this zip not read =====
+Darien - Affidavit - 2023 UAF.pdf (not read yet: scanned PDF, OCR time for this run used up)
+__MACOSX/._Darien - Affidavit - 2023 UAF.pdf (not read yet: scanned PDF, OCR time for this run used up)
+__MACOSX/._Darien - Tab 1 - Earnings Report - 2023 UAF.xlsx (failed: BadZipFile)
+__MACOSX/._Darien - Tab 2 - Form M - 2023 UAF.pdf (not read yet: scanned PDF, OCR time for this run used up)
+__MACOSX/._Darien - Tab 3 - Cost Study - Public Disclosure Copy - 2023 UAF.docx (failed: BadZipFile)
+__MACOSX/._Darien - Tab 4 - Cost Study Work Papers - Public Disclosure Copy - 2023 UAF.docx (failed: BadZipFile)
+__MACOSX/._Darien - Tab 6 - Affiliate Transactions - Public Disclosure Copy - 2023 UAF.docx (failed: BadZipFile)
+__MACOSX/._Darien - Tab 7-1 - Trial Balances - Public Disclosure Copy - 2023 UAF.docx (failed: BadZipFile)
+__MACOSX/._Darien - Tab 7-2 - Audited Financials - Public Disclosure Copy - 2023 UAF.docx (failed: BadZipFile)
+__MACOSX/._Darien - Tab 7-3 - Depreciation Rates - Public Disclosure Copy - 2023 UAF.docx (failed: BadZipFile)
+__MACOSX/._Darien - Tab 7-4 - Cost Allocation - Public Disclosure Copy - 2023 UAF.docx (failed: BadZipFile)
+__MACOSX/._Darien - Tab 7-5 - Local Rates 2023 UAF.docx (failed: BadZipFile)
+__MACOSX/._Darien - Tab 7-6 - BB Grants - Public Disclosure Copy - 2023 UAF.docx (failed: BadZipFile)
+__MACOSX/._Darien - Transmittal Letter - 2023 UAF.docx (failed: BadZipFile)

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107011,
+      "bytes": 210049,
+      "fetched": "2026-12-10T05:33:21+00:00",
+      "name": "ab_mti_georgia_request_to_cancel_cpcn_3_6_26.pdf",
+      "sha256": "2f797a0a3b1c046fcc323fecb343e95ad3f9af7ce326b3c4b5fe6a35d706183a",
+      "text": "pdftotext",
+      "text_file": "text/225/225728/107011.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225728/107011"
+    }
+  ],
+  "dockets": [
+    44437
+  ],
+  "document_id": 225728,
+  "filed_date": "2026-03-09",
+  "read": "2026-12-10"
+}

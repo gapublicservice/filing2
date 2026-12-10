@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104701,
+      "bytes": 2334071,
+      "fetched": "2026-12-10T06:23:04+00:00",
+      "name": "cedar_ridge_3pa.pdf",
+      "sha256": "36c34fc0476269bb823760f53980e4dd3e3af60f5acf220f282c7ababf5d7c41",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/223/223483/104701.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223483/104701"
+    }
+  ],
+  "dockets": [
+    56338
+  ],
+  "document_id": 223483,
+  "filed_date": "2025-07-29",
+  "read": "2026-12-10"
+}

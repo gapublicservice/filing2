@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100576,
+      "bytes": 2271036,
+      "fetched": "2026-12-10T07:51:09+00:00",
+      "name": "gapuc_docket_no__55728_american_dark_fiber_llc_application.pdf",
+      "sha256": "d2960b71f032c0c39d02ddc66e5908609c778952e711bc66b687feb933721c3d",
+      "text": "pdftotext",
+      "text_file": "text/219/219519/100576.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219519/100576"
+    }
+  ],
+  "dockets": [
+    55728
+  ],
+  "document_id": 219519,
+  "filed_date": "2024-08-01",
+  "read": "2026-12-10"
+}

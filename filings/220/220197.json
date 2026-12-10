@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101372,
+      "bytes": 240947,
+      "fetched": "2026-12-10T07:34:11+00:00",
+      "name": "DN 15296 SQMs NOPR 515-7-8 Second Revised NOPR.docx",
+      "sha256": "a1e0ccc5a027ce478b24d4ba8ca61e335f54145bb8462c758d9aff4084d65d06",
+      "text": "docx",
+      "text_file": "text/220/220197/101372.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220197/101372"
+    },
+    {
+      "attachment_id": 101373,
+      "bytes": 5111195,
+      "fetched": "2026-12-10T07:34:13+00:00",
+      "name": "220197.pdf",
+      "sha256": "2b9b348e688a0b0e5fa74b1b49e0c96aee2e7a0e059b8d1511a9c62362e96533",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220197/101373"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 220197,
+  "filed_date": "2024-10-16",
+  "read": "2026-12-10"
+}

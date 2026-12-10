@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109318,
+      "bytes": 241956,
+      "fetched": "2026-12-10T04:43:55+00:00",
+      "name": "dkt_56139_2025_bess_rfp_cop_team_list_rev_14.zip",
+      "sha256": "00f36c8e05d83865187d96021473ef8b6c115f6358dcce74603072d17202f5a9",
+      "text": "zip (3 read)",
+      "text_file": "text/228/228186/109318.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228186/109318"
+    },
+    {
+      "attachment_id": 109319,
+      "bytes": 49926,
+      "fetched": "2026-12-10T04:43:57+00:00",
+      "name": "2025 ESS RFP COP Team Letter - Rev 14.docx",
+      "sha256": "1bc14941b7b197c69a16b55671011f059c03f10a8f1b93d6a245f880efa06bdf",
+      "text": "docx",
+      "text_file": "text/228/228186/109319.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228186/109319"
+    },
+    {
+      "attachment_id": 109320,
+      "bytes": 62012,
+      "fetched": "2026-12-10T04:43:58+00:00",
+      "name": "2025 ESS RFP COP Team Letter - Rev 14.pdf",
+      "sha256": "021cdd46829817c5b0b652fe0f3344128e085a42b432d7023742061efeaae06c",
+      "text": "pdftotext",
+      "text_file": "text/228/228186/109320.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228186/109320"
+    }
+  ],
+  "dockets": [
+    56139
+  ],
+  "document_id": 228186,
+  "filed_date": "2026-08-28",
+  "read": "2026-12-10"
+}

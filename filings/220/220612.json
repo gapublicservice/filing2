@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101802,
+      "bytes": 21309,
+      "fetched": "2026-12-10T07:23:16+00:00",
+      "name": "acn_notification_detariff_local_no_2.docx",
+      "sha256": "9667596e469d2574c6a6625033c5ce23befca4dbea8517366380728f1310f272",
+      "text": "docx",
+      "text_file": "text/220/220612/101802.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220612/101802"
+    }
+  ],
+  "dockets": [
+    56017
+  ],
+  "document_id": 220612,
+  "filed_date": "2024-12-04",
+  "read": "2026-12-10"
+}

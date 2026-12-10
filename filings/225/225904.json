@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107190,
+      "bytes": 815155,
+      "fetched": "2026-12-10T05:29:17+00:00",
+      "name": "bulloch_-_second_data_request-_uaf_yr_31.zip",
+      "sha256": "42ffcfe24811c81142fb6f8c4c12e2ce55534695429c1fd0446cce8ee9c9122d",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225904/107190.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225904/107190"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 225904,
+  "filed_date": "2026-03-18",
+  "read": "2026-12-10"
+}

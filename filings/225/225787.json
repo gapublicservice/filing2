@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107235,
+      "bytes": 463370,
+      "fetched": "2026-12-10T05:32:03+00:00",
+      "name": "DN37086-225787 JS25-001 Sylvania Insp Rept Filed 3-12-2026.pdf",
+      "sha256": "8c234d8e8834a6548fa4668d3388f27ff016de2b89b2bd62a4179409a40eb0d4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225787/107235"
+    }
+  ],
+  "dockets": [
+    37086
+  ],
+  "document_id": 225787,
+  "filed_date": "2026-03-12",
+  "read": "2026-12-10"
+}

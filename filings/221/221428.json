@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102545,
+      "bytes": 476627,
+      "fetched": "2026-12-10T07:06:12+00:00",
+      "name": "waverly_hall_ga_uaf_data_req_year_30-public_disclosure.zip",
+      "sha256": "16141a1dc336051e4b733ff1a170381d3cd9209e27046764752e58eec1cd5840",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/221/221428/102545.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221428/102545"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 221428,
+  "filed_date": "2025-02-13",
+  "read": "2026-12-10"
+}

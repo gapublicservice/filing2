@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102730,
+      "bytes": 590652,
+      "fetched": "2026-12-10T07:02:40+00:00",
+      "name": "vero_fiber_ga_family_violence_protection_affidavit_efiled_022625.pdf",
+      "sha256": "7bf8eb255d767f311d1fae8d72b0a2c290f9a45875839cb0ac2291af34ddb7e4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221597/102730"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221597,
+  "filed_date": "2025-02-26",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103883,
+      "bytes": 1135331,
+      "fetched": "2026-12-10T06:39:55+00:00",
+      "name": "DN56007-222696 JB25-001 AGL Incident Inspection Filed 5-19-2025.pdf",
+      "sha256": "51df11f27fd374c64c64ca3b95b614a3f3ab9e2f36ff300715791d419fa04df2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222696/103883"
+    }
+  ],
+  "dockets": [
+    56007
+  ],
+  "document_id": 222696,
+  "filed_date": "2025-05-19",
+  "read": "2026-12-10"
+}

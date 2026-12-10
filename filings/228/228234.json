@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109370,
+      "bytes": 42467,
+      "fetched": "2026-12-10T04:42:30+00:00",
+      "name": "14675 Walton 154th Set.docx",
+      "sha256": "42b23df8e0341254fb0982e313e71776c11657e02df3e6704273560b0cf05629",
+      "text": "docx",
+      "text_file": "text/228/228234/109370.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228234/109370"
+    },
+    {
+      "attachment_id": 109383,
+      "bytes": 115076,
+      "fetched": "2026-12-10T04:42:31+00:00",
+      "name": "14675 Walton 154th Set.pdf",
+      "sha256": "0dc2a13c7760054ba139c17f6965b99c808b20335abb382e88bf1fed28345652",
+      "text": "pdftotext",
+      "text_file": "text/228/228234/109383.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228234/109383"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 228234,
+  "filed_date": "2026-08-28",
+  "read": "2026-12-10"
+}

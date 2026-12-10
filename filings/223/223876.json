@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105197,
+      "bytes": 871739,
+      "fetched": "2026-12-10T06:14:27+00:00",
+      "name": "dn_56178_revised_joint_testimony_in_support_of_stip.zip",
+      "sha256": "dd4fe4232f5652bdc86f15b1eb78675b619b8790224bf9b9c3d07d40178e535e",
+      "text": "zip (7 read)",
+      "text_file": "text/223/223876/105197.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223876/105197"
+    }
+  ],
+  "dockets": [
+    56178
+  ],
+  "document_id": 223876,
+  "filed_date": "2025-09-05",
+  "read": "2026-12-10"
+}

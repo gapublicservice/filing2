@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102923,
+      "bytes": 12050,
+      "fetched": "2026-12-10T06:58:17+00:00",
+      "name": "csl_georgia_realty_llc_ga_contact_information_update_ixc_osp_cocot_inmate.pdf",
+      "sha256": "02b0009a35fc34751c3990399241448acb60ab2464c992f3ebdededd1fb7c097",
+      "text": "pdftotext",
+      "text_file": "text/221/221797/102923.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221797/102923"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221797,
+  "filed_date": "2025-03-12",
+  "read": "2026-12-10"
+}

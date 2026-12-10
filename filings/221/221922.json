@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103020,
+      "bytes": 58897,
+      "fetched": "2026-12-10T06:55:53+00:00",
+      "name": "bt_communications_sales_llc_ga_contact_escalation_information_update_clec_ilec.pdf",
+      "sha256": "229c211269d01f105394bd6457968d27089f6e8dc3db15f8dcd949322d569cfe",
+      "text": "pdftotext",
+      "text_file": "text/221/221922/103020.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221922/103020"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221922,
+  "filed_date": "2025-03-20",
+  "read": "2026-12-10"
+}

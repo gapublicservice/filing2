@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107676,
+      "bytes": 606726,
+      "fetched": "2026-12-10T05:21:47+00:00",
+      "name": "dn37023-226291 JJ25-039 Ashburn Comp Insp Rept Filed 4-21-2026.pdf",
+      "sha256": "0b8ffcb64139b4f493d5204a6b8fff082eeb71c98f8699e70423537bd7e860ca",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226291/107676"
+    }
+  ],
+  "dockets": [
+    37023
+  ],
+  "document_id": 226291,
+  "filed_date": "2026-04-21",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101039,
+      "bytes": 210625,
+      "fetched": "2026-12-10T07:41:53+00:00",
+      "name": "55930 Sumter EMC Order.docx",
+      "sha256": "8623a487f2b8955555d9fa9ba5d84505091ebd2e77946fb4412c4f1c1865cb09",
+      "text": "docx",
+      "text_file": "text/219/219880/101039.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219880/101039"
+    },
+    {
+      "attachment_id": 101040,
+      "bytes": 705812,
+      "fetched": "2026-12-10T07:41:54+00:00",
+      "name": "219880.pdf",
+      "sha256": "d1dd6365fa3790d3e3e9b2ffa125175bdf0f721b8bb93e04d16b960a940cf018",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219880/101040"
+    }
+  ],
+  "dockets": [
+    55930
+  ],
+  "document_id": 219880,
+  "filed_date": "2024-09-11",
+  "read": "2026-12-10"
+}

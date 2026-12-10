@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99590,
+      "bytes": 167418,
+      "fetched": "2026-12-10T08:13:52+00:00",
+      "name": "DN 43510 Staff's 15th Set of DRs.docx",
+      "sha256": "e53330ceca7c3c0950d8f3233adfe226a6fb33e0780528496bd89cbc9f13dcd7",
+      "text": "docx",
+      "text_file": "text/218/218516/99590.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218516/99590"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 218516,
+  "filed_date": "2024-04-30",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107757,
+      "bytes": 207969,
+      "fetched": "2026-12-10T05:18:07+00:00",
+      "name": "42209 Commnet Rural America LLC 05-05-2026.docx",
+      "sha256": "554f6bcad4b7244e88c7c2b29ed64116fde21ef4980d7d4c89840848924ac6d2",
+      "text": "docx",
+      "text_file": "text/226/226468/107757.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226468/107757"
+    },
+    {
+      "attachment_id": 107758,
+      "bytes": 322696,
+      "fetched": "2026-12-10T05:18:08+00:00",
+      "name": "226468.pdf",
+      "sha256": "7bc3a1d15860315cd285467061866a65a36416f79cfc63dc01c5235ca275e3e4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226468/107758"
+    }
+  ],
+  "dockets": [
+    42209
+  ],
+  "document_id": 226468,
+  "filed_date": "2026-05-05",
+  "read": "2026-12-10"
+}

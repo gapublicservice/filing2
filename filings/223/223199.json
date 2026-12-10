@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104439,
+      "bytes": 421037,
+      "fetched": "2026-12-10T06:28:57+00:00",
+      "name": "docket_37024_shorted_casing_program_update_07012025.zip",
+      "sha256": "115ba73c331566b2252dc5eba8f95f582d22cba18e7a2a5b748d73f7ae7e855b",
+      "text": "zip (2 read)",
+      "text_file": "text/223/223199/104439.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223199/104439"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 223199,
+  "filed_date": "2025-07-01",
+  "read": "2026-12-10"
+}

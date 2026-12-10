@@ -1,0 +1,351 @@
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-12 PUBLIC DISCLOSURE.docx =====
+STF-BESS-7-12
+
+Question: 
+
+STF-BESS-6-2 identifies PGC and Enstorm by product name but does not identify "all price thresholds or signals used as inputs," as originally requested. Please identify the specific price thresholds, signals, or cost-curve parameters Enstorm uses as inputs for Mossy Branch.
+
+Response:
+
+Price input signals provided to Enstorm are projected system lambdas, as referenced in STF-BESS-7-2, and real time system lambdas. Enstorm uses the cycling efficiency of the battery and a ██/MWh degradation cost of cycling in its cost curve projections.
+
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-11 Assertion.docx =====
+BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+
+Georgia Power Company
+Docket No. 42310
+Georgia Power Company's 2019 Integrated Resource Plan
+STF-BESS Data Request Set No. 7 
+
+BASIS FOR THE ASSERTION THAT THE 
+INFORMATION SUBMITTED IS A TRADE SECRET
+
+
+As part of Georgia Power Company’s 2019 Integrated Resource Plan filed in Docket No. 42310 (“Georgia Power Company’s 2019 IRP”), Georgia Power Company (“Georgia Power” or the “Company”) submits to the Georgia Public Service Commission its response to STF-BESS-7-11 (“Response”). In the Response, the Company has provided detailed operational information (the “Information”). All such information constitutes trade secret information of the Southern Company, Georgia Power, and its affiliates and is therefore protected from public disclosure under Commission Rule 515-3-1-.11.
+
+The Information derives economic value from not being generally known to, and not being readily ascertainable by proper means by other persons who can obtain economic value from its disclosure or use. Specifically, the Information contains competitively sensitive, project-specific details on the operational performance of a fleet resource, including specific roundtrip efficiency characteristics. This Information is considered confidential by the Company and is not generally known by the public. Public dissemination of the Information could harm the Company by providing specific, detailed data about the Company’s operations and vulnerabilities to competitors, who can use the Information to gain unfair operational and economic advantages to the detriment of the Company and its customers. Public disclosure of the Information could also expose system vulnerabilities and create a material risk that such vulnerabilities may be exploited by third party actors to compromise the security and integrity of the system. Competitors are not required to disclose similar customer information and to require Georgia Power to do so would put it at an economic disadvantage.
+
+The Information is subject to substantial procedures to maintain its secrecy. Only select Georgia Power and Southern Company Services personnel are granted access to the Information. Those personnel receive access only on a “need to know” basis. Parties outside the Company who have been granted access to the Information, if any, have been required to sign confidentiality agreements with respect to the Information. 
+
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-6.docx =====
+STF-BESS-7-6
+
+Question: 
+
+STF-BESS-6-5(d) was asked whether frequency regulation dispatch takes precedence over energy arbitrage "pursuant to what agreement or protocol," and the Company's response described the decision qualitatively ("may, for a short period of time... choose the optimal set of resources") without producing any agreement or protocol. Please produce the specific document(s) governing this precedence determination.
+
+Response:
+
+No formal governing document establishes a defined priority hierarchy between frequency regulation response and energy arbitrage for Mossy Branch. A priority of the Priority-based Generation Control (PGC) algorithm is to reliably and economically dispatch resources on Automatic generation control (AGC) to serve system needs. When Area Control Error (ACE) is out of balance, PGC selects the most economic resource(s) to address the error. This selection could include Mossy Branch, when it is economic to do so.
+
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-5 Assertion.docx =====
+BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+
+Georgia Power Company
+Docket No. 42310
+Georgia Power Company's 2019 Integrated Resource Plan
+STF-BESS Data Request Set No. 7 
+
+BASIS FOR THE ASSERTION THAT THE 
+INFORMATION SUBMITTED IS A TRADE SECRET
+
+
+As part of Georgia Power Company’s 2019 Integrated Resource Plan filed in Docket No. 42310 (“Georgia Power Company’s 2019 IRP”), Georgia Power Company (“Georgia Power” or the “Company”) submits to the Georgia Public Service Commission its response to STF-BESS-7-5 (“Response”). In the Response, the Company has provided detailed operational information (the “Information”). All such information constitutes trade secret information of the Southern Company, Georgia Power, and its affiliates and is therefore protected from public disclosure under Commission Rule 515-3-1-.11.
+
+The Information derives economic value from not being generally known to, and not being readily ascertainable by proper means by other persons who can obtain economic value from its disclosure or use. Specifically, the Information contains competitively sensitive, project-specific details on the operational performance of a fleet resource. This Information is considered confidential by the Company and is not generally known by the public. Public dissemination of the Information could harm the Company by providing specific, detailed data about the Company’s operations and vulnerabilities to competitors, who can use the Information to gain unfair operational and economic advantages to the detriment of the Company and its customers. Public disclosure of the Information could also expose system vulnerabilities and create a material risk that such vulnerabilities may be exploited by third party actors to compromise the security and integrity of the system. Competitors are not required to disclose similar customer information and to require Georgia Power to do so would put it at an economic disadvantage.
+
+The Information is subject to substantial procedures to maintain its secrecy. Only select Georgia Power and Southern Company Services personnel are granted access to the Information. Those personnel receive access only on a “need to know” basis. Parties outside the Company who have been granted access to the Information, if any, have been required to sign confidentiality agreements with respect to the Information. 
+
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-3 PUBLIC DISCLOSURE.docx =====
+STF-BESS-7-3
+
+Question: 
+
+The hourly dispatch data produced in STF-BESS-6-1 Attachment (covering October 23, 2024 through April 30, 2026) shows no other 24-hour period with the same abnormal charge/discharge pattern observed on ███████████████. Please confirm whether any other 'variable input error' or projected-vs-actual lambda mismatch, as described in STF-BESS-6-4, occurred at any other point during this period. If so, identify the date(s), duration, root cause, and corrective action.
+
+Response:
+
+The pattern observed on ████████████████, did not occur at any other point during the period of October 23, 2024 through April 30, 2026.
+
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-9 Assertion.docx =====
+BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+
+Georgia Power Company
+Docket No. 42310
+Georgia Power Company's 2019 Integrated Resource Plan
+STF-BESS Data Request Set No. 7 
+
+BASIS FOR THE ASSERTION THAT THE 
+INFORMATION SUBMITTED IS A TRADE SECRET
+
+
+As part of Georgia Power Company’s 2019 Integrated Resource Plan filed in Docket No. 42310 (“Georgia Power Company’s 2019 IRP”), Georgia Power Company (“Georgia Power” or the “Company”) submits to the Georgia Public Service Commission its response to STF-BESS-7-9 (“Response”). In the Response, the Company has provided detailed operational information (the “Information”). All such information constitutes trade secret information of the Southern Company, Georgia Power, and its affiliates and is therefore protected from public disclosure under Commission Rule 515-3-1-.11.
+
+The Information derives economic value from not being generally known to, and not being readily ascertainable by proper means by other persons who can obtain economic value from its disclosure or use. Specifically, the Information contains competitively sensitive, project-specific details on the operational performance of a fleet resource. This Information is considered confidential by the Company and is not generally known by the public. Public dissemination of the Information could harm the Company by providing specific, detailed data about the Company’s operations and vulnerabilities to competitors, who can use the Information to gain unfair operational and economic advantages to the detriment of the Company and its customers. Public disclosure of the Information could also expose system vulnerabilities and create a material risk that such vulnerabilities may be exploited by third party actors to compromise the security and integrity of the system. Competitors are not required to disclose similar customer information and to require Georgia Power to do so would put it at an economic disadvantage.
+
+The Information is subject to substantial procedures to maintain its secrecy. Only select Georgia Power and Southern Company Services personnel are granted access to the Information. Those personnel receive access only on a “need to know” basis. Parties outside the Company who have been granted access to the Information, if any, have been required to sign confidentiality agreements with respect to the Information. 
+
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-2.docx =====
+STF-BESS-7-2
+
+Question: 
+
+STF-BESS-6-2 identifies Enstorm as the algorithm that "calculates cost curves" for Mossy Branch, and STF-BESS-6-4 references a "projected system lambda" used in connection with that same January 24–25, 2026 incident. Please identify the source, methodology, and update frequency of "projected system lambda," and state whether it is an Enstorm input, a PGC input, or both. Provide all documentation describing how this signal is generated and transmitted to the BESS operator.
+
+Response:
+
+The source of the projected system lambda is the Unit Commitment (UC) group in the Southern Company Services Fleet Operations organization. The UC group runs a production cost model to determine the commitment needs of the Southern Company generation fleet for a period of up to ten days. They run a model called AMPT that projects hourly system lambdas, which are then fed to PGC/Enstorm, and these are updated daily. 
+
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-1.docx =====
+STF-BESS-7-1
+
+Question: 
+
+In response to STF-BESS-6-6(c), the Company stated only that it "has not changed, modified, or adjusted the methodology, calculation, or operational use of system lambda" — without answering whether dispatch is governed by real-time or forecasted lambda. However, in STF-BESS-6-4, the Company stated that on January 24–25, 2026, a "variable input error... led to a mismatch in projected system lambda and actual system lambda." Given this admission, please directly answer STF-BESS-6-6(c) and (d): is Mossy Branch's charging and discharging dispatch governed by real-time system lambda, a forecast of system lambda, or some other derivative signal?
+
+Response:
+
+Mossy Branch’s charging and discharging dispatch is governed by a combination of real-time system lambda and forecasted system lambda. AGC dispatches Mossy Branch against real-time system lambda, charging and discharging when economic. Enstorm software uses a proprietary algorithm to develop a cost curve for Mossy Branch, in which it utilizes forecasted system lambda. These cost curves are the basis for which AGC dispatches Mossy Branch against real-time system lambda.
+
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-13 Assertion.docx =====
+BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+
+Georgia Power Company
+Docket No. 42310
+Georgia Power Company's 2019 Integrated Resource Plan
+STF-BESS Data Request Set No. 7 
+
+BASIS FOR THE ASSERTION THAT THE 
+INFORMATION SUBMITTED IS A TRADE SECRET
+
+
+As part of Georgia Power Company’s 2019 Integrated Resource Plan filed in Docket No. 42310 (“Georgia Power Company’s 2019 IRP”), Georgia Power Company (“Georgia Power” or the “Company”) submits to the Georgia Public Service Commission its response to STF-BESS-7-13 (“Response”). In the Response, the Company has provided detailed operational information (the “Information”). All such information constitutes trade secret information of the Southern Company, Georgia Power, and its affiliates and is therefore protected from public disclosure under Commission Rule 515-3-1-.11.
+
+The Information derives economic value from not being generally known to, and not being readily ascertainable by proper means by other persons who can obtain economic value from its disclosure or use. Specifically, the Information contains competitively sensitive, project-specific details on the operational performance of a fleet resource, including specific roundtrip efficiency characteristics. This Information is considered confidential by the Company and is not generally known by the public. Public dissemination of the Information could harm the Company by providing specific, detailed data about the Company’s operations and vulnerabilities to competitors, who can use the Information to gain unfair operational and economic advantages to the detriment of the Company and its customers. Public disclosure of the Information could also expose system vulnerabilities and create a material risk that such vulnerabilities may be exploited by third party actors to compromise the security and integrity of the system. Competitors are not required to disclose similar customer information and to require Georgia Power to do so would put it at an economic disadvantage.
+
+The Information is subject to substantial procedures to maintain its secrecy. Only select Georgia Power and Southern Company Services personnel are granted access to the Information. Those personnel receive access only on a “need to know” basis. Parties outside the Company who have been granted access to the Information, if any, have been required to sign confidentiality agreements with respect to the Information. 
+
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-7 Assertion.docx =====
+BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+
+Georgia Power Company
+Docket No. 42310
+Georgia Power Company's 2019 Integrated Resource Plan
+STF-BESS Data Request Set No. 7 
+
+BASIS FOR THE ASSERTION THAT THE 
+INFORMATION SUBMITTED IS A TRADE SECRET
+
+
+As part of Georgia Power Company’s 2019 Integrated Resource Plan filed in Docket No. 42310 (“Georgia Power Company’s 2019 IRP”), Georgia Power Company (“Georgia Power” or the “Company”) submits to the Georgia Public Service Commission its response to STF-BESS-7-7 (“Response”). In the Response, the Company has provided detailed operational information (the “Information”). All such information constitutes trade secret information of the Southern Company, Georgia Power, and its affiliates and is therefore protected from public disclosure under Commission Rule 515-3-1-.11.
+
+The Information derives economic value from not being generally known to, and not being readily ascertainable by proper means by other persons who can obtain economic value from its disclosure or use. Specifically, the Information contains competitively sensitive, project-specific details on the operational performance of a fleet resource. This Information is considered confidential by the Company and is not generally known by the public. Public dissemination of the Information could harm the Company by providing specific, detailed data about the Company’s operations and vulnerabilities to competitors, who can use the Information to gain unfair operational and economic advantages to the detriment of the Company and its customers. Public disclosure of the Information could also expose system vulnerabilities and create a material risk that such vulnerabilities may be exploited by third party actors to compromise the security and integrity of the system. Competitors are not required to disclose similar customer information and to require Georgia Power to do so would put it at an economic disadvantage.
+
+The Information is subject to substantial procedures to maintain its secrecy. Only select Georgia Power and Southern Company Services personnel are granted access to the Information. Those personnel receive access only on a “need to know” basis. Parties outside the Company who have been granted access to the Information, if any, have been required to sign confidentiality agreements with respect to the Information. 
+
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-8 Assertion.docx =====
+BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+
+Georgia Power Company
+Docket No. 42310
+Georgia Power Company's 2019 Integrated Resource Plan
+STF-BESS Data Request Set No. 7 
+
+BASIS FOR THE ASSERTION THAT THE 
+INFORMATION SUBMITTED IS A TRADE SECRET
+
+
+As part of Georgia Power Company’s 2019 Integrated Resource Plan filed in Docket No. 42310 (“Georgia Power Company’s 2019 IRP”), Georgia Power Company (“Georgia Power” or the “Company”) submits to the Georgia Public Service Commission its response to STF-BESS-7-8 (“Response”). In the Response, the Company has provided detailed operational information (the “Information”). All such information constitutes trade secret information of the Southern Company, Georgia Power, and its affiliates and is therefore protected from public disclosure under Commission Rule 515-3-1-.11.
+
+The Information derives economic value from not being generally known to, and not being readily ascertainable by proper means by other persons who can obtain economic value from its disclosure or use. Specifically, the Information contains competitively sensitive, project-specific details on the operational performance of a fleet resource. This Information is considered confidential by the Company and is not generally known by the public. Public dissemination of the Information could harm the Company by providing specific, detailed data about the Company’s operations and vulnerabilities to competitors, who can use the Information to gain unfair operational and economic advantages to the detriment of the Company and its customers. Public disclosure of the Information could also expose system vulnerabilities and create a material risk that such vulnerabilities may be exploited by third party actors to compromise the security and integrity of the system. Competitors are not required to disclose similar customer information and to require Georgia Power to do so would put it at an economic disadvantage.
+
+The Information is subject to substantial procedures to maintain its secrecy. Only select Georgia Power and Southern Company Services personnel are granted access to the Information. Those personnel receive access only on a “need to know” basis. Parties outside the Company who have been granted access to the Information, if any, have been required to sign confidentiality agreements with respect to the Information. 
+
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-3 Assertion.docx =====
+BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+
+Georgia Power Company
+Docket No. 42310
+Georgia Power Company's 2019 Integrated Resource Plan
+STF-BESS Data Request Set No. 7 
+
+BASIS FOR THE ASSERTION THAT THE 
+INFORMATION SUBMITTED IS A TRADE SECRET
+
+
+As part of Georgia Power Company’s 2019 Integrated Resource Plan filed in Docket No. 42310 (“Georgia Power Company’s 2019 IRP”), Georgia Power Company (“Georgia Power” or the “Company”) submits to the Georgia Public Service Commission its response to STF-BESS-7-3 (“Response”). In the Response, the Company has provided detailed operational information (the “Information”). All such information constitutes trade secret information of the Southern Company, Georgia Power, and its affiliates and is therefore protected from public disclosure under Commission Rule 515-3-1-.11.
+
+The Information derives economic value from not being generally known to, and not being readily ascertainable by proper means by other persons who can obtain economic value from its disclosure or use. Specifically, the Information contains competitively sensitive, project-specific details on the operational performance of a fleet resource. This Information is considered confidential by the Company and is not generally known by the public. Public dissemination of the Information could harm the Company by providing specific, detailed data about the Company’s operations and vulnerabilities to competitors, who can use the Information to gain unfair operational and economic advantages to the detriment of the Company and its customers. Public disclosure of the Information could also expose system vulnerabilities and create a material risk that such vulnerabilities may be exploited by third party actors to compromise the security and integrity of the system. Competitors are not required to disclose similar customer information and to require Georgia Power to do so would put it at an economic disadvantage.
+
+The Information is subject to substantial procedures to maintain its secrecy. Only select Georgia Power and Southern Company Services personnel are granted access to the Information. Those personnel receive access only on a “need to know” basis. Parties outside the Company who have been granted access to the Information, if any, have been required to sign confidentiality agreements with respect to the Information. 
+
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-11 PUBLIC DISCLOSURE.docx =====
+STF-BESS-7-11
+
+Question: 
+
+The 15-day sample produced in STF-BESS-3-7 Attachment A showed a round-trip efficiency of █████, while the full dataset produced in STF-BESS- 6-1 Attachment (October 23, 2024 – April 30, 2026) shows a round-trip efficiency of █████. Please explain this difference and identify whether it reflects normal operating variability, battery degradation, seasonal effects, or a change in operating parameters. Provide any capacity testing results, degradation curves, or augmentation plans applicable to Mossy Branch during this period.
+
+Response:
+
+The difference in Round Trip Efficiency (“RTE”) is expected based on seasonal effects. In general, the battery requires little heating when it is cool outside but requires cooling when it is hot, which impacts the total RTE. When looking at a singular 15-day period in a winter month, the battery would be expected to have a slightly higher RTE than the average over an 18-month period. 
+
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-10.docx =====
+STF-BESS-7-10
+
+Question: 
+
+Referencing STF-BESS-6-3, please confirm whether Mossy Branch is eligible for economic (price-based) dispatch during hours in which AGC has not called on it for balancing purposes, or whether the absence of an AGC call forecloses economic dispatch for that hour entirely.
+
+Response:
+
+The absence of an Automatic Generation Control, (AGC) call does not foreclose Mossy Branch from economic dispatch for an entire hour. When Mossy Branch is on AGC it is always eligible for economic dispatch, including intra-hour, based on the needs of the system.
+
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-4.docx =====
+STF-BESS-7-4
+
+Question: 
+STF-BESS-6-5(b) states that "the Company does not differentiate Mossy Branch's output (charge or discharge) by energy arbitrage or frequency regulation." Given this admission, please identify the basis on which the Company attributed the dispatch behavior on January 16, 17, 19, 22, 24, and 25, 2026 specifically to economic factors (delayed recharge windows, flat load shape, input error) in STF-BESS-6-4, without reference to frequency regulation as a contributing factor.
+
+Response:
+
+In responding to STF-BESS-6-4, the Company analyzed daily operations during the specified periods on January 16, 17, 19, 22, 24, and 25. Based on that analysis, the Company determined that economic factors were the primary drivers for the BESS behavior. 
+
+Importantly, when Mossy Branch charges or discharges in response to system regulation needs, it is typically for a very short period, often just minutes. Mossy Branch did operate for system regulation during brief periods within the specified periods; however, it was not the primary driver of the BESS behavior.  
+  
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-8 PUBLIC DISCLOSURE.docx =====
+STF-BESS-7-8
+
+Question: 
+
+The data produced in STF-BESS-6-1 Attachment shows that █████████████ and █████████████ had the two lowest monthly dispatch-efficiency results in the full study period (█████ and █████ of optimal value captured, respectively), without a corresponding system lambda spike. Please explain Mossy Branch's dispatch behavior during these two months and identify any operational, contractual, AGC-related, or technical constraint in effect, consistent with the categories identified in STF-BESS-6-3(a).
+
+Response:
+
+For the months of ████████ and █████████████, there were no operational, contractual, or technical constraints in place at Mossy Branch. Mossy Branch was on AGC █████ (█████████████) and █████ (█████████████) of the time, allowing the battery to charge and discharge economically. Mossy Branch averaged approximately 0.75 (██████████████ and 0.70 (█████████████) cycles per day over this period, which is slightly less than the average cycles per day. ████████ is one of the systems’ lowest load months and the weather during █████████████ was very mild, so Mossy Branch had less opportunity to arbitrage across these months.  
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-7 PUBLIC DISCLOSURE.docx =====
+STF-BESS-7-7
+
+Question: 
+
+The data produced in STF-BESS-6-1 Attachment shows that ████████ had the highest monthly system lambda of the full study period (average discharge- hour lambda of $████████, versus a period-wide average of $████/MWh) and the largest single-month foregone value ($████, with only █████ of optimal dispatch value captured). Please explain the cause of this elevated- price period and describe Mossy Branch's dispatch behavior during it, including whether the 'variable input error' condition described in STF-BESS- 6-4 recurred or persisted beyond ███████████.
+
+Response:
+
+The month of ██████████ included the peak load for the year coupled with extreme natural gas prices, causing lambdas to approach ███/MWh at times. Mossy Branch was able to capitalize on the high energy prices by charging overnight and in the middle of the day when lambdas were lower.  
+
+The pattern observed on ███████████████, did not occur at any other point during the study period of October 23, 2024, through April 30, 2026.
+
+ 
+
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-12 Assertion.docx =====
+BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+
+Georgia Power Company
+Docket No. 42310
+Georgia Power Company's 2019 Integrated Resource Plan
+STF-BESS Data Request Set No. 7 
+
+BASIS FOR THE ASSERTION THAT THE 
+INFORMATION SUBMITTED IS A TRADE SECRET
+
+
+As part of Georgia Power Company’s 2019 Integrated Resource Plan filed in Docket No. 42310 (“Georgia Power Company’s 2019 IRP”), Georgia Power Company (“Georgia Power” or the “Company”) submits to the Georgia Public Service Commission its response to STF-BESS-7-12 (“Response”). In the Response, the Company has provided detailed operational information (the “Information”). All such information constitutes trade secret information of the Southern Company, Georgia Power, and its affiliates and is therefore protected from public disclosure under Commission Rule 515-3-1-.11.
+
+The Information derives economic value from not being generally known to, and not being readily ascertainable by proper means by other persons who can obtain economic value from its disclosure or use. Specifically, the Information contains competitively sensitive, project-specific details on the operational performance of a fleet resource. This Information is considered confidential by the Company and is not generally known by the public. Public dissemination of the Information could harm the Company by providing specific, detailed data about the Company’s operations and vulnerabilities to competitors, who can use the Information to gain unfair operational and economic advantages to the detriment of the Company and its customers. Public disclosure of the Information could also expose system vulnerabilities and create a material risk that such vulnerabilities may be exploited by third party actors to compromise the security and integrity of the system. Competitors are not required to disclose similar customer information and to require Georgia Power to do so would put it at an economic disadvantage.
+
+The Information is subject to substantial procedures to maintain its secrecy. Only select Georgia Power and Southern Company Services personnel are granted access to the Information. Those personnel receive access only on a “need to know” basis. Parties outside the Company who have been granted access to the Information, if any, have been required to sign confidentiality agreements with respect to the Information. 
+
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-13 PUBLIC DISCLOSURE.docx =====
+STF-BESS-7-13
+
+Question: 
+
+STF-BESS-6-2 does not identify "any constraints on dispatch flexibility," as originally requested. Please identify all such constraints (including but not limited to state-of-charge limits, minimum run times, ramp-rate limits, and override conditions) and provide the governing vendor specification or internal operating procedure for Mossy Branch.
+
+Response:
+
+Mossy Branch does not have any abnormal constraints that limit its dispatch flexibility. Below are the normal operating parameters for Mossy Branch. 
+
+Max State of Charge: 260 MWh
+
+Min State of Charge: 15 MWh – the battery is not allowed to go to a true zero state of charge
+
+Ramp Rate: 20 MW/min
+
+High Limit: 65 MW
+
+Low Limit: -65 MW
+
+Minimum Run Time: N/A
+Minimum Run Time: N/A
+
+Round Trip Efficiency: ████
+
+Priority-based Generation Control (PGC) and Enstorm, licensed by Priority-based Control Engineering, are the automatic generation control and optimization algorithms managing the dispatch of Mossy Branch, as described in STF-BESS-6-2. Priority-based Control Engineering does not provide the proprietary design specifications of these algorithms to customers. To ensure reliable BESS operations for the system, the Company regularly meets with the vendor to review system performance and operational issues and discuss potential future enhancements.
+
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-5 PUBLIC DISCLOSURE.docx =====
+STF-BESS-7-5
+
+Question: 
+
+Referencing the data produced in STF-BESS-6-1 Attachment, ███ of the 555 days in the full study period show negative actual net value (i.e., the BESS charged at a higher system lambda than it later discharged). For each of the 10 worst days by dollar magnitude — █████████████ ████████████████████████████████████████████████████████████████████████████████████████████████████████████████████ — please confirm whether frequency regulation calls were active during any of the charging or discharging hours that produced the negative result, consistent with the regulation-response caveat raised in STF-BESS-6-5(a).
+
+Response:
+
+While there were instances throughout each of the ten days where Mossy Branch provided regulation response, the negative net value was not attributable to the regulation. Please see the information below for the dates identified in the question.
+
+█████████████ – The negative net value was due to the irregular behavior from the variable input error referenced in STF-BESS-6-4.
+
+█████████████ – Mossy Branch started the day with a state of charge near its minimum value and then charged during the overnight hours and discharged over the morning peak, approximately 1 hour in duration. Lambdas remained flat for the remainder of the day, and there was no afternoon discharge. At 10:20pm, the battery began charging for the remainder of the day and carried the state of charge, which was about 88% of its maximum value, to the next day.
+
+█████████████ – Mossy Branch started the day with a state of charge near its minimum value and then charged from approximately 8am to noon and because of relatively flat lambdas, there was not a prolonged discharge period later that day. The battery carried the state of charge, which was near its maximum value, to the next day.
+
+█████████████ – Mossy Branch started the day with a state of charge near its minimum value and charged from approximately 12am to 4am and because of relatively flat lambdas, there was not a prolonged discharge period later that day. The battery carried the state of charge, which was near its maximum value, to the next day.
+
+█████████████ –  Mossy Branch started the day with a state of charge near its minimum value. Lambdas remained elevated overnight, resulting in the battery unable to charge until late afternoon and evening of ██████████ The battery then carried the state of charge, which was about 73% of its maximum value, over to ██████████.
+
+████████████ – Mossy Branch started the day with a state of charge near its minimum value and then operated normally throughout the day. The battery started charging around 9pm for the next day and ended the day with a state of charge that was about 60% of its maximum value. The charging from 9pm to 12am made the net value negative for the 24-hour period of ██████████.  
+
+████████████ – Mossy Branch started the day with a state of charge near its minimum value and then operated normally throughout the day. The battery started charging around 9pm for the next day and ended the day with a state of charge that was about 77% of its maximum value. The charging from 9pm to 12am made the net value negative for the 24-hour period of ████ ███.
+
+████████████ – Mossy Branch started the day with a state of charge near its minimum value. Lambdas were very flat overnight and through the morning peak, so the battery did not charge until the midday valley, approximately 9:30am to 12:30pm. It then discharged for approximately 1 hour at 5pm and charged again from 10:20pm to 11:30pm. There were more charging hours on this day than discharge, and the remaining state of charge, which was near its maximum value, was carried over to the next day.  
+
+████████████ –  Mossy Branch started the day with a state of charge near its minimum value. Lambdas had been elevated overnight, so the battery was unable to charge until the late afternoon and evening of ███████. The battery then carried the state of charge, which was near its maximum value, over to ██████████.
+
+████████████ –  Mossy Branch started the day with a state of charge near its minimum value. Lambdas had been elevated overnight, resulting in the battery unable to charge until the midday valley of ████████ The battery discharged briefly on the afternoon peak and then recharged around 9pm. The battery then carried the state of charge, which was near its maximum value, over to █████████.
+ 
+
+
+===== DKT 42310 STF-BESS-7 PD/STF-BESS-7-9 PUBLIC DISCLOSURE.docx =====
+STF-BESS-7-9
+
+Question: 
+
+In response to STF-BESS-6-3, the Company stated that idle hours 'do not represent a system constraint, operator decision, or a contractual or technical limitation' but identified no affirmative cause, and provided none of the documentation requested in STF-BESS-6-3(a). The data produced in STF- BESS-6-1 Attachment shows ███ idle hours across the full study period. Please provide the AGC dispatch log and Enstorm cost-curve output for these idle hours and identify the affirmative reason no charge/discharge call was issued during each.
+
+Response:
+Mossy Branch was off Automatic Generation Control (AGC) for ███ of the ███ idle hours provided in STF-BESS-6-1. While off AGC, Mossy Branch remains idle unless manually operated. For the remaining hours when Mossy Branch was on AGC, the Company does not retain the relevant output data. However, it is likely that no charge or discharge set points were issued because the battery was either full, empty, or operation was not economically viable.
+
+
+===== files in this zip not read =====
+DKT 42310 STF-BESS-7 PD/STF-BESS-7 Verification.pdf (not read yet: scanned PDF, OCR time for this run used up)

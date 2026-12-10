@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102274,
+      "bytes": 211870,
+      "fetched": "2026-12-10T07:11:36+00:00",
+      "name": "6982 McLeodUSA Telecommunications Services LLC 1-23-25.docx",
+      "sha256": "592e33b474e573f57d73529d547ce959862c7db238dca7554a9cdcc918b357ed",
+      "text": "docx",
+      "text_file": "text/221/221088/102274.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221088/102274"
+    },
+    {
+      "attachment_id": 102275,
+      "bytes": 335692,
+      "fetched": "2026-12-10T07:11:38+00:00",
+      "name": "221088.pdf",
+      "sha256": "7114a17ff7b42982df7dfa60c6590332de0a6a5a1e6a9f0b72524a566dd44bf0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221088/102275"
+    }
+  ],
+  "dockets": [
+    6982
+  ],
+  "document_id": 221088,
+  "filed_date": "2025-01-23",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104584,
+      "bytes": 83634,
+      "fetched": "2026-12-10T06:26:00+00:00",
+      "name": "comsouth_telecommunications_llc_semi-annual_lifelinesubscribers_7_15_2025 (1).pdf",
+      "sha256": "7befefc3eb549835eedbe11266bd75c9252c259c728a2cb60ff9089a26015750",
+      "text": "pdftotext",
+      "text_file": "text/223/223355/104584.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223355/104584"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 223355,
+  "filed_date": "2025-07-15",
+  "read": "2026-12-10"
+}

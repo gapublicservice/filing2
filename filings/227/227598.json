@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108909,
+      "bytes": 134953,
+      "fetched": "2026-12-10T04:52:49+00:00",
+      "name": "docket_16193_quarterly_usf_report_08142026.zip",
+      "sha256": "1e6fd1c709c47ec05303313a6a1c042b99bcdcd0dd6ebcec04a901cb5cab8172",
+      "text": "zip (2 read)",
+      "text_file": "text/227/227598/108909.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227598/108909"
+    },
+    {
+      "attachment_id": 108915,
+      "bytes": 110080,
+      "fetched": "2026-12-10T04:52:50+00:00",
+      "name": "Cover Letter- 2nd Qtr 2026.doc",
+      "sha256": "bc712e6b0ac4d81dcc2d5b2ddbf55f99cb8af440e1624cb7c53e25b405772016",
+      "text": "doc (antiword)",
+      "text_file": "text/227/227598/108915.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227598/108915"
+    },
+    {
+      "attachment_id": 108916,
+      "bytes": 127192,
+      "fetched": "2026-12-10T04:52:52+00:00",
+      "name": "Cover Letter- 2nd Qtr 2026.pdf",
+      "sha256": "52eb93992c46b504c3dd99e7e69a594fff5c3b94451b04959d27fc5788fdd59b",
+      "text": "pdftotext",
+      "text_file": "text/227/227598/108916.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227598/108916"
+    }
+  ],
+  "dockets": [
+    16193
+  ],
+  "document_id": 227598,
+  "filed_date": "2026-08-14",
+  "read": "2026-12-10"
+}

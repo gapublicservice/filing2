@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103900,
+      "bytes": 405357,
+      "fetched": "2026-12-10T06:39:13+00:00",
+      "name": "pembroke_year_30.zip",
+      "sha256": "48d050f7dbf01cc573ee3b21f1bee1373f8b2a482ffb4ec90a70c5bde9606cdd",
+      "text": "not read yet: zip (1 read; 3 not read: 3 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222717/103900.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222717/103900"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 222717,
+  "filed_date": "2025-05-19",
+  "read": "2026-12-10"
+}

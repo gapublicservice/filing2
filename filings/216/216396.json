@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97601,
+      "bytes": 486202,
+      "fetched": "2026-12-10T09:00:21+00:00",
+      "name": "amicalola_emc_rates.zip",
+      "sha256": "7ec2a18bfadfb2b81e265a01a757c3a666592833e5c73b4dfe6657ade68e3b2b",
+      "text": "zip (10 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/216/216396/97601.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216396/97601"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 216396,
+  "filed_date": "2023-11-15",
+  "read": "2026-12-10"
+}

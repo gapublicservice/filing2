@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105003,
+      "bytes": 97077,
+      "fetched": "2026-12-10T06:18:11+00:00",
+      "name": "public_dislcosure_-_scana_-_dn_55356_-_p_18_3_-_2nd_qtr_2025_report.zip",
+      "sha256": "e64336af84ce21995025919b6755b39d2b8c868a2020ad4f65062c6f7fd77e1e",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/223/223722/105003.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223722/105003"
+    }
+  ],
+  "dockets": [
+    55356
+  ],
+  "document_id": 223722,
+  "filed_date": "2025-08-15",
+  "read": "2026-12-10"
+}

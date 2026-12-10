@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110085,
+      "bytes": 270320,
+      "fetched": "2026-12-10T04:14:58+00:00",
+      "name": "cares_2025_rfp_cop_end_of_process_filing.zip",
+      "sha256": "dac3a5db8d81927f8a9a9f2289c46faa53e8314d3092bcb4881083589849500d",
+      "text": "zip (4 read)",
+      "text_file": "text/229/229169/110085.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229169/110085"
+    }
+  ],
+  "dockets": [
+    55952
+  ],
+  "document_id": 229169,
+  "filed_date": "2026-10-16",
+  "read": "2026-12-10"
+}

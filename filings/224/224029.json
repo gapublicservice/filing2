@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105348,
+      "bytes": 40615,
+      "fetched": "2026-12-10T06:11:05+00:00",
+      "name": "14675 Town Square 21st Set.docx",
+      "sha256": "d189d62e66ebe1beb002e9f0ca4c35e3b698768aa21f66a2fd6fa63140bf4198",
+      "text": "docx",
+      "text_file": "text/224/224029/105348.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224029/105348"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 224029,
+  "filed_date": "2025-09-19",
+  "read": "2026-12-10"
+}

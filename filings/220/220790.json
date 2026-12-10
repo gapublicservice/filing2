@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101976,
+      "bytes": 117419,
+      "fetched": "2026-12-10T07:18:48+00:00",
+      "name": "docket_42315_monthly_true_up_report_12232024.zip",
+      "sha256": "6c1eda5a12155f84d9eda9fde602bbe28f732af3c2a475a53177e1fcdba0c77d",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/220/220790/101976.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220790/101976"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 220790,
+  "filed_date": "2024-12-23",
+  "read": "2026-12-10"
+}

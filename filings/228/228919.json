@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109810,
+      "bytes": 688902,
+      "fetched": "2026-12-10T04:24:48+00:00",
+      "name": "att_ga_and_broadriver_filed.pdf",
+      "sha256": "3c9a75c262c47780950af7c0291f534986a608f8420e3c562a8ddb659dda3f2d",
+      "text": "pdftotext",
+      "text_file": "text/228/228919/109810.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228919/109810"
+    }
+  ],
+  "dockets": [
+    22271
+  ],
+  "document_id": 228919,
+  "filed_date": "2026-09-22",
+  "read": "2026-12-10"
+}

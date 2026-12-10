@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107602,
+      "bytes": 422961,
+      "fetched": "2026-12-10T05:21:27+00:00",
+      "name": "ga_relinquishment_of_certificates_comment_rural_and_comment_wireless_4-20-26.pdf",
+      "sha256": "52aa4d0b4821fca762d2ce6237a3dc8567b4e9bf7cd11b47b8c511c2b61d6ec6",
+      "text": "pdftotext",
+      "text_file": "text/226/226305/107602.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226305/107602"
+    }
+  ],
+  "dockets": [
+    42209
+  ],
+  "document_id": 226305,
+  "filed_date": "2026-04-22",
+  "read": "2026-12-10"
+}

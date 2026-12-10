@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109405,
+      "bytes": 8558823,
+      "fetched": "2026-12-10T04:41:53+00:00",
+      "name": "lumen_-_2026_georgia_refinancing_notification_-_8_31_2026.pdf",
+      "sha256": "4163598338554bdd3818a89db6f8f3159c9b1fe9f8f38192c4b692b124958d7f",
+      "text": "pdftotext",
+      "text_file": "text/228/228248/109405.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228248/109405"
+    }
+  ],
+  "dockets": [
+    6543
+  ],
+  "document_id": 228248,
+  "filed_date": "2026-08-31",
+  "read": "2026-12-10"
+}

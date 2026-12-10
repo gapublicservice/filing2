@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109311,
+      "bytes": 284202,
+      "fetched": "2026-12-10T04:44:07+00:00",
+      "name": "operator_response_form_-_city_of_thomson_comppdf2025.pdf",
+      "sha256": "72e8286d079ee9ac160eb94bfe8c2e1704e10012f229fb2b849cdab800629d06",
+      "text": "pdftotext",
+      "text_file": "text/228/228181/109311.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228181/109311"
+    }
+  ],
+  "dockets": [
+    37090
+  ],
+  "document_id": 228181,
+  "filed_date": "2026-08-27",
+  "read": "2026-12-10"
+}

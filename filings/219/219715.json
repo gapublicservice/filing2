@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100819,
+      "bytes": 211345,
+      "fetched": "2026-12-10T07:46:22+00:00",
+      "name": "11636 ComSouth Telenet LLC 8-20-24.docx",
+      "sha256": "3b1078b42aba1e2139de4d38b676bd501880b1825a1227fe40ddd6b9ae1d3c94",
+      "text": "docx",
+      "text_file": "text/219/219715/100819.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219715/100819"
+    },
+    {
+      "attachment_id": 100820,
+      "bytes": 762306,
+      "fetched": "2026-12-10T07:46:24+00:00",
+      "name": "219715.pdf",
+      "sha256": "6d4a79afdfe863622c878b59d538c7a135a969586befeac61cc49e4e83ebaadf",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219715/100820"
+    }
+  ],
+  "dockets": [
+    11636
+  ],
+  "document_id": 219715,
+  "filed_date": "2024-08-20",
+  "read": "2026-12-10"
+}

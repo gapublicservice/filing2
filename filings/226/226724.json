@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107978,
+      "bytes": 446508,
+      "fetched": "2026-12-10T05:13:08+00:00",
+      "name": "nelson_year_31_final.pdf",
+      "sha256": "e9e12ad12b06e3bb3287c5650262858ae3ccaf6c48e2ab0b39b6963b70ac47d3",
+      "text": "pdftotext",
+      "text_file": "text/226/226724/107978.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226724/107978"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 226724,
+  "filed_date": "2026-05-27",
+  "read": "2026-12-10"
+}

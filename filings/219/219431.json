@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100537,
+      "bytes": 438321,
+      "fetched": "2026-12-10T07:53:12+00:00",
+      "name": "DN37052-219431 AT24-005 Fitzgerald Cleared Viol Filed 7-19-2024.pdf",
+      "sha256": "2326786bcfb119a734352cd7266c8ce040916aaf30e4fb874367b9865bfbe37e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219431/100537"
+    }
+  ],
+  "dockets": [
+    37052
+  ],
+  "document_id": 219431,
+  "filed_date": "2024-07-19",
+  "read": "2026-12-10"
+}

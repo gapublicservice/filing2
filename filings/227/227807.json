@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109063,
+      "bytes": 131072,
+      "fetched": "2026-12-10T04:48:57+00:00",
+      "name": "DN 24849 Staffs 34th Set of DRs - 6-Months Ending June 20262nd Q 2026 - Stream.doc",
+      "sha256": "0188651cdb9034e35931ad5f8cc034e39c1dd6e8ee685d12939ac9813fc3d457",
+      "text": "doc (antiword)",
+      "text_file": "text/227/227807/109063.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227807/109063"
+    },
+    {
+      "attachment_id": 109066,
+      "bytes": 203352,
+      "fetched": "2026-12-10T04:48:58+00:00",
+      "name": "DN 24849 Staffs 34th Set of DRs - 6-Months Ending June 20262nd Q 2026 - Stream.pdf",
+      "sha256": "a4d2dfbcf5d382d3b70dacdf2c444256eef05b8e8a92ff8229e5ac78de13e658",
+      "text": "pdftotext",
+      "text_file": "text/227/227807/109066.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227807/109066"
+    }
+  ],
+  "dockets": [
+    24849
+  ],
+  "document_id": 227807,
+  "filed_date": "2026-08-19",
+  "read": "2026-12-10"
+}

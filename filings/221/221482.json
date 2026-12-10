@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102595,
+      "bytes": 427203,
+      "fetched": "2026-12-10T07:05:07+00:00",
+      "name": "executed_accessld_ga_affidavit_cy25.pdf",
+      "sha256": "dec01c0ae372153b487efd344cae2a796c0903a40ed2ab31ff6f5f5e220791b0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221482/102595"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221482,
+  "filed_date": "2025-02-17",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97820,
+      "bytes": 102721,
+      "fetched": "2026-12-10T08:55:28+00:00",
+      "name": "QF19-114 Brodie Solar FINAL.pdf",
+      "sha256": "ae6d9dbc08f98aa15ef14400b26fa08a6128bc9cee2683554276049d42643a85",
+      "text": "pdftotext",
+      "text_file": "text/216/216614/97820.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216614/97820"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216614,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

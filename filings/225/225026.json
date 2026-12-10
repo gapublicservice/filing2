@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106303,
+      "bytes": 904643,
+      "fetched": "2026-12-10T05:47:37+00:00",
+      "name": "lifewireless_ga_2h25_semiann_subscript_by_criterion_rpt.pdf",
+      "sha256": "2a1224f5c0059d64cfef8dac92a0962bf1944dd74019365a388e3a2e63166422",
+      "text": "pdftotext",
+      "text_file": "text/225/225026/106303.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225026/106303"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225026,
+  "filed_date": "2026-01-08",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102464,
+      "bytes": 195752,
+      "fetched": "2026-12-10T07:08:07+00:00",
+      "name": "14675_pd_town_square_response_to_18th_drs.zip",
+      "sha256": "e4c080d210f5d5c30478b6d6d0cd57f8f147aa837f39bf9ef332af328face3de",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/221/221321/102464.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221321/102464"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 221321,
+  "filed_date": "2025-02-04",
+  "read": "2026-12-10"
+}

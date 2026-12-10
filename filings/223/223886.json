@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105207,
+      "bytes": 575247,
+      "fetched": "2026-12-10T06:14:11+00:00",
+      "name": "gas_south_pricing_september_2025.zip",
+      "sha256": "a669e75c49e67ca353669ec8595cbacfc4b22f03b2ad265695a57b1317b82285",
+      "text": "zip (2 read)",
+      "text_file": "text/223/223886/105207.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223886/105207"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 223886,
+  "filed_date": "2025-09-05",
+  "read": "2026-12-10"
+}

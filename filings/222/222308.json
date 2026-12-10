@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103517,
+      "bytes": 581019,
+      "fetched": "2026-12-10T06:48:00+00:00",
+      "name": "DN37040-222308 DJ24-016 Covington Comp Insp Filed 4-17-2025.pdf",
+      "sha256": "a4bca447e7fd820aa68ef77ed5cd33a30ca8c55985ab8e7ddf00dc9c01401fbe",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222308/103517"
+    }
+  ],
+  "dockets": [
+    37040
+  ],
+  "document_id": 222308,
+  "filed_date": "2025-04-17",
+  "read": "2026-12-10"
+}

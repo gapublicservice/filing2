@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106151,
+      "bytes": 35306,
+      "fetched": "2026-12-10T05:50:42+00:00",
+      "name": "ga_municipal_association_response_to_noi.zip",
+      "sha256": "158e846d6c8cf084f0dd00ff8be1e0c709bd1520aca276993614add60cba4e45",
+      "text": "zip (2 read)",
+      "text_file": "text/224/224914/106151.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224914/106151"
+    }
+  ],
+  "dockets": [
+    56628
+  ],
+  "document_id": 224914,
+  "filed_date": "2025-12-18",
+  "read": "2026-12-10"
+}

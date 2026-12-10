@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107766,
+      "bytes": 596945,
+      "fetched": "2026-12-10T05:19:22+00:00",
+      "name": "dn37039-226401 jj25-053 cordele public awareness insp filed 4-28-2026.pdf",
+      "sha256": "17610cb06b9fdb85dacf26f54d25761ab7e56230ef0d87d4c27b62f294f6eb9e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226401/107766"
+    }
+  ],
+  "dockets": [
+    37039
+  ],
+  "document_id": 226401,
+  "filed_date": "2026-04-28",
+  "read": "2026-12-10"
+}

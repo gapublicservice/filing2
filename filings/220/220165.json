@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101312,
+      "bytes": 134121,
+      "fetched": "2026-12-10T07:35:00+00:00",
+      "name": "petition_of_city_of_cartersville.pdf",
+      "sha256": "fc8dba8828ea781d20c0bab9523711cc1e075fe2063f91daa4e2e6a16ccd3def",
+      "text": "pdftotext",
+      "text_file": "text/220/220165/101312.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220165/101312"
+    }
+  ],
+  "dockets": [
+    55973
+  ],
+  "document_id": 220165,
+  "filed_date": "2024-10-11",
+  "read": "2026-12-10"
+}

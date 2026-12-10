@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97419,
+      "bytes": 84420,
+      "fetched": "2026-12-10T09:04:29+00:00",
+      "name": "number_sentry_30_notice_for_telephone_numbers_10302023.pdf",
+      "sha256": "10336841ebe28ffda79f62e28c2b7ec2b44b9b48ce0ac4d25c116407e04705de",
+      "text": "pdftotext",
+      "text_file": "text/216/216190/97419.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216190/97419"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 216190,
+  "filed_date": "2023-10-30",
+  "read": "2026-12-10"
+}

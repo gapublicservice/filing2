@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103810,
+      "bytes": 579585,
+      "fetched": "2026-12-10T06:44:52+00:00",
+      "name": "DN37066-222467 JJ24-009 Lumpkin Operator Qualification Insp Filed 5-1-2025.pdf",
+      "sha256": "7f1c2fd8bfc80506fcfb7d9944317bb3be6d76098a10fb002f55c49d5a1d693f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222467/103810"
+    }
+  ],
+  "dockets": [
+    37066
+  ],
+  "document_id": 222467,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

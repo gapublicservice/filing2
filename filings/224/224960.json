@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106214,
+      "bytes": 673847,
+      "fetched": "2026-12-10T05:49:26+00:00",
+      "name": "habersham_emc_trailwave_fiber_filing_12_30_25.pdf",
+      "sha256": "0060ea0b3a7d71208667d1d8d0313017a3509caa1eca2cba41e5be233ef5637d",
+      "text": "pdftotext",
+      "text_file": "text/224/224960/106214.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224960/106214"
+    }
+  ],
+  "dockets": [
+    42744
+  ],
+  "document_id": 224960,
+  "filed_date": "2025-12-31",
+  "read": "2026-12-10"
+}

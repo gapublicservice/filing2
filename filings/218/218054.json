@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99091,
+      "bytes": 206836,
+      "fetched": "2026-12-10T08:22:58+00:00",
+      "name": "blue_ridge_commlettbundlesproject030124.pdf",
+      "sha256": "f9d83b19fd1311b8025d8fe3707b5eb5f664d5851d6a74197ee9c13c5a0e99cd",
+      "text": "pdftotext",
+      "text_file": "text/218/218054/99091.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218054/99091"
+    }
+  ],
+  "dockets": [
+    55697
+  ],
+  "document_id": 218054,
+  "filed_date": "2024-03-01",
+  "read": "2026-12-10"
+}

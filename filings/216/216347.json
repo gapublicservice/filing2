@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97546,
+      "bytes": 787233,
+      "fetched": "2026-12-10T09:01:31+00:00",
+      "name": "dkt_44054_november_2023_financing_authority_filing.pdf",
+      "sha256": "bd475eba26386db2213799179b4d16ddb30d2eba01e50cdd6a1086a82ae75a42",
+      "text": "pdftotext",
+      "text_file": "text/216/216347/97546.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216347/97546"
+    }
+  ],
+  "dockets": [
+    44054
+  ],
+  "document_id": 216347,
+  "filed_date": "2023-11-13",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106453,
+      "bytes": 54056,
+      "fetched": "2026-12-10T05:44:38+00:00",
+      "name": "numbering_extension_request_762-420.pdf",
+      "sha256": "ffcc747f6ff1e4cdf17b8c62cf7045f0147195cb0c93e6c9bedbd927c05cf6cb",
+      "text": "pdftotext",
+      "text_file": "text/225/225154/106453.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225154/106453"
+    }
+  ],
+  "dockets": [
+    56817
+  ],
+  "document_id": 225154,
+  "filed_date": "2026-01-20",
+  "read": "2026-12-10"
+}

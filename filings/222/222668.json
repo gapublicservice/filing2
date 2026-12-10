@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103841,
+      "bytes": 2307099,
+      "fetched": "2026-12-10T06:40:39+00:00",
+      "name": "georgia_ga_transfer_of_control_application (1).pdf",
+      "sha256": "f08a51b6878b16ad78ce668e5038d073e0ebece8ff5164882120a7ae66cf3590",
+      "text": "pdftotext",
+      "text_file": "text/222/222668/103841.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222668/103841"
+    }
+  ],
+  "dockets": [
+    41721,
+    41722
+  ],
+  "document_id": 222668,
+  "filed_date": "2025-05-15",
+  "read": "2026-12-10"
+}

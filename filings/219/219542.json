@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100602,
+      "bytes": 295609,
+      "fetched": "2026-12-10T07:50:36+00:00",
+      "name": "rgtn_voip_30_day_notice_ga-_8-1-2024.pdf",
+      "sha256": "e0e831f51b99e433baf7c58cdcd5ff5082a4deac0089e524db6a42d0684ec192",
+      "text": "pdftotext",
+      "text_file": "text/219/219542/100602.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219542/100602"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 219542,
+  "filed_date": "2024-08-02",
+  "read": "2026-12-10"
+}

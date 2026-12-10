@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106097,
+      "bytes": 459225,
+      "fetched": "2026-12-10T05:52:00+00:00",
+      "name": "DN 42959 2026 GRAM Final Order _FINAL.docx",
+      "sha256": "8ef289fa2b8defda943371c9e9050d6b7ceeb3cd1eafde0d5a9dc99381de4ee1",
+      "text": "docx",
+      "text_file": "text/224/224884/106097.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224884/106097"
+    },
+    {
+      "attachment_id": 106098,
+      "bytes": 2847789,
+      "fetched": "2026-12-10T05:52:05+00:00",
+      "name": "DN 42959 Revised Alternative Liberty GRAM 2026 - Attachement A - Final.xlsx",
+      "sha256": "0057fbbc3a1b503f2da3c33cf3a68d586ec3496e3a958d84a06c69f930210f69",
+      "text": "xlsx",
+      "text_file": "text/224/224884/106098.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224884/106098"
+    },
+    {
+      "attachment_id": 106099,
+      "bytes": 2739044,
+      "fetched": "2026-12-10T05:52:06+00:00",
+      "name": "224884_0001.pdf",
+      "sha256": "52d996babfd8e31ed2d4f0e4684cf6a384ba5f08e2f4aad02d44d2023aba7b4d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224884/106099"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 224884,
+  "filed_date": "2025-12-17",
+  "read": "2026-12-10"
+}

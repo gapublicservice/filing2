@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103684,
+      "bytes": 857547,
+      "fetched": "2026-12-10T06:45:40+00:00",
+      "name": "DN37043-222431 DC24-028 Dawson Follow Up Filed 5-1-2025.pdf",
+      "sha256": "c0b48accfaffe893163ae2bbd05c7fbcea51b709939bcd08ca3601382cc45620",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222431/103684"
+    }
+  ],
+  "dockets": [
+    37043
+  ],
+  "document_id": 222431,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

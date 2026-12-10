@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101931,
+      "bytes": 1669454,
+      "fetched": "2026-12-10T07:19:48+00:00",
+      "name": "DN 41559.FINAL Order Approving Jackson County Project Sugarloaf International.12.17.2024.docx",
+      "sha256": "ac8ca96cf1198bcc2ad0dead099cbbf4986989f91c1809f4e175e07717004eb3",
+      "text": "docx",
+      "text_file": "text/220/220752/101931.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220752/101931"
+    },
+    {
+      "attachment_id": 101932,
+      "bytes": 2091970,
+      "fetched": "2026-12-10T07:19:49+00:00",
+      "name": "220752.pdf",
+      "sha256": "4aee7e7d5b548f1bb68fe3035231b92e3258e5b42de2315dd607690557ee7b76",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220752/101932"
+    }
+  ],
+  "dockets": [
+    41559
+  ],
+  "document_id": 220752,
+  "filed_date": "2024-12-18",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101225,
+      "bytes": 13045473,
+      "fetched": "2026-12-10T07:37:40+00:00",
+      "name": "dkt_43083_ccr_aro_report_oct_2024_pd.zip",
+      "sha256": "bce6e8379ae3681b2fa261430bae6f37b95c5a010a45b1575bd7c5f5e72f3c3c",
+      "text": "not read yet: zip (6 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/220/220047/101225.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220047/101225"
+    }
+  ],
+  "dockets": [
+    43083
+  ],
+  "document_id": 220047,
+  "filed_date": "2024-10-01",
+  "read": "2026-12-10"
+}

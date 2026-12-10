@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107593,
+      "bytes": 23095811,
+      "fetched": "2026-12-10T05:22:16+00:00",
+      "name": "combined_tpa_jemc_gpc_costco_ga_power_signed.pdf",
+      "sha256": "e9cf222bd41db539bc3e84741540bb042837cbd1cb1d3de99a27f1ce4c6ec518",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/226/226272/107593.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226272/107593"
+    }
+  ],
+  "dockets": [
+    57083
+  ],
+  "document_id": 226272,
+  "filed_date": "2026-04-21",
+  "read": "2026-12-10"
+}

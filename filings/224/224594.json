@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105853,
+      "bytes": 192489,
+      "fetched": "2026-12-10T05:58:30+00:00",
+      "name": "lte_wireless_ga_application.pdf",
+      "sha256": "22358e7905ae8dd462c3ddb3683cd85335df97b97a46109c463a8a4a70b1004b",
+      "text": "pdftotext",
+      "text_file": "text/224/224594/105853.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224594/105853"
+    }
+  ],
+  "dockets": [
+    56680
+  ],
+  "document_id": 224594,
+  "filed_date": "2025-11-19",
+  "read": "2026-12-10"
+}

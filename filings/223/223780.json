@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105065,
+      "bytes": 284365,
+      "fetched": "2026-12-10T06:16:46+00:00",
+      "name": "ga_chtr_auto_pay_failure_fee_effective_09_22_25-final_2.pdf",
+      "sha256": "74d4a196af6a1f895ff3c1e867f65042a70576c0c9fbf065727c8dd2b5837444",
+      "text": "pdftotext",
+      "text_file": "text/223/223780/105065.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223780/105065"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 223780,
+  "filed_date": "2025-08-21",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109091,
+      "bytes": 51256,
+      "fetched": "2026-12-10T04:48:28+00:00",
+      "name": "DN 42953 Staffs 26th Set of DRs - 6-months ending June 2026 CENNAT.docx",
+      "sha256": "8eb8828991dcf5cc9317f7514b32d58d8306d0c6fbf158cd8fa486b56ca6f8eb",
+      "text": "docx",
+      "text_file": "text/227/227819/109091.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227819/109091"
+    },
+    {
+      "attachment_id": 109092,
+      "bytes": 196610,
+      "fetched": "2026-12-10T04:48:30+00:00",
+      "name": "DN 42953 Staffs 26th Set of DRs - 6-months ending June 2026 CENNAT.pdf",
+      "sha256": "b6cb58d3458d0a213cd734332fa5723fd1716d106f978ffdac2712a23f7ef335",
+      "text": "pdftotext",
+      "text_file": "text/227/227819/109092.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227819/109092"
+    }
+  ],
+  "dockets": [
+    42953
+  ],
+  "document_id": 227819,
+  "filed_date": "2026-08-19",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102328,
+      "bytes": 206537,
+      "fetched": "2026-12-10T07:10:21+00:00",
+      "name": "Docket 56039 Nelson Ball Ground ApprovedTariff Order Word Version January 23 2025.docx",
+      "sha256": "b558ab22d350b1047aaab496e49568913d3b7d9e0e7d2e968225ae659da310dd",
+      "text": "docx",
+      "text_file": "text/221/221164/102328.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221164/102328"
+    },
+    {
+      "attachment_id": 102329,
+      "bytes": 344459,
+      "fetched": "2026-12-10T07:10:23+00:00",
+      "name": "221164.pdf",
+      "sha256": "49a72f4cbe61d8d68ae6946c2ee32970c3cab44b264f114a82a7f640438a8a54",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221164/102329"
+    }
+  ],
+  "dockets": [
+    56039
+  ],
+  "document_id": 221164,
+  "filed_date": "2025-01-28",
+  "read": "2026-12-10"
+}

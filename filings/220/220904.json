@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102085,
+      "bytes": 562223,
+      "fetched": "2026-12-10T07:16:09+00:00",
+      "name": "brmemc_cam_certification_2024.zip",
+      "sha256": "644c4d29172109e9989a3319701a04788d494d02671dd56ed3cb2316e48def05",
+      "text": "not read yet: zip (1 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/220/220904/102085.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220904/102085"
+    }
+  ],
+  "dockets": [
+    42744
+  ],
+  "document_id": 220904,
+  "filed_date": "2025-01-09",
+  "read": "2026-12-10"
+}

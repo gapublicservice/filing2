@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104465,
+      "bytes": 210803,
+      "fetched": "2026-12-10T06:28:23+00:00",
+      "name": "windstream_semi_annual_lifeline_report_june_30_2025_public_copy.pdf",
+      "sha256": "def305df6462a5fc94379611f33d18e39e4505b41b60c4aa61dc6af111cd64f4",
+      "text": "pdftotext",
+      "text_file": "text/223/223230/104465.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223230/104465"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 223230,
+  "filed_date": "2025-07-03",
+  "read": "2026-12-10"
+}

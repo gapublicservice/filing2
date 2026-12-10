@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108290,
+      "bytes": 311437,
+      "fetched": "2026-12-10T05:07:25+00:00",
+      "name": "2026_etc_filing_win_accucomm_telecommunications.pdf",
+      "sha256": "928b0731c5b6bb351b96f9486b9ebe28707a17ca8a101e29502aa9f46c8636c0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226961/108290"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 226961,
+  "filed_date": "2026-06-22",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106137,
+      "bytes": 406348,
+      "fetched": "2026-12-10T05:51:01+00:00",
+      "name": "DN 43510 2026 Facilities Expansion Plan Final Order.docx",
+      "sha256": "60d750f66ce2776f446055c52b96d414fe14c7913798040fa6cb2edcba78699c",
+      "text": "docx",
+      "text_file": "text/224/224905/106137.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224905/106137"
+    },
+    {
+      "attachment_id": 106138,
+      "bytes": 2214602,
+      "fetched": "2026-12-10T05:51:03+00:00",
+      "name": "224905_0001.pdf",
+      "sha256": "9dd39fbdbd07db6d4a296387125ab20840cd8709287df62d7d01cfa23d4cd98c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224905/106138"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 224905,
+  "filed_date": "2025-12-18",
+  "read": "2026-12-10"
+}

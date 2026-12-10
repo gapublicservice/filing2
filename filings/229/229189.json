@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110102,
+      "bytes": 99393,
+      "fetched": "2026-12-10T04:14:38+00:00",
+      "name": "dn_43510_cherokee_usf_noc_10152026.docx",
+      "sha256": "121ab2cb6447125ac43052d3ae709a0ee063f7e537c4d3d52e5069051a7e7133",
+      "text": "docx",
+      "text_file": "text/229/229189/110102.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229189/110102"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 229189,
+  "filed_date": "2026-10-20",
+  "read": "2026-12-10"
+}

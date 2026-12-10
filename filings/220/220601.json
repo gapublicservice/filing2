@@ -1,0 +1,34 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101777,
+      "bytes": 220067,
+      "fetched": "2026-12-10T07:23:40+00:00",
+      "name": "29334 30709 31852 Order Approving Amend Jackson CWSP and AGL Cert Liberty Cert Dec 2024.docx",
+      "sha256": "9005bd988cfabab6df51e29493c52d0a512f1da5071ae4dae20ef28dbcfc9127",
+      "text": "docx",
+      "text_file": "text/220/220601/101777.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220601/101777"
+    },
+    {
+      "attachment_id": 101778,
+      "bytes": 2424904,
+      "fetched": "2026-12-10T07:23:42+00:00",
+      "name": "220601.pdf",
+      "sha256": "2dd0c7c1836abdb85a3020b2a1580b76be74db4c81f0b83125d21d7751d5af50",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220601/101778"
+    }
+  ],
+  "dockets": [
+    29334,
+    30684,
+    30709,
+    31852
+  ],
+  "document_id": 220601,
+  "filed_date": "2024-12-03",
+  "read": "2026-12-10"
+}

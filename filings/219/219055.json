@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100080,
+      "bytes": 1056117,
+      "fetched": "2026-12-10T08:02:06+00:00",
+      "name": "chickamauga_-_caf-icc_trp_summary_for_usac_2024_docket_36946_public_disclosure.zip",
+      "sha256": "fdf9bde3077976538e5f26397fd1ea99365a75a9bfac5ffef76768052235a7bf",
+      "text": "not read yet: zip (2 read; 2 not read: 2 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/219/219055/100080.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219055/100080"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219055,
+  "filed_date": "2024-06-13",
+  "read": "2026-12-10"
+}

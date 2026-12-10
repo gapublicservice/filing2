@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98320,
+      "bytes": 6010044,
+      "fetched": "2026-12-10T08:42:26+00:00",
+      "name": "hart_county_joint_petition.zip",
+      "sha256": "40777b5a0b8ca8b51c90653135eb548c11ed4bb4b695140b955775d397d74338",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/217/217118/98320.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217118/98320"
+    }
+  ],
+  "dockets": [
+    29304
+  ],
+  "document_id": 217118,
+  "filed_date": "2024-01-18",
+  "read": "2026-12-10"
+}

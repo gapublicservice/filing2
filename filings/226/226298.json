@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107698,
+      "bytes": 495750,
+      "fetched": "2026-12-10T05:21:36+00:00",
+      "name": "dn44884-226298 JB25-018 32Hundred Lenox Insp Rpt Filed 4-21-2026.pdf",
+      "sha256": "592c04ff350c910acc69d26da6da28cbde08bac86838da72f7a5f41ed15acd42",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226298/107698"
+    }
+  ],
+  "dockets": [
+    44884
+  ],
+  "document_id": 226298,
+  "filed_date": "2026-04-21",
+  "read": "2026-12-10"
+}

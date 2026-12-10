@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106403,
+      "bytes": 157603,
+      "fetched": "2026-12-10T05:57:18+00:00",
+      "name": "Trenton - Docket 32235 HB 168 Local Rate Increase Compliance Filing 2026 Revision.zip",
+      "sha256": "527098a122e162eb4396c339959926dbbe9f628f7728d92f3d08d04b676668ae",
+      "text": "zip (2 read)",
+      "text_file": "text/224/224646/106403.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224646/106403"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 224646,
+  "filed_date": "2025-11-25",
+  "read": "2026-12-10"
+}

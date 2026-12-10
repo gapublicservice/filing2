@@ -1,0 +1,54 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108816,
+      "bytes": 666604,
+      "fetched": "2026-12-10T04:54:43+00:00",
+      "name": "docket_10473_market_share_report_08102026.zip",
+      "sha256": "70399dd7e84701bda69a04906e768c58d952e20d5080791dc4d3f72868f1b2ed",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/227/227527/108816.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227527/108816"
+    },
+    {
+      "attachment_id": 108817,
+      "bytes": 666604,
+      "fetched": "2026-12-10T04:54:45+00:00",
+      "name": "docket_10473_market_share_report_08102026.zip",
+      "sha256": "70399dd7e84701bda69a04906e768c58d952e20d5080791dc4d3f72868f1b2ed",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/227/227527/108817.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227527/108817"
+    },
+    {
+      "attachment_id": 108832,
+      "bytes": 91753,
+      "fetched": "2026-12-10T04:54:46+00:00",
+      "name": "Cover Letter.pdf",
+      "sha256": "08caafd848013d7da7acaba5e0d60a0605f79bcd23193fc2cd6429bdf81915e7",
+      "text": "pdftotext",
+      "text_file": "text/227/227527/108832.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227527/108832"
+    },
+    {
+      "attachment_id": 108833,
+      "bytes": 95202,
+      "fetched": "2026-12-10T04:54:47+00:00",
+      "name": "Cover Letter.docx",
+      "sha256": "c6eac61bce83efd172f8b3d68460c447c2e56428f0d3f16056b1a120082a9958",
+      "text": "docx",
+      "text_file": "text/227/227527/108833.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227527/108833"
+    }
+  ],
+  "dockets": [
+    10473
+  ],
+  "document_id": 227527,
+  "filed_date": "2026-08-10",
+  "read": "2026-12-10"
+}

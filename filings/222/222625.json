@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103783,
+      "bytes": 210897,
+      "fetched": "2026-12-10T06:41:48+00:00",
+      "name": "56184 Tri County Order.docx",
+      "sha256": "389b204362a25e2cc639b37b6752974ad9b2d02ff7a523684b4ae9dde37e332d",
+      "text": "docx",
+      "text_file": "text/222/222625/103783.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222625/103783"
+    },
+    {
+      "attachment_id": 103784,
+      "bytes": 772306,
+      "fetched": "2026-12-10T06:41:49+00:00",
+      "name": "222625.pdf",
+      "sha256": "aac52b3d70fb27ecc01efda21582613c65407c08dfd23c47e450be3b895652d9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222625/103784"
+    }
+  ],
+  "dockets": [
+    56184
+  ],
+  "document_id": 222625,
+  "filed_date": "2025-05-14",
+  "read": "2026-12-10"
+}

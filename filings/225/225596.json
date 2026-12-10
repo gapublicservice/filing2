@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106862,
+      "bytes": 227509,
+      "fetched": "2026-12-10T05:36:12+00:00",
+      "name": "tng_response_to_psc_docket_12897_certificate_of_application_of_usf_credits_to_low_income_seniors_public_disclosure.docx",
+      "sha256": "576bc789ea0022058fcd4fbb74c3a0e728d5e23b2fc3cba02b845915e53e1704",
+      "text": "docx",
+      "text_file": "text/225/225596/106862.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225596/106862"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 225596,
+  "filed_date": "2026-02-27",
+  "read": "2026-12-10"
+}

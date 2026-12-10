@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106302,
+      "bytes": 932471,
+      "fetched": "2026-12-10T05:47:38+00:00",
+      "name": "lifewireless_4q25_ga_etc_cust_non_usage_rpt_efiled_010826.pdf",
+      "sha256": "c806b0dccb301716733f10d8a9460b6cd2b99c8b5a3901fb5af22865497a3d04",
+      "text": "pdftotext",
+      "text_file": "text/225/225025/106302.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225025/106302"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225025,
+  "filed_date": "2026-01-08",
+  "read": "2026-12-10"
+}

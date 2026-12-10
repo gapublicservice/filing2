@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98543,
+      "bytes": 777261,
+      "fetched": "2026-12-10T08:36:54+00:00",
+      "name": "agls_petition_to_approve_econ-1_project_for_chatham_county_port_wentworth.zip",
+      "sha256": "fab9206a1c6b1997aa5fbede72d3f7516caeb770189668c5011ed23e9b09d203",
+      "text": "zip (4 read)",
+      "text_file": "text/217/217362/98543.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217362/98543"
+    }
+  ],
+  "dockets": [
+    41559
+  ],
+  "document_id": 217362,
+  "filed_date": "2024-02-07",
+  "read": "2026-12-10"
+}

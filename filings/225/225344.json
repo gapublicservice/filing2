@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106623,
+      "bytes": 167386,
+      "fetched": "2026-12-10T05:41:12+00:00",
+      "name": "260205-georgia_force_majeure_lift_winter_storm_gianna.pdf",
+      "sha256": "03c7d622a457c43189c35171668c5df630ba81ed08915dfeb16a968e30a497dd",
+      "text": "pdftotext",
+      "text_file": "text/225/225344/106623.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225344/106623"
+    }
+  ],
+  "dockets": [
+    7892
+  ],
+  "document_id": 225344,
+  "filed_date": "2026-02-06",
+  "read": "2026-12-10"
+}

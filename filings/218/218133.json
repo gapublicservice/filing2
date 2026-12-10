@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99153,
+      "bytes": 676097,
+      "fetched": "2026-12-10T08:21:38+00:00",
+      "name": "ga-ixc-application_reseller_notarized.pdf",
+      "sha256": "bddc664bbe3a466b9058486d2e364c45ba4ad70a1efdc91e8aa1288e425e5680",
+      "text": "pdftotext",
+      "text_file": "text/218/218133/99153.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218133/99153"
+    }
+  ],
+  "dockets": [
+    55720
+  ],
+  "document_id": 218133,
+  "filed_date": "2024-03-27",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109575,
+      "bytes": 72590,
+      "fetched": "2026-12-10T04:37:19+00:00",
+      "name": "docket_18638_dddc_recalculation_09082026.zip",
+      "sha256": "63354920968845d0be9a9bef6f648e593984b687c90e8ba850dab35abc2eedc5",
+      "text": "zip (2 read)",
+      "text_file": "text/228/228336/109575.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228336/109575"
+    },
+    {
+      "attachment_id": 109580,
+      "bytes": 108687,
+      "fetched": "2026-12-10T04:37:21+00:00",
+      "name": "Docket 18638 DDDC Annual Recalculation Cover Letter.pdf",
+      "sha256": "eed1de789bcf5d5e392a5dd5b5467127da5195690375b28604519e1907bea399",
+      "text": "pdftotext",
+      "text_file": "text/228/228336/109580.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228336/109580"
+    }
+  ],
+  "dockets": [
+    18638
+  ],
+  "document_id": 228336,
+  "filed_date": "2026-09-08",
+  "read": "2026-12-10"
+}

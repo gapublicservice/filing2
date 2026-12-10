@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109418,
+      "bytes": 6998994,
+      "fetched": "2026-12-10T04:41:34+00:00",
+      "name": "semc_receiving_-_marketplace_blvd_and_turner_rd_tract_subd.pdf",
+      "sha256": "9b1d6d7e57910f2e277a70fb63d216fbe508c4b4c6a3c5f9783be39fb95f2044",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/228/228257/109418.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228257/109418"
+    }
+  ],
+  "dockets": [
+    75042
+  ],
+  "document_id": 228257,
+  "filed_date": "2026-09-01",
+  "read": "2026-12-10"
+}

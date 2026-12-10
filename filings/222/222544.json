@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103697,
+      "bytes": 219357,
+      "fetched": "2026-12-10T06:43:26+00:00",
+      "name": "45084 Order Approving Additional Revisions to CARES 2023 RFP Pro Forma PPAs.docx",
+      "sha256": "0400c88e6fb1de128333eadf1eb15d5627cebbb747ac79a06433a57c71086b38",
+      "text": "docx",
+      "text_file": "text/222/222544/103697.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222544/103697"
+    },
+    {
+      "attachment_id": 103698,
+      "bytes": 867381,
+      "fetched": "2026-12-10T06:43:27+00:00",
+      "name": "222544.pdf",
+      "sha256": "86361072b9cb2d6e3d17dd284ac403b695ea7da4a93c0c6eb1ead3576757f7e6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222544/103698"
+    }
+  ],
+  "dockets": [
+    45084
+  ],
+  "document_id": 222544,
+  "filed_date": "2025-05-07",
+  "read": "2026-12-10"
+}

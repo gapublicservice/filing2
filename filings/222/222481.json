@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103801,
+      "bytes": 597839,
+      "fetched": "2026-12-10T06:44:31+00:00",
+      "name": "DN37021-222481 GM24-037 Americus Comp Insp Filed 5-1-2025.pdf",
+      "sha256": "c6fa9bd74024344817fa63f3621af0880e92971b9295a99b6494f78f0e9409e9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222481/103801"
+    }
+  ],
+  "dockets": [
+    37021
+  ],
+  "document_id": 222481,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

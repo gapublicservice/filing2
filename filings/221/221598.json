@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102731,
+      "bytes": 604051,
+      "fetched": "2026-12-10T07:02:38+00:00",
+      "name": "vision_voice_and_data_ga_family_violence_protection_affidavit_efiled_022625.pdf",
+      "sha256": "f2b91a4836590cae6f9915229bcc2b1bcee36f655dc05100cf596d702c163f61",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221598/102731"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221598,
+  "filed_date": "2025-02-26",
+  "read": "2026-12-10"
+}

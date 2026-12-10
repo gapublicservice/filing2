@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102862,
+      "bytes": 1227084,
+      "fetched": "2026-12-10T07:00:18+00:00",
+      "name": "DN37037-221693 JJ24-042 Colquitt Follow Up Insp Filed 3-5-2025.pdf",
+      "sha256": "d8167c308cb076424c5577e39e696fba710aae4ce55599cb4cb5964ab04e6b62",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221693/102862"
+    }
+  ],
+  "dockets": [
+    37037
+  ],
+  "document_id": 221693,
+  "filed_date": "2025-03-05",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106515,
+      "bytes": 574741,
+      "fetched": "2026-12-10T05:43:10+00:00",
+      "name": "form_556_camden_ray_plus_acceptance.pdf",
+      "sha256": "ee74546195e5f9f4ceddf1a3460d5397fc0c80e624737e1a57d0d25e082782aa",
+      "text": "pdftotext",
+      "text_file": "text/225/225249/106515.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225249/106515"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 225249,
+  "filed_date": "2026-01-29",
+  "read": "2026-12-10"
+}

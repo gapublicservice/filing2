@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107255,
+      "bytes": 427570,
+      "fetched": "2026-12-10T05:28:07+00:00",
+      "name": "cneg_ga_carbon_offset_as_efiled_public_3_2026.pdf",
+      "sha256": "b3257c86526587d2c15bc0b917716df83e1d47368adf114211712a19004728ba",
+      "text": "pdftotext",
+      "text_file": "text/225/225954/107255.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225954/107255"
+    }
+  ],
+  "dockets": [
+    25425
+  ],
+  "document_id": 225954,
+  "filed_date": "2026-03-19",
+  "read": "2026-12-10"
+}

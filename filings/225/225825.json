@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107109,
+      "bytes": 41319,
+      "fetched": "2026-12-10T05:31:10+00:00",
+      "name": "14675 SCANA 153rd Set.docx",
+      "sha256": "e3d4abbb7608c1879cbdb03e784b7235fb16ef50d4f841d329b703d916d7c5cc",
+      "text": "docx",
+      "text_file": "text/225/225825/107109.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225825/107109"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 225825,
+  "filed_date": "2026-03-12",
+  "read": "2026-12-10"
+}

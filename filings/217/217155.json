@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98352,
+      "bytes": 2910245,
+      "fetched": "2026-12-10T08:41:50+00:00",
+      "name": "nextera_energy_services_georgia_llc_application_for_certificate_of_authority-public_disclosure.pdf",
+      "sha256": "301200ad805ccb8b060220a6e0ea6dbb9df45d7bc32e3c8b591695e5a5e4f9d3",
+      "text": "pdftotext",
+      "text_file": "text/217/217155/98352.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217155/98352"
+    }
+  ],
+  "dockets": [
+    55516
+  ],
+  "document_id": 217155,
+  "filed_date": "2024-01-23",
+  "read": "2026-12-10"
+}

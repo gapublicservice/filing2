@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105653,
+      "bytes": 212689,
+      "fetched": "2026-12-10T06:03:39+00:00",
+      "name": "56626 Central Georgia EMC-ORDER.docx",
+      "sha256": "210569ac76244b84f4aec5856b98b8b4a430305bd73fed575e9a279130f42d1c",
+      "text": "docx",
+      "text_file": "text/224/224374/105653.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224374/105653"
+    },
+    {
+      "attachment_id": 105654,
+      "bytes": 794784,
+      "fetched": "2026-12-10T06:03:41+00:00",
+      "name": "224374(f).pdf",
+      "sha256": "a719636f14a64e5bb4a1e924b85db6834d359a8b08dcb15e1289ef40151e98cd",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224374/105654"
+    }
+  ],
+  "dockets": [
+    56626
+  ],
+  "document_id": 224374,
+  "filed_date": "2025-10-30",
+  "read": "2026-12-10"
+}

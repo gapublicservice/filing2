@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100641,
+      "bytes": 209292,
+      "fetched": "2026-12-10T07:49:42+00:00",
+      "name": "43637 VCTS Corp 8-6-24.docx",
+      "sha256": "71b613cb8494de0c9b0f71dc1ba5bc38ca403b7621f005932e82ded01c1301ac",
+      "text": "docx",
+      "text_file": "text/219/219585/100641.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219585/100641"
+    }
+  ],
+  "dockets": [
+    43637
+  ],
+  "document_id": 219585,
+  "filed_date": "2024-08-06",
+  "read": "2026-12-10"
+}

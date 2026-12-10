@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99941,
+      "bytes": 667864,
+      "fetched": "2026-12-10T08:05:10+00:00",
+      "name": "DN37039-218914 JJ23-019 Cordele Comprehensive Inspect Filed 6-3-2024.pdf",
+      "sha256": "145c4b81bf1a8fbf20e11560317ae9daeed45577341484fb7f18a71134243cb0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218914/99941"
+    }
+  ],
+  "dockets": [
+    37039
+  ],
+  "document_id": 218914,
+  "filed_date": "2024-06-03",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102156,
+      "bytes": 241157,
+      "fetched": "2026-12-10T07:14:24+00:00",
+      "name": "250114-georgia_force_majeure_lift_winter_storm_cora.pdf",
+      "sha256": "f96ea27dd58a1943bd6beb5aea5133178833688effe0607538c0812eabaaf6b8",
+      "text": "pdftotext",
+      "text_file": "text/220/220976/102156.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220976/102156"
+    }
+  ],
+  "dockets": [
+    7892
+  ],
+  "document_id": 220976,
+  "filed_date": "2025-01-15",
+  "read": "2026-12-10"
+}

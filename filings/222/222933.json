@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104155,
+      "bytes": 818808,
+      "fetched": "2026-12-10T06:34:28+00:00",
+      "name": "docket_37049_city_of_eatonton_response_to_js24-039.pdf",
+      "sha256": "c35b2b17fe483df71467f220fc775fa6cebaf8bd2cbb03e2b7c776c215899e0c",
+      "text": "pdftotext",
+      "text_file": "text/222/222933/104155.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222933/104155"
+    }
+  ],
+  "dockets": [
+    37049
+  ],
+  "document_id": 222933,
+  "filed_date": "2025-06-06",
+  "read": "2026-12-10"
+}

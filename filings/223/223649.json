@@ -1,0 +1,38 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104937,
+      "bytes": 697614,
+      "fetched": "2026-12-10T06:19:44+00:00",
+      "name": "application_for_financing_approval_and_notice_of_transfer_of_control_charter_communications_inc__and_cox_enterprises_inc.zip",
+      "sha256": "50228ef83172b6b7857b0342d29e8b4169e651dc91689f360ba227ad578903fa",
+      "text": "zip (2 read)",
+      "text_file": "text/223/223649/104937.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223649/104937"
+    },
+    {
+      "attachment_id": 104938,
+      "bytes": 707655,
+      "fetched": "2026-12-10T06:19:46+00:00",
+      "name": "Application for Financing Approval and Notice of Transfer of Control_Charter Communications, Inc. and Cox Enterprises, Inc. (08-12-2025).pdf",
+      "sha256": "8a55ebc4d8a4a9e9f706cbff58bbb084d4798308ad3fe65ac63ee1cff3ed0fe4",
+      "text": "pdftotext",
+      "text_file": "text/223/223649/104938.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223649/104938"
+    }
+  ],
+  "dockets": [
+    9039,
+    9919,
+    22982,
+    25702,
+    27232,
+    30049,
+    40819
+  ],
+  "document_id": 223649,
+  "filed_date": "2025-08-12",
+  "read": "2026-12-10"
+}

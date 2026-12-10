@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104916,
+      "bytes": 208662,
+      "fetched": "2026-12-10T06:20:18+00:00",
+      "name": "Docket 56295 Camden Order for Signature.docx",
+      "sha256": "970311d20250e04df2a20b15e5a3e173ab6d067b5276696722b9370f385a12cf",
+      "text": "docx",
+      "text_file": "text/223/223617/104916.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223617/104916"
+    },
+    {
+      "attachment_id": 104917,
+      "bytes": 305818,
+      "fetched": "2026-12-10T06:20:20+00:00",
+      "name": "223617.pdf",
+      "sha256": "b001824ab38b05ad3d2edd7904568dce2d70ba829e94e0e497b20df1815f8c49",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223617/104917"
+    }
+  ],
+  "dockets": [
+    56295
+  ],
+  "document_id": 223617,
+  "filed_date": "2025-08-11",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103336,
+      "bytes": 8840123,
+      "fetched": "2026-12-10T06:51:02+00:00",
+      "name": "cares_2023_us_rfp_-_pro_forma_ppa_energy_with_storage_-_rev_3_04_03_2025_-_filed.zip",
+      "sha256": "a789f1f9180b3291c7a9d592e28941087028571e276caa85ea315596c567775e",
+      "text": "not read yet: zip (7 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222164/103336.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222164/103336"
+    }
+  ],
+  "dockets": [
+    45084
+  ],
+  "document_id": 222164,
+  "filed_date": "2025-04-03",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101598,
+      "bytes": 977702,
+      "fetched": "2026-12-10T07:29:36+00:00",
+      "name": "ngsh_accounting_method_notification_-_public_disclosure.zip",
+      "sha256": "f0c43d317440f8f044ed863a3127f7d94f8c34f9e702126864a5e4953477be13",
+      "text": "zip (3 read; 4 trade-secret-marked files skipped)",
+      "text_file": "text/220/220407/101598.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220407/101598"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 220407,
+  "filed_date": "2024-11-14",
+  "read": "2026-12-10"
+}

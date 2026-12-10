@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105489,
+      "bytes": 347861,
+      "fetched": "2026-12-10T06:07:50+00:00",
+      "name": "central_ga_emc_financing_cfc_oct_2025_final.pdf",
+      "sha256": "120926f2e9d50be9ca0d3f3ee1c3e6f694aa6e1cb74ccee3c6717f7cf0979f59",
+      "text": "pdftotext",
+      "text_file": "text/224/224185/105489.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224185/105489"
+    }
+  ],
+  "dockets": [
+    56626
+  ],
+  "document_id": 224185,
+  "filed_date": "2025-10-09",
+  "read": "2026-12-10"
+}

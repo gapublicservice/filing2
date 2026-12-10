@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108924,
+      "bytes": 7695374,
+      "fetched": "2026-12-10T04:52:39+00:00",
+      "name": "bess_6th_quarterly_construction_monitoring_pd.zip",
+      "sha256": "dff93fe23e2245cc015e0ec995682bd95ec040ea32c4a8971de1aaff82f3ac55",
+      "text": "zip (2 read)",
+      "text_file": "text/227/227602/108924.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227602/108924"
+    },
+    {
+      "attachment_id": 108928,
+      "bytes": 2192506,
+      "fetched": "2026-12-10T04:52:40+00:00",
+      "name": "BESS 6th Quarterly Construction Monitoring_PD.pdf",
+      "sha256": "d6007bd4163ae1909344762b44e748be80816227b2551cf42ca66a7d16bb1284",
+      "text": "pdftotext",
+      "text_file": "text/227/227602/108928.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227602/108928"
+    }
+  ],
+  "dockets": [
+    56143
+  ],
+  "document_id": 227602,
+  "filed_date": "2026-08-14",
+  "read": "2026-12-10"
+}

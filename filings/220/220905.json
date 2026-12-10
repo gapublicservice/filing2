@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102086,
+      "bytes": 22849,
+      "fetched": "2026-12-10T07:16:07+00:00",
+      "name": "lifeline_subs-_psc_-_wilkes_telephone_elec_123124.docx",
+      "sha256": "ed6e6a88ef792d476f3f3e343b64def64f7d17b6ee769609d4afd8f029f9efbd",
+      "text": "docx",
+      "text_file": "text/220/220905/102086.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220905/102086"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 220905,
+  "filed_date": "2025-01-09",
+  "read": "2026-12-10"
+}

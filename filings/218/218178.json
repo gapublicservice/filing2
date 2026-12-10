@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99193,
+      "bytes": 189409,
+      "fetched": "2026-12-10T08:20:41+00:00",
+      "name": "ga_adoption_notice_tariff_filing_04012024.zip",
+      "sha256": "b20a4a44f9bdaeca2f8bab726853bf52e843b0b6e96b87a75f2f046197603e05",
+      "text": "zip (4 read)",
+      "text_file": "text/218/218178/99193.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218178/99193"
+    }
+  ],
+  "dockets": [
+    41972
+  ],
+  "document_id": 218178,
+  "filed_date": "2024-04-01",
+  "read": "2026-12-10"
+}

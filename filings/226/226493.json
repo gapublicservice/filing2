@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107801,
+      "bytes": 156846,
+      "fetched": "2026-12-10T05:17:27+00:00",
+      "name": "crown_castle_fiber_llc_small_cells_holdco_inc_-_georgia_ga_consummation_notice_5_6_2026.pdf",
+      "sha256": "2c29325d673380a085020c8ead06dbe19d949ae5328d9ece7139d513a94e5055",
+      "text": "pdftotext",
+      "text_file": "text/226/226493/107801.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226493/107801"
+    }
+  ],
+  "dockets": [
+    41721,
+    41722
+  ],
+  "document_id": 226493,
+  "filed_date": "2026-05-06",
+  "read": "2026-12-10"
+}

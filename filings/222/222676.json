@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103849,
+      "bytes": 1922695,
+      "fetched": "2026-12-10T06:40:23+00:00",
+      "name": "inspection_at24-007.pdf",
+      "sha256": "0f22be81ba7d45da95997239ff05f61acbe3d1357ff6e07c4db8cec7db59afa3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222676/103849"
+    }
+  ],
+  "dockets": [
+    37083
+  ],
+  "document_id": 222676,
+  "filed_date": "2025-05-16",
+  "read": "2026-12-10"
+}

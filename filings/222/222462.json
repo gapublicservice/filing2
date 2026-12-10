@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103581,
+      "bytes": 1187442,
+      "fetched": "2026-12-10T06:44:57+00:00",
+      "name": "2025_rate_filing_pca_update_r1 (1).zip",
+      "sha256": "166daec34ba2a5b00871bc9502fb0f5f62d4e487ba6cf07bc7106b323e00ad46",
+      "text": "zip (15 read)",
+      "text_file": "text/222/222462/103581.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222462/103581"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 222462,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105647,
+      "bytes": 253772,
+      "fetched": "2026-12-10T06:04:09+00:00",
+      "name": "2025-10_30_city_of_cartersvilles_request_for_issuance_of_subpoenas_to_testify_11_19_2025_9am.pdf",
+      "sha256": "7240196cee7e890e5199f3fc26b6ead0653bc48a87f1134619969b7a84638ef5",
+      "text": "pdftotext",
+      "text_file": "text/224/224354/105647.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224354/105647"
+    }
+  ],
+  "dockets": [
+    55973
+  ],
+  "document_id": 224354,
+  "filed_date": "2025-10-30",
+  "read": "2026-12-10"
+}

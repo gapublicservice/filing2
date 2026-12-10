@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107664,
+      "bytes": 579164,
+      "fetched": "2026-12-10T05:21:03+00:00",
+      "name": "dn37030-226321 CW25-050 Operator Qualification Insp Rpt Filed 4-22-2026.pdf",
+      "sha256": "279aa2d70b77c53efd908748bbf3fc9aea9c22d614c5287cfd317cbf706f34d9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226321/107664"
+    }
+  ],
+  "dockets": [
+    37030
+  ],
+  "document_id": 226321,
+  "filed_date": "2026-04-22",
+  "read": "2026-12-10"
+}

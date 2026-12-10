@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103433,
+      "bytes": 599819,
+      "fetched": "2026-12-10T06:49:03+00:00",
+      "name": "gas_south_answers_to_staffs_111th_drs_docket_14675.zip",
+      "sha256": "7735725fbcb443ca28cdb82c0db7501f997168769bdb3ace2b341b7fa78ebf87",
+      "text": "zip (3 read)",
+      "text_file": "text/222/222262/103433.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222262/103433"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 222262,
+  "filed_date": "2025-04-14",
+  "read": "2026-12-10"
+}

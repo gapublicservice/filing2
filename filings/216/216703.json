@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97910,
+      "bytes": 2028923,
+      "fetched": "2026-12-10T08:51:53+00:00",
+      "name": "psc_public_file_-_eemc_rate_schedule_effective_january_1_2024.docx",
+      "sha256": "66a91b532b1cf8b3343e68e4dd3316d70916c1b5c8c4dfa64acb3cc63bf12d69",
+      "text": "docx",
+      "text_file": "text/216/216703/97910.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216703/97910"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 216703,
+  "filed_date": "2023-12-11",
+  "read": "2026-12-10"
+}

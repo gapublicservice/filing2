@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101171,
+      "bytes": 4906738,
+      "fetched": "2026-12-10T07:38:41+00:00",
+      "name": "tpa_435_oak_ridge_church_rd_tifton.pdf",
+      "sha256": "bf685a1e05409db408a3e89fa08f2b8330f11f4cd8c03f52b06cb427b9358d6e",
+      "text": "pdftotext",
+      "text_file": "text/220/220007/101171.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220007/101171"
+    }
+  ],
+  "dockets": [
+    55951
+  ],
+  "document_id": 220007,
+  "filed_date": "2024-09-24",
+  "read": "2026-12-10"
+}

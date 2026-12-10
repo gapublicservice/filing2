@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101568,
+      "bytes": 691073,
+      "fetched": "2026-12-10T07:30:08+00:00",
+      "name": "cneg_monthly_service_measures_as_filed_public_disclosure_oct-24.pdf",
+      "sha256": "201d544182d083ceae91b364a10fc6e7c88c3cc47eebb679fe024ba812100974",
+      "text": "pdftotext",
+      "text_file": "text/220/220380/101568.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220380/101568"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 220380,
+  "filed_date": "2024-11-12",
+  "read": "2026-12-10"
+}

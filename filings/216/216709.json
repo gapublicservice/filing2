@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97922,
+      "bytes": 2494021,
+      "fetched": "2026-12-10T08:51:41+00:00",
+      "name": "tpa_6931_greenhouse_rd_metter.pdf",
+      "sha256": "b26f84c32c042464c0cafe0e5b90adb73be922562f68d75e5327531916133a6e",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/216/216709/97922.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216709/97922"
+    }
+  ],
+  "dockets": [
+    55473
+  ],
+  "document_id": 216709,
+  "filed_date": "2023-12-12",
+  "read": "2026-12-10"
+}

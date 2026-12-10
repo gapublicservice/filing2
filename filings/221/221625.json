@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102792,
+      "bytes": 2018217,
+      "fetched": "2026-12-10T07:01:59+00:00",
+      "name": "DN37067-221625 JJ24-028 Madison Operator Qualification Insp Filed 2-27-2025.pdf",
+      "sha256": "f24d7e6aea7cd16b1b2c2bda5ec84f96eba3a7480cb726f89ff10514475f5df1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221625/102792"
+    }
+  ],
+  "dockets": [
+    37067
+  ],
+  "document_id": 221625,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

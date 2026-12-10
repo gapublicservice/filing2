@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99851,
+      "bytes": 210970,
+      "fetched": "2026-12-10T08:07:51+00:00",
+      "name": "44151 Maxsip Telecom LLC 5-21-24.docx",
+      "sha256": "6b7147ba89c5ddff13e584390a099f84c5705d69791299999c57219dd688376d",
+      "text": "docx",
+      "text_file": "text/218/218780/99851.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218780/99851"
+    },
+    {
+      "attachment_id": 99852,
+      "bytes": 714469,
+      "fetched": "2026-12-10T08:07:52+00:00",
+      "name": "218780.pdf",
+      "sha256": "e67b86ce913a121b20f570f753b49309fa61b365d100e038fdd502b22f665354",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218780/99852"
+    }
+  ],
+  "dockets": [
+    44151
+  ],
+  "document_id": 218780,
+  "filed_date": "2024-05-21",
+  "read": "2026-12-10"
+}

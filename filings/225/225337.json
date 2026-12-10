@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106616,
+      "bytes": 911142,
+      "fetched": "2026-12-10T05:41:21+00:00",
+      "name": "DN56377-225337 JB26-001 Bainbridge Informal Conf Filed 2-5-2026.pdf",
+      "sha256": "843ebdf114709ab13ec6074feb438abcd2a5fa6ca065d9386751e65978b6ffcf",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225337/106616"
+    }
+  ],
+  "dockets": [
+    56377
+  ],
+  "document_id": 225337,
+  "filed_date": "2026-02-05",
+  "read": "2026-12-10"
+}

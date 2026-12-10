@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105953,
+      "bytes": 2138144,
+      "fetched": "2026-12-10T05:55:48+00:00",
+      "name": "gw_operating_-_georgia_ga_clec_application_public_final.pdf",
+      "sha256": "4a9ac2523d4a89e7b34878974dd98acad32883e3007d6b2ff42aff0239e7d3b3",
+      "text": "pdftotext",
+      "text_file": "text/224/224714/105953.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224714/105953"
+    }
+  ],
+  "dockets": [
+    56710
+  ],
+  "document_id": 224714,
+  "filed_date": "2025-12-04",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104123,
+      "bytes": 124048,
+      "fetched": "2026-12-10T06:35:27+00:00",
+      "name": "docket_37024_jb24-014_response_form_-_newnan_06052025.zip",
+      "sha256": "4260831bb3dd37c41284441cdf42149ee90230c9021164034389f37bc2a9218c",
+      "text": "zip (2 read)",
+      "text_file": "text/222/222893/104123.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222893/104123"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 222893,
+  "filed_date": "2025-06-05",
+  "read": "2026-12-10"
+}

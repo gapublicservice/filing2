@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98863,
+      "bytes": 17276512,
+      "fetched": "2026-12-10T08:29:16+00:00",
+      "name": "truconnect_ga_etc_application_-_as_filed.pdf",
+      "sha256": "db0ac445842ae24f91bd71dcd548fb09f16fc2b53e33b56afa13ac83082a2fe6",
+      "text": "pdftotext",
+      "text_file": "text/217/217749/98863.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217749/98863"
+    }
+  ],
+  "dockets": [
+    55633
+  ],
+  "document_id": 217749,
+  "filed_date": "2024-02-29",
+  "read": "2026-12-10"
+}

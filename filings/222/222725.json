@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103906,
+      "bytes": 428669,
+      "fetched": "2026-12-10T06:39:01+00:00",
+      "name": "trenton_year_30.zip",
+      "sha256": "e14c5e6d06c5a16165956718304b6c597e84e6d006a94025b91304939b03a7b4",
+      "text": "not read yet: zip (1 read; 3 not read: 3 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222725/103906.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222725/103906"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 222725,
+  "filed_date": "2025-05-19",
+  "read": "2026-12-10"
+}

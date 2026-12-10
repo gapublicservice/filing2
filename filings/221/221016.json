@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102198,
+      "bytes": 288010,
+      "fetched": "2026-12-10T07:13:23+00:00",
+      "name": "net_sales_dec_2024_pd.zip",
+      "sha256": "bee9106bde7e2a6538e7a6ac8c2f2747ef72b3c2231df4a5e3e7731ddb9aadc8",
+      "text": "zip (4 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/221/221016/102198.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221016/102198"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 221016,
+  "filed_date": "2025-01-16",
+  "read": "2026-12-10"
+}

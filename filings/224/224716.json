@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105955,
+      "bytes": 214324,
+      "fetched": "2026-12-10T05:55:43+00:00",
+      "name": "order 32235_X_hurlbertcpa.docx",
+      "sha256": "07239001b93c193a31969596b30c2138ab9f60441326ac29e68553fd4ba26cd8",
+      "text": "docx",
+      "text_file": "text/224/224716/105955.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224716/105955"
+    },
+    {
+      "attachment_id": 105956,
+      "bytes": 800802,
+      "fetched": "2026-12-10T05:55:45+00:00",
+      "name": "224716.pdf",
+      "sha256": "d706645810d18f9af66c73149a9c93af76a93789c4339ac6078849e153cb99b3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224716/105956"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 224716,
+  "filed_date": "2025-12-04",
+  "read": "2026-12-10"
+}

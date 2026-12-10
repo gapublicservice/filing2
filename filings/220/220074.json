@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101256,
+      "bytes": 222914,
+      "fetched": "2026-12-10T07:36:51+00:00",
+      "name": "55623 Order Approving 2024 DG RFP documents.docx",
+      "sha256": "ffdd8823f38c7c1336297960845c00313589f3303cdab7062d78229f31b20c23",
+      "text": "docx",
+      "text_file": "text/220/220074/101256.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220074/101256"
+    },
+    {
+      "attachment_id": 101257,
+      "bytes": 2207213,
+      "fetched": "2026-12-10T07:36:53+00:00",
+      "name": "220074.pdf",
+      "sha256": "7754f3a765e8e13dc42199ae2c91ea093eabd872ae7d170d2766ee6a0fc66a36",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220074/101257"
+    }
+  ],
+  "dockets": [
+    55623
+  ],
+  "document_id": 220074,
+  "filed_date": "2024-10-03",
+  "read": "2026-12-10"
+}

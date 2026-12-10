@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98480,
+      "bytes": 1054513,
+      "fetched": "2026-12-10T08:38:01+00:00",
+      "name": "auto_dialer_renewal.pdf",
+      "sha256": "c1804741c7b4da188eb3232786b73483111234aa022e33053869b62ca0597e97",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217320/98480"
+    }
+  ],
+  "dockets": [
+    41815
+  ],
+  "document_id": 217320,
+  "filed_date": "2024-02-05",
+  "read": "2026-12-10"
+}

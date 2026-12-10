@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109613,
+      "bytes": 189145,
+      "fetched": "2026-12-10T04:36:27+00:00",
+      "name": "14675_public_disclosure (3).zip",
+      "sha256": "26b36aa2e763ff981528a8d83fde8d17ddce13e5a965464f5f5209fa68e9d0ba",
+      "text": "zip (2 read)",
+      "text_file": "text/228/228366/109613.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228366/109613"
+    },
+    {
+      "attachment_id": 109619,
+      "bytes": 231002,
+      "fetched": "2026-12-10T04:36:28+00:00",
+      "name": "Cover Letter Sallie Tanner Response to staff 153RD set 14675-U.pdf",
+      "sha256": "195cf54b506f3abb644b53fb506a806de02815141a3c1d40b134784cf6ef7101",
+      "text": "pdftotext",
+      "text_file": "text/228/228366/109619.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228366/109619"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 228366,
+  "filed_date": "2026-09-09",
+  "read": "2026-12-10"
+}

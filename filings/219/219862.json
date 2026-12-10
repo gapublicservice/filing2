@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101018,
+      "bytes": 322177,
+      "fetched": "2026-12-10T07:42:15+00:00",
+      "name": "44880 - PIA Staff - Proposed Order Cover Letter.pdf",
+      "sha256": "8faa4ddba9a0f206896f73af6bc4671a42f7ba8268bbc2596905ac0d2891fbda",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219862/101018"
+    },
+    {
+      "attachment_id": 101019,
+      "bytes": 35538,
+      "fetched": "2026-12-10T07:42:16+00:00",
+      "name": "44880 Biomass Proposed Order - FINAL.docx",
+      "sha256": "a61c9b9fca520b9743d73bd32e8b320d080c5ecde837f9170f3c030fa1cf80d7",
+      "text": "docx",
+      "text_file": "text/219/219862/101019.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219862/101019"
+    }
+  ],
+  "dockets": [
+    44880
+  ],
+  "document_id": 219862,
+  "filed_date": "2024-09-09",
+  "read": "2026-12-10"
+}

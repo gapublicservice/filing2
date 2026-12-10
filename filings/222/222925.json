@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104147,
+      "bytes": 41595,
+      "fetched": "2026-12-10T06:34:39+00:00",
+      "name": "14675 Stream 84th Set.docx",
+      "sha256": "dd930d44579753c8e61d7fc54c66b5a017de5d0d16f55c4241489157ee7ac7ff",
+      "text": "docx",
+      "text_file": "text/222/222925/104147.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222925/104147"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 222925,
+  "filed_date": "2025-06-06",
+  "read": "2026-12-10"
+}

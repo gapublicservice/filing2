@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105775,
+      "bytes": 103302,
+      "fetched": "2026-12-10T06:00:28+00:00",
+      "name": "docket_42315_franchise_recovery_tariff_11142025.zip",
+      "sha256": "7211b173c04cac0b32ed15c561482f73b68c0e12d605f137933e166e1156281a",
+      "text": "zip (4 read)",
+      "text_file": "text/224/224518/105775.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224518/105775"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 224518,
+  "filed_date": "2025-11-14",
+  "read": "2026-12-10"
+}

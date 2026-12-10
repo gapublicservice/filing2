@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108195,
+      "bytes": 206916,
+      "fetched": "2026-12-10T05:10:06+00:00",
+      "name": "6-16-2026 Order for Special Energy Committee.docx",
+      "sha256": "2ae92fafa3a3ea0484fd91e2d1b704e318ca8d25781265a155f268084086baed",
+      "text": "docx",
+      "text_file": "text/226/226853/108195.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226853/108195"
+    },
+    {
+      "attachment_id": 108196,
+      "bytes": 257131,
+      "fetched": "2026-12-10T05:10:08+00:00",
+      "name": "226853.pdf",
+      "sha256": "55aee214fbb98a610db756efc11090d876f903307d77bc4641de8244c99f1206",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226853/108196"
+    }
+  ],
+  "dockets": [
+    1,
+    2
+  ],
+  "document_id": 226853,
+  "filed_date": "2026-06-12",
+  "read": "2026-12-10"
+}

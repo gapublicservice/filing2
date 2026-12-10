@@ -1,0 +1,24 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108190,
+      "bytes": 2186184,
+      "fetched": "2026-12-10T05:10:16+00:00",
+      "name": "ga_broadview_networks_name_change_06_11_26.pdf",
+      "sha256": "47067eeb2a2da2c1a0e022361c3e35df74886a500a1b5bca58246056385885a0",
+      "text": "pdftotext",
+      "text_file": "text/226/226848/108190.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226848/108190"
+    }
+  ],
+  "dockets": [
+    15124,
+    15125,
+    33054,
+    41608
+  ],
+  "document_id": 226848,
+  "filed_date": "2026-06-12",
+  "read": "2026-12-10"
+}

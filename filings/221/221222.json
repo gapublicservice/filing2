@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102393,
+      "bytes": 224956,
+      "fetched": "2026-12-10T07:09:14+00:00",
+      "name": "DN 55356 Order Approving 3rd USF Disbursement for Regulated Provider.docx",
+      "sha256": "a8bcd96316fa8fe9cbcc572e3fda7ac11bcbad76c7ba244ee376d9c2c7371478",
+      "text": "docx",
+      "text_file": "text/221/221222/102393.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221222/102393"
+    },
+    {
+      "attachment_id": 102394,
+      "bytes": 791662,
+      "fetched": "2026-12-10T07:09:16+00:00",
+      "name": "221222.pdf",
+      "sha256": "47f56f4bc26869654f61d366eb5f0fb2153335dd34085e6aecc5caf9ad867dda",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221222/102394"
+    }
+  ],
+  "dockets": [
+    55356
+  ],
+  "document_id": 221222,
+  "filed_date": "2025-01-30",
+  "read": "2026-12-10"
+}

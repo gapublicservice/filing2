@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107716,
+      "bytes": 92639,
+      "fetched": "2026-12-10T05:18:54+00:00",
+      "name": "docket_42315_social_responsibility_cost_report_04302026.zip",
+      "sha256": "0a90e853d56cd1bc4174141d62664f5ac2dbf073d92f7293a2c3b883ce536982",
+      "text": "zip (3 read)",
+      "text_file": "text/226/226427/107716.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226427/107716"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 226427,
+  "filed_date": "2026-04-30",
+  "read": "2026-12-10"
+}

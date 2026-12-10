@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106408,
+      "bytes": 680602,
+      "fetched": "2026-12-10T05:45:34+00:00",
+      "name": "psc_form_555_2025.pdf",
+      "sha256": "bcd11f541d2bbe4914acf20907f9cdfdd98546f244cf6cd25b11c0d520a4b457",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225113/106408"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225113,
+  "filed_date": "2026-01-15",
+  "read": "2026-12-10"
+}

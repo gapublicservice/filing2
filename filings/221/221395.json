@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102527,
+      "bytes": 457040,
+      "fetched": "2026-12-10T07:06:48+00:00",
+      "name": "DN37032-221395 JS24-031_Cartersville_DIMP_ File 2-11-2025.pdf",
+      "sha256": "d7efae7118360c56f1a01c5a4954c388f58bce31643e57698557fd3714176a62",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221395/102527"
+    }
+  ],
+  "dockets": [
+    37032
+  ],
+  "document_id": 221395,
+  "filed_date": "2025-02-11",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99179,
+      "bytes": 290032,
+      "fetched": "2026-12-10T08:20:59+00:00",
+      "name": "windstream_nuvox_2024_dkt_u-14232_annual_customer_service_escalation_contact_update.pdf",
+      "sha256": "2b2b3e92a5ef6bb25283b65df9ddedb2d120ddeaaefa9b743cf97e5ee6ef31cb",
+      "text": "pdftotext",
+      "text_file": "text/218/218165/99179.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218165/99179"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 218165,
+  "filed_date": "2024-03-28",
+  "read": "2026-12-10"
+}

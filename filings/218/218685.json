@@ -1,0 +1,54 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99776,
+      "bytes": 2309529,
+      "fetched": "2026-12-10T08:09:33+00:00",
+      "name": "DKT 44161 DSM Q1 2024.pdf",
+      "sha256": "0f1fa1ab443cafa29deaf5808e2e9ca6874d8ccf4280a52d14745ad37fef73eb",
+      "text": "pdftotext",
+      "text_file": "text/218/218685/99776.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218685/99776"
+    },
+    {
+      "attachment_id": 99777,
+      "bytes": 39061,
+      "fetched": "2026-12-10T08:09:34+00:00",
+      "name": "DSM PSC Q1 2024 Cover Letter.docx",
+      "sha256": "5276ce27a06295530206a101abab7e1fa260c0b8d9eb324033fd2fb84480dc2b",
+      "text": "docx",
+      "text_file": "text/218/218685/99777.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218685/99777"
+    },
+    {
+      "attachment_id": 99778,
+      "bytes": 67070,
+      "fetched": "2026-12-10T08:09:36+00:00",
+      "name": "DSM PSC Q1 2024 REPORT TEMPLATE (FINAL).xlsx",
+      "sha256": "dee197f97f32079a94ee344a4896d1036a05e06c59dfa4cc78318bc9a7251b7f",
+      "text": "xlsx",
+      "text_file": "text/218/218685/99778.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218685/99778"
+    },
+    {
+      "attachment_id": 99779,
+      "bytes": 377905,
+      "fetched": "2026-12-10T08:09:37+00:00",
+      "name": "DSM PSC Q1 2024 Report Template FINAL.docx",
+      "sha256": "51e7246e38114d92c1a58de4439f78d3949f3a2bde61c3d6010e9ef4d0a5f834",
+      "text": "docx",
+      "text_file": "text/218/218685/99779.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218685/99779"
+    }
+  ],
+  "dockets": [
+    44161
+  ],
+  "document_id": 218685,
+  "filed_date": "2024-05-15",
+  "read": "2026-12-10"
+}

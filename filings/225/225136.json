@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106435,
+      "bytes": 267988,
+      "fetched": "2026-12-10T05:45:05+00:00",
+      "name": "ga_ccfl_add_dba.pdf",
+      "sha256": "e69b84e4c1a8a8bc30cdf8aa9bc00ab3704dae0bf6873b45eeaddd97d6b637bf",
+      "text": "pdftotext",
+      "text_file": "text/225/225136/106435.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225136/106435"
+    }
+  ],
+  "dockets": [
+    1912
+  ],
+  "document_id": 225136,
+  "filed_date": "2026-01-16",
+  "read": "2026-12-10"
+}

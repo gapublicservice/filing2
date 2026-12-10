@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101274,
+      "bytes": 94567,
+      "fetched": "2026-12-10T07:36:01+00:00",
+      "name": "lw_ga_3q24_etc_compliance_report_efiled_100524.pdf",
+      "sha256": "fa202c5fbabbbe0108ea5fc4debdd9dc5884bc4bbb7789e7b9450df95fba40ab",
+      "text": "pdftotext",
+      "text_file": "text/220/220102/101274.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220102/101274"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 220102,
+  "filed_date": "2024-10-07",
+  "read": "2026-12-10"
+}

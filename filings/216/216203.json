@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97421,
+      "bytes": 51782,
+      "fetched": "2026-12-10T09:04:24+00:00",
+      "name": "CARES 2023 RFP - First Revised Bid Team List.docx",
+      "sha256": "a06420035f995db4703dab7870f4e8dc15f18a0cae987a5f3f17356a3ef6653b",
+      "text": "docx",
+      "text_file": "text/216/216203/97421.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216203/97421"
+    },
+    {
+      "attachment_id": 97422,
+      "bytes": 320188,
+      "fetched": "2026-12-10T09:04:26+00:00",
+      "name": "CARES 2023 RFP - First Revised Bid Team List.pdf",
+      "sha256": "796c1abd66ebcdf41ab44767519e755e3200de582114d0c9b05963314a0a7622",
+      "text": "pdftotext",
+      "text_file": "text/216/216203/97422.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216203/97422"
+    }
+  ],
+  "dockets": [
+    45084
+  ],
+  "document_id": 216203,
+  "filed_date": "2023-10-30",
+  "read": "2026-12-10"
+}

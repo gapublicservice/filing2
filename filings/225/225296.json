@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106579,
+      "bytes": 167213,
+      "fetched": "2026-12-10T05:42:08+00:00",
+      "name": "260131-georgia_force_majeure_declaration_winter_storm_gianna.pdf",
+      "sha256": "c2901b71e822165bf76cc39d08f600d747c64716842ffbaa30f29995f8a8c16a",
+      "text": "pdftotext",
+      "text_file": "text/225/225296/106579.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225296/106579"
+    }
+  ],
+  "dockets": [
+    7892
+  ],
+  "document_id": 225296,
+  "filed_date": "2026-02-02",
+  "read": "2026-12-10"
+}

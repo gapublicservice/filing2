@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109027,
+      "bytes": 653966,
+      "fetched": "2026-12-10T04:50:05+00:00",
+      "name": "57154 2025 CARES Certification IE Final Report cover letter (1).pdf",
+      "sha256": "5e964496c7eba21b2e13ae78d7732775e35a3d1e7fa12c610050c114955ee438",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/227/227749/109027.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227749/109027"
+    },
+    {
+      "attachment_id": 109028,
+      "bytes": 968759,
+      "fetched": "2026-12-10T04:50:06+00:00",
+      "name": "GPC CARES 2025 IE Final Report - Public Disclosure.pdf",
+      "sha256": "77102ddd31e6b38691a3cb4966d3d44d4531cbd8e7b7c1c8600ecf4a9499f1cb",
+      "text": "pdftotext",
+      "text_file": "text/227/227749/109028.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227749/109028"
+    }
+  ],
+  "dockets": [
+    57154
+  ],
+  "document_id": 227749,
+  "filed_date": "2026-08-17",
+  "read": "2026-12-10"
+}

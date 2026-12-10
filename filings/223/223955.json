@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105269,
+      "bytes": 261816,
+      "fetched": "2026-12-10T06:12:52+00:00",
+      "name": "DN 43510 Emanuel County Project Final Order.docx",
+      "sha256": "10ed732bc35e80e64e87e9919562b1dd12828c497bfa61de0f4c7edb635194be",
+      "text": "docx",
+      "text_file": "text/223/223955/105269.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223955/105269"
+    },
+    {
+      "attachment_id": 105270,
+      "bytes": 2523269,
+      "fetched": "2026-12-10T06:12:54+00:00",
+      "name": "223955.pdf",
+      "sha256": "1e5d77256d33f0a66107b174cf8a6b7832305d12fe023b57550fcc4eb901c717",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223955/105270"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 223955,
+  "filed_date": "2025-09-12",
+  "read": "2026-12-10"
+}

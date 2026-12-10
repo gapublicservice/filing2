@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103694,
+      "bytes": 477723,
+      "fetched": "2026-12-10T06:45:53+00:00",
+      "name": "DN37071-222418 DC24-014 Monticello Comp Insp Filed 5-1-2025.pdf",
+      "sha256": "ab67eda3a88601f88fb479da11ad22471632902306bbc4d001ee3d21c219b689",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222418/103694"
+    }
+  ],
+  "dockets": [
+    37071
+  ],
+  "document_id": 222418,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108639,
+      "bytes": 662227,
+      "fetched": "2026-12-10T04:59:02+00:00",
+      "name": "greystone_power_cobank_fiber_july_2026.pdf",
+      "sha256": "9c34744ab341cbfea0fdf66f326f875d7e4c0c86be25cd3c5be0730bb7a249a8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227357/108639"
+    }
+  ],
+  "dockets": [
+    57299
+  ],
+  "document_id": 227357,
+  "filed_date": "2026-07-28",
+  "read": "2026-12-10"
+}

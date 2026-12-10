@@ -1,0 +1,51 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106164,
+      "bytes": 5520571,
+      "fetched": "2026-12-10T05:50:08+00:00",
+      "name": "DN 15326 USF September 2025 Bank Statement.pdf",
+      "sha256": "4f4bd0e76c4bebea9a1a8703f1971a9efbd22f246c1d84b2241f53b2e91e8f3b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224935/106164"
+    },
+    {
+      "attachment_id": 106165,
+      "bytes": 5758979,
+      "fetched": "2026-12-10T05:50:09+00:00",
+      "name": "DN 15326 USF August 2025 Bank Statement.pdf",
+      "sha256": "2512e767c5ad12496cc88fcfb39fa96f7bddbaf3427b9086eacd01b280f3bef7",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224935/106165"
+    },
+    {
+      "attachment_id": 106167,
+      "bytes": 5822755,
+      "fetched": "2026-12-10T05:50:11+00:00",
+      "name": "DN 15326 USF July 2025 Bank Statement.pdf",
+      "sha256": "2165b16cc3a675f7e92bff60b9dc528a27c55873ead432fa87dc9aad4fecce2e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224935/106167"
+    },
+    {
+      "attachment_id": 106310,
+      "bytes": 254230,
+      "fetched": "2026-12-10T05:50:12+00:00",
+      "name": "DN 15326 USF Bank Statement Filing(f) - 3rd Q 2025 R.pdf",
+      "sha256": "941a35702945b4c3532b4f82f3691c2e1ad0af3005e186ba9a1eb53c701cc784",
+      "text": "pdftotext",
+      "text_file": "text/224/224935/106310.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224935/106310"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 224935,
+  "filed_date": "2025-12-23",
+  "read": "2026-12-10"
+}

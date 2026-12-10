@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97809,
+      "bytes": 102864,
+      "fetched": "2026-12-10T08:55:46+00:00",
+      "name": "QF23-95 REDI3 Polk Cedartown FINAL.pdf",
+      "sha256": "4b8f7b0034ee14e80b1e49bab78c7ab36249ebb3601ae4e93a8095be065cb258",
+      "text": "pdftotext",
+      "text_file": "text/216/216603/97809.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216603/97809"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216603,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

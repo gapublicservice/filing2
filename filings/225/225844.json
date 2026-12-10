@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107124,
+      "bytes": 539149,
+      "fetched": "2026-12-10T05:30:42+00:00",
+      "name": "letter_answers_to_staffs_45th_set_of_data_requests.zip",
+      "sha256": "9109952025fda3fe7720cd52b407623e89c469d520831b7dc5455addccc7cc77",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225844/107124.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225844/107124"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 225844,
+  "filed_date": "2026-03-13",
+  "read": "2026-12-10"
+}

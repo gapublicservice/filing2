@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108093,
+      "bytes": 1262640,
+      "fetched": "2026-12-10T05:11:55+00:00",
+      "name": "public_wanrack_llc_-_georgia_ga_financing_application.pdf",
+      "review": "trade-secret brackets in text",
+      "sha256": "ce951bfa5e4e194ed8af48910ec76985b9676535b5e7c8952587d255f1df3b5b",
+      "text": "pdftotext",
+      "text_file": "text/226/226775/108093.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226775/108093"
+    }
+  ],
+  "dockets": [
+    57172
+  ],
+  "document_id": 226775,
+  "filed_date": "2026-06-03",
+  "read": "2026-12-10"
+}

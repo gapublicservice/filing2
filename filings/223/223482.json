@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104895,
+      "bytes": 595850,
+      "fetched": "2026-12-10T06:23:06+00:00",
+      "name": "3231_oak_valley_rd_soperton_tri-party_agreement-update.pdf",
+      "sha256": "3575efa84e7321105c396426c435300e64f7b71daaa3548f01576bf3ce53ac24",
+      "text": "pdftotext",
+      "text_file": "text/223/223482/104895.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223482/104895"
+    }
+  ],
+  "dockets": [
+    56337
+  ],
+  "document_id": 223482,
+  "filed_date": "2025-07-29",
+  "read": "2026-12-10"
+}

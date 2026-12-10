@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103805,
+      "bytes": 538654,
+      "fetched": "2026-12-10T06:44:41+00:00",
+      "name": "DN37932-222474 RS24-013 Oglethorpe Public Awareness Filed 5-1-2025.pdf",
+      "sha256": "ea31e7a712476880a57655c6774e20488b7d13bd79f58df6d5001f0c3210eef0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222474/103805"
+    }
+  ],
+  "dockets": [
+    37932
+  ],
+  "document_id": 222474,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

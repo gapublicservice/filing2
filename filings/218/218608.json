@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99683,
+      "bytes": 224389,
+      "fetched": "2026-12-10T08:11:33+00:00",
+      "name": "DN 43404 Order Approving 31st USF Disbursement for Regulated Provider.docx",
+      "sha256": "2ca0f28b77d9dbc853539f4b87c93f73e3b3f2ee633d61a15ef24408146c8a66",
+      "text": "docx",
+      "text_file": "text/218/218608/99683.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218608/99683"
+    },
+    {
+      "attachment_id": 99684,
+      "bytes": 805709,
+      "fetched": "2026-12-10T08:11:34+00:00",
+      "name": "218608.pdf",
+      "sha256": "af7526cad0aefd3f1022c51a21269bf37d245e6d10c17eca84060285f14de281",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218608/99684"
+    }
+  ],
+  "dockets": [
+    43404
+  ],
+  "document_id": 218608,
+  "filed_date": "2024-05-08",
+  "read": "2026-12-10"
+}

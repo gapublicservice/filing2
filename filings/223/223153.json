@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104428,
+      "bytes": 459028,
+      "fetched": "2026-12-10T06:30:02+00:00",
+      "name": "DN37030-223153 RS24-018 Cairo Comp Insp Filed 6-26-2025.pdf",
+      "sha256": "492aa4aa48eeab85eb507da98c7415fa3165ebecf40e677228f598d030d97532",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223153/104428"
+    }
+  ],
+  "dockets": [
+    37030
+  ],
+  "document_id": 223153,
+  "filed_date": "2025-06-26",
+  "read": "2026-12-10"
+}

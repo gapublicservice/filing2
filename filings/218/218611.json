@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99687,
+      "bytes": 217996,
+      "fetched": "2026-12-10T08:11:27+00:00",
+      "name": "29849 Order Correcting Order Denying CRG's Petition for Reconsideration (2).docx",
+      "sha256": "71117ea38f831cd1322b94e48c5e9a1fd07feed1c7b2351ee3d0d2209c32f31a",
+      "text": "docx",
+      "text_file": "text/218/218611/99687.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218611/99687"
+    },
+    {
+      "attachment_id": 99688,
+      "bytes": 847629,
+      "fetched": "2026-12-10T08:11:28+00:00",
+      "name": "218611.pdf",
+      "sha256": "272d18b2bcdb4e36de4d46fc2d5a7c81d34bfe6fefdbdb5618147e18f6d586fb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218611/99688"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 218611,
+  "filed_date": "2024-05-08",
+  "read": "2026-12-10"
+}

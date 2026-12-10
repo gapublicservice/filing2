@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103424,
+      "bytes": 407685,
+      "fetched": "2026-12-10T06:49:10+00:00",
+      "name": "dkt_55952_cares_2025_us_rfp_cop_team_list_-_rev_5.zip",
+      "sha256": "34e96bf91d3722fcd1d04863010624e2dfbc40a810c80d23ce04ebb4f4c3cc01",
+      "text": "zip (5 read)",
+      "text_file": "text/222/222252/103424.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222252/103424"
+    }
+  ],
+  "dockets": [
+    55952
+  ],
+  "document_id": 222252,
+  "filed_date": "2025-04-14",
+  "read": "2026-12-10"
+}

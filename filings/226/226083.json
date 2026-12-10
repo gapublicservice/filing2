@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107418,
+      "bytes": 686981,
+      "fetched": "2026-12-10T05:25:43+00:00",
+      "name": "axpo_u_s__-_dkt__no__56293_post-hearing_brief_-_pd.zip",
+      "sha256": "24d1c4a4a751ec660d21fcb5f2e22e2028784ea8b5ef5193161fb9ba3c62f8a4",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/226/226083/107418.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226083/107418"
+    }
+  ],
+  "dockets": [
+    56293
+  ],
+  "document_id": 226083,
+  "filed_date": "2026-03-31",
+  "read": "2026-12-10"
+}

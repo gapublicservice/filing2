@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101660,
+      "bytes": 70656,
+      "fetched": "2026-12-10T07:26:18+00:00",
+      "name": "55964 eNetworks Holdings Inc 11-19-24.doc",
+      "sha256": "606d790b6fc663f001377d4ad7889bf47db5ce42ce11269c3602e364977b564d",
+      "text": "doc (antiword)",
+      "text_file": "text/220/220479/101660.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220479/101660"
+    },
+    {
+      "attachment_id": 101661,
+      "bytes": 1443166,
+      "fetched": "2026-12-10T07:26:20+00:00",
+      "name": "220479.pdf",
+      "sha256": "2d10970dd2ec03b36e0837f194265d2141b73c29a26297bfb23bff0714a21452",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220479/101661"
+    }
+  ],
+  "dockets": [
+    55964
+  ],
+  "document_id": 220479,
+  "filed_date": "2024-11-20",
+  "read": "2026-12-10"
+}

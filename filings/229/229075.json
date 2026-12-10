@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110129,
+      "bytes": 693778,
+      "fetched": "2026-12-10T04:17:05+00:00",
+      "name": "DN-37057-229075 DJ25-001 Hartwell Follow Up Insp filed 10-9-2026.pdf",
+      "sha256": "b0b90aa1a8ae37f577009ed25072b0884592b59ff3b2bf391671b14f2cd832fc",
+      "text": "ocr (tesseract; 13 pages)",
+      "text_file": "text/229/229075/110129.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229075/110129"
+    }
+  ],
+  "dockets": [
+    37057
+  ],
+  "document_id": 229075,
+  "filed_date": "2026-10-09",
+  "read": "2026-12-10"
+}

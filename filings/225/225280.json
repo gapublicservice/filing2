@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106555,
+      "bytes": 50083,
+      "fetched": "2026-12-10T05:42:26+00:00",
+      "name": "rate_schedule_dg-1_february_2026.docx",
+      "sha256": "8166d6ad28157d21a5b84438e435152998c99e68c701fa488adf988b089af343",
+      "text": "docx",
+      "text_file": "text/225/225280/106555.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225280/106555"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 225280,
+  "filed_date": "2026-01-30",
+  "read": "2026-12-10"
+}

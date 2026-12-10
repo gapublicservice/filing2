@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100170,
+      "bytes": 59235,
+      "fetched": "2026-12-10T08:00:45+00:00",
+      "name": "CARES 2023 RFP - Docket 45084 - Transmittal Letter Sixth Revised Bid Team List.docx",
+      "sha256": "4bfe659352df4e645aa1f7add84b10b9fd2baa5571398a7d64e109a96820053b",
+      "text": "docx",
+      "text_file": "text/219/219110/100170.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219110/100170"
+    },
+    {
+      "attachment_id": 100171,
+      "bytes": 317275,
+      "fetched": "2026-12-10T08:00:47+00:00",
+      "name": "CARES 2023 RFP - Docket 45084 - Transmittal Letter Sixth Revised Bid Team List.pdf",
+      "sha256": "f03fef1d228eefe041b3580b5f41b756c070d5beda911a40ba02ff3494878dd5",
+      "text": "pdftotext",
+      "text_file": "text/219/219110/100171.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219110/100171"
+    }
+  ],
+  "dockets": [
+    45084
+  ],
+  "document_id": 219110,
+  "filed_date": "2024-06-18",
+  "read": "2026-12-10"
+}

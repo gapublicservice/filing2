@@ -1,0 +1,33 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102610,
+      "bytes": 41416,
+      "fetched": "2026-12-10T07:04:49+00:00",
+      "name": "Cover Letter (period ending 12.31.24) PD (stamp).docx",
+      "sha256": "2160636a2c260466dd7848b0fc1f3361177c284e628ef74a70d34f3cc679e10b",
+      "text": "docx",
+      "text_file": "text/221/221494/102610.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221494/102610"
+    },
+    {
+      "attachment_id": 102611,
+      "bytes": 794182,
+      "fetched": "2026-12-10T07:04:51+00:00",
+      "name": "DKT 42310 44160 Hydro Mod 2025-02 PD.pdf",
+      "sha256": "de56a8fd913ccd715d5f4e76fa0fb5f2754cb8abe3f82b72ce50098649afe1fe",
+      "text": "pdftotext",
+      "text_file": "text/221/221494/102611.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221494/102611"
+    }
+  ],
+  "dockets": [
+    42310,
+    44160
+  ],
+  "document_id": 221494,
+  "filed_date": "2025-02-17",
+  "read": "2026-12-10"
+}

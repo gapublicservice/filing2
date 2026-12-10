@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97429,
+      "bytes": 283251,
+      "fetched": "2026-12-10T09:04:14+00:00",
+      "name": "public_disclosure_dn15296_southstar_sqm_may-june_2023.zip",
+      "sha256": "192e0ce4b42eaf31797f25165f336d8cc8112a61fd9e7aa7dd2bd86fb2680179",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/216/216210/97429.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216210/97429"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 216210,
+  "filed_date": "2023-10-31",
+  "read": "2026-12-10"
+}

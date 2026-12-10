@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102105,
+      "bytes": 71680,
+      "fetched": "2026-12-10T07:15:30+00:00",
+      "name": "56019 Broadband Technical Resources Inc 1-7-25.doc",
+      "sha256": "d8af97e3d755b5535eb6d3bf3477b55d2d81ce32db95fcd093fe2290a085c723",
+      "text": "doc (antiword)",
+      "text_file": "text/220/220926/102105.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220926/102105"
+    },
+    {
+      "attachment_id": 102106,
+      "bytes": 1466551,
+      "fetched": "2026-12-10T07:15:32+00:00",
+      "name": "220926.pdf",
+      "sha256": "fb449906b51657061f951efd60b0f256ab778c7e0346a7137986dfbcb2ba73d2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220926/102106"
+    }
+  ],
+  "dockets": [
+    56019
+  ],
+  "document_id": 220926,
+  "filed_date": "2025-01-09",
+  "read": "2026-12-10"
+}

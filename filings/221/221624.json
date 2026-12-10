@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102814,
+      "bytes": 693178,
+      "fetched": "2026-12-10T07:02:01+00:00",
+      "name": "DN37020-221624 JS24-006 Albany Operator Qualification Insp Filed 2-27-2025.pdf",
+      "sha256": "93403e6d3a794b49c8da3079be12231a1179f1b6b309aef67516c47cd6703272",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221624/102814"
+    }
+  ],
+  "dockets": [
+    37020
+  ],
+  "document_id": 221624,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

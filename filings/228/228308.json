@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109523,
+      "bytes": 538941,
+      "fetched": "2026-12-10T04:38:24+00:00",
+      "name": "gpcs_post-hearing_brief_-_docket_no__55973.zip",
+      "sha256": "e3f6a52d996007429f4dcbb3ed5e7503c83c85049fd0c729b73525ca5ebb9ab1",
+      "text": "zip (3 read)",
+      "text_file": "text/228/228308/109523.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228308/109523"
+    },
+    {
+      "attachment_id": 109525,
+      "bytes": 146038,
+      "fetched": "2026-12-10T04:38:25+00:00",
+      "name": "Transmittal Letter - Georgia Powers Post-Hearing Brief - Docket No. 55973.pdf",
+      "sha256": "c2354679a85ed289021cb1fecb1c0616f71b80e7868415da9c7c1d5c080e5c6e",
+      "text": "pdftotext",
+      "text_file": "text/228/228308/109525.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228308/109525"
+    }
+  ],
+  "dockets": [
+    55973
+  ],
+  "document_id": 228308,
+  "filed_date": "2026-09-04",
+  "read": "2026-12-10"
+}

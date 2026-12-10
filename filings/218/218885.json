@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99933,
+      "bytes": 860421,
+      "fetched": "2026-12-10T08:05:46+00:00",
+      "name": "symphony_park_transfer_package.pdf",
+      "sha256": "9d43066308ae164219ca17764a4320dccd84009145d09739aa4a94ee4baf1df4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218885/99933"
+    }
+  ],
+  "dockets": [
+    55786
+  ],
+  "document_id": 218885,
+  "filed_date": "2024-06-03",
+  "read": "2026-12-10"
+}

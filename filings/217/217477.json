@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98645,
+      "bytes": 450777,
+      "fetched": "2026-12-10T08:34:37+00:00",
+      "name": "DN37039-217477 DJ23-018 Cordele ClearViol Filed 2-13-2024.pdf",
+      "sha256": "079d1e5a54f510764650e5e67c2dbef05b50759e0e2cb0f44103740bb6a9f2ab",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217477/98645"
+    }
+  ],
+  "dockets": [
+    37039
+  ],
+  "document_id": 217477,
+  "filed_date": "2024-02-13",
+  "read": "2026-12-10"
+}

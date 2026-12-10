@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98672,
+      "bytes": 114455,
+      "fetched": "2026-12-10T08:33:33+00:00",
+      "name": "ga_glc_555_2023_e-filing_2_15_24.pdf",
+      "sha256": "85de4c312c28129daba9b085d0bff38bc6492be4c29a23223342e9d6400ec465",
+      "text": "pdftotext",
+      "text_file": "text/217/217529/98672.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217529/98672"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217529,
+  "filed_date": "2024-02-15",
+  "read": "2026-12-10"
+}

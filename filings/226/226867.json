@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108211,
+      "bytes": 501156,
+      "fetched": "2026-12-10T05:09:42+00:00",
+      "name": "gas_souths_answers_to_the_46th_drs_-_pd.zip",
+      "sha256": "709caf2dec0984e79c6d20458cbaf5c02e8984c74987f758ef2e5d4173615a2d",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/226/226867/108211.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226867/108211"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 226867,
+  "filed_date": "2026-06-15",
+  "read": "2026-12-10"
+}

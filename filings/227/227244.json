@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108490,
+      "bytes": 2951495,
+      "fetched": "2026-12-10T05:01:05+00:00",
+      "name": "6310_triparty_agreement_full_signed.pdf",
+      "sha256": "debe44992671ad85c6040e91b6667b25f4eba2dc5cce6cce534804e4326f1a05",
+      "text": "pdftotext",
+      "text_file": "text/227/227244/108490.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227244/108490"
+    }
+  ],
+  "dockets": [
+    57254
+  ],
+  "document_id": 227244,
+  "filed_date": "2026-07-15",
+  "read": "2026-12-10"
+}

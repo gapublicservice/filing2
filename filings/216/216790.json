@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98010,
+      "bytes": 65942,
+      "fetched": "2026-12-10T08:49:57+00:00",
+      "name": "gas_south_answers_to_36th_set_of_drs__quarterly_financials.zip",
+      "sha256": "9ee66556bf627438373baac48bd40f968ad8373d684b6273abed90cc47e61ad4",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/216/216790/98010.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216790/98010"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 216790,
+  "filed_date": "2023-12-18",
+  "read": "2026-12-10"
+}

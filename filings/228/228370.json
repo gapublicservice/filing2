@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109620,
+      "bytes": 601265,
+      "fetched": "2026-12-10T04:36:21+00:00",
+      "name": "gas_south_billing_sqm_report_august_2026_-_pd.zip",
+      "sha256": "41ac4fd0137ffd351f87015777a02faa0a419e3182e22a3cf406de7167270906",
+      "text": "zip (3 read)",
+      "text_file": "text/228/228370/109620.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228370/109620"
+    },
+    {
+      "attachment_id": 109621,
+      "bytes": 662257,
+      "fetched": "2026-12-10T04:36:21+00:00",
+      "name": "Letter August 2026 - SQM.pdf",
+      "sha256": "dbf142be39710aa4698576ccd31e4b55d6b4ff2219b9cfe3b8701049dd3e23d2",
+      "text": "pdftotext",
+      "text_file": "text/228/228370/109621.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228370/109621"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 228370,
+  "filed_date": "2026-09-09",
+  "read": "2026-12-10"
+}

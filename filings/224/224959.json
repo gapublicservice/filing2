@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106196,
+      "bytes": 1754085,
+      "fetched": "2026-12-10T05:49:30+00:00",
+      "name": "2025-11-24 Port Wentworth 556.pdf",
+      "sha256": "e6a92c26ff6da10416386250dea4a7f7bbe4729ad40f8b52c9d93b672383ecf9",
+      "text": "pdftotext",
+      "text_file": "text/224/224959/106196.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224959/106196"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 224959,
+  "filed_date": "2025-12-30",
+  "read": "2026-12-10"
+}

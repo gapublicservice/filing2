@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102704,
+      "bytes": 612797,
+      "fetched": "2026-12-10T07:03:19+00:00",
+      "name": "access_one_ga_family_violence_protection_affidavit_efiled_022625.pdf",
+      "sha256": "f3e8e2f6a212be75fabc502489375ae143473a278c4e2ccb5fe1799fcbf85bad",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221571/102704"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221571,
+  "filed_date": "2025-02-26",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105323,
+      "bytes": 3312807,
+      "fetched": "2026-12-10T06:11:38+00:00",
+      "name": "docket_43820_revised_srr_09152025.zip",
+      "sha256": "38992cb9d46bd8becd26496466d9f723e5e37246d580ecfa91929c8057dbdf0d",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/224/224008/105323.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224008/105323"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 224008,
+  "filed_date": "2025-09-18",
+  "read": "2026-12-10"
+}

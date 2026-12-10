@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98770,
+      "bytes": 2479536,
+      "fetched": "2026-12-10T08:32:01+00:00",
+      "name": "dkt_44161_dsm_q4_2023.zip",
+      "sha256": "c3f70dca7313fc59bd46ab7db9de153048ac5eae94e9ad9f8b145817be4d45a5",
+      "text": "zip (4 read)",
+      "text_file": "text/217/217633/98770.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217633/98770"
+    }
+  ],
+  "dockets": [
+    44161
+  ],
+  "document_id": 217633,
+  "filed_date": "2024-02-19",
+  "read": "2026-12-10"
+}

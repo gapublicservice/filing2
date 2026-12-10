@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107749,
+      "bytes": 204790,
+      "fetched": "2026-12-10T05:18:21+00:00",
+      "name": "tri-county_emc_financing_guaranty_cfc_may_2026_cover.pdf",
+      "sha256": "47783b00fa6e9b16d1e851cf02762dcb22eeab89bbf76af9c0f99ea6da886ef5",
+      "text": "pdftotext",
+      "text_file": "text/226/226462/107749.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226462/107749"
+    }
+  ],
+  "dockets": [
+    57098
+  ],
+  "document_id": 226462,
+  "filed_date": "2026-05-04",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97791,
+      "bytes": 263101,
+      "fetched": "2026-12-10T08:56:36+00:00",
+      "name": "greystone_gpsc_docs.pdf",
+      "sha256": "a5834901c66dcadcf628088f86daaaa3ea2e17683d3e3e4606b12ccf08d2e3ed",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216561/97791"
+    }
+  ],
+  "dockets": [
+    42744
+  ],
+  "document_id": 216561,
+  "filed_date": "2023-12-01",
+  "read": "2026-12-10"
+}

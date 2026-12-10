@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107923,
+      "bytes": 742267,
+      "fetched": "2026-12-10T05:14:38+00:00",
+      "name": "att_ga_and_dovetel_filed.pdf",
+      "sha256": "f0978080c650fe2126526e18d18b065e7a698b37ca2ae7e0a80d6d3c985844fe",
+      "text": "pdftotext",
+      "text_file": "text/226/226663/107923.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226663/107923"
+    }
+  ],
+  "dockets": [
+    29592
+  ],
+  "document_id": 226663,
+  "filed_date": "2026-05-20",
+  "read": "2026-12-10"
+}

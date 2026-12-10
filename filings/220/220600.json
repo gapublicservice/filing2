@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101776,
+      "bytes": 68559,
+      "fetched": "2026-12-10T07:23:43+00:00",
+      "name": "gme_usf_annual_report_public_disclosure_2024_signed_mr.zip",
+      "sha256": "3b32c035641cd6b637214e162b7548384b8e6965299c57ee2438c7f2ffe4a01c",
+      "text": "zip (2 read)",
+      "text_file": "text/220/220600/101776.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220600/101776"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 220600,
+  "filed_date": "2024-12-03",
+  "read": "2026-12-10"
+}

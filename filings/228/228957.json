@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109872,
+      "bytes": 69875,
+      "fetched": "2026-12-10T04:21:41+00:00",
+      "name": "docket_43510_cherokee_county_noc_summary_page.zip",
+      "sha256": "faea91ed62f1e80545e7a87cab29e9b91708c14892b88f99effbf47d48d55e62",
+      "text": "zip (2 read)",
+      "text_file": "text/228/228957/109872.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228957/109872"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 228957,
+  "filed_date": "2026-09-24",
+  "read": "2026-12-10"
+}

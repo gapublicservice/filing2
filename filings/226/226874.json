@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108218,
+      "bytes": 80092,
+      "fetched": "2026-12-10T05:09:31+00:00",
+      "name": "june_2026_regulated_public_disclosure.zip",
+      "sha256": "1b48bcdc08667756e8c174b8024c5803cdedb740291161a78f29f78f84a9b31d",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/226/226874/108218.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226874/108218"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 226874,
+  "filed_date": "2026-06-15",
+  "read": "2026-12-10"
+}

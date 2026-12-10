@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108978,
+      "bytes": 642252,
+      "fetched": "2026-12-10T04:50:54+00:00",
+      "name": "dkt_44160_community_solar_q2_2026.zip",
+      "sha256": "25b2de9dcb947539a6ce10d89b541b92df0ea217167b5ffa3e0c7d6efd4b907d",
+      "text": "zip (3 read)",
+      "text_file": "text/227/227638/108978.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227638/108978"
+    },
+    {
+      "attachment_id": 108990,
+      "bytes": 40674,
+      "fetched": "2026-12-10T04:50:55+00:00",
+      "name": "2026 Q2 Community Solar PSC File Letter.docx",
+      "sha256": "06c4f654a0ad292d8a9a8a527c3c948b5f8984e8cf0aff3d20ba0344fd0246d8",
+      "text": "docx",
+      "text_file": "text/227/227638/108990.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227638/108990"
+    },
+    {
+      "attachment_id": 108991,
+      "bytes": 65599,
+      "fetched": "2026-12-10T04:50:57+00:00",
+      "name": "2026 Q2 Community Solar PSC File Letter.pdf",
+      "sha256": "48928b8f43dad7be5adb065deadc4222634d36c58f589889bdbe63dbdb86b52c",
+      "text": "pdftotext",
+      "text_file": "text/227/227638/108991.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227638/108991"
+    }
+  ],
+  "dockets": [
+    44160
+  ],
+  "document_id": 227638,
+  "filed_date": "2026-08-17",
+  "read": "2026-12-10"
+}

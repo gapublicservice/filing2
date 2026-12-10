@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106364,
+      "bytes": 330173,
+      "fetched": "2026-12-10T05:46:32+00:00",
+      "name": "progressive_rural_semi-annual_lifeline_subscriber_count_jan_2026.zip",
+      "sha256": "4b6a96ba540db42fca143b2ce9d79c227bf38a56fed28dcc8ce68bbfd42031f0",
+      "text": "zip (2 read)",
+      "text_file": "text/225/225073/106364.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225073/106364"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225073,
+  "filed_date": "2026-01-13",
+  "read": "2026-12-10"
+}

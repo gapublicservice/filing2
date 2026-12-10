@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108156,
+      "bytes": 505743,
+      "fetched": "2026-12-10T05:10:50+00:00",
+      "name": "gas_south_pricing_form_-_june_2026.zip",
+      "sha256": "09d7d6a816800462196ffcd468518978fa90a3a7aa61ee0ef796effe13f86078",
+      "text": "zip (2 read)",
+      "text_file": "text/226/226818/108156.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226818/108156"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 226818,
+  "filed_date": "2026-06-05",
+  "read": "2026-12-10"
+}

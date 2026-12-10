@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101857,
+      "bytes": 1698538,
+      "fetched": "2026-12-10T07:21:36+00:00",
+      "name": "walton_gas_annual_unclaimed_customer_deposit_report_filing_2024_-_dn_15326.pdf",
+      "sha256": "ea8f57ac9c87a1ae978330b08f9291c33c118b702dec3bf16d0aedc6661b0039",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220685/101857"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 220685,
+  "filed_date": "2024-12-13",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106890,
+      "bytes": 208755,
+      "fetched": "2026-12-10T05:35:27+00:00",
+      "name": "southern_light_llc_ga_contact_and_escalation_information_update_-_clec_ilec.pdf",
+      "sha256": "a295500455655a335e4be9e6930a68cb9cd472f3ef03ecc4b065b99b60a716af",
+      "text": "pdftotext",
+      "text_file": "text/225/225631/106890.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225631/106890"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225631,
+  "filed_date": "2026-03-02",
+  "read": "2026-12-10"
+}

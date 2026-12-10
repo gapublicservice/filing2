@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109397,
+      "bytes": 92788,
+      "fetched": "2026-12-10T04:41:58+00:00",
+      "name": "docket_42315_social_responsibility_report_08312026.zip",
+      "sha256": "8725bf430f21ebfc9088efc0836abfb4126777f6b5e6a03192223bf68b7f6536",
+      "text": "zip (3 read)",
+      "text_file": "text/228/228245/109397.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228245/109397"
+    },
+    {
+      "attachment_id": 109398,
+      "bytes": 98598,
+      "fetched": "2026-12-10T04:42:00+00:00",
+      "name": "Cover Letter (1).docx",
+      "sha256": "b6621ee92a788d40c58c78f5be66df2cc2c8335bb3514e8f12facfba0bab5f48",
+      "text": "docx",
+      "text_file": "text/228/228245/109398.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228245/109398"
+    },
+    {
+      "attachment_id": 109399,
+      "bytes": 94068,
+      "fetched": "2026-12-10T04:42:01+00:00",
+      "name": "Cover Letter (1).pdf",
+      "sha256": "66aa8957cc10f2378bf495af78ca9c63b83f3839f881ece85baa73fae26d3530",
+      "text": "pdftotext",
+      "text_file": "text/228/228245/109399.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228245/109399"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 228245,
+  "filed_date": "2026-08-31",
+  "read": "2026-12-10"
+}

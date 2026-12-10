@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106384,
+      "bytes": 42513,
+      "fetched": "2026-12-10T05:46:09+00:00",
+      "name": "14675 Stream 86th Set.docx",
+      "sha256": "86aee8f8bdad357240d6466b15f79322fdca398c4c68ba4ac1a7902963eca4c9",
+      "text": "docx",
+      "text_file": "text/225/225090/106384.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225090/106384"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 225090,
+  "filed_date": "2026-01-14",
+  "read": "2026-12-10"
+}

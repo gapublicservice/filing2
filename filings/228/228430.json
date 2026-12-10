@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109699,
+      "bytes": 1363923,
+      "fetched": "2026-12-10T04:27:14+00:00",
+      "name": "public_disclosure (61).zip",
+      "sha256": "f663d6ee9b75212ba04dda9bf4f9346ba2fced9447a7bd41fa550a8bc7cbbe50",
+      "text": "zip (4 read)",
+      "text_file": "text/228/228430/109699.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228430/109699"
+    },
+    {
+      "attachment_id": 109701,
+      "bytes": 523642,
+      "fetched": "2026-12-10T04:27:15+00:00",
+      "name": "2026-09-15 Cover letter.pdf",
+      "sha256": "3fecc0d5aef217f8be517b840be0613817928a4e667bcaa13c810ab570a23ab8",
+      "text": "pdftotext",
+      "text_file": "text/228/228430/109701.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228430/109701"
+    }
+  ],
+  "dockets": [
+    57062
+  ],
+  "document_id": 228430,
+  "filed_date": "2026-09-15",
+  "read": "2026-12-10"
+}

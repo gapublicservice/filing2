@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100623,
+      "bytes": 56393,
+      "fetched": "2026-12-10T07:50:08+00:00",
+      "name": "xoom_energy_georgia_monthly_marketer_pricing_-_august_2024.zip",
+      "sha256": "13f8b3d4845e4fa94cf6ba67b2007fa99fd2f5edbd729d809ac391e54ef871f2",
+      "text": "zip (2 read)",
+      "text_file": "text/219/219567/100623.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219567/100623"
+    }
+  ],
+  "dockets": [
+    40797
+  ],
+  "document_id": 219567,
+  "filed_date": "2024-07-25",
+  "read": "2026-12-10"
+}

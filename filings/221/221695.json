@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102864,
+      "bytes": 836089,
+      "fetched": "2026-12-10T07:00:15+00:00",
+      "name": "DN37037-221695 JJ24-044 Colquitt 199 Inspection Filed 3-5-2025.pdf",
+      "sha256": "cb235b88da81090784ae6180b171c7bc7d4fba97cc0936785131b594f2d71d18",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221695/102864"
+    }
+  ],
+  "dockets": [
+    37037
+  ],
+  "document_id": 221695,
+  "filed_date": "2025-03-05",
+  "read": "2026-12-10"
+}

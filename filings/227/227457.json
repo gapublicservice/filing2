@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108727,
+      "bytes": 59392,
+      "fetched": "2026-12-10T04:56:42+00:00",
+      "name": "44335 Velocity Fiber LLC 08-04-2026.doc",
+      "sha256": "b3fdfc3d490586e8fef38b8f9a57820194efcce8291ed75d8e9971adbbd6375e",
+      "text": "doc (antiword)",
+      "text_file": "text/227/227457/108727.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227457/108727"
+    },
+    {
+      "attachment_id": 108728,
+      "bytes": 326030,
+      "fetched": "2026-12-10T04:56:44+00:00",
+      "name": "227457.pdf",
+      "sha256": "b1e8d4c6250bf55146b3cc5cc9123c5410ca8b43d30068ab2e712d2e5dc308b3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227457/108728"
+    }
+  ],
+  "dockets": [
+    44335
+  ],
+  "document_id": 227457,
+  "filed_date": "2026-08-04",
+  "read": "2026-12-10"
+}

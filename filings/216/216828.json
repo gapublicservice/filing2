@@ -1,0 +1,41 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98060,
+      "bytes": 220595,
+      "fetched": "2026-12-10T08:48:43+00:00",
+      "name": "42315 Order on AGL Petition Modify Its Peaking Service Rate Tariff Dec 2023.docx",
+      "sha256": "5f7b5be53c84e3e476ccbeb652c5c58030c39fc7886fb593fd562ac8799fa06a",
+      "text": "docx",
+      "text_file": "text/216/216828/98060.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216828/98060"
+    },
+    {
+      "attachment_id": 98061,
+      "bytes": 683616,
+      "fetched": "2026-12-10T08:48:45+00:00",
+      "name": "216828.pdf",
+      "sha256": "dfb969e674983f9f788b90dea6fdfc906e1d12b80d533dc8e603c3df54710288",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216828/98061"
+    },
+    {
+      "attachment_id": 98067,
+      "bytes": 867192,
+      "fetched": "2026-12-10T08:48:46+00:00",
+      "name": "216828Exhibit.pdf",
+      "sha256": "b729d66baccafed5c38d8d4cfbe68ab26d946b2dcc887827b3482516c3425746",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216828/98067"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 216828,
+  "filed_date": "2023-12-19",
+  "read": "2026-12-10"
+}

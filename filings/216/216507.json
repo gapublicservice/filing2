@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97709,
+      "bytes": 258912,
+      "fetched": "2026-12-10T08:57:54+00:00",
+      "name": "transmittal_no__23-01_disco-_withdraw_of_sb_and_res_services_ga.pdf",
+      "sha256": "410fc4ddec4ccef6e007bc7c031b6233ec6ec231a19a842761dc1028c444aae6",
+      "text": "pdftotext",
+      "text_file": "text/216/216507/97709.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216507/97709"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 216507,
+  "filed_date": "2023-11-28",
+  "read": "2026-12-10"
+}

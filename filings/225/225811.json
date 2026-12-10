@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107095,
+      "bytes": 210786,
+      "fetched": "2026-12-10T05:31:31+00:00",
+      "name": "airus_inc__-_contact_and_escalation_information_update.pdf",
+      "sha256": "16b611ddad21129bb10fba5ca08d4c4c1dbd51ae7f9ec84ca0444787800c5019",
+      "text": "pdftotext",
+      "text_file": "text/225/225811/107095.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225811/107095"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225811,
+  "filed_date": "2026-03-13",
+  "read": "2026-12-10"
+}

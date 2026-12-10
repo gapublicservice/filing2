@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103283,
+      "bytes": 209207,
+      "fetched": "2026-12-10T06:52:03+00:00",
+      "name": "southern_communications_services_inc__annual_report_public_version (1).zip",
+      "sha256": "3304a3b545e84ba62b76813a503643b0c20a6e8a6dd49be428399b94fd40a6bd",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/222/222114/103283.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222114/103283"
+    }
+  ],
+  "dockets": [
+    27241
+  ],
+  "document_id": 222114,
+  "filed_date": "2025-03-31",
+  "read": "2026-12-10"
+}

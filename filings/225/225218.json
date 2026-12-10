@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106497,
+      "bytes": 1105077,
+      "fetched": "2026-12-10T05:43:31+00:00",
+      "name": "lifeline_customer_non-usage_report_quarter_4_of_2025---public.zip",
+      "sha256": "6f0cba18560b5b9e21488bcc2dbdcc0c25f3b0f18d618c4630314a62a4dd00b5",
+      "text": "zip (3 read)",
+      "text_file": "text/225/225218/106497.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225218/106497"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225218,
+  "filed_date": "2026-01-27",
+  "read": "2026-12-10"
+}

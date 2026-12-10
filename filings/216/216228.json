@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97451,
+      "bytes": 183841,
+      "fetched": "2026-12-10T09:03:54+00:00",
+      "name": "a3_cable_gpsc_supplemental_filing.pdf",
+      "sha256": "193dd78feb9d34a4eb3ca340299b98eb236df7376f906adff8f32cc0b0a87de2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216228/97451"
+    }
+  ],
+  "dockets": [
+    44887
+  ],
+  "document_id": 216228,
+  "filed_date": "2023-11-03",
+  "read": "2026-12-10"
+}

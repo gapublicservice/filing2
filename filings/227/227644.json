@@ -1,0 +1,64 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108994,
+      "bytes": 39949,
+      "fetched": "2026-12-10T04:50:34+00:00",
+      "name": "2026 Q2 Simple Solar File letter PD (stamp).docx",
+      "sha256": "b69d917d949c2126df8515ea653422506038f0125a8e639554ed87634f77c51f",
+      "text": "docx",
+      "text_file": "text/227/227644/108994.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227644/108994"
+    },
+    {
+      "attachment_id": 108995,
+      "bytes": 90888,
+      "fetched": "2026-12-10T04:50:36+00:00",
+      "name": "2026 Q2 Affidavit Letter SIGNED.pdf",
+      "sha256": "586717252769a66a5feab4ffddee5583ceb8373181cd29f34f03abb0e78f5445",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227644/108995"
+    },
+    {
+      "attachment_id": 108997,
+      "bytes": 102626,
+      "fetched": "2026-12-10T04:50:37+00:00",
+      "name": "2026 Q2 PSC Simple Solar Final PD.xlsx",
+      "sha256": "22369806c9b8bbbbb40dff61de710542b61101ac626c28a1d9e00f5920a3049a",
+      "text": "xlsx",
+      "text_file": "text/227/227644/108997.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227644/108997"
+    },
+    {
+      "attachment_id": 108998,
+      "bytes": 534754,
+      "fetched": "2026-12-10T04:50:39+00:00",
+      "name": "DKT 40161 Simple Solar 2026 Q2 PD.pdf",
+      "sha256": "5d20b7dc90a6e83cc7e569f1f5ede0ee689d972a1dad215939512da011a94f1b",
+      "text": "pdftotext",
+      "text_file": "text/227/227644/108998.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227644/108998"
+    },
+    {
+      "attachment_id": 109005,
+      "bytes": 64377,
+      "fetched": "2026-12-10T04:50:40+00:00",
+      "name": "2026 Q2 Simple Solar File letter PD (stamp).pdf",
+      "sha256": "f6fb3717589dccc51189bf40a3b9c005c5fa8e76e0123d6708b0d540a5df84fd",
+      "text": "pdftotext",
+      "text_file": "text/227/227644/109005.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227644/109005"
+    }
+  ],
+  "dockets": [
+    40161
+  ],
+  "document_id": 227644,
+  "filed_date": "2026-08-17",
+  "read": "2026-12-10"
+}

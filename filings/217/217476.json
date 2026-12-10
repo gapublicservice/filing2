@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98623,
+      "bytes": 644196,
+      "fetched": "2026-12-10T08:34:39+00:00",
+      "name": "DN37074-217476 DJ23-026 Ocilla NoViol Filed 2-13-2024.pdf",
+      "sha256": "479fa23e88b517e8a55de10246c84ddc7369177daf36705746c2ff80fa3065df",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217476/98623"
+    }
+  ],
+  "dockets": [
+    37074
+  ],
+  "document_id": 217476,
+  "filed_date": "2024-02-13",
+  "read": "2026-12-10"
+}

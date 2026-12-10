@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102540,
+      "bytes": 991554,
+      "fetched": "2026-12-10T07:07:01+00:00",
+      "name": "DN37072-221386 JS24-023 Moultrie_Follow Up_File 2-11-2024.pdf",
+      "sha256": "197403e1ca25c9591e977eae48d44ea89af3bbda51f7a282193a92c70d603667",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221386/102540"
+    }
+  ],
+  "dockets": [
+    37072
+  ],
+  "document_id": 221386,
+  "filed_date": "2025-02-11",
+  "read": "2026-12-10"
+}

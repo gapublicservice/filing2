@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97423,
+      "bytes": 355946,
+      "fetched": "2026-12-10T09:04:23+00:00",
+      "name": "hart_installation_charge_tariff_changes_gsst_changes_10-2023.zip",
+      "sha256": "6ed8bb34bb4b9f768f5816f2f5b33b79a51c5aa8ae0155d8996b6bea0bbd8070",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/216/216204/97423.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216204/97423"
+    }
+  ],
+  "dockets": [
+    55434
+  ],
+  "document_id": 216204,
+  "filed_date": "2023-10-30",
+  "read": "2026-12-10"
+}

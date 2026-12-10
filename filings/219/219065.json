@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100089,
+      "bytes": 3571071,
+      "fetched": "2026-12-10T08:01:54+00:00",
+      "name": "knology_caf-icc_trp_summary_for_usac_2024_docket_36946_public_disclosure.zip",
+      "sha256": "21d393009e2582c54613a360ca9f8697329e50baf4bbd4e4ff8c94de3c0978eb",
+      "text": "not read yet: zip (2 read; 2 not read: 2 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/219/219065/100089.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219065/100089"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219065,
+  "filed_date": "2024-06-13",
+  "read": "2026-12-10"
+}

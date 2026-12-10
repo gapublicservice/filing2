@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102807,
+      "bytes": 719233,
+      "fetched": "2026-12-10T07:01:44+00:00",
+      "name": "DN37094-221635 JB25-002 Town of Trion Informal Conference Filed 2-27-2025.pdf",
+      "sha256": "80ac8f46c9e5e78e3af30c800e318d9b76e980a0300603a4e11f28bb76865c2c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221635/102807"
+    }
+  ],
+  "dockets": [
+    37094
+  ],
+  "document_id": 221635,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

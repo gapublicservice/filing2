@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102157,
+      "bytes": 536892,
+      "fetched": "2026-12-10T07:14:23+00:00",
+      "name": "american_dark_fiber_family_violence_shelter_2024.pdf",
+      "sha256": "89d4b6bfcb1b0a6ae9ba839b595721f10f3a86c4facce1edc0c779bfb814b638",
+      "text": "pdftotext",
+      "text_file": "text/220/220977/102157.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220977/102157"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 220977,
+  "filed_date": "2025-01-15",
+  "read": "2026-12-10"
+}

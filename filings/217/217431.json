@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98596,
+      "bytes": 310808,
+      "fetched": "2026-12-10T08:35:34+00:00",
+      "name": "dn_43820_southstar_dba_gn_application_for_leave_to_intervene.zip",
+      "sha256": "554584c96c0dc842efdb24668bbdc449fe36ef3a2854f7a6ebe2e70fc1b22671",
+      "text": "zip (2 read)",
+      "text_file": "text/217/217431/98596.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217431/98596"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 217431,
+  "filed_date": "2024-02-12",
+  "read": "2026-12-10"
+}

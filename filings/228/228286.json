@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109470,
+      "bytes": 915406,
+      "fetched": "2026-12-10T04:39:07+00:00",
+      "name": "DN 43510 Staffs 20th Set of DRs - Public Disclosure Version Final.docx",
+      "sha256": "46e86a43d480794a41c7ba009cf30d610f27011cd50c5e6dee8beda448be3282",
+      "text": "docx",
+      "text_file": "text/228/228286/109470.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228286/109470"
+    },
+    {
+      "attachment_id": 109471,
+      "bytes": 700247,
+      "fetched": "2026-12-10T04:39:09+00:00",
+      "name": "DN 43510 Staffs 20th Set of DRs - Public Disclosure Version Final.pdf",
+      "sha256": "cd56872b56244cd50c2ea057d42f2bf1a40931c553480883ac53109c57f34a54",
+      "text": "pdftotext",
+      "text_file": "text/228/228286/109471.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228286/109471"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 228286,
+  "filed_date": "2026-09-02",
+  "read": "2026-12-10"
+}

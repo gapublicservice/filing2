@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104330,
+      "bytes": 12932872,
+      "fetched": "2026-12-10T06:31:47+00:00",
+      "name": "cares_2025_us_rfp_final_docs.zip",
+      "sha256": "3cce4b50e4f334cea7892e381947b0f580a6a5e43e6a799350aab38cafe71ca3",
+      "text": "not read yet: zip (11 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/223/223075/104330.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223075/104330"
+    }
+  ],
+  "dockets": [
+    55952
+  ],
+  "document_id": 223075,
+  "filed_date": "2025-06-20",
+  "read": "2026-12-10"
+}

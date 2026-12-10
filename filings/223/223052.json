@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104310,
+      "bytes": 1466008,
+      "fetched": "2026-12-10T06:32:10+00:00",
+      "name": "boomerang_ga_py_26_fcc_481_compliance_efiled_061925.pdf",
+      "sha256": "9f37f9d9763ebfd51f3626c611ce87746808a06a8e3734f6d34b0e884f3c8b9f",
+      "text": "pdftotext",
+      "text_file": "text/223/223052/104310.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223052/104310"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 223052,
+  "filed_date": "2025-06-20",
+  "read": "2026-12-10"
+}

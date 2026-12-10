@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104144,
+      "bytes": 40085,
+      "fetched": "2026-12-10T06:34:44+00:00",
+      "name": "14675 Mansfield 42nd Set.docx",
+      "sha256": "9e500615d6903528227022f1aa0ea7f6f371b4842b8d3fa6d6f5946b666a3730",
+      "text": "docx",
+      "text_file": "text/222/222922/104144.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222922/104144"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 222922,
+  "filed_date": "2025-06-06",
+  "read": "2026-12-10"
+}

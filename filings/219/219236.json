@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100294,
+      "bytes": 73516,
+      "fetched": "2026-12-10T07:57:49+00:00",
+      "name": "DN 43820 2025-2034 i-CDP Final Order Adopting Stipulation.docx",
+      "sha256": "bbfda2eb86097d14ba0c7f3dc34c20b8a401180c18a382e0d9bab2e4416d28f7",
+      "text": "docx",
+      "text_file": "text/219/219236/100294.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219236/100294"
+    },
+    {
+      "attachment_id": 100295,
+      "bytes": 9194329,
+      "fetched": "2026-12-10T07:57:51+00:00",
+      "name": "219236.pdf",
+      "sha256": "63a4acc316d9273fc3216850b56690771c174ef0cf5d689193b35144a084555f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219236/100295"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 219236,
+  "filed_date": "2024-07-02",
+  "read": "2026-12-10"
+}

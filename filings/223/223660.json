@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104943,
+      "bytes": 588860,
+      "fetched": "2026-12-10T06:19:37+00:00",
+      "name": "updated_file_costs_-_investment_factors.zip",
+      "sha256": "b64ac3c5ce7418e465aeff6cb96572a9f868bb0d924770807b6ad1bed02429c9",
+      "text": "zip (4 read; 1 not read: 1 .xls)",
+      "text_file": "text/223/223660/104943.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223660/104943"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 223660,
+  "filed_date": "2025-08-13",
+  "read": "2026-12-10"
+}

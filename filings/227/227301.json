@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108539,
+      "bytes": 231288,
+      "fetched": "2026-12-10T04:59:54+00:00",
+      "name": "dkt_56139_2025_bess_rfp_cop_team_list_rev_12.zip",
+      "sha256": "7b0d2d63267b59179a654968c3e13c14fe20f18d39fa465d96104a2675a375e1",
+      "text": "zip (3 read)",
+      "text_file": "text/227/227301/108539.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227301/108539"
+    }
+  ],
+  "dockets": [
+    56139
+  ],
+  "document_id": 227301,
+  "filed_date": "2026-07-22",
+  "read": "2026-12-10"
+}

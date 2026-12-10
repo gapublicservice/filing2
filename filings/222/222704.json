@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103885,
+      "bytes": 4118420,
+      "fetched": "2026-12-10T06:39:32+00:00",
+      "name": "2023 GPC Commercial Evaluation Comprehensive Report_FINAL 2025.02.18.pdf",
+      "sha256": "51099991476a0cb64fe0cd2b6fe218695c716926623a19b8d171a91afa4aa3d0",
+      "text": "pdftotext",
+      "text_file": "text/222/222704/103885.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222704/103885"
+    },
+    {
+      "attachment_id": 103886,
+      "bytes": 11351634,
+      "fetched": "2026-12-10T06:39:34+00:00",
+      "name": "2023 GPC Residential Evaluation Comprehensive Report_FINAL 2025.02.18.pdf",
+      "sha256": "40bff8764bf75c13573db81117fbda4ba0a4bbbb82c2fea275dace9ab9aa3d12",
+      "text": "pdftotext",
+      "text_file": "text/222/222704/103886.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222704/103886"
+    },
+    {
+      "attachment_id": 103887,
+      "bytes": 241996,
+      "fetched": "2026-12-10T06:39:35+00:00",
+      "name": "2023Evaluation Reports Filing letter.pdf",
+      "sha256": "0fcc7d8940a339bf133030b047b1811c26f9b95188cc7fb98ed979e0d6caa5c1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222704/103887"
+    }
+  ],
+  "dockets": [
+    44161
+  ],
+  "document_id": 222704,
+  "filed_date": "2025-05-19",
+  "read": "2026-12-10"
+}

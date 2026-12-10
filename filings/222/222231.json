@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103402,
+      "bytes": 59962,
+      "fetched": "2026-12-10T06:49:42+00:00",
+      "name": "All Source Capacity RFP - Docket 55268 - Transmittal Letter Ninth Revised Bid Team List.docx",
+      "sha256": "d9a2e70e30784faecde9cfac65d0f81e9c506452a175d6ca5cafa47b8c14046f",
+      "text": "docx",
+      "text_file": "text/222/222231/103402.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222231/103402"
+    },
+    {
+      "attachment_id": 103403,
+      "bytes": 323108,
+      "fetched": "2026-12-10T06:49:43+00:00",
+      "name": "All Source Capacity RFP - Docket 55268 - Transmittal Letter of Ninth Revised Bid Team List.pdf",
+      "sha256": "7c6fc6765215895ec4506ba92c9ff99bef159ed270f2498022b7fdedb08dbc9c",
+      "text": "pdftotext",
+      "text_file": "text/222/222231/103403.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222231/103403"
+    }
+  ],
+  "dockets": [
+    55268
+  ],
+  "document_id": 222231,
+  "filed_date": "2025-04-10",
+  "read": "2026-12-10"
+}

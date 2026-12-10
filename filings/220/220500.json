@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101686,
+      "bytes": 303089,
+      "fetched": "2026-12-10T07:25:43+00:00",
+      "name": "dkt_45051_teapot_filing_11-22-2024.zip",
+      "sha256": "13e96f4fd01c761255b9a12c019a6c71612e442b892e86905fb5c999c3d771c4",
+      "text": "zip (4 read)",
+      "text_file": "text/220/220500/101686.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220500/101686"
+    }
+  ],
+  "dockets": [
+    45051
+  ],
+  "document_id": 220500,
+  "filed_date": "2024-11-22",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109258,
+      "bytes": 306834,
+      "fetched": "2026-12-10T04:44:36+00:00",
+      "name": "dkt_22403_hedging_jul_2026_pd.zip",
+      "sha256": "ec47af2d119c7ec9cf0cb5345cebf53bb9a7bf763e456fbd5127386730b55f47",
+      "text": "not read yet: zip (3 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/228/228102/109258.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228102/109258"
+    },
+    {
+      "attachment_id": 109298,
+      "bytes": 35143,
+      "fetched": "2026-12-10T04:44:37+00:00",
+      "name": "Hedging Cover Ltrh PD (stamp).docx",
+      "sha256": "17c57509a2abf5c52ae686442abf5dcdcac4c5e821d7015b192b8e70a2ef1554",
+      "text": "docx",
+      "text_file": "text/228/228102/109298.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228102/109298"
+    },
+    {
+      "attachment_id": 109299,
+      "bytes": 37204,
+      "fetched": "2026-12-10T04:44:39+00:00",
+      "name": "Hedging Cover Ltrh PD (stamp).pdf",
+      "sha256": "e19ee663b8e263837d8df4ddaa36645985b4a8a4c1cdbe18fee09150aed7a518",
+      "text": "pdftotext",
+      "text_file": "text/228/228102/109299.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228102/109299"
+    }
+  ],
+  "dockets": [
+    22403
+  ],
+  "document_id": 228102,
+  "filed_date": "2026-08-25",
+  "read": "2026-12-10"
+}

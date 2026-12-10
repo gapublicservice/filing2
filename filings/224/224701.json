@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105938,
+      "bytes": 854943,
+      "fetched": "2026-12-10T05:56:10+00:00",
+      "name": "greystone_power_notice_of_filing_8_31_25_accountant_report.pdf",
+      "sha256": "61279048ef1ada441fe3a4e1a04fbe0dc6560dbeccd5a1fa469e2525e8f0b5f0",
+      "text": "pdftotext",
+      "text_file": "text/224/224701/105938.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224701/105938"
+    }
+  ],
+  "dockets": [
+    42744
+  ],
+  "document_id": 224701,
+  "filed_date": "2025-12-03",
+  "read": "2026-12-10"
+}

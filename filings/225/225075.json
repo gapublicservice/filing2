@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106367,
+      "bytes": 328575,
+      "fetched": "2026-12-10T05:46:31+00:00",
+      "name": "trenton_ga_semi-annual_lifeline_subscriber_report_jan_2026.zip",
+      "sha256": "15e1e4e02170c91b64467809aee4826ab0363b476cf9324e686e779f6c0622eb",
+      "text": "zip (2 read)",
+      "text_file": "text/225/225075/106367.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225075/106367"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225075,
+  "filed_date": "2026-01-13",
+  "read": "2026-12-10"
+}

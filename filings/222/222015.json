@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103170,
+      "bytes": 194029,
+      "fetched": "2026-12-10T06:54:36+00:00",
+      "name": "peerless_network_contact_and_escalation_information_update.pdf",
+      "sha256": "67395b88ffadfc07de3823ec5d696543c4fef1ef69a1fa90e8529356242c7798",
+      "text": "pdftotext",
+      "text_file": "text/222/222015/103170.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222015/103170"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222015,
+  "filed_date": "2025-03-26",
+  "read": "2026-12-10"
+}

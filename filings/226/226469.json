@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107759,
+      "bytes": 59392,
+      "fetched": "2026-12-10T05:18:03+00:00",
+      "name": "43233 Trailwave Fiber Inc 05-05-2026.doc",
+      "sha256": "1aad574bc8c5385b5f1d4dc15f1e74ab5f5a369ed5866cfcbd633bf4da6a4cca",
+      "text": "doc (antiword)",
+      "text_file": "text/226/226469/107759.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226469/107759"
+    },
+    {
+      "attachment_id": 107760,
+      "bytes": 323030,
+      "fetched": "2026-12-10T05:18:05+00:00",
+      "name": "226469.pdf",
+      "sha256": "e47d7caac5e746b44e9413ddbf3ab3a4e9b2e399e3b879f30f2c8d085d43ffd3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226469/107760"
+    }
+  ],
+  "dockets": [
+    43233
+  ],
+  "document_id": 226469,
+  "filed_date": "2026-05-05",
+  "read": "2026-12-10"
+}

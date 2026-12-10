@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108079,
+      "bytes": 236745,
+      "fetched": "2026-12-10T05:11:59+00:00",
+      "name": "56181 CARES 2023 PSO Supplemental Application FINAL 622026.docx",
+      "sha256": "70df549ea9cd6c99f5ffb5b51b6ac048659fbea407c1f3722baedf76afef81fd",
+      "text": "docx",
+      "text_file": "text/226/226771/108079.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226771/108079"
+    },
+    {
+      "attachment_id": 108080,
+      "bytes": 3173693,
+      "fetched": "2026-12-10T05:12:01+00:00",
+      "name": "226771.pdf",
+      "sha256": "9e4d9fa8c330118d2339339c1442e61267b51ad6f8b490308cda783dcdc4ed1c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226771/108080"
+    }
+  ],
+  "dockets": [
+    56181
+  ],
+  "document_id": 226771,
+  "filed_date": "2026-06-02",
+  "read": "2026-12-10"
+}

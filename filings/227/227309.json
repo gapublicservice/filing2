@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108548,
+      "bytes": 7570300,
+      "fetched": "2026-12-10T04:59:47+00:00",
+      "name": "brightspeed_-_pd_app_occ_ixc.pdf",
+      "sha256": "7d7337b0324e481938b5f0f8724a697dd23e0508ae0eae98143255611979ce27",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227309/108548"
+    }
+  ],
+  "dockets": [
+    57265
+  ],
+  "document_id": 227309,
+  "filed_date": "2026-07-23",
+  "read": "2026-12-10"
+}

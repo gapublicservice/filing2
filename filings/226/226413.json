@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107708,
+      "bytes": 232881,
+      "fetched": "2026-12-10T05:19:04+00:00",
+      "name": "dn37086_operator_response_js25-001_sylvania_042826.pdf",
+      "sha256": "f1e5343f8c80e0f328f0eb66a0ad3e8d73e3d78a78d77dc8fd3f78c8be72d1fd",
+      "text": "pdftotext",
+      "text_file": "text/226/226413/107708.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226413/107708"
+    }
+  ],
+  "dockets": [
+    37086
+  ],
+  "document_id": 226413,
+  "filed_date": "2026-04-28",
+  "read": "2026-12-10"
+}

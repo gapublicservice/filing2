@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103852,
+      "bytes": 178044,
+      "fetched": "2026-12-10T06:40:19+00:00",
+      "name": "dublin_inspection_response_form_js24-005_051625.zip",
+      "sha256": "acae8c8a6e5072b86f98765d97f76869e57744d630878b7a08ec0b1e9f5f4504",
+      "text": "zip (2 read)",
+      "text_file": "text/222/222679/103852.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222679/103852"
+    }
+  ],
+  "dockets": [
+    37048
+  ],
+  "document_id": 222679,
+  "filed_date": "2025-05-16",
+  "read": "2026-12-10"
+}

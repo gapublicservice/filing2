@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101912,
+      "bytes": 656215,
+      "fetched": "2026-12-10T07:20:15+00:00",
+      "name": "progressive_rural_2024_ga_uaf_application.zip",
+      "sha256": "f1e3cbbcc6ef586a9a8f03b85161ce2236116f0ce4c152314d236be215a2fb88",
+      "text": "not read yet: zip (12 read; 2 not read: 1 scanned PDF, OCR time used up, 1 .xls; 1 trade-secret-marked files skipped)",
+      "text_file": "text/220/220733/101912.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220733/101912"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 220733,
+  "filed_date": "2024-12-17",
+  "read": "2026-12-10"
+}

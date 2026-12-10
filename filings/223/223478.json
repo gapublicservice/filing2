@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104695,
+      "bytes": 227086,
+      "fetched": "2026-12-10T06:23:10+00:00",
+      "name": "DN 42315 Staff's 51st Set of DRs - OI Final.docx",
+      "sha256": "7fb7ca2317f83b27c631ae24563d67dad4957d48b8254bc937b339522b59f194",
+      "text": "docx",
+      "text_file": "text/223/223478/104695.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223478/104695"
+    },
+    {
+      "attachment_id": 104696,
+      "bytes": 27935,
+      "fetched": "2026-12-10T06:23:11+00:00",
+      "name": "STF-51-8-Staff-Exhibit-1.xlsx",
+      "sha256": "41da67ca1e81ae89f46e97c06299da4d482985a6cb83c108b2857d1fd0f4d643",
+      "text": "xlsx",
+      "text_file": "text/223/223478/104696.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223478/104696"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 223478,
+  "filed_date": "2025-07-28",
+  "read": "2026-12-10"
+}

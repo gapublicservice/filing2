@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99669,
+      "bytes": 70144,
+      "fetched": "2026-12-10T08:11:54+00:00",
+      "name": "Greenfly Networks Inc dba Clearfly Communications 5-2-2024.doc",
+      "sha256": "0e77ab4b593b53249369c2c4e93a82da69110c60fad3e664f1187c8a9a25e300",
+      "text": "doc (antiword)",
+      "text_file": "text/218/218601/99669.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218601/99669"
+    },
+    {
+      "attachment_id": 99670,
+      "bytes": 1263859,
+      "fetched": "2026-12-10T08:11:56+00:00",
+      "name": "218601.pdf",
+      "sha256": "d1e67f4dc5636ad1013ceebaedcd768975d95bd92c2c56a7a35f72be3cc01a93",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218601/99670"
+    }
+  ],
+  "dockets": [
+    55719
+  ],
+  "document_id": 218601,
+  "filed_date": "2024-05-08",
+  "read": "2026-12-10"
+}

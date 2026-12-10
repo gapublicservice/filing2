@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97815,
+      "bytes": 103646,
+      "fetched": "2026-12-10T08:55:36+00:00",
+      "name": "QF23-742 REDI3 Chattooga Gore FINAL.pdf",
+      "sha256": "369059ee17bbd31a6c7e56bdb31fd71f0eb37a68a048f4061017838bb38cbacb",
+      "text": "pdftotext",
+      "text_file": "text/216/216609/97815.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216609/97815"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216609,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

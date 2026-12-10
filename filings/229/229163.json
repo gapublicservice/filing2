@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110078,
+      "bytes": 129483,
+      "fetched": "2026-12-10T04:15:08+00:00",
+      "name": "docket_42315_customer_education_report_10162026.zip",
+      "sha256": "8226b4f32a7254b4858d7d0563a140f4d499af7ec16266b8f2ae089cfe08c1cd",
+      "text": "zip (3 read)",
+      "text_file": "text/229/229163/110078.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229163/110078"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 229163,
+  "filed_date": "2026-10-16",
+  "read": "2026-12-10"
+}

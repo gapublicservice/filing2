@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106520,
+      "bytes": 573720,
+      "fetched": "2026-12-10T05:43:04+00:00",
+      "name": "form_556_tift_mullis_plus_acceptance.pdf",
+      "sha256": "297888ad0988d404105cf42799b898b8ed918c6481bdc3a55db73fb605400e51",
+      "text": "pdftotext",
+      "text_file": "text/225/225255/106520.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225255/106520"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 225255,
+  "filed_date": "2026-01-29",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109168,
+      "bytes": 10874768,
+      "fetched": "2026-12-10T04:47:03+00:00",
+      "name": "atlanta_gas_light_companys_june_2026_quarterly_filing.zip",
+      "sha256": "906f006c0f4cdd6f8e8c07f992660f52bbbf56d60c3f4fa65bf6aab6639f4614",
+      "text": "zip (4 read)",
+      "text_file": "text/227/227958/109168.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227958/109168"
+    },
+    {
+      "attachment_id": 109175,
+      "bytes": 35652,
+      "fetched": "2026-12-10T04:47:03+00:00",
+      "name": "1-DN 42315 Cover Letter.docx",
+      "sha256": "17ab3b7f82a1e87c61335af823f4c8feb23006444a2e15f7c939fd963e61f432",
+      "text": "docx",
+      "text_file": "text/227/227958/109175.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227958/109175"
+    },
+    {
+      "attachment_id": 109176,
+      "bytes": 73297,
+      "fetched": "2026-12-10T04:47:04+00:00",
+      "name": "1-DN 42315 Cover Letter.pdf",
+      "sha256": "d431af330c022c936a7270a07ff24da49acc865e3f7878844e5c0cbbddf292b8",
+      "text": "pdftotext",
+      "text_file": "text/227/227958/109176.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227958/109176"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 227958,
+  "filed_date": "2026-08-24",
+  "read": "2026-12-10"
+}

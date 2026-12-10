@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97463,
+      "bytes": 30681,
+      "fetched": "2026-12-10T09:03:36+00:00",
+      "name": "GPC Filing Letter Regarding Proposed NOPR to Revise Rules 515-9-4 and 515-9-5 (DKT No. 55308).docx",
+      "sha256": "bba090d337ac15a6aa8e8ab4453bd4c5e2a2ba6fa05b5a071eb688af15d2e8f9",
+      "text": "docx",
+      "text_file": "text/216/216246/97463.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216246/97463"
+    },
+    {
+      "attachment_id": 97464,
+      "bytes": 1273996,
+      "fetched": "2026-12-10T09:03:38+00:00",
+      "name": "GPC NOPR Comments Regarding Proposed NOPR to Revise Rules 515-9-4 and 515-9-5 (DKT No. 55308).docx",
+      "sha256": "f6e6dde023066621f005bcac77721a1faf88d78f17d07ce784abeceba38c3edf",
+      "text": "docx",
+      "text_file": "text/216/216246/97464.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216246/97464"
+    }
+  ],
+  "dockets": [
+    55308
+  ],
+  "document_id": 216246,
+  "filed_date": "2023-11-02",
+  "read": "2026-12-10"
+}

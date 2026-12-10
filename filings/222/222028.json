@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103183,
+      "bytes": 446007,
+      "fetched": "2026-12-10T06:54:13+00:00",
+      "name": "charter_fiberlink_llc_-_ga_contact_and_escalation_information_update.pdf",
+      "sha256": "7bf696bd7402cd4fbdb03fcca8672569cb834296e1cb4ed1d3805f3425c1628d",
+      "text": "pdftotext",
+      "text_file": "text/222/222028/103183.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222028/103183"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222028,
+  "filed_date": "2025-03-26",
+  "read": "2026-12-10"
+}

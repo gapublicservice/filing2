@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109089,
+      "bytes": 123904,
+      "fetched": "2026-12-10T04:48:31+00:00",
+      "name": "DN 56293 Staffs 1st Set of DRs - 6-months ending June 2026 Axpo.doc",
+      "sha256": "5c3ea7763cf1d893e1d625dc7c99a487864f3f1ed91a0df6e95927d6a7ad1097",
+      "text": "doc (antiword)",
+      "text_file": "text/227/227818/109089.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227818/109089"
+    },
+    {
+      "attachment_id": 109090,
+      "bytes": 195932,
+      "fetched": "2026-12-10T04:48:33+00:00",
+      "name": "DN 56293 Staffs 1st Set of DRs - 6-months ending June 2026 Axpo.pdf",
+      "sha256": "8c228f1ee41c362cfb373b36a64ded482b30afdf8de9e6cd863489c08d273fc6",
+      "text": "pdftotext",
+      "text_file": "text/227/227818/109090.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227818/109090"
+    }
+  ],
+  "dockets": [
+    56293
+  ],
+  "document_id": 227818,
+  "filed_date": "2026-08-19",
+  "read": "2026-12-10"
+}

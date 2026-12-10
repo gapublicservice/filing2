@@ -1,0 +1,55 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106001,
+      "bytes": 74753,
+      "fetched": "2026-12-10T05:54:44+00:00",
+      "name": "DN 56709 System Integrity Rider - Governance Document - Conformed Copy.docx",
+      "sha256": "c184f6fc5dab20c423db4f1e66f4d444ecff65d82cb8f73d766f6359cf44efe0",
+      "text": "docx",
+      "text_file": "text/224/224768/106001.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224768/106001"
+    },
+    {
+      "attachment_id": 106002,
+      "bytes": 517112,
+      "fetched": "2026-12-10T05:54:45+00:00",
+      "name": "DN 56709 System Integirty Rider - Governance Document.pdf",
+      "sha256": "673b89705e87ebe4be00f8c6e33f65946b86a07f9600bc2b7751e56c11524768",
+      "text": "pdftotext",
+      "text_file": "text/224/224768/106002.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224768/106002"
+    },
+    {
+      "attachment_id": 106003,
+      "bytes": 2847789,
+      "fetched": "2026-12-10T05:54:51+00:00",
+      "name": "DN 42959 Revised Alternative Liberty GRAM 2026 - Attachement A - Final.xlsx",
+      "sha256": "0057fbbc3a1b503f2da3c33cf3a68d586ec3496e3a958d84a06c69f930210f69",
+      "text": "xlsx",
+      "text_file": "text/224/224768/106003.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224768/106003"
+    },
+    {
+      "attachment_id": 106004,
+      "bytes": 2136797,
+      "fetched": "2026-12-10T05:54:55+00:00",
+      "name": "DN 56709 System Integrity Rider - Revenue Requirement Model - Attachement 1 - Final 2025-12-09.xlsx",
+      "sha256": "8132b1a07f535ff896a6dc6543f63ea8efa91c83de07709a65e48ac0a00652b7",
+      "text": "xlsx",
+      "text_file": "text/224/224768/106004.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224768/106004"
+    }
+  ],
+  "dockets": [
+    42959,
+    56709
+  ],
+  "document_id": 224768,
+  "filed_date": "2025-12-09",
+  "read": "2026-12-10"
+}

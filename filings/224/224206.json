@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105513,
+      "bytes": 932341,
+      "fetched": "2026-12-10T06:07:23+00:00",
+      "name": "lifewireless_ga_3q25_etc_compliance_efiled_101025.pdf",
+      "sha256": "cb99b84825f2dd86d74516072a02bdab3ba40c6416527197c9a0793cb81d6f26",
+      "text": "pdftotext",
+      "text_file": "text/224/224206/105513.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224206/105513"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 224206,
+  "filed_date": "2025-10-10",
+  "read": "2026-12-10"
+}

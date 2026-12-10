@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102140,
+      "bytes": 35003,
+      "fetched": "2026-12-10T07:14:48+00:00",
+      "name": "citizens_communications_gpsc_docket_19553.pdf",
+      "sha256": "86eef7ae316b1327bec61d2702525b3e52913fdfa542b93dbbe1773d0f093fa2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220957/102140"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 220957,
+  "filed_date": "2025-01-13",
+  "read": "2026-12-10"
+}

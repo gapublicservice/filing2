@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107690,
+      "bytes": 507127,
+      "fetched": "2026-12-10T05:21:42+00:00",
+      "name": "dn44906-226294 JB25-035 Capital Square Apt Homes Insp Rept Filed 4-21-2026.pdf",
+      "sha256": "c2a9d2ccbca9a4a3504ada3762f6ea67c05b39539bf93b3a34cd1863bc259132",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226294/107690"
+    }
+  ],
+  "dockets": [
+    44906
+  ],
+  "document_id": 226294,
+  "filed_date": "2026-04-21",
+  "read": "2026-12-10"
+}

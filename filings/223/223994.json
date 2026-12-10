@@ -1,0 +1,23 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105301,
+      "bytes": 545475,
+      "fetched": "2026-12-10T06:11:59+00:00",
+      "name": "wideopenwest_inc__et_al__georgia_notice_of_indirect_transfer_of_control.pdf",
+      "sha256": "83a8fa9eeb2f3e112e58e783fe67c42ecde84bfa4f182cf11db6eb9357791203",
+      "text": "pdftotext",
+      "text_file": "text/223/223994/105301.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223994/105301"
+    }
+  ],
+  "dockets": [
+    3,
+    7584,
+    7627
+  ],
+  "document_id": 223994,
+  "filed_date": "2025-09-17",
+  "read": "2026-12-10"
+}

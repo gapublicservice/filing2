@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97962,
+      "bytes": 947833,
+      "fetched": "2026-12-10T08:50:51+00:00",
+      "name": "brantley_telephone_company_-_2023_uaf_application.zip",
+      "sha256": "a432a94d9bd4e68518209feb85e07d8fa5ca1364c3060ef6b4c24172de9b5b4a",
+      "text": "zip (7 read; 1 not read: 1 .xls; 7 trade-secret-marked files skipped)",
+      "text_file": "text/216/216750/97962.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216750/97962"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 216750,
+  "filed_date": "2023-12-15",
+  "read": "2026-12-10"
+}

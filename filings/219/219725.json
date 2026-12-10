@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100833,
+      "bytes": 214980,
+      "fetched": "2026-12-10T07:46:01+00:00",
+      "name": "44942 - 2023 DG RFP Bid Refresh Denial Order.docx",
+      "sha256": "187b56144f6e0cb2ec89040a07355f695136945648b36378c7a75c9494eca193",
+      "text": "docx",
+      "text_file": "text/219/219725/100833.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219725/100833"
+    },
+    {
+      "attachment_id": 100834,
+      "bytes": 870149,
+      "fetched": "2026-12-10T07:46:03+00:00",
+      "name": "219725.pdf",
+      "sha256": "58b0ae7cc77619cb951c65d68cb4fe6510bef46c3a44aef209fe39a8796299b1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219725/100834"
+    }
+  ],
+  "dockets": [
+    44942
+  ],
+  "document_id": 219725,
+  "filed_date": "2024-08-21",
+  "read": "2026-12-10"
+}

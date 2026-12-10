@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98523,
+      "bytes": 209101,
+      "fetched": "2026-12-10T08:37:21+00:00",
+      "name": "41669 IntegriCom Inc 02-06-24.docx",
+      "sha256": "f043e7347bf2f484349449ccc3382cab6b3c2e437f640fed233174efa9d949c5",
+      "text": "docx",
+      "text_file": "text/217/217349/98523.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217349/98523"
+    },
+    {
+      "attachment_id": 98524,
+      "bytes": 335333,
+      "fetched": "2026-12-10T08:37:22+00:00",
+      "name": "217349.pdf",
+      "sha256": "c8f3149bc9fd35adc9086e6efb26391a656c55153f9ca684d7620de38f8fa38a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217349/98524"
+    }
+  ],
+  "dockets": [
+    41669
+  ],
+  "document_id": 217349,
+  "filed_date": "2024-02-06",
+  "read": "2026-12-10"
+}

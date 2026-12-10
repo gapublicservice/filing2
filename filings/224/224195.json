@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105502,
+      "bytes": 343364,
+      "fetched": "2026-12-10T06:07:40+00:00",
+      "name": "diverse_power_financing_cfc_oct_2025.pdf",
+      "sha256": "69e235194144459d9f12d4bae9df8f82d443747a1808b96f2a9ba1449ea93fb6",
+      "text": "pdftotext",
+      "text_file": "text/224/224195/105502.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224195/105502"
+    }
+  ],
+  "dockets": [
+    56629
+  ],
+  "document_id": 224195,
+  "filed_date": "2025-10-10",
+  "read": "2026-12-10"
+}

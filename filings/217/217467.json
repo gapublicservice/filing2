@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98638,
+      "bytes": 510651,
+      "fetched": "2026-12-10T08:34:52+00:00",
+      "name": "DN37055-217467 DC23-038 Grantville NoViol Filed 2-13-2024.pdf",
+      "sha256": "a8b70a0d75924b834d9ed2128bb9ed86d574cc34bd754bd0e2281724a195a4fa",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217467/98638"
+    }
+  ],
+  "dockets": [
+    37055
+  ],
+  "document_id": 217467,
+  "filed_date": "2024-02-13",
+  "read": "2026-12-10"
+}

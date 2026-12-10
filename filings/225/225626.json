@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106885,
+      "bytes": 69530,
+      "fetched": "2026-12-10T05:35:35+00:00",
+      "name": "public_disclosure_2025_october_usf_one-time_credit.zip",
+      "sha256": "3324a842385c9ab7e035c646b84f3fcc0ddc130bfd5f2f3cff6080c9bace7a46",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225626/106885.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225626/106885"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 225626,
+  "filed_date": "2026-02-27",
+  "read": "2026-12-10"
+}

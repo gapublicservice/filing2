@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103950,
+      "bytes": 133198,
+      "fetched": "2026-12-10T06:38:22+00:00",
+      "name": "georgia_power_companys_all_source_capacity_rfp_20th_revised_evaluation_team_list.zip",
+      "sha256": "15a694fbaa5d70b822813c9b8c3466f2f58978d2e795189e65bd3b866392602b",
+      "text": "zip (4 read)",
+      "text_file": "text/222/222755/103950.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222755/103950"
+    }
+  ],
+  "dockets": [
+    55268
+  ],
+  "document_id": 222755,
+  "filed_date": "2025-05-21",
+  "read": "2026-12-10"
+}

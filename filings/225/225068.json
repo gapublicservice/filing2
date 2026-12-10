@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106358,
+      "bytes": 330131,
+      "fetched": "2026-12-10T05:46:40+00:00",
+      "name": "darien_lifeline_semi-annual_subscribers_report_jan_2026.zip",
+      "sha256": "379a657a1833d096c28013e6fc215ce4f26bfe5a79d21fe762a7225c4a14859a",
+      "text": "zip (2 read)",
+      "text_file": "text/225/225068/106358.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225068/106358"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225068,
+  "filed_date": "2026-01-13",
+  "read": "2026-12-10"
+}

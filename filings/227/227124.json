@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108413,
+      "bytes": 61952,
+      "fetched": "2026-12-10T05:03:27+00:00",
+      "name": "5891 CTC Communications, LLC 07-07-2026.doc",
+      "sha256": "c033710191bc0f9a08ce75b31651f910d56b145ffed8ae5332f69133619a7d8f",
+      "text": "doc (antiword)",
+      "text_file": "text/227/227124/108413.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227124/108413"
+    },
+    {
+      "attachment_id": 108414,
+      "bytes": 730921,
+      "fetched": "2026-12-10T05:03:29+00:00",
+      "name": "227124.pdf",
+      "sha256": "49117607094425b82272c471d89abf6a68a073c7b6139df760ec95c7c80622bc",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227124/108414"
+    }
+  ],
+  "dockets": [
+    5891
+  ],
+  "document_id": 227124,
+  "filed_date": "2026-07-07",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104563,
+      "bytes": 304685,
+      "fetched": "2026-12-10T06:26:31+00:00",
+      "name": "progressive_rural_lifeline_subscriber_report_july_2025.zip",
+      "sha256": "d105d86defc71c2dbe6fa14785ba3d535caca2419f50cc52e8d6cf39eb5520d8",
+      "text": "zip (2 read)",
+      "text_file": "text/223/223334/104563.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223334/104563"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 223334,
+  "filed_date": "2025-07-11",
+  "read": "2026-12-10"
+}

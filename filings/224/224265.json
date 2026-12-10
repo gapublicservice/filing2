@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105546,
+      "bytes": 165622,
+      "fetched": "2026-12-10T06:06:10+00:00",
+      "name": "ga_-_intent_to_obtain_initial_ivoip_numbering_2025-10-15_kite_woodbury.pdf",
+      "sha256": "6414f9de37209a6c5091b1b3471ea17da829f32cf10c11a8eb23c437aaf1c68c",
+      "text": "pdftotext",
+      "text_file": "text/224/224265/105546.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224265/105546"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 224265,
+  "filed_date": "2025-10-16",
+  "read": "2026-12-10"
+}

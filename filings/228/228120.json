@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109274,
+      "bytes": 220428,
+      "fetched": "2026-12-10T04:44:09+00:00",
+      "name": "charter_fiberlink_-_georgia_llc_withdrawal_of_petition_to_expand_etc-designated_service_area_dkt__43708_08-26-2026.zip",
+      "sha256": "2c55668979b70f1cb293a3e02943f5b8755358a79628e3b5492739f4c0621510",
+      "text": "zip (2 read)",
+      "text_file": "text/228/228120/109274.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228120/109274"
+    },
+    {
+      "attachment_id": 109275,
+      "bytes": 39687,
+      "fetched": "2026-12-10T04:44:10+00:00",
+      "name": "Charter Fiberlink - Georgia LLC__Withdrawal of Petition to Expand ETC-Designated Service Area (Dkt. 43708) (08-26-2026).docx",
+      "sha256": "042963970534cec626e47c2fa3f294a57afb651bc1eab91952f36db80624d15c",
+      "text": "docx",
+      "text_file": "text/228/228120/109275.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228120/109275"
+    },
+    {
+      "attachment_id": 109276,
+      "bytes": 56196,
+      "fetched": "2026-12-10T04:44:12+00:00",
+      "name": "Charter Fiberlink - Georgia LLC__Withdrawal of Petition to Expand ETC-Designated Service Area (Dkt. 43708) (08-26-2026).pdf",
+      "sha256": "8b00dd116c4a777e2d8fcf1c074f38cac27a465fddc22ad5ffeeb9929a35b886",
+      "text": "pdftotext",
+      "text_file": "text/228/228120/109276.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228120/109276"
+    }
+  ],
+  "dockets": [
+    43708
+  ],
+  "document_id": 228120,
+  "filed_date": "2026-08-26",
+  "read": "2026-12-10"
+}

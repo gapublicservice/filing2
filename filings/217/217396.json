@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98568,
+      "bytes": 715371,
+      "fetched": "2026-12-10T08:36:12+00:00",
+      "name": "alma_telephone_company_yr_29_uaf_staffs_first_set_of_data_requests_docket_32235_public_disclosure.zip",
+      "sha256": "93a907d872f5b92e649a30ae57432638815cfb08f3111e79bb59e4ff02b94fcb",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/217/217396/98568.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217396/98568"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 217396,
+  "filed_date": "2024-02-09",
+  "read": "2026-12-10"
+}

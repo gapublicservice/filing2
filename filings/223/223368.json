@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104602,
+      "bytes": 35506,
+      "fetched": "2026-12-10T06:25:38+00:00",
+      "name": "DN 56178 Staff's Third Set of DRs Jul 2025.docx",
+      "sha256": "da2cc4c7b1c498dacf91a07a0b5a31d3ca4c4e136571dc8046541b11c7165d63",
+      "text": "docx",
+      "text_file": "text/223/223368/104602.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223368/104602"
+    }
+  ],
+  "dockets": [
+    56178
+  ],
+  "document_id": 223368,
+  "filed_date": "2025-07-15",
+  "read": "2026-12-10"
+}

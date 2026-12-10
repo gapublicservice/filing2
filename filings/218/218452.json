@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99551,
+      "bytes": 25093595,
+      "fetched": "2026-12-10T08:14:59+00:00",
+      "name": "htc_-_form_m_2023.pdf",
+      "sha256": "a72f1ea5b60c064c06b182c3a14f7993164710f7ed10e1316ca3db1220bbedb5",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218452/99551"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 218452,
+  "filed_date": "2024-04-24",
+  "read": "2026-12-10"
+}

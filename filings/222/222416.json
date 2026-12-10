@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103669,
+      "bytes": 401439,
+      "fetched": "2026-12-10T06:45:56+00:00",
+      "name": "dn39447-222416 JJ24-035 Crisp Cty Follow Up Insp Filed 5-1-2025.pdf",
+      "sha256": "14da50b2ce5d7313214b24b8f2be3ca487ec14ec518a75a88887ca72eaabb753",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222416/103669"
+    }
+  ],
+  "dockets": [
+    39447
+  ],
+  "document_id": 222416,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

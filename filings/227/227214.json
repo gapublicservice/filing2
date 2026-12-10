@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108471,
+      "bytes": 378720,
+      "fetched": "2026-12-10T05:01:27+00:00",
+      "name": "report_lifelinesubscribers_june_302026.pdf",
+      "sha256": "883ffa9b36551bdd4288847fbb59edf1185e4a1e185caa3ef9c1e5b7f6f0b80f",
+      "text": "pdftotext",
+      "text_file": "text/227/227214/108471.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227214/108471"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 227214,
+  "filed_date": "2026-07-13",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108011,
+      "bytes": 661929,
+      "fetched": "2026-12-10T05:12:37+00:00",
+      "name": "withdrawal_banks_cherokee_gwinnett.zip",
+      "sha256": "80d7b0814dfc0b17aa10dfe1c1c65e5af4aeeb114b99eede281d899541cb0c92",
+      "text": "zip (4 read)",
+      "text_file": "text/226/226746/108011.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226746/108011"
+    }
+  ],
+  "dockets": [
+    41560
+  ],
+  "document_id": 226746,
+  "filed_date": "2026-05-28",
+  "read": "2026-12-10"
+}

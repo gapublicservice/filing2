@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106405,
+      "bytes": 174287,
+      "fetched": "2026-12-10T05:45:38+00:00",
+      "name": "pb_ga_asset_entity_llc_-_ga_customer_contacts_1_9_2026.pdf",
+      "sha256": "e741b9d5f033f2f08d40b4ea69e733465b9db6c96d60d37047bf93aaa6a286a3",
+      "text": "pdftotext",
+      "text_file": "text/225/225110/106405.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225110/106405"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225110,
+  "filed_date": "2026-01-15",
+  "read": "2026-12-10"
+}

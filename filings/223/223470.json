@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104689,
+      "bytes": 269098,
+      "fetched": "2026-12-10T06:23:19+00:00",
+      "name": "dkt_22403_hedging_-_jun_2025_pd.zip",
+      "sha256": "9e38cfc28461f499e9760d98b165b9ae91bde214bc1b4df49b598f17e8b673de",
+      "text": "not read yet: zip (3 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/223/223470/104689.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223470/104689"
+    }
+  ],
+  "dockets": [
+    22403
+  ],
+  "document_id": 223470,
+  "filed_date": "2025-07-25",
+  "read": "2026-12-10"
+}

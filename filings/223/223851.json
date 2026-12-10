@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105160,
+      "bytes": 342218,
+      "fetched": "2026-12-10T06:15:11+00:00",
+      "name": "washington_emc_filing_cover_letter.pdf",
+      "sha256": "3a4963dc64f139a6041151b065e4fe2e0738a1c21b2521d187172b26e911c1dc",
+      "text": "pdftotext",
+      "text_file": "text/223/223851/105160.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223851/105160"
+    }
+  ],
+  "dockets": [
+    56486
+  ],
+  "document_id": 223851,
+  "filed_date": "2025-09-03",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102133,
+      "bytes": 1152622,
+      "fetched": "2026-12-10T07:14:53+00:00",
+      "name": "att_ga_and_peerless_network_filed.pdf",
+      "sha256": "a42b6f22345caa7ea5a8f119d6f4ecdaefdd1896fea811657d2d2b486bf6b931",
+      "text": "pdftotext",
+      "text_file": "text/220/220952/102133.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220952/102133"
+    }
+  ],
+  "dockets": [
+    29881
+  ],
+  "document_id": 220952,
+  "filed_date": "2025-01-13",
+  "read": "2026-12-10"
+}

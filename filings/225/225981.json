@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107313,
+      "bytes": 54981,
+      "fetched": "2026-12-10T05:27:43+00:00",
+      "name": "georgia_contact_escalation_list.docx",
+      "sha256": "84f8a22a9e6c793046f101d42442d2f85e297344422f2f4df070e430006fc6a5",
+      "text": "docx",
+      "text_file": "text/225/225981/107313.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225981/107313"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225981,
+  "filed_date": "2026-03-23",
+  "read": "2026-12-10"
+}

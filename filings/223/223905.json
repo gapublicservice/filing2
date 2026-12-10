@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105226,
+      "bytes": 198756,
+      "fetched": "2026-12-10T06:13:43+00:00",
+      "name": "dkt_56478_2026_dg_rfp_eval_team_list.zip",
+      "sha256": "906f494e8ee627e0d6293b3dc9e99fe435ef3700c207b08c6b08bb8d9e5e1b1c",
+      "text": "zip (3 read)",
+      "text_file": "text/223/223905/105226.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223905/105226"
+    }
+  ],
+  "dockets": [
+    56478
+  ],
+  "document_id": 223905,
+  "filed_date": "2025-09-09",
+  "read": "2026-12-10"
+}

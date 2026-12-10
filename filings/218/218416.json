@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99696,
+      "bytes": 8446935,
+      "fetched": "2026-12-10T08:15:37+00:00",
+      "name": "3PA Riverbend Road Monroe County CORRECTED - 55746 .pdf",
+      "sha256": "b9682d1603c8821e7ddc69e4d2a777149f9c06729df559e3fbb0a8ccb6302ce6",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/218/218416/99696.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218416/99696"
+    }
+  ],
+  "dockets": [
+    55746
+  ],
+  "document_id": 218416,
+  "filed_date": "2024-04-19",
+  "read": "2026-12-10"
+}

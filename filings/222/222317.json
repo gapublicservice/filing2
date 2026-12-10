@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103520,
+      "bytes": 590927,
+      "fetched": "2026-12-10T06:47:46+00:00",
+      "name": "DN37077-222317 JS24-010 Quitman Operator Qual Insp Filed 4-17-2025.pdf",
+      "sha256": "fb26e334d2e2a8133a0051190dc19d965097c0731351d8701db60a71d2f60948",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222317/103520"
+    }
+  ],
+  "dockets": [
+    37077
+  ],
+  "document_id": 222317,
+  "filed_date": "2025-04-17",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103961,
+      "bytes": 215087,
+      "fetched": "2026-12-10T06:38:13+00:00",
+      "name": "56215 NANPA 912 NPA Overlay 05-20-25.docx",
+      "sha256": "5821ca584862793f557058311bcac986f0d752c62c5cbf3ae3aa2cfcf2742ea7",
+      "text": "docx",
+      "text_file": "text/222/222762/103961.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222762/103961"
+    },
+    {
+      "attachment_id": 103962,
+      "bytes": 1082588,
+      "fetched": "2026-12-10T06:38:14+00:00",
+      "name": "222762.pdf",
+      "sha256": "0e804fb9582aa0cc7156a4822d7e4b993c284722624fed22a5c99beaeaed64f0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222762/103962"
+    }
+  ],
+  "dockets": [
+    56215
+  ],
+  "document_id": 222762,
+  "filed_date": "2025-05-21",
+  "read": "2026-12-10"
+}

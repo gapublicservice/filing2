@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106037,
+      "bytes": 463293,
+      "fetched": "2026-12-10T05:53:27+00:00",
+      "name": "public_-dn_24849_stream_georgia_gas_spe_llcs_response_to_staffs_31st_set.zip",
+      "sha256": "63a5278e9a43a955197ece3a3fbc4c8322b4cfc5cdbd6ac865ae1475dbda4887",
+      "text": "zip (2 read; 1 not read: 1 .pptx)",
+      "text_file": "text/224/224825/106037.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224825/106037"
+    }
+  ],
+  "dockets": [
+    24849
+  ],
+  "document_id": 224825,
+  "filed_date": "2025-12-15",
+  "read": "2026-12-10"
+}

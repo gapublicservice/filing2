@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104704,
+      "bytes": 53235,
+      "fetched": "2026-12-10T06:22:59+00:00",
+      "name": "DN 42315 Staff's 52nd Set of DRs - S-11a-11f Peaking-1 Final.docx",
+      "sha256": "35ac1e2d05f3f1f6f6911a68fc1d723acae5bb6606b69cf5b88d96c67778721a",
+      "text": "docx",
+      "text_file": "text/223/223486/104704.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223486/104704"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 223486,
+  "filed_date": "2025-07-30",
+  "read": "2026-12-10"
+}

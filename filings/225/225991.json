@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107324,
+      "bytes": 726508,
+      "fetched": "2026-12-10T05:27:33+00:00",
+      "name": "global_tellink_corp_contact_information_update_-_ixc_osp_inmate.pdf",
+      "sha256": "a54cc94d1960b0a01d39a6ea78a19640577c5c1df27e1683e1a1cbce071de2a6",
+      "text": "pdftotext",
+      "text_file": "text/225/225991/107324.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225991/107324"
+    }
+  ],
+  "dockets": [
+    3922,
+    14232
+  ],
+  "document_id": 225991,
+  "filed_date": "2026-03-24",
+  "read": "2026-12-10"
+}

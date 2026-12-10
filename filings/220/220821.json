@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102007,
+      "bytes": 163644,
+      "fetched": "2026-12-10T07:18:06+00:00",
+      "name": "ga_mcleodusa_telecommunications_services_llc_aos_withdrawal.pdf",
+      "sha256": "e5cc5161044e51f8cee6c278673960fb9f41a52997c7438ea35511a453ca299d",
+      "text": "pdftotext",
+      "text_file": "text/220/220821/102007.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220821/102007"
+    }
+  ],
+  "dockets": [
+    6982
+  ],
+  "document_id": 220821,
+  "filed_date": "2025-01-03",
+  "read": "2026-12-10"
+}

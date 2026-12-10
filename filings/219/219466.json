@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100546,
+      "bytes": 582221,
+      "fetched": "2026-12-10T07:52:18+00:00",
+      "name": "DN45140-219466 GUFPA PSC 24-26350_24-26360_Comcast_Corrected_2nd Req Extension of Time_ Filed 7-25-2024.pdf",
+      "sha256": "ece76467db36809e9a06e3caa24a9c3f21bf0c204bbd84feeae8cbe6f904d5a8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219466/100546"
+    }
+  ],
+  "dockets": [
+    45140
+  ],
+  "document_id": 219466,
+  "filed_date": "2024-07-25",
+  "read": "2026-12-10"
+}

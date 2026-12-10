@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104089,
+      "bytes": 2630574,
+      "fetched": "2026-12-10T06:36:01+00:00",
+      "name": "psc_response_for_inspection_rs24-012 (1).pdf",
+      "sha256": "cac61907f44f1ace7cc19fd32b2a65fe08986f2551a79591d00e851be1549483",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222863/104089"
+    }
+  ],
+  "dockets": [
+    37070
+  ],
+  "document_id": 222863,
+  "filed_date": "2025-06-03",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105602,
+      "bytes": 209576,
+      "fetched": "2026-12-10T06:05:02+00:00",
+      "name": "56579 Truist Bank 10-21-2025.docx",
+      "sha256": "0f5db3b55b5bddcb56abc9b5f0ce389006d1a8e8aaface8d8dca6567da690087",
+      "text": "docx",
+      "text_file": "text/224/224318/105602.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224318/105602"
+    },
+    {
+      "attachment_id": 105603,
+      "bytes": 596354,
+      "fetched": "2026-12-10T06:05:03+00:00",
+      "name": "224318.pdf",
+      "sha256": "32288b6d163acd0c30cd4e505c5ad8231473cd466b317747767050bc2d837b66",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224318/105603"
+    }
+  ],
+  "dockets": [
+    56579
+  ],
+  "document_id": 224318,
+  "filed_date": "2025-10-22",
+  "read": "2026-12-10"
+}

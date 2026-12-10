@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108117,
+      "bytes": 1110924,
+      "fetched": "2026-12-10T05:11:34+00:00",
+      "name": "bulloch_2026_caf_icc_state_filing_public_disclosure.zip",
+      "sha256": "5cf306a4dffe3d2596ba87044703f7c57900a03a5ddddb8ce9d834b5471b1f8d",
+      "text": "zip (4 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/226/226788/108117.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226788/108117"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 226788,
+  "filed_date": "2026-06-04",
+  "read": "2026-12-10"
+}

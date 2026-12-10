@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100548,
+      "bytes": 128255,
+      "fetched": "2026-12-10T07:52:06+00:00",
+      "name": "dkt_9355_-_notice_of_sale_to_affiliate_-_jul_2024.zip",
+      "sha256": "92520a1af01866fd8f5e73a67e7a383e94f7c5c67cc781789953d9dc4860e9f3",
+      "text": "zip (2 read)",
+      "text_file": "text/219/219474/100548.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219474/100548"
+    }
+  ],
+  "dockets": [
+    9355
+  ],
+  "document_id": 219474,
+  "filed_date": "2024-07-26",
+  "read": "2026-12-10"
+}

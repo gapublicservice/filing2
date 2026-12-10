@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107253,
+      "bytes": 726199,
+      "fetched": "2026-12-10T05:28:10+00:00",
+      "name": "telmate_contact_information_update_-_ixc_osp_inmate.pdf",
+      "sha256": "cdd3224ba6a509ee562951dba798b14d1b66f1d3cd50248b8205e3118101dcdd",
+      "text": "pdftotext",
+      "text_file": "text/225/225952/107253.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225952/107253"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225952,
+  "filed_date": "2026-03-19",
+  "read": "2026-12-10"
+}

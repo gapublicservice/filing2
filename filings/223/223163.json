@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104386,
+      "bytes": 557871,
+      "fetched": "2026-12-10T06:29:50+00:00",
+      "name": "gram_notice_re_tax_credits.zip",
+      "sha256": "3e73701dab11ca6cfa53317e65cf9e47cdfa495702c2f08dfe8eac188d34810c",
+      "text": "zip (4 read)",
+      "text_file": "text/223/223163/104386.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223163/104386"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 223163,
+  "filed_date": "2025-06-30",
+  "read": "2026-12-10"
+}

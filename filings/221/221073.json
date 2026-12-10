@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102257,
+      "bytes": 66355,
+      "fetched": "2026-12-10T07:12:03+00:00",
+      "name": "ga_notice_of_intent_01_25.pdf",
+      "sha256": "df87b7d60d5942a6a7871ac84c4601c1acb4aad494841a214b1bead219aaa2e9",
+      "text": "pdftotext",
+      "text_file": "text/221/221073/102257.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221073/102257"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 221073,
+  "filed_date": "2025-01-22",
+  "read": "2026-12-10"
+}

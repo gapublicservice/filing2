@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99097,
+      "bytes": 85016,
+      "fetched": "2026-12-10T08:22:50+00:00",
+      "name": "Bear Creek RP24-542 2024 03 20 Operational Transactions Filing.pdf",
+      "sha256": "813635da0d0b4610063666479783f74ee4ef672c6d0a096576544cac134f3df3",
+      "text": "pdftotext",
+      "text_file": "text/218/218060/99097.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218060/99097"
+    }
+  ],
+  "dockets": [
+    2
+  ],
+  "document_id": 218060,
+  "filed_date": "2024-03-20",
+  "read": "2026-12-10"
+}

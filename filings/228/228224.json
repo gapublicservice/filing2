@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109365,
+      "bytes": 41084,
+      "fetched": "2026-12-10T04:42:45+00:00",
+      "name": "14675 Constellation 111th Set (1).docx",
+      "sha256": "276abc2e108e47983d9a33a6f8556aadab278f3d869588fe8427196b54695ce4",
+      "text": "docx",
+      "text_file": "text/228/228224/109365.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228224/109365"
+    },
+    {
+      "attachment_id": 109378,
+      "bytes": 117395,
+      "fetched": "2026-12-10T04:42:46+00:00",
+      "name": "14675 Constellation 111th Set (1).pdf",
+      "sha256": "77137f638cc4e157e792de690c856f836d0789eab13d9ac3be6439d634673ee5",
+      "text": "pdftotext",
+      "text_file": "text/228/228224/109378.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228224/109378"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 228224,
+  "filed_date": "2026-08-28",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98678,
+      "bytes": 1563554,
+      "fetched": "2026-12-10T08:33:31+00:00",
+      "name": "dkt_29849_vcm_30_report_-_final_-_psc.pdf",
+      "sha256": "3e9d5d617c32967f4f751a1ced10981964e8bceaec0ed5f61b4499a1cde82482",
+      "text": "pdftotext",
+      "text_file": "text/217/217538/98678.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217538/98678"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 217538,
+  "filed_date": "2024-02-15",
+  "read": "2026-12-10"
+}

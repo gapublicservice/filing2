@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104497,
+      "bytes": 577565,
+      "fetched": "2026-12-10T06:27:59+00:00",
+      "name": "DN37055-223259 JH24-033 Grantville DIMP Insp Filed 7-7-2025.pdf",
+      "sha256": "8c6d64eef604a60365e79ba203ec5f06fcada30e5d4e5839954096a454fc9295",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223259/104497"
+    }
+  ],
+  "dockets": [
+    37055
+  ],
+  "document_id": 223259,
+  "filed_date": "2025-07-07",
+  "read": "2026-12-10"
+}

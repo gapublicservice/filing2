@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102546,
+      "bytes": 966811,
+      "fetched": "2026-12-10T07:06:10+00:00",
+      "name": "alma_telephone_year_30_uaf_data_requests-public_disclosure.zip",
+      "sha256": "2234f194d9a9ce705ca01c00881542175b4b7715a05398475bcfef12a81ff6ce",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/221/221429/102546.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221429/102546"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 221429,
+  "filed_date": "2025-02-13",
+  "read": "2026-12-10"
+}

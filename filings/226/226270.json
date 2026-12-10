@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107589,
+      "bytes": 224713,
+      "fetched": "2026-12-10T05:22:19+00:00",
+      "name": "DN 45199 GMEC Certificate Amendment Final Order Final.docx",
+      "sha256": "04b427676c424362573bf1740ba46c799d50466fa93d9ba1d03a4ebcdbfb1654",
+      "text": "docx",
+      "text_file": "text/226/226270/107589.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226270/107589"
+    },
+    {
+      "attachment_id": 107590,
+      "bytes": 2246298,
+      "fetched": "2026-12-10T05:22:22+00:00",
+      "name": "226270.pdf",
+      "sha256": "ba0549687a59e574afd4ca14202638d18648b9dfc3464488da639ccf003e4874",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226270/107590"
+    }
+  ],
+  "dockets": [
+    45199
+  ],
+  "document_id": 226270,
+  "filed_date": "2026-04-21",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103657,
+      "bytes": 212290,
+      "fetched": "2026-12-10T06:43:38+00:00",
+      "name": "6215 8081 Proposed Order Rescinding Letter Orders.docx",
+      "sha256": "679f505d36591a3f3b4a31d311c35ce0d1f6e581d1f37f977abeacc57c1f62a6",
+      "text": "docx",
+      "text_file": "text/222/222535/103657.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222535/103657"
+    },
+    {
+      "attachment_id": 103658,
+      "bytes": 675532,
+      "fetched": "2026-12-10T06:43:39+00:00",
+      "name": "222535.pdf",
+      "sha256": "5462b361d19336d83da98f8e11db40b7fa8876a3d80cf6a56f962c3737597fe0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222535/103658"
+    }
+  ],
+  "dockets": [
+    6215,
+    8180
+  ],
+  "document_id": 222535,
+  "filed_date": "2025-05-06",
+  "read": "2026-12-10"
+}

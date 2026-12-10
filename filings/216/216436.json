@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97641,
+      "bytes": 776510,
+      "fetched": "2026-12-10T08:59:25+00:00",
+      "name": "nextera_fireside_-_petition_for_change_of_ownership.pdf",
+      "sha256": "cbe533deb2969e9fd5946d5e00f41dada6009d401d205128229b26a0cadacd2a",
+      "text": "pdftotext",
+      "text_file": "text/216/216436/97641.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216436/97641"
+    }
+  ],
+  "dockets": [
+    25471
+  ],
+  "document_id": 216436,
+  "filed_date": "2023-11-20",
+  "read": "2026-12-10"
+}

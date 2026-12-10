@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100791,
+      "bytes": 2311234,
+      "fetched": "2026-12-10T07:46:41+00:00",
+      "name": "4167 CY 32 Report.pdf",
+      "sha256": "9f85ae6b46030520989cf0699295885162ba9be4e08570ff8f0751328c3b76e7",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219706/100791"
+    }
+  ],
+  "dockets": [
+    4167
+  ],
+  "document_id": 219706,
+  "filed_date": "2024-08-19",
+  "read": "2026-12-10"
+}

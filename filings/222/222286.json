@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103455,
+      "bytes": 220804,
+      "fetched": "2026-12-10T06:48:33+00:00",
+      "name": "DN 56177 AGL CSP 2025 2028 PSO Order.04.15.2025.docx",
+      "sha256": "cef9ea1a5e49a5b542a87f3cb456a0371cd377c7af9731594c9bc02a23b07086",
+      "text": "docx",
+      "text_file": "text/222/222286/103455.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222286/103455"
+    },
+    {
+      "attachment_id": 103456,
+      "bytes": 2775869,
+      "fetched": "2026-12-10T06:48:34+00:00",
+      "name": "222286.pdf",
+      "sha256": "811d8a9fac66eb17570e5758747f2bc667ac34e2ba0d60837271345ae868aa79",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222286/103456"
+    }
+  ],
+  "dockets": [
+    56177
+  ],
+  "document_id": 222286,
+  "filed_date": "2025-04-15",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99573,
+      "bytes": 7265805,
+      "fetched": "2026-12-10T08:14:26+00:00",
+      "name": "tariffs-mfrs_4-26_pd.zip",
+      "sha256": "430b8adb1ff3b77ce77fe0516b62cc01ee78eb3c811802aec65950d734c28853",
+      "text": "not read yet: zip (130 read; 3 not read: 1 BadZipFile, 1 .db, 1 scanned PDF, OCR time used up)",
+      "text_file": "text/218/218485/99573.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218485/99573"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 218485,
+  "filed_date": "2024-04-26",
+  "read": "2026-12-10"
+}

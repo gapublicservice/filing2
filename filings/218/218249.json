@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99275,
+      "bytes": 65024,
+      "fetched": "2026-12-10T08:19:41+00:00",
+      "name": "36086 AT&T Enterprises Inc 04-02-2024.doc",
+      "sha256": "01629d893fdd87fdd99a4f99462a3520a4fe27d0d2b30f566328946c750822b4",
+      "text": "doc (antiword)",
+      "text_file": "text/218/218249/99275.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218249/99275"
+    }
+  ],
+  "dockets": [
+    36086
+  ],
+  "document_id": 218249,
+  "filed_date": "2024-04-04",
+  "read": "2026-12-10"
+}

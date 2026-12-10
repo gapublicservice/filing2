@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100162,
+      "bytes": 71168,
+      "fetched": "2026-12-10T08:00:57+00:00",
+      "name": "55771 IQ Fiber LLC 6-18-24.doc",
+      "sha256": "5426255377a2faecd78dbdf50ed9d52a30f2db2794c2e9a0c05edaed065eb437",
+      "text": "doc (antiword)",
+      "text_file": "text/219/219106/100162.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219106/100162"
+    },
+    {
+      "attachment_id": 100163,
+      "bytes": 1618815,
+      "fetched": "2026-12-10T08:00:59+00:00",
+      "name": "219106.pdf",
+      "sha256": "514085c61d90fdd5ac52defab0314db00603f62f9b0f6806e62907db1d6f1799",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219106/100163"
+    }
+  ],
+  "dockets": [
+    55771
+  ],
+  "document_id": 219106,
+  "filed_date": "2024-06-18",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109883,
+      "bytes": 455909,
+      "fetched": "2026-12-10T04:21:35+00:00",
+      "name": "psc_annual_cam_05312026.zip",
+      "sha256": "7667a3279a342cbe0730132282a89b4b29917cc01d84510ef2ea3e31f50e6b44",
+      "text": "zip (4 read)",
+      "text_file": "text/228/228966/109883.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228966/109883"
+    }
+  ],
+  "dockets": [
+    15969
+  ],
+  "document_id": 228966,
+  "filed_date": "2026-09-28",
+  "read": "2026-12-10"
+}

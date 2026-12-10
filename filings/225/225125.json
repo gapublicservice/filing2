@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106420,
+      "bytes": 825161,
+      "fetched": "2026-12-10T05:45:19+00:00",
+      "name": "houston_county_cwsp_attachment_a_-_112825_-_final_petiton_2.zip",
+      "sha256": "68c9f723394addd10f6a72776e5200413e737580a7c0dfe8c6e004e22ec2e789",
+      "text": "not read yet: zip (3 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/225/225125/106420.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225125/106420"
+    }
+  ],
+  "dockets": [
+    29305,
+    41099
+  ],
+  "document_id": 225125,
+  "filed_date": "2026-01-15",
+  "read": "2026-12-10"
+}

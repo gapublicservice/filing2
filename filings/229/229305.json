@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110274,
+      "bytes": 452781,
+      "fetched": "2026-12-10T04:08:40+00:00",
+      "name": "DN37063-229305-DJ25-006-Lawrenceville DIMP insp filed 10-29-2026.pdf",
+      "sha256": "4534d7509808212360dcc2c8db4c5efb6e81ad10803b969e6aaab7bb2752bff3",
+      "text": "ocr (tesseract; 8 pages)",
+      "text_file": "text/229/229305/110274.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229305/110274"
+    }
+  ],
+  "dockets": [
+    37063
+  ],
+  "document_id": 229305,
+  "filed_date": "2026-10-29",
+  "read": "2026-12-10"
+}

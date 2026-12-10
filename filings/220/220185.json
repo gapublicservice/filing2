@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101346,
+      "bytes": 155131,
+      "fetched": "2026-12-10T07:34:33+00:00",
+      "name": "operator_response_form_-_js24-002_-_madison.pdf",
+      "sha256": "263131e2b6cca7ef33cd56499b4e8ac8ad3ff6c1bd4a87fe9ad896f5be2e12cf",
+      "text": "pdftotext",
+      "text_file": "text/220/220185/101346.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220185/101346"
+    }
+  ],
+  "dockets": [
+    37067
+  ],
+  "document_id": 220185,
+  "filed_date": "2024-10-15",
+  "read": "2026-12-10"
+}

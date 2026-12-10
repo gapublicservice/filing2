@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105748,
+      "bytes": 130894,
+      "fetched": "2026-12-10T06:01:17+00:00",
+      "name": "dn_9574_southstar_gng_slamming_report_3q2025_pdd.zip",
+      "sha256": "44c123726a425cf393d3f93285a22b6d97f259433b4f24eb76e735167afb0a7b",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/224/224472/105748.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224472/105748"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 224472,
+  "filed_date": "2025-11-12",
+  "read": "2026-12-10"
+}

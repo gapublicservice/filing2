@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109677,
+      "bytes": 502325,
+      "fetched": "2026-12-10T04:29:14+00:00",
+      "name": "gas_south_answers_to_staffs_47th_set_of_drs_-_pd.zip",
+      "sha256": "8b4ec42af281bc2ca29e53a843bca118b0bfb39da35c3218893c8a6184e2d8e1",
+      "text": "zip (3 read)",
+      "text_file": "text/228/228417/109677.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228417/109677"
+    },
+    {
+      "attachment_id": 109679,
+      "bytes": 659325,
+      "fetched": "2026-12-10T04:29:14+00:00",
+      "name": "Letter Answers to Staffs 47th Set of Data Requests.pdf",
+      "sha256": "2f20f186b85d68c7014e6a2b8e23b44ffbdac6473ffd48aa8b3a8132d7a4bd38",
+      "text": "pdftotext",
+      "text_file": "text/228/228417/109679.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228417/109679"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 228417,
+  "filed_date": "2026-09-11",
+  "read": "2026-12-10"
+}

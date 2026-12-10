@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105536,
+      "bytes": 2771456,
+      "fetched": "2026-12-10T06:06:53+00:00",
+      "name": "pbr_oct_24_-_sept_25_redacted_-_2025-10-15.zip",
+      "sha256": "4924016ba23423003a26b71dc8d4a8a62364c1560aaffba34bd4b37f969cf52a",
+      "text": "zip (5 read; 4 trade-secret-marked files skipped)",
+      "text_file": "text/224/224229/105536.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224229/105536"
+    }
+  ],
+  "dockets": [
+    55650,
+    56178
+  ],
+  "document_id": 224229,
+  "filed_date": "2025-10-15",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107591,
+      "bytes": 229446,
+      "fetched": "2026-12-10T05:22:16+00:00",
+      "name": "DN 57062 Liberty's 2026 - 2027 Gas Supply Plan - Procedural Scheduling Order.docx",
+      "sha256": "43a487bb51ac0c22c21e7bdde025af283ead2429cd0884afa2b6fef9be462bb8",
+      "text": "docx",
+      "text_file": "text/226/226271/107591.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226271/107591"
+    },
+    {
+      "attachment_id": 107592,
+      "bytes": 2679960,
+      "fetched": "2026-12-10T05:22:17+00:00",
+      "name": "226271.pdf",
+      "sha256": "1e50676a89e827b824a2b2d3f26990f6911168b2e7949c822455ec1b868c1e5e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226271/107592"
+    }
+  ],
+  "dockets": [
+    57062
+  ],
+  "document_id": 226271,
+  "filed_date": "2026-04-21",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102360,
+      "bytes": 218635,
+      "fetched": "2026-12-10T07:09:39+00:00",
+      "name": "250128-georgia_force_majeure_lift_winter_storm_enzo.pdf",
+      "sha256": "884a5136d9a567b8496da80186c37a295b17972831542a0d74ef2e2ca42bf153",
+      "text": "pdftotext",
+      "text_file": "text/221/221189/102360.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221189/102360"
+    }
+  ],
+  "dockets": [
+    7892
+  ],
+  "document_id": 221189,
+  "filed_date": "2025-01-29",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100229,
+      "bytes": 21972,
+      "fetched": "2026-12-10T07:59:23+00:00",
+      "name": "May 2024 Attachment 1.docx",
+      "sha256": "9acc4e2d3f4b44f2a30efc7ecbfeb34f9369132df3a4900fc53baed8f1c34d9e",
+      "text": "docx",
+      "text_file": "text/219/219168/100229.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219168/100229"
+    },
+    {
+      "attachment_id": 100230,
+      "bytes": 27685,
+      "fetched": "2026-12-10T07:59:24+00:00",
+      "name": "May 2024 Attachment 11.xlsx",
+      "sha256": "28534beb3a0c1e5a2bc5c2b9dec9af3afc7b595216cf1fb41f631691ceaee370",
+      "text": "xlsx",
+      "text_file": "text/219/219168/100230.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219168/100230"
+    },
+    {
+      "attachment_id": 100231,
+      "bytes": 74752,
+      "fetched": "2026-12-10T07:59:26+00:00",
+      "name": "May 2024 Cover Sheet.doc",
+      "sha256": "d3993ac5f9663ecd064be724bf3a9eae3a9cb391feda7e0ac2875b8b919684ad",
+      "text": "doc (antiword)",
+      "text_file": "text/219/219168/100231.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219168/100231"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 219168,
+  "filed_date": "2024-06-25",
+  "read": "2026-12-10"
+}

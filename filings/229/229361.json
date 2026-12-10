@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110229,
+      "bytes": 615717,
+      "fetched": "2026-12-10T04:06:14+00:00",
+      "name": "supplemental_response_to_staffs_56th_set_of_data_requests.zip",
+      "sha256": "bcd28116ff7c3263ab3ae7102997e32253b5e276e83febb1164fbc9cdf23ab36",
+      "text": "zip (4 read)",
+      "text_file": "text/229/229361/110229.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229361/110229"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 229361,
+  "filed_date": "2026-11-06",
+  "read": "2026-12-10"
+}

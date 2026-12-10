@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100998,
+      "bytes": 4471380,
+      "fetched": "2026-12-10T07:42:55+00:00",
+      "name": "at_t_ga_and_stratus_ica_amend_filed.pdf",
+      "sha256": "63aa2f650de71d876beecebaa3d58f60aaf7bdd13f8c7df9dc92b2086bd157eb",
+      "text": "pdftotext",
+      "text_file": "text/219/219835/100998.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219835/100998"
+    }
+  ],
+  "dockets": [
+    55941
+  ],
+  "document_id": 219835,
+  "filed_date": "2024-09-05",
+  "read": "2026-12-10"
+}

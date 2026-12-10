@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103205,
+      "bytes": 11873,
+      "fetched": "2026-12-10T06:53:55+00:00",
+      "name": "uniti_national_llc_ga_contact_information_update_-_ixc_osp_cocot_inmate.pdf",
+      "sha256": "2457d8b3efcb3e72c6a22b51bb601f25194143389e418afcc3071ffe76af0142",
+      "text": "pdftotext",
+      "text_file": "text/222/222045/103205.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222045/103205"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222045,
+  "filed_date": "2025-03-27",
+  "read": "2026-12-10"
+}

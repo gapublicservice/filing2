@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108252,
+      "bytes": 154889,
+      "fetched": "2026-12-10T05:08:46+00:00",
+      "name": "viapath_georgia_tariff_and_transmittal_letter_6-5-2026 (1).pdf",
+      "sha256": "37a54bb60dab07a3bbf76ebfbbc32add57a19ed295fa0886295e2c9add4f360b",
+      "text": "pdftotext",
+      "text_file": "text/226/226909/108252.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226909/108252"
+    }
+  ],
+  "dockets": [
+    14530
+  ],
+  "document_id": 226909,
+  "filed_date": "2026-06-05",
+  "read": "2026-12-10"
+}

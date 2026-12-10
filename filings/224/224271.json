@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105552,
+      "bytes": 231624,
+      "fetched": "2026-12-10T06:06:01+00:00",
+      "name": "quincyresvoiceanddataincrease121525.pdf",
+      "sha256": "b423572ac24841124bc58dc8b5b91334c7f22b9270c51499e74af86ca9433893",
+      "text": "pdftotext",
+      "text_file": "text/224/224271/105552.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224271/105552"
+    }
+  ],
+  "dockets": [
+    56647
+  ],
+  "document_id": 224271,
+  "filed_date": "2025-10-16",
+  "read": "2026-12-10"
+}

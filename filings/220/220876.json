@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102057,
+      "bytes": 40130,
+      "fetched": "2026-12-10T07:16:51+00:00",
+      "name": "14675 Mansfield 40th Set.docx",
+      "sha256": "c9ec4f8b62e474e8f527bc31411215c6a64008ff5b2412511919684d9892b98d",
+      "text": "docx",
+      "text_file": "text/220/220876/102057.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220876/102057"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 220876,
+  "filed_date": "2025-01-07",
+  "read": "2026-12-10"
+}

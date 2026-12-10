@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101258,
+      "bytes": 5439034,
+      "fetched": "2026-12-10T07:36:50+00:00",
+      "name": "enetworks_holdings-ga-application_and_petition_filed_10032024.zip",
+      "sha256": "dd9336b146220901bee01cef41a7db30397464ffe2006c2e6005dde7f827817b",
+      "text": "zip (2 read)",
+      "text_file": "text/220/220075/101258.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220075/101258"
+    }
+  ],
+  "dockets": [
+    55964
+  ],
+  "document_id": 220075,
+  "filed_date": "2024-10-03",
+  "read": "2026-12-10"
+}

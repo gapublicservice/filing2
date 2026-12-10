@@ -1,0 +1,33 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109642,
+      "bytes": 6245007,
+      "fetched": "2026-12-10T04:32:38+00:00",
+      "name": "easton_rstn_public.zip",
+      "sha256": "09a90291cd785bf87c660b472319b58300239cd6a8f01203c5568f8e2fe0fc53",
+      "text": "zip (2 read)",
+      "text_file": "text/228/228390/109642.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228390/109642"
+    },
+    {
+      "attachment_id": 109643,
+      "bytes": 3594534,
+      "fetched": "2026-12-10T04:34:05+00:00",
+      "name": "Easton RSTN PUBLIC.pdf",
+      "sha256": "913a760eb7d62ba44b56b444d5c7e9736d0b07c001ce7796890232a8ed4d21d7",
+      "text": "ocr (tesseract; 55 pages), after pdftotext found little text",
+      "text_file": "text/228/228390/109643.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228390/109643"
+    }
+  ],
+  "dockets": [
+    14756,
+    43498
+  ],
+  "document_id": 228390,
+  "filed_date": "2026-09-10",
+  "read": "2026-12-10"
+}

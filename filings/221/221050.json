@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102228,
+      "bytes": 186422,
+      "fetched": "2026-12-10T07:12:38+00:00",
+      "name": "pineland_telephone_form_555-certified.pdf",
+      "sha256": "688ca928531af309e8f09c40e6560a58bbab951a637de7b51384f484931fa58a",
+      "text": "pdftotext",
+      "text_file": "text/221/221050/102228.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221050/102228"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 221050,
+  "filed_date": "2025-01-21",
+  "read": "2026-12-10"
+}

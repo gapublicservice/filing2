@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103328,
+      "bytes": 1027253,
+      "fetched": "2026-12-10T06:51:09+00:00",
+      "name": "ipc_systems_-_ga_psc_application_-_ixc_resale_w_exhibits_public.pdf",
+      "sha256": "fe2c42afcd5f9824bd15f95926e1eb4aa025d9fbbd4c149405e51a3bf65c5379",
+      "text": "pdftotext",
+      "text_file": "text/222/222157/103328.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222157/103328"
+    }
+  ],
+  "dockets": [
+    56176
+  ],
+  "document_id": 222157,
+  "filed_date": "2025-04-02",
+  "read": "2026-12-10"
+}

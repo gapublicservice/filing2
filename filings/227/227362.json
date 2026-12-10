@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108644,
+      "bytes": 446234,
+      "fetched": "2026-12-10T04:58:56+00:00",
+      "name": "fc_of_ga_usf_certification_filing_2026.pdf",
+      "sha256": "37365f8124e916ec041419e4985d509c2be74185f72946debb6aeafc32112a53",
+      "text": "pdftotext",
+      "text_file": "text/227/227362/108644.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227362/108644"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 227362,
+  "filed_date": "2026-07-29",
+  "read": "2026-12-10"
+}

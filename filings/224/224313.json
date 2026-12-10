@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105593,
+      "bytes": 219823,
+      "fetched": "2026-12-10T06:05:14+00:00",
+      "name": "NOI 56628_102125.docx",
+      "sha256": "6d2ea7d798953761dc6cba82756e0a323701aa52e7f98f27d9b246f79655f82b",
+      "text": "docx",
+      "text_file": "text/224/224313/105593.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224313/105593"
+    },
+    {
+      "attachment_id": 105594,
+      "bytes": 13479,
+      "fetched": "2026-12-10T06:05:15+00:00",
+      "name": "NOI 55628_102125_ExhibitA.docx",
+      "sha256": "92bcfda0834f89b9d12cb55ffd9584b632fe5408fc3e51f9f4949ae48021465e",
+      "text": "docx",
+      "text_file": "text/224/224313/105594.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224313/105594"
+    },
+    {
+      "attachment_id": 105595,
+      "bytes": 371266,
+      "fetched": "2026-12-10T06:05:17+00:00",
+      "name": "NOI 56628_102125_GreyStone CAM.pdf",
+      "sha256": "0677ecc2338b65180b1953c91704fece68eef31bb0f8cf51d77f2e1dab8728e1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224313/105595"
+    }
+  ],
+  "dockets": [
+    56628
+  ],
+  "document_id": 224313,
+  "filed_date": "2025-10-22",
+  "read": "2026-12-10"
+}

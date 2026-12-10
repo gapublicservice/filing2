@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109995,
+      "bytes": 428866,
+      "fetched": "2026-12-10T04:19:48+00:00",
+      "name": "DN37048-229045_GM25-014_Dublin_Overpressure Safety Insp filed10-6-2026.pdf",
+      "sha256": "c6423f5fd04f0dea6b3488c1b70d252d8a7b3195a967fe72809c13037a08eff8",
+      "text": "ocr (tesseract; 7 pages)",
+      "text_file": "text/229/229045/109995.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229045/109995"
+    }
+  ],
+  "dockets": [
+    37048
+  ],
+  "document_id": 229045,
+  "filed_date": "2026-10-06",
+  "read": "2026-12-10"
+}

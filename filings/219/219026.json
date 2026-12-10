@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100042,
+      "bytes": 716990,
+      "fetched": "2026-12-10T08:02:44+00:00",
+      "name": "citizens_2024_caf_icc_data_collection_usac_data_report_docket_36946_public_disclosure.zip",
+      "sha256": "8509489f3f6a77b126c7f76fbfcaf409265a0652bc757999a99edcddfa036e0f",
+      "text": "not read yet: zip (6 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/219/219026/100042.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219026/100042"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 219026,
+  "filed_date": "2024-06-11",
+  "read": "2026-12-10"
+}

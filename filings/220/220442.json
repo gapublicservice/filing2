@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101625,
+      "bytes": 82662,
+      "fetched": "2026-12-10T07:28:50+00:00",
+      "name": "docket_14317_sonp_dollars_of_revenue_report_11152024.zip",
+      "sha256": "98b8755073c64dc5bb5e704e7b83539c8dc10684345ba21c997718f25faabc30",
+      "text": "zip (3 read)",
+      "text_file": "text/220/220442/101625.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220442/101625"
+    }
+  ],
+  "dockets": [
+    14317
+  ],
+  "document_id": 220442,
+  "filed_date": "2024-11-15",
+  "read": "2026-12-10"
+}

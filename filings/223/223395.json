@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104651,
+      "bytes": 306723,
+      "fetched": "2026-12-10T06:24:59+00:00",
+      "name": "DN 42959 2024 GRAM Statement of Confirmation(f).docx",
+      "sha256": "4a248fe1fe2250076981df82b6674934147b3a4f95454f60916a8a9d7d505702",
+      "text": "docx",
+      "text_file": "text/223/223395/104651.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223395/104651"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 223395,
+  "filed_date": "2025-07-17",
+  "read": "2026-12-10"
+}

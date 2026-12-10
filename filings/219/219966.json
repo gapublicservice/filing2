@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101161,
+      "bytes": 801325,
+      "fetched": "2026-12-10T07:39:56+00:00",
+      "name": "DN37088-219966 DJ24-005 Tallapoosa DIMP Inspection Filed 9-17-2024.pdf",
+      "sha256": "e34e9fea67fc9d41b58448b21843d25758c15436f022ec7f52ea666ae3ff42e1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219966/101161"
+    }
+  ],
+  "dockets": [
+    37088
+  ],
+  "document_id": 219966,
+  "filed_date": "2024-09-17",
+  "read": "2026-12-10"
+}

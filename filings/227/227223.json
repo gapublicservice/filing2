@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108475,
+      "bytes": 722119,
+      "fetched": "2026-12-10T05:01:24+00:00",
+      "name": "att_ga_and_pineland_filed.pdf",
+      "sha256": "9b9d3c2efbde68d033eb59d3d9d476b7badf5fbc65c870b92c9f11ca0c9624d2",
+      "text": "pdftotext",
+      "text_file": "text/227/227223/108475.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227223/108475"
+    }
+  ],
+  "dockets": [
+    33889
+  ],
+  "document_id": 227223,
+  "filed_date": "2026-07-14",
+  "read": "2026-12-10"
+}

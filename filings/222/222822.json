@@ -1,0 +1,35 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104015,
+      "bytes": 58365,
+      "fetched": "2026-12-10T06:36:49+00:00",
+      "name": "notice_of_consummation_multi_dockets.docx",
+      "sha256": "cc4982b82386b670ea9af4f0444e70ab893078cb771ac21db63e22b5dd828127",
+      "text": "docx",
+      "text_file": "text/222/222822/104015.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222822/104015"
+    }
+  ],
+  "dockets": [
+    3,
+    4242,
+    5891,
+    6328,
+    6643,
+    6937,
+    7539,
+    7559,
+    9471,
+    11472,
+    11575,
+    13674,
+    15374,
+    19763,
+    19921
+  ],
+  "document_id": 222822,
+  "filed_date": "2025-05-27",
+  "read": "2026-12-10"
+}

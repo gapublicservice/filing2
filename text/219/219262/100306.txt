@@ -1,0 +1,193 @@
+===== DKT 55357 STF-2/DRSUM_55357_STF-2 (stamp).docx =====
+GEORGIA POWER COMPANY
+
+SUMMARY DATA REQUEST RESPONSE TRANSMITTAL
+
+                                  DATE:         July 3, 2024
+
+DOCKET
+SET NUMBER
+RESPONSE NUMBER
+STATUS
+COMMENTS
+55357
+STF-2
+1
+COMPLETE
+NONE
+
+
+===== DKT 55357 STF-2/STF-2-1 .docx =====
+STF-2-1
+
+Question: 
+
+Affiliate Transactions. Regarding the Company’s May 30, 2024 Notice to Commission of Transfer to Affiliates, Docket No. 9355, please provide the following information:
+
+What was the cost for Georgia Power Company to develop the Oracle Network Management System (“NMS”)?  
+When was the NMS placed into service? 
+What costs has Georgia Power Company recorded in each year through the present related to the NMS? Show the amounts by account. 
+Over what period is Georgia Power Company amortizing or depreciating the NMS? 
+Identify the amounts of depreciation (or amortization) expense by month that Georgia Power Company has recorded for the NMS from its in-service date through the present. 
+Identify all tax depreciation claimed from the in-service date through 2023 and the expected tax depreciation for 2024 for the NMS. 
+What operating expenses, other than depreciation and amortization, has Georgia Power incurred related to the NMS in each year through 2024? 
+How was the cost of the NMS treated in Georgia Power Company’s most recent rate case?  Explain fully and identify dollar amounts. 
+In what account will Georgia Power record the $89,799.10 that it identified in its May 30, 2024 notice? 
+What direct implementation costs are anticipated?  Show dollar amounts by anticipated FERC account.  
+What is MPC’s anticipated share of monthly depreciation expenses? 
+Why is only the affiliate Mississippi Power Company (and not other affiliates such as Alabama Power Company) opting in to use the Georgia Power NMS? Explain fully. 
+Identify and provide a copy of the contract/agreement between Georgia Power Company and MPC related to the NMS. 
+
+Response:
+
+Please note, the Notice to Commission of Transfer of Affiliates, Docket No. 9355 is regarding investment in an upgrade to Oracle NMS Version 2.6 from the existing Oracle NMS Version 2.3 that Georgia Power Company (“GPC”) and Mississippi Power Company (“MPC”) currently utilize as the system of record for all operations on the electrical distribution system. Therefore, responses below will specifically address the Oracle NMS Version 2.6 upgrade project (“Project”). 
+
+Please see the table below for charges recorded to FERC Account 107 Construction Work in Progress by year through May 2024. Please note that this includes software licensing and hardware costs, which are 100% GPC assets and not shared with MPC.
+
+      (Amounts in Thousands)
+
+Amount
+2022
+$1,121
+2023
+$1,053
+2024
+  $356
+Total
+$2,530
+
+The Project is not yet in service but is expected to be placed in service in November 2024.
+
+Please see the response to part ‘a’ above.
+The Project costs will be amortized over a five-year period once the Project is placed in service.
+
+The Project is not yet in service; therefore, no depreciation expense has been recorded to-date.
+
+The expected tax depreciation in 2024 once the Project is placed in service is $1.1 million.
+
+Please see the table below for operating expenses other than depreciation and amortization. 
+ 
+(Amounts in Thousands)
+2023
+2024
+$71
+$31
+
+The Project was not contemplated in the 2022 Base Rate Case.
+
+GPC will record the proceeds from MPC’s share as a reduction to FERC Account 107. 
+
+Total projected direct implementation costs for the Project, which represent the amount to be shared with MPC and which will be recorded to GPC’s FERC Account 107, are currently projected to be $1.3 million.
+
+MPC will depreciate the software asset that it purchases from GPC based on MPC’s depreciation rates. GPC’s depreciable asset base will be reduced for the cost of the software asset transferred to MPC as explained in the response to part ‘i’ above. 
+
+GPC and MPC are the only Southern Company affiliates that use the Oracle NMS system. Alabama Power Company uses a different outage management system and therefore has no need to opt-in to the Project.
+
+A contract has not yet been finalized for the NMS investment sale. Please see STF-2-1 Attachment for the current draft Memorandum of Understanding between GPC and MPC.
+
+
+===== DKT 55357 STF-2/STF-2-1 Attachment.pdf =====
+                                                                               STF-2-1 Attachment
+
+
+                               LETTER OF UNDERSTANDING
+
+                           Shared NMS Infrastructure and Support
+
+
+This document will serve as an agreement for personnel employed by Georgia Power Company
+(GPC) to support and maintain the NMS system that both Mississippi Power Company (MPC) and
+Georgia Power Company (GPC) use. This agreement will be considered perpetual until any of the
+afore mentioned compani es request a revision o r termination.
+
+                                      SCOPE OF WORK
+
+The scope of work includes the sharing of common NMS infrastructure (Pink Zone) and the
+day-to-day support and future upgrades of NMS by Georgia Power Company.
+
+NMS Infrastructure (Pink Zone) is an OT supported infrastructure. Pink Zone is supported by
+GPC DSCADA. Pink Zone was designed following SOCO Network Security standards. The
+infrastructure includes servers, clusters, monitoring, redundancy equipment and corresponding
+deduplicating storage appliances.
+
+Items included in the Pink Zone as part of NMS Infrastructure that are part of this agreement
+include:
+
+      Oracle NMS Hardware and Software installed prior to MPC joining the NMS Upgrade
+       project.
+      DSCADA/NMS Network Security Hardware
+      Deduplicating Storage appliances
+
+1. Annual GPC Support Labor:
+
+The estimated labor for the annual support cost is determined by a fixed work plan study of the
+GPC employees supporting MPC NMS and the associated shared infrastructure. MPC’s cost
+allocation of the GPC shared labor is determined using the customer allocation method in
+accordance with standard Southern Company accounting principles. The percent allocation will
+be adjusted each year by SCS Accounting based upon the number of customers at each
+company. GPC will review and update the fixed work plan study in January of each year.
+
+
+2. Equipment and Software:
+
+GPC and MPC are responsible for the purchase of hardware sitting on the GPC DSCADA
+Network related to NMS (Pink Zone). Oracle NMS software/licenses and annual Oracle
+software maintenance fees needed for their instance of the system are covered by SCS.
+
+In some cases, infrastructure equipment may be shared by the two companies due to common
+hosting and support on the NMS network environment (Pink Zone). When equipment is
+deemed to be shared, the cost to each company will be based upon the customer allocation
+method in accordance with standard Southern Company accounting principles. The percent
+allocation will be adjusted each year based upon the customers at each company. When
+equipment already purchased by one company is shared, standard depreciation rates will be
+factored into the buy-in cost.
+
+                                                                                       Page 1 of 2
+
+                                                                              STF-2-1 Attachment
+
+
+3. NMS Model Build and Reporting:
+
+MPC will create and maintain their model used in NMS. In addition, MPC will produce their
+own historical reports and analytics.
+
+
+4. Planning and Budgeting:
+
+Meetings will be held as necessary to ensure adequate funds are budgeted and forecasted by
+GPC and MPC in support of NMS. Budget forecast meetings will be held, at a minimum,
+annually in the June timeframe to identify shared infrastructure needs for the upcoming budget
+cycle, as well as wholly owned equipment needs.
+
+
+5. GPC DSCADA Network:
+
+The OT segmented GPC DSCADA Network will be supported and maintained by the SCS PD
+Specialized Infrastructure (PDSI) team and will provide OT separation from the TO corporate
+enterprise network.
+
+
+6. Accounting and Billing:
+
+Shared labor cost will be directly charged each pay period through fixed work plans for the GPC
+employees supporting MPC NMS as described in section 1.
+
+
+Shared hardware will be charged to the appropriate OPCo account when purchased based on the
+current customer accounting method as described in section 2.
+
+
+APPROVED: ___________________________________________ DATE: _______________
+         Jason Acosta – GPC Manager, PD Operations Support
+
+
+APPROVED: ___________________________________________ DATE: _______________
+           Scott Chaswell– MPC Manager, PD Operations
+
+
+                                                                                      Page 2 of 2
+
+
+===== files in this zip not read =====
+DKT 55357 STF-2/STF-2 Verification Letter.pdf (not read yet: scanned PDF, OCR time for this run used up)

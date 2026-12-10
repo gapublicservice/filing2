@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110132,
+      "bytes": 715130,
+      "fetched": "2026-12-10T04:14:20+00:00",
+      "name": "lsl2-_391048-v1-pb-colquitt_-_section_214_conditional_approval_order_da-26-209a1.zip",
+      "sha256": "4c07270bcd091af1a0edb01ca0a3309f95eef8e52ec322261a00e62d88145585",
+      "text": "zip (2 read)",
+      "text_file": "text/229/229226/110132.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229226/110132"
+    }
+  ],
+  "dockets": [
+    43705
+  ],
+  "document_id": 229226,
+  "filed_date": "2026-10-22",
+  "read": "2026-12-10"
+}

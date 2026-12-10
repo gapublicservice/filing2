@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103566,
+      "bytes": 203573,
+      "fetched": "2026-12-10T06:46:18+00:00",
+      "name": "pd_response_to_19th_drs_14675.zip",
+      "sha256": "2101a1b914a240d4c3989fa3690b433534000dbf26e9e2494b177be9d243f879",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222397/103566.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222397/103566"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 222397,
+  "filed_date": "2025-04-29",
+  "read": "2026-12-10"
+}

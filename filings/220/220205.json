@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101385,
+      "bytes": 210558,
+      "fetched": "2026-12-10T07:34:01+00:00",
+      "name": "business_services_tariff_filing_10_18_2024.pdf",
+      "sha256": "9acf8ecee06180623e84ec9668b9855c87d57a09934a8bdcdd1702edd40dde99",
+      "text": "pdftotext",
+      "text_file": "text/220/220205/101385.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220205/101385"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 220205,
+  "filed_date": "2024-10-18",
+  "read": "2026-12-10"
+}

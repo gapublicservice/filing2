@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102126,
+      "bytes": 256609,
+      "fetched": "2026-12-10T07:15:00+00:00",
+      "name": "ga_q4-2024_non-usage_report_-_redacted_filing_2025-01-10.pdf",
+      "sha256": "229cc5df2c847983ca41c97b5584c6f337ca9194ebd78b99ce6404b038e7788a",
+      "text": "pdftotext",
+      "text_file": "text/220/220946/102126.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220946/102126"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 220946,
+  "filed_date": "2025-01-10",
+  "read": "2026-12-10"
+}

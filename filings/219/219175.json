@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100238,
+      "bytes": 342787,
+      "fetched": "2026-12-10T07:59:12+00:00",
+      "name": "mitchell_emc_financing_cover_letter_july_2024.pdf",
+      "sha256": "4a40bebc4f9a5b2ab25eb8b8cb8076b2f4bcf498b94c8c8d6c73ceb83b74cca7",
+      "text": "pdftotext",
+      "text_file": "text/219/219175/100238.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219175/100238"
+    }
+  ],
+  "dockets": [
+    55828
+  ],
+  "document_id": 219175,
+  "filed_date": "2024-06-26",
+  "read": "2026-12-10"
+}

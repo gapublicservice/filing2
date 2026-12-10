@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98767,
+      "bytes": 137302,
+      "fetched": "2026-12-10T08:32:06+00:00",
+      "name": "QF19-1613 Polk Cedartown Solar Farm Final.pdf",
+      "sha256": "7a1596f3b1f30895d9dfa37116d774f4f6d43cb1689db9d12a8687ce9607583a",
+      "text": "pdftotext",
+      "text_file": "text/217/217630/98767.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217630/98767"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 217630,
+  "filed_date": "2024-02-19",
+  "read": "2026-12-10"
+}

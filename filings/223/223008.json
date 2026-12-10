@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104261,
+      "bytes": 79682,
+      "fetched": "2026-12-10T06:33:11+00:00",
+      "name": "may_2025_heat_psc_report.zip",
+      "sha256": "71084b3cdbfd99e685ad61d1110b986c5dcd4102e87be9eed9886805e297ce4f",
+      "text": "zip (3 read)",
+      "text_file": "text/223/223008/104261.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223008/104261"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 223008,
+  "filed_date": "2025-06-16",
+  "read": "2026-12-10"
+}

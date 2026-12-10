@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108888,
+      "bytes": 309387,
+      "fetched": "2026-12-10T04:53:21+00:00",
+      "name": "Noble.pdf",
+      "sha256": "428c2d830a003a8fe0f74679db045ec05573a5ac7a486685c05de744bd895606",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/227/227587/108888.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227587/108888"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 227587,
+  "filed_date": "2026-08-13",
+  "read": "2026-12-10"
+}

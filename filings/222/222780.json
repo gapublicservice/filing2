@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103979,
+      "bytes": 96445,
+      "fetched": "2026-12-10T06:37:40+00:00",
+      "name": "docket_43510_wheeler_alamo_ph3_usf_noc_05222025.zip",
+      "sha256": "3a83530bdbf570762c121b3d0585daff6315275ba8bb7aba47d1cf5a103cc0e4",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/222/222780/103979.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222780/103979"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 222780,
+  "filed_date": "2025-05-23",
+  "read": "2026-12-10"
+}

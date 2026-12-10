@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106264,
+      "bytes": 207532,
+      "fetched": "2026-12-10T05:48:23+00:00",
+      "name": "Docket 56645 Camden Telephone Company Tariff Revision Order 1-6-2026.docx",
+      "sha256": "5b1cbfb665f35c26f487c4bf40c3e30008ffbc47f3e417a70150b913fccfe2bd",
+      "text": "docx",
+      "text_file": "text/225/225001/106264.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225001/106264"
+    },
+    {
+      "attachment_id": 106265,
+      "bytes": 323112,
+      "fetched": "2026-12-10T05:48:25+00:00",
+      "name": "225001.pdf",
+      "sha256": "2c11a5434e57c4e0c6e4216e75aa7f39da0d848bcda37115886f60e751ce9bfb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225001/106265"
+    }
+  ],
+  "dockets": [
+    56645
+  ],
+  "document_id": 225001,
+  "filed_date": "2026-01-06",
+  "read": "2026-12-10"
+}

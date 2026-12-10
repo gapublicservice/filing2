@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100823,
+      "bytes": 213524,
+      "fetched": "2026-12-10T07:46:16+00:00",
+      "name": "44942 Order Approving and Certifying 2023 DG RFP Power Purchase Agreements First Batch.docx",
+      "sha256": "cd216178eb8ee3557863e386869ff9c8ec0a88e5163974914d351d03a42f982c",
+      "text": "docx",
+      "text_file": "text/219/219717/100823.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219717/100823"
+    },
+    {
+      "attachment_id": 100824,
+      "bytes": 865601,
+      "fetched": "2026-12-10T07:46:18+00:00",
+      "name": "219717.pdf",
+      "sha256": "dce895ad27069a56046394c9bcbaf0f9681c25d61773d27eab4301ddd2db7b7f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219717/100824"
+    }
+  ],
+  "dockets": [
+    44942
+  ],
+  "document_id": 219717,
+  "filed_date": "2024-08-20",
+  "read": "2026-12-10"
+}

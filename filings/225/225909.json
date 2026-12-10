@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107195,
+      "bytes": 786477,
+      "fetched": "2026-12-10T05:29:08+00:00",
+      "name": "hart_-_second_data_request_-_uaf_yr_31.zip",
+      "sha256": "55d7a561f2c99f25691db1e3a4a69f51e0b42fce2d4147d6e42f2a051c74ab57",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225909/107195.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225909/107195"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 225909,
+  "filed_date": "2026-03-18",
+  "read": "2026-12-10"
+}

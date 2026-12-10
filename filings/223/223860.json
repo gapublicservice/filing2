@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105169,
+      "bytes": 1990327,
+      "fetched": "2026-12-10T06:15:01+00:00",
+      "name": "dkt_56343_fin_authority_application_pd.zip",
+      "sha256": "6d190c2bf763aa23f1fe93a0168b566b2ee2ab118f5883047e84605a46e38ee2",
+      "text": "zip (8 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/223/223860/105169.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223860/105169"
+    }
+  ],
+  "dockets": [
+    56343
+  ],
+  "document_id": 223860,
+  "filed_date": "2025-09-04",
+  "read": "2026-12-10"
+}

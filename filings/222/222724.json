@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103905,
+      "bytes": 502027,
+      "fetched": "2026-12-10T06:39:02+00:00",
+      "name": "ringgold_year_30.zip",
+      "sha256": "7f93c2b5eadb92c87a64c286673c743ae1f739ca04ea829486b0f295329a6856",
+      "text": "not read yet: zip (1 read; 3 not read: 3 scanned PDF, OCR time used up)",
+      "text_file": "text/222/222724/103905.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222724/103905"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 222724,
+  "filed_date": "2025-05-19",
+  "read": "2026-12-10"
+}

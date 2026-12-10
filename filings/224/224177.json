@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105474,
+      "bytes": 208763,
+      "fetched": "2026-12-10T06:08:10+00:00",
+      "name": "Revised 56031 Southern Rivers Energy Order.docx",
+      "sha256": "c2fc2803b0a6ce5455545901d8ce600f23c966f72cc97aa47ccdaf7b9d00cf1c",
+      "text": "docx",
+      "text_file": "text/224/224177/105474.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224177/105474"
+    },
+    {
+      "attachment_id": 105477,
+      "bytes": 790281,
+      "fetched": "2026-12-10T06:08:11+00:00",
+      "name": "224177(f).pdf",
+      "sha256": "869f36c8b9c9073481de0d0294fdb46e66b8a7b56e39ab2fdb8926e16b19bc1a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224177/105477"
+    }
+  ],
+  "dockets": [
+    56031
+  ],
+  "document_id": 224177,
+  "filed_date": "2025-10-08",
+  "read": "2026-12-10"
+}

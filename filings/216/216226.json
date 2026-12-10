@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97449,
+      "bytes": 1281332,
+      "fetched": "2026-12-10T09:03:56+00:00",
+      "name": "teleport_comm_and_comsouth-agreement.zip",
+      "sha256": "0b74fbadf2060c31483214fff6af98880bbf3d5655cb805d31a86e625759503b",
+      "text": "zip (2 read)",
+      "text_file": "text/216/216226/97449.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216226/97449"
+    }
+  ],
+  "dockets": [
+    55448
+  ],
+  "document_id": 216226,
+  "filed_date": "2023-11-02",
+  "read": "2026-12-10"
+}

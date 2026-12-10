@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97863,
+      "bytes": 58150,
+      "fetched": "2026-12-10T08:54:36+00:00",
+      "name": "umgc_email_update.docx",
+      "sha256": "28d15dfbb05b75e98c1f40d9fa642d264e2773403da1aee0ee1cc6d91c8f5de3",
+      "text": "docx",
+      "text_file": "text/216/216650/97863.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216650/97863"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 216650,
+  "filed_date": "2023-12-06",
+  "read": "2026-12-10"
+}

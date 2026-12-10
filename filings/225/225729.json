@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107030,
+      "bytes": 632006,
+      "fetched": "2026-12-10T05:33:20+00:00",
+      "name": "att_ga_and_entelegent_filed.pdf",
+      "sha256": "e15b88edd959aa211461260e419fe7a843f9c242e3e8774bbc0ad2c1f67b81ea",
+      "text": "pdftotext",
+      "text_file": "text/225/225729/107030.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225729/107030"
+    }
+  ],
+  "dockets": [
+    40591
+  ],
+  "document_id": 225729,
+  "filed_date": "2026-03-09",
+  "read": "2026-12-10"
+}

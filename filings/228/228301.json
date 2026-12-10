@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109512,
+      "bytes": 423646,
+      "fetched": "2026-12-10T04:38:39+00:00",
+      "name": "cneg_q2_26_attachment-1_public_disclosure.zip",
+      "sha256": "16349cae4ff791bd0d3183adff158c63827b4c92147a921722c3d7c184fa9ed0",
+      "text": "zip (2 read)",
+      "text_file": "text/228/228301/109512.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228301/109512"
+    },
+    {
+      "attachment_id": 109515,
+      "bytes": 207235,
+      "fetched": "2026-12-10T04:38:40+00:00",
+      "name": "CNEG GA Q2 26 Financials_PUBLIC.pdf",
+      "sha256": "a2232f7c64f54974ccda95f5eabce235148054a4dbf07ba4938be97b9a08fb53",
+      "text": "pdftotext",
+      "text_file": "text/228/228301/109515.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228301/109515"
+    }
+  ],
+  "dockets": [
+    25425
+  ],
+  "document_id": 228301,
+  "filed_date": "2026-09-03",
+  "read": "2026-12-10"
+}

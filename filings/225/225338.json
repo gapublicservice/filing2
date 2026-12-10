@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106617,
+      "bytes": 528950,
+      "fetched": "2026-12-10T05:41:20+00:00",
+      "name": "2024_dg_rfp_final_filing.zip",
+      "sha256": "9ca0fe36b59f00231c87f242bd758f8d4b03be37db800ff75361ad2db47b4d17",
+      "text": "not read yet: zip (3 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/225/225338/106617.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225338/106617"
+    }
+  ],
+  "dockets": [
+    55623
+  ],
+  "document_id": 225338,
+  "filed_date": "2026-02-05",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98267,
+      "bytes": 176690,
+      "fetched": "2026-12-10T08:43:29+00:00",
+      "name": "ga_semi-annual_lifeline_subscriber_report_waverly_hall_2024_-_final_copy.pdf",
+      "sha256": "305c0680cb21b8230e9be3065e80244b45172f3ee2f4283256fdb3d4215ccb00",
+      "text": "pdftotext",
+      "text_file": "text/217/217050/98267.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217050/98267"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217050,
+  "filed_date": "2024-01-12",
+  "read": "2026-12-10"
+}

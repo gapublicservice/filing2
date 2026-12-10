@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99203,
+      "bytes": 2051196,
+      "fetched": "2026-12-10T08:20:29+00:00",
+      "name": "georgia_quarterly_update_12-2023_q4_-_final.zip",
+      "sha256": "e3f594b7c1cf03f715d2280b690fee92c8b16cc5965dd0103d530f1fdd4c30f9",
+      "text": "zip (3 read)",
+      "text_file": "text/218/218202/99203.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218202/99203"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 218202,
+  "filed_date": "2024-04-01",
+  "read": "2026-12-10"
+}

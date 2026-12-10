@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98383,
+      "bytes": 22133,
+      "fetched": "2026-12-10T08:40:49+00:00",
+      "name": "December 2023 Attachment 11.xlsx",
+      "sha256": "58f17840f6410063277b2883e1fa16553cdf726eeaa720b06ecec3136765686f",
+      "text": "xlsx",
+      "text_file": "text/217/217196/98383.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217196/98383"
+    },
+    {
+      "attachment_id": 98384,
+      "bytes": 74752,
+      "fetched": "2026-12-10T08:40:51+00:00",
+      "name": "December 2023 Cover Sheet.doc",
+      "sha256": "0fbf598ae16ae407f8569836cae7e3cc44717a2f5d68a170d1f1729b7ac29bee",
+      "text": "doc (antiword)",
+      "text_file": "text/217/217196/98384.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217196/98384"
+    },
+    {
+      "attachment_id": 98385,
+      "bytes": 21754,
+      "fetched": "2026-12-10T08:40:52+00:00",
+      "name": "December 2023 Attachment 1.docx",
+      "sha256": "c73a37f7233e4ab9e7b63c77085ac9296dc9d4407b7c6a4a1b67d72b5a124c81",
+      "text": "docx",
+      "text_file": "text/217/217196/98385.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217196/98385"
+    }
+  ],
+  "dockets": [
+    12897
+  ],
+  "document_id": 217196,
+  "filed_date": "2024-01-25",
+  "read": "2026-12-10"
+}

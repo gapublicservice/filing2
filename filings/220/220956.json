@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102139,
+      "bytes": 35476,
+      "fetched": "2026-12-10T07:14:49+00:00",
+      "name": "citizens_telehone_co__inc__gpsc_docket_19553.pdf",
+      "sha256": "bf4b7debebdf8a144c2d1eec70e3021826ffa08c6573be5ec72fe5ef591791cd",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220956/102139"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 220956,
+  "filed_date": "2025-01-13",
+  "read": "2026-12-10"
+}

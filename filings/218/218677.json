@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99761,
+      "bytes": 91136,
+      "fetched": "2026-12-10T08:09:48+00:00",
+      "name": "crg_response_to_psc_order_2.doc",
+      "sha256": "2db1d34e44976a7a8586c902bf8e0e448f101cc1ade1f397a9ed7b485f117870",
+      "text": "doc (antiword)",
+      "text_file": "text/218/218677/99761.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218677/99761"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 218677,
+  "filed_date": "2024-05-14",
+  "read": "2026-12-10"
+}

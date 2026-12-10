@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105138,
+      "bytes": 124010,
+      "fetched": "2026-12-10T06:15:33+00:00",
+      "name": "Ga31297AssuranceLifelineOfferingChangeNoticeLtr082925.pdf",
+      "sha256": "7a2e8e3a5bbff0a3e1f019cd600cdd0c748212d617986393d29cd003f18a8b85",
+      "text": "pdftotext",
+      "text_file": "text/223/223834/105138.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223834/105138"
+    }
+  ],
+  "dockets": [
+    31297
+  ],
+  "document_id": 223834,
+  "filed_date": "2025-08-29",
+  "read": "2026-12-10"
+}

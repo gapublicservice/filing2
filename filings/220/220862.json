@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102046,
+      "bytes": 357201,
+      "fetched": "2026-12-10T07:17:07+00:00",
+      "name": "rgp_bowman_supplement_and_errata_to_motion_for_reconsideration_-_dkt_4822_-_gpc_response.zip",
+      "sha256": "19b0ca20cacf7775e2bf15be874b37bbb57073a1b641ae37aecb923b9dbbd5c9",
+      "text": "not read yet: zip (1 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/220/220862/102046.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220862/102046"
+    }
+  ],
+  "dockets": [
+    4822
+  ],
+  "document_id": 220862,
+  "filed_date": "2025-01-06",
+  "read": "2026-12-10"
+}

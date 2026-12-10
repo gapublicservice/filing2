@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103115,
+      "bytes": 445057,
+      "fetched": "2026-12-10T06:54:58+00:00",
+      "name": "lingo_telecom_llc_contact_and_escalation_information_update-clec_ilec.pdf",
+      "sha256": "a84f22cc5c26e9ff57e74832b0655cfe6428dd8309fca63313df7bf0a329aa44",
+      "text": "pdftotext",
+      "text_file": "text/222/222000/103115.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222000/103115"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222000,
+  "filed_date": "2025-03-25",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98223,
+      "bytes": 193010,
+      "fetched": "2026-12-10T08:44:21+00:00",
+      "name": "progressive_rural_telephone_fcc_form_555_final_copy.pdf",
+      "sha256": "12036dcddbb539dc2b10bf610e3a66449ac8a50a47bfb7b222762bc3f20b625b",
+      "text": "pdftotext",
+      "text_file": "text/217/217002/98223.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217002/98223"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 217002,
+  "filed_date": "2024-01-10",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109689,
+      "bytes": 83575,
+      "fetched": "2026-12-10T04:27:25+00:00",
+      "name": "docket_14317_sonp_dollars_of_revenue_09152026.zip",
+      "sha256": "dc7f9302a49f39eb9c57ae61c1fb07ac04c38202dab269187e1031b112b8575e",
+      "text": "zip (3 read)",
+      "text_file": "text/228/228423/109689.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228423/109689"
+    },
+    {
+      "attachment_id": 109694,
+      "bytes": 84349,
+      "fetched": "2026-12-10T04:27:27+00:00",
+      "name": "Cover Letter.pdf",
+      "sha256": "11d42b501314104d06e6e3255517c7f5d9b072fe362aceb810edb9cf3ff3197e",
+      "text": "pdftotext",
+      "text_file": "text/228/228423/109694.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228423/109694"
+    }
+  ],
+  "dockets": [
+    14317
+  ],
+  "document_id": 228423,
+  "filed_date": "2026-09-15",
+  "read": "2026-12-10"
+}

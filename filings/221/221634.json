@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102796,
+      "bytes": 727783,
+      "fetched": "2026-12-10T07:01:46+00:00",
+      "name": "DN37103-221634 DL24-025 Wrens Follow Up Filed 2-27-2025.pdf",
+      "sha256": "eaa5b0d6769496d8b48c686cd4a93af7bfae76a80a3ddb4ee5336a8a3d5a63e2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221634/102796"
+    }
+  ],
+  "dockets": [
+    37103
+  ],
+  "document_id": 221634,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

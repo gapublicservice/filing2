@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97645,
+      "bytes": 25828378,
+      "fetched": "2026-12-10T08:59:22+00:00",
+      "name": "dn_42959_staffs_18th_set_of_drs_-_public_disclosure.zip",
+      "sha256": "f54ce6f95d126a3e9cb1cddcc2da92b48c69f85e9d6659b66f5686a38a740554",
+      "text": "zip (7 read; 6 trade-secret-marked files skipped)",
+      "text_file": "text/216/216440/97645.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216440/97645"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 216440,
+  "filed_date": "2023-11-20",
+  "read": "2026-12-10"
+}

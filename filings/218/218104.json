@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99145,
+      "bytes": 740681,
+      "fetched": "2026-12-10T08:22:02+00:00",
+      "name": "walton_emc_natural_gas_-_february_2024_service_quality_standards_report_-_dn_15296.docx",
+      "sha256": "5e90641fa642e0279a77a5ce92133c3523abfa5894da0fa89f8099c997c3c012",
+      "text": "docx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218104/99145"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 218104,
+  "filed_date": "2024-03-27",
+  "read": "2026-12-10"
+}

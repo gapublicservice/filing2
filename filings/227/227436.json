@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108676,
+      "bytes": 351476,
+      "fetched": "2026-12-10T04:57:23+00:00",
+      "name": "notice_of_name_change_-_georgia_08_03_2026.pdf",
+      "sha256": "e74824ee45d4f9cee67ea5a19f324fc96e756a4ba5f10a6f93e92d520d3c8a0d",
+      "text": "pdftotext",
+      "text_file": "text/227/227436/108676.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227436/108676"
+    }
+  ],
+  "dockets": [
+    55636,
+    55640
+  ],
+  "document_id": 227436,
+  "filed_date": "2026-08-03",
+  "read": "2026-12-10"
+}

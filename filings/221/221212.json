@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102387,
+      "bytes": 4712094,
+      "fetched": "2026-12-10T07:09:25+00:00",
+      "name": "southern_telecom_affidavit_fvsact_2025.pdf",
+      "sha256": "db057db2a612cc3c609b3df78c9904f6f4502e5d70a516ad009871ce1f803474",
+      "text": "pdftotext",
+      "text_file": "text/221/221212/102387.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221212/102387"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221212,
+  "filed_date": "2025-01-30",
+  "read": "2026-12-10"
+}

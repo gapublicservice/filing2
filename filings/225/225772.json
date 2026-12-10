@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107075,
+      "bytes": 425460,
+      "fetched": "2026-12-10T05:32:26+00:00",
+      "name": "acn_communication_services_llc_-_ga_contact_and_escalation_information_update.pdf",
+      "sha256": "497d4da7e63e78374894510faa1d0591c6236da271cf1dc2709312b9c7c3b084",
+      "text": "pdftotext",
+      "text_file": "text/225/225772/107075.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225772/107075"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 225772,
+  "filed_date": "2026-03-12",
+  "read": "2026-12-10"
+}

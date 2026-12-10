@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100196,
+      "bytes": 2253984,
+      "fetched": "2026-12-10T08:00:13+00:00",
+      "name": "tpa_92_jefferson_rd_statham.pdf",
+      "sha256": "0773ade9e971cb3e1326466dfa71b8b49ed86e6cd507545fc9e20aeadc428733",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/219/219138/100196.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219138/100196"
+    }
+  ],
+  "dockets": [
+    55827
+  ],
+  "document_id": 219138,
+  "filed_date": "2024-06-24",
+  "read": "2026-12-10"
+}

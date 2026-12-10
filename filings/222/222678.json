@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103851,
+      "bytes": 2737757,
+      "fetched": "2026-12-10T06:40:21+00:00",
+      "name": "inspection_js24-038.pdf",
+      "sha256": "33adaa2c2c2a84be9a4c9237efcf65f32a5628c564948baa869864eba9416830",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222678/103851"
+    }
+  ],
+  "dockets": [
+    37083
+  ],
+  "document_id": 222678,
+  "filed_date": "2025-05-16",
+  "read": "2026-12-10"
+}

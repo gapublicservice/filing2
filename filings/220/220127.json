@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101300,
+      "bytes": 161775,
+      "fetched": "2026-12-10T07:35:27+00:00",
+      "name": "onepath_systems_llc__ga_vol_withdrwl_lg.pdf",
+      "sha256": "0ee4b67f71271547a4e7d3785b2e3ec38f14270668a942e9804eb477bd4020df",
+      "text": "pdftotext",
+      "text_file": "text/220/220127/101300.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220127/101300"
+    }
+  ],
+  "dockets": [
+    42524
+  ],
+  "document_id": 220127,
+  "filed_date": "2024-10-10",
+  "read": "2026-12-10"
+}

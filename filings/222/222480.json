@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103807,
+      "bytes": 775659,
+      "fetched": "2026-12-10T06:44:32+00:00",
+      "name": "DN37070-222480 RS24-012 Monroe Comp Insp Filed 5-1-2025.pdf",
+      "sha256": "f287d6069097f13c4ba6b034241a7775140c0a53f05db133514b96b52c334337",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222480/103807"
+    }
+  ],
+  "dockets": [
+    37070
+  ],
+  "document_id": 222480,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109206,
+      "bytes": 380327,
+      "fetched": "2026-12-10T04:45:51+00:00",
+      "name": "responses_to_24th_set_of_drs.zip",
+      "sha256": "02f4c41e5be6929c15e03ec1c4ca44c07bf1a2a9e5b715f1a834df7104940140",
+      "text": "zip (3 read)",
+      "text_file": "text/227/227984/109206.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227984/109206"
+    },
+    {
+      "attachment_id": 109207,
+      "bytes": 173917,
+      "fetched": "2026-12-10T04:45:52+00:00",
+      "name": "2026-08-24 Cover Letter for Responses to Data Requests.docx",
+      "sha256": "51ed7714d8d815160ddfe61d4b47dddf785c5ffc85caf15ac6fb5675c9f3c51b",
+      "text": "docx",
+      "text_file": "text/227/227984/109207.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227984/109207"
+    },
+    {
+      "attachment_id": 109208,
+      "bytes": 238818,
+      "fetched": "2026-12-10T04:45:54+00:00",
+      "name": "2026-08-24 Cover Letter for Responses to Data Requests.pdf",
+      "sha256": "32fc8f34fb4f8953c1ebdd582240be409c4ab29655ca1cfc53e9267cbbb17617",
+      "text": "pdftotext",
+      "text_file": "text/227/227984/109208.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227984/109208"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 227984,
+  "filed_date": "2026-08-24",
+  "read": "2026-12-10"
+}

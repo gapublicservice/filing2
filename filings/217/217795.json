@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98972,
+      "bytes": 501386,
+      "fetched": "2026-12-10T08:28:14+00:00",
+      "name": "DN37052-217795 JH23-006 Fitzgerald NoViol Filed 3-1-2024.pdf",
+      "sha256": "f0c9fa8e2bd2b3af91c2f37fa7801324a3eac11df4909ddf0f0b44c6af5659d4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217795/98972"
+    }
+  ],
+  "dockets": [
+    37052
+  ],
+  "document_id": 217795,
+  "filed_date": "2024-03-01",
+  "read": "2026-12-10"
+}

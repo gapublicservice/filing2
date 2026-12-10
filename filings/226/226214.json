@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107533,
+      "bytes": 215255,
+      "fetched": "2026-12-10T05:23:26+00:00",
+      "name": "pd_anwswers_to_23rd_drs_14675.zip",
+      "sha256": "84f0f8a18a02a35ce05f584df62dca35a61f4e74a4fbb2d425422a04fe9ac723",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/226/226214/107533.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226214/107533"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 226214,
+  "filed_date": "2026-04-13",
+  "read": "2026-12-10"
+}

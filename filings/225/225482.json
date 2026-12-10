@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106765,
+      "bytes": 919949,
+      "fetched": "2026-12-10T05:38:16+00:00",
+      "name": "2026_ocga_46-2a-1_annual_filing.zip",
+      "sha256": "f75e93cef8c52ef16325db73d797653d28a6918ac3ab1167880958f0379ee4ce",
+      "text": "not read yet: zip (0 read; 3 not read: 3 scanned PDF, OCR time used up)",
+      "text_file": "text/225/225482/106765.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225482/106765"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 225482,
+  "filed_date": "2026-02-19",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106570,
+      "bytes": 120861,
+      "fetched": "2026-12-10T05:42:20+00:00",
+      "name": "GreenSky Servicing Indirect Owner ACN 1 27 2026_AG.pdf",
+      "sha256": "8de66738cc163fece013e3b9db2dd1bd68a06c98342288b6a2d52c54253889d7",
+      "text": "pdftotext",
+      "text_file": "text/225/225285/106570.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225285/106570"
+    }
+  ],
+  "dockets": [
+    39853
+  ],
+  "document_id": 225285,
+  "filed_date": "2026-01-30",
+  "read": "2026-12-10"
+}

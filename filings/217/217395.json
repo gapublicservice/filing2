@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98567,
+      "bytes": 83218,
+      "fetched": "2026-12-10T08:36:13+00:00",
+      "name": "customer_service_contact_information-_fiberlight_llc_2_08_2024.pdf",
+      "sha256": "c5bf13bdfb7a5901060f92f3dfb7da6811dbbc28a30eebffc294bf204bb4c7da",
+      "text": "pdftotext",
+      "text_file": "text/217/217395/98567.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217395/98567"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 217395,
+  "filed_date": "2024-02-09",
+  "read": "2026-12-10"
+}

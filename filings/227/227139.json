@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108431,
+      "bytes": 163870,
+      "fetched": "2026-12-10T05:03:06+00:00",
+      "name": "2q26_-_ga_etc_ll_non-usafe_report_-_im_telecom.pdf",
+      "sha256": "6f45c778ffedf46c17f75886a7d15365797d47835adeccd3f9b971f4d68d7850",
+      "text": "pdftotext",
+      "text_file": "text/227/227139/108431.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227139/108431"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 227139,
+  "filed_date": "2026-07-08",
+  "read": "2026-12-10"
+}

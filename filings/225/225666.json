@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106968,
+      "bytes": 552823,
+      "fetched": "2026-12-10T05:34:35+00:00",
+      "name": "DN37024-225666 BS25-021 AGL Insp Rept Filed 3-3-2026.pdf",
+      "sha256": "88a404191cc7baabdee5cd66aa292644a0dc3841eee865267c6d4a269a27acff",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225666/106968"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 225666,
+  "filed_date": "2026-03-03",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110041,
+      "bytes": 2417680,
+      "fetched": "2026-12-10T04:16:03+00:00",
+      "name": "GRP Madison Form 556.pdf",
+      "sha256": "c675a54bbfb0d0c1e14757450c555b77d211d1f67298a0a7815730775ecf0aa6",
+      "text": "pdftotext",
+      "text_file": "text/229/229104/110041.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229104/110041"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 229104,
+  "filed_date": "2026-10-13",
+  "read": "2026-12-10"
+}

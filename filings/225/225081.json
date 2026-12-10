@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106375,
+      "bytes": 42363,
+      "fetched": "2026-12-10T05:46:23+00:00",
+      "name": "14675 Walton 151st Set.docx",
+      "sha256": "8bc5f0b24edb3ad7aba13d28770032c909345ba88f64d89efadc6d6a4b75cc1d",
+      "text": "docx",
+      "text_file": "text/225/225081/106375.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225081/106375"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 225081,
+  "filed_date": "2026-01-14",
+  "read": "2026-12-10"
+}

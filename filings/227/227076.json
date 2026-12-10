@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108360,
+      "bytes": 146543,
+      "fetched": "2026-12-10T05:05:01+00:00",
+      "name": "2026_southern_linc_high_cost_certification.pdf",
+      "sha256": "4277e57f5f9559131a6b8ac0c518951d60cdf3bd832b7ce44fb7d3061c674204",
+      "text": "pdftotext",
+      "text_file": "text/227/227076/108360.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227076/108360"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 227076,
+  "filed_date": "2026-07-01",
+  "read": "2026-12-10"
+}

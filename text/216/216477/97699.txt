@@ -1,0 +1,181 @@
+===== DKT 44160 STF-BESS-1 PD/DRSUM_44160_44161_STF-BESS-1 (stamp).docx =====
+GEORGIA POWER COMPANY
+
+SUMMARY DATA REQUEST RESPONSE TRANSMITTAL
+
+                                  DATE:    November 27, 2023
+
+DOCKET
+SET NUMBER
+RESPONSE NUMBER
+STATUS
+COMMENTS
+44160 & 44161
+STF-BESS-1
+1
+COMPLETE
+NONE
+44160 & 44161
+STF-BESS-1
+2
+COMPLETE
+NONE
+44160 & 44161
+STF-BESS-1
+3
+COMPLETE
+NONE
+44160 & 44161
+STF-BESS-1
+4
+COMPLETE
+NONE
+44160 & 44161
+STF-BESS-1
+5
+COMPLETE
+NONE
+44160 & 44161
+STF-BESS-1
+6
+COMPLETE
+NONE
+44160 & 44161
+STF-BESS-1
+7
+COMPLETE
+NONE
+44160 & 44161
+STF-BESS-1
+8
+COMPLETE
+TRADE SECRET
+
+
+===== DKT 44160 STF-BESS-1 PD/STF-BESS-1-1.docx =====
+STF-BESS-1-1
+
+Question:
+The Company has identified 5 use cases – “voltage regulation / reactive power support, resource adequacy, generation shifting, frequency regulation / AGC, and reserves.” All of them have test criteria except for resource adequacy. The Company’s stated reason for not having a test criterion for resource adequacy use case is, “This particular use case is not necessarily a specific mode of operation, but rather a strategy for meeting current commitments and demand.”  
+When does the Company expect to develop a strategy to quantify the resource adequacy benefits of the Mossy Branch Battery Facility?  
+In the meantime, does the Company recommend a 100% capacity credit for a Battery Energy Storage System like the Mossy Branch Battery Facility for the Integrated Resource Plan because the Battery Facility is expected to meet current commitments and demand?  
+Does the Company have a perspective on whether the Effective Load Carrying Capability (ELCC) method for a 4-hour battery would enable the Company to quantify the capacity, i.e., capacity accreditation benefits of Mossy Branch?  
+If the Company is not endorsing the ELCC method at this time for capacity accreditation, which method does the Company prefer and why?  
+
+Response:
+a. The resource adequacy benefits of a 4-hour battery facility were determined as part of the ELCC Study that was submitted in PD Vol 1, Section 2, “2022 IRP ELCC Study” of the 2022 Georgia Power Integrated Resource Plan (“IRP”). After the Mossy Branch Battery test period ends, its ELCC will be updated to include current model results and actual operating performance and parameters.
+b. The Company is currently assuming an ELCC of 95% winter and 100% summer for the Mossy Branch Battery beginning January 2027 (end of test period). As stated above, the ELCC will be updated to include current model results and actual operating performance and parameters once the test period ends.
+c. Yes, the company continues to use the ELCC method to determine the capacity value for variable energy resources and battery storage facilities including the Mossy Branch Battery Facility.
+d. The company is using the ELCC method as agreed upon in the 2022 IRP.
+
+
+===== DKT 44160 STF-BESS-1 PD/STF-BESS-1-2.docx =====
+STF-BESS-1-2
+
+Question:
+Regarding the “Generation Shifting / Energy Arbitrage / Energy Benefit” use case, which is a subset of the generation shifting use case, the Company states its Fleet Operations will attempt to arbitrage the battery when possible and, “A typical commitment schedule will look to charge in times of low-energy prices and discharge in times of high energy prices.” 
+When referring to “a typical commitment schedule”, can the Company state the process deployed for determining the real-time commitment because the Company expects arbitrage to happen in real-time, “In most instances due to the BESS quick response time, the BESS will remain on AGC, allowing for real-time arbitrage.”
+When referring to “low-energy prices” and “high energy prices”, how are these prices determined in real time?  
+Response:
+a. The Unit Commitment process will evaluate loads between 1-10 day(s) ahead and will be able to estimate the energy requirements and associated energy prices for a particular day. The Automatic Generation Control (“AGC”) algorithm utilizes the Unit Commitment plan and will be updated with real-time/intra-day parameters to create the BESS energy schedule. If the economics are in favor of energy arbitrage based on system conditions and pricing, then the AGC controls will ensure that use case is the priority.
+b. The energy prices refer to system incremental cost. Generally speaking, the incremental cost increases with increasing load, so “low energy prices” will likely be lower load periods and “high energy prices” will be at peak load periods. Hourly incremental cost projections will be determined as part of the normal unit commitment and economic dispatch processes and will be updated hourly throughout the day. For energy arbitrage to be economical, the actual magnitude of the price(s) is not as relevant as the delta. If the cost during periods of charging is expected to be significantly lower than the cost during peak periods of expected discharge, then the energy arbitrage use case may be more economical than other use cases.
+
+
+===== DKT 44160 STF-BESS-1 PD/STF-BESS-1-3.docx =====
+STF-BESS-1-3
+
+Question:
+Regarding the “Area Control Error (“ACE”) / Frequency Regulation” use case, the Company states, “By allowing the BESS to be placed on AGC control, the BESS can rapidly respond to these system frequency and ACE events ultimately bringing these parameters back within their prescribed limits much faster than a traditional thermal generation resource.”   
+How does the Company document the BESS response during these system frequency and ACE events?  
+Will a “before” and “after” graph show the BESS response?
+Response:
+a. When the BESS facility responds to an ACE/Frequency Regulation event, there is no real-time indication that identifies a specific use case. Post-event analyses using unit and system-level data will be used to identify the system needs and respective use cases associated with such events. Examples of BESS operation in these various use cases, such as ACE/Frequency Regulation, will be a part of the annual Commercial Performance Analysis.
+b. The BESS response during the various use cases would be depicted graphically as part of the annual Commercial Performance Analysis.
+
+
+===== DKT 44160 STF-BESS-1 PD/STF-BESS-1-4.docx =====
+STF-BESS-1-4
+
+Question:
+Regarding the “Operating Reserves” use case, please provide the current Spinning, Regulation and Contingency requirements.
+Response:
+The NERC definition of Spinning Reserves is generation synchronized to the system and fully available to serve load. Spinning Reserves are not an operating constraint for the Southern Company System. Regulation Reserves is defined as a subset of Spinning Reserves that is responsive to automatic generation control (“AGC”). The Regulation Reserve requirement varies each month and at different hours of the day based upon the relative change in load ramp and solar generation profile. Only units that are on AGC and responding to real time signals contribute Regulation Reserves. Contingency Reserves are defined by NERC as capacity that can be deployed by the Balancing Authority (“BA”) to respond to a contingency event. The Southern BA has defined the response time requirement to be ten minutes. Resources that have demonstrated the capability to be deployed within ten minutes can contribute Contingency Reserves.
+
+===== DKT 44160 STF-BESS-1 PD/STF-BESS-1-5.docx =====
+STF-BESS-1-5
+
+Question:
+In the Long-Term Operation & Maintenance section, State of Charge Management sub-section of the document, the Company states, “It is generally accepted that a mid-range state-of-charge (“SOC”) promotes long battery life.”  
+Please quantify the battery life. If a range is appropriate, please specify the battery life range. 
+How does the Company plan to depreciate the Mossy Branch Battery Facility over time? Is it over the life of the asset? Or over a shorter period? If so, please specify. 
+
+Response:
+“Battery life,” in the context of a mid-range SOC, refers to the energy capacity of the battery over time. The energy capacity of a battery decreases over time due to numerous factors including energy throughput, calendar life, exposure to extreme temperatures, average SOC, and other factors. The battery life for the Mossy Branch Battery Facility is designed to allow for 6000 cycles or greater, where a cycle is one full charge and discharge. The battery life in years will be dependent upon how often the Company cycles the battery.
+b. The Company will depreciate the Mossy Branch Battery Facility over its expected useful life as determined in the Company’s next depreciation study to be filed in the 2025 base rate case.  
+
+
+===== DKT 44160 STF-BESS-1 PD/STF-BESS-1-6.docx =====
+STF-BESS-1-6
+
+Question:
+In the Long-Term Operation & Maintenance section, State of Charge Management sub-section of the document, to promote a long battery life with less capacity degradation, the Company aims to keep “the average SOC at or below 60% and above 20% SOC”.  
+Please explain why below 60% and above 20% SOC.  
+Please quantify in years how much is the battery life extended by operating below 60% SOC and above 20% SOC.  
+Conversely, please quantify in years how much is the battery life reduced by operating below 70%/80% SOC and above 10% SOC. 
+Does the Company have a perspective on which use case(s) would drive the capacity degradation if the State of Charge deviates from below 60% and above 20%?
+Does the Company plan to test the battery at various levels of SOC? But revert to an average SOC value of below 60% and above 20%? 
+
+
+Response:
+The battery can be cycled between 0%-100% SOC. However, the SOC during the rest period impacts the degradation rate. The impact to degradation from the average SOC should be the lowest when the average SOC is between 20-60%. As the average SOC percentage moves outside of this range, the mechanical stress on the electrodes increases because more lithium ions are intercalated/de-intercalated through the electrodes. 
+The amount of degradation depends on how much the average SOC percentage is outside the 20-60% range. For example, operating at 80% average SOC could impact the rate of degradation and result in a lower energy capacity over time than operating at 70% average SOC. 
+See the answer to part (b) above.
+The average SOC affects capacity degradation to a lesser degree than temperature, energy throughput, and calendar life. If the average SOC deviates from 20-60%, the most likely use case that may be attributed to this deviation is providing system operating reserves.
+The Company does not plan to test the battery at various levels of average SOC because the average SOC does not directly impact the performance of the battery; however, the Company plans to monitor the average SOC as described in the State of Charge Management section of the document.
+
+===== DKT 44160 STF-BESS-1 PD/STF-BESS-1-7.docx =====
+STF-BESS-1-7
+
+Question:
+In the Long-Term Operation & Maintenance section, Availability and Reliability sub-section of the document, the Company states, “The Company plans to utilize this facility to better understand the maintenance practices necessary to achieve 98% availability in a BESS.”  
+Please quantify the consumer impact of 98% BESS availability.   
+
+Response:
+a. The Effective Load Carrying Capability (“ELCC”) method as used by the Company, assumes that a resource performs with an availability commensurate with traditional resources. If such availability is not achievable, the ELCC value would degrade, and the resource would not supply the same level of reliable capacity for consumers. As a result, the less than 100% reliable capacity would require the Company to add additional capacity resources. To accurately quantify the impact would require an ELCC calculation to be carried out with a lower availability assumption, which the Company has not performed at this time.
+
+
+===== DKT 44160 STF-BESS-1 PD/STF-BESS-1-8/PD-STF-BESS-1-8 Attachment.docx =====
+
+
+This file has been redacted in its entirety.
+
+===== DKT 44160 STF-BESS-1 PD/STF-BESS-1-8/STF-BESS-1-8.docx =====
+BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+
+GEORGIA POWER COMPANY
+DOCKET NOS. 44160 & 44161
+
+Data Request No. STF-BESS-1-8
+
+BASIS FOR THE ASSERTION THAT THE 
+INFORMATION SUBMITTED IS A TRADE SECRET
+
+As part of Georgia Power Company’s 2022 Integrated Resource Plan filed in Docket No. 44160 (“2022 IRP”) and Application for the Certification, Decertification, and Amended Demand Side Management Plan filed in Docket No. 44161 (“2022 DSM Application”), Georgia Power Company (“Georgia Power” or the “Company”) submits to the Georgia Public Service Commission its response to STF-BESS-1-8 (“Response”). In the Response, the Company has provided executed contract information that includes confidential project pricing information. All of such information (the “Information”) constitutes trade secret information of Southern Company, Georgia Power, and its affiliates and is therefore protected from public disclosure under Commission Rule 515-3-1-.11.
+
+ The Information derives economic value from not being generally known to, and not being readily ascertainable by proper means by other persons who can obtain economic value from its disclosure or use.  Specifically, the Information contains competitively sensitive details on the costs incurred to design, procure, and install a battery storage system.  Publicly disclosing these costs would allow bidders, vendors, and service providers in future solicitations to tailor their proposals and potentially set an artificial floor on bidding, which would harm customers by not allowing the Company to conduct a proper solicitation and obtain the best cost estimates for future work. Public dissemination of this information would allow a future bidder, vendor, or service provider to set their pricing based on Georgia Power’s expected or prior costs, which would be inefficient and not in the economic best interest of customers.   
+
+The Information is subject to substantial procedures to maintain its secrecy. Only select Georgia Power and Southern Company Services personnel are granted access to the Information. Those personnel receive access only on a “need to know” basis. Parties outside the Company who have been granted access to the Information, if any, have been required to sign confidentiality agreements with respect to the Information.  
+
+
+STF-BESS-1-8
+
+Question:
+In the Long-Term Operation & Maintenance section, Preventive Maintenance sub-section of the document, the Company states, “Most PMs to be performed are driven by warranty requirements, with a majority consisting of only inspections.”  
+Please provide a copy of the construction contract, purchase agreement, and warranties.        
+
+Response:
+Please see TS-STF-BESS-1-8 Attachment.
+
+
+===== files in this zip not read =====
+DKT 44160 STF-BESS-1 PD/Verification & attestation.pdf (not read yet: scanned PDF, OCR time for this run used up)

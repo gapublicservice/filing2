@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97805,
+      "bytes": 102804,
+      "fetched": "2026-12-10T08:55:52+00:00",
+      "name": "QF19-1607 Apalachicola Solar Farm FINAL.pdf",
+      "sha256": "fb4eac79d8b917d8b36258bbdf19c409b74928a7c6f99ba05395a267100401bb",
+      "text": "pdftotext",
+      "text_file": "text/216/216599/97805.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216599/97805"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216599,
+  "filed_date": "2023-12-05",
+  "read": "2026-12-10"
+}

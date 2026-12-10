@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101554,
+      "bytes": 434488,
+      "fetched": "2026-12-10T07:30:30+00:00",
+      "name": "tpa_937_rider_rd_toccoa_003.pdf",
+      "sha256": "7b5f456d565ed2564de1d8376da36ceab5f666e96d9d142951149fe262854d41",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/220/220362/101554.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220362/101554"
+    }
+  ],
+  "dockets": [
+    56001
+  ],
+  "document_id": 220362,
+  "filed_date": "2024-11-08",
+  "read": "2026-12-10"
+}

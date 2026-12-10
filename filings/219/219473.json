@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100547,
+      "bytes": 1443435,
+      "fetched": "2026-12-10T07:52:08+00:00",
+      "name": "planters_signed_form_m_2023.pdf",
+      "sha256": "f7c281fcca92def9f3270ae23e3a245cf5f59476850fe89b339c00464afa07d1",
+      "text": "pdftotext",
+      "text_file": "text/219/219473/100547.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219473/100547"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 219473,
+  "filed_date": "2024-07-25",
+  "read": "2026-12-10"
+}

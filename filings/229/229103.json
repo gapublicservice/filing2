@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110040,
+      "bytes": 2425862,
+      "fetched": "2026-12-10T04:16:06+00:00",
+      "name": "GRP Franklin Form 556.pdf",
+      "sha256": "b5af1a0f01a46f58228ee25e07c25d916ef0ab8acb4596b3e421c421e25fcf99",
+      "text": "pdftotext",
+      "text_file": "text/229/229103/110040.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229103/110040"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 229103,
+  "filed_date": "2026-10-13",
+  "read": "2026-12-10"
+}

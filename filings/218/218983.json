@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100010,
+      "bytes": 1713961,
+      "fetched": "2026-12-10T08:03:41+00:00",
+      "name": "blueridge_cam_certification.zip",
+      "sha256": "0ad7c8edbb2751142f2589fb1fe7fb75e3256b6fb7d121dee5fd858456bf2e66",
+      "text": "not read yet: zip (2 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/218/218983/100010.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218983/100010"
+    }
+  ],
+  "dockets": [
+    42744
+  ],
+  "document_id": 218983,
+  "filed_date": "2024-06-06",
+  "read": "2026-12-10"
+}

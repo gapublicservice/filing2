@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108891,
+      "bytes": 301399,
+      "fetched": "2026-12-10T04:53:18+00:00",
+      "name": "DC Blox.pdf",
+      "sha256": "7e1ce22fb5d697bcd81bc1f3e7602101f7e59287fe8464bb4b0dc45e454fdb17",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/227/227589/108891.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227589/108891"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 227589,
+  "filed_date": "2026-08-13",
+  "read": "2026-12-10"
+}

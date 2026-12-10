@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107640,
+      "bytes": 1809173,
+      "fetched": "2026-12-10T05:20:04+00:00",
+      "name": "public_disclosure_rates_w_srr_4_24_26.pdf",
+      "sha256": "70755baec0d026e1edd2a8a59a8ca8b29ab26db07f85ede7d049b28015263fea",
+      "text": "pdftotext",
+      "text_file": "text/226/226363/107640.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226363/107640"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 226363,
+  "filed_date": "2026-04-24",
+  "read": "2026-12-10"
+}

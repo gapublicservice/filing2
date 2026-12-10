@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108545,
+      "bytes": 955885,
+      "fetched": "2026-12-10T04:59:51+00:00",
+      "name": "elijay_election_and_tnsmtl_l_tr.pdf",
+      "sha256": "66896aa984b807476a5c5307e93229a6757f31db9adc3d9e094a37ef8b7e6f79",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227306/108545"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 227306,
+  "filed_date": "2026-07-22",
+  "read": "2026-12-10"
+}

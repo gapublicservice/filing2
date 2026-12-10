@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102323,
+      "bytes": 209234,
+      "fetched": "2026-12-10T07:10:29+00:00",
+      "name": "Docket 56036 Camden Approved Tariff Order Word Version January 23 2025.docx",
+      "sha256": "de528b6287022cb9a8b1b9722780806d3d041f39d15dd49fc504b6065d2be77f",
+      "text": "docx",
+      "text_file": "text/221/221161/102323.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221161/102323"
+    },
+    {
+      "attachment_id": 102325,
+      "bytes": 359892,
+      "fetched": "2026-12-10T07:10:30+00:00",
+      "name": "221161.pdf",
+      "sha256": "3f406d60314734819541216c6d04b712772557231d18369c759ec046fb6ecb74",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221161/102325"
+    }
+  ],
+  "dockets": [
+    56036
+  ],
+  "document_id": 221161,
+  "filed_date": "2025-01-28",
+  "read": "2026-12-10"
+}

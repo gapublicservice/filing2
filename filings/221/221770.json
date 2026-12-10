@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102898,
+      "bytes": 267773,
+      "fetched": "2026-12-10T06:58:47+00:00",
+      "name": "dn_9574_-_gng_filing_of_revised_supplemental_disclosure_statement (1).zip",
+      "sha256": "bf86a7b0ccf8baefa205d55ef2b2ec41ce0b5d81041483dcbac6f0d4c3b38be9",
+      "text": "zip (3 read)",
+      "text_file": "text/221/221770/102898.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221770/102898"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 221770,
+  "filed_date": "2025-03-10",
+  "read": "2026-12-10"
+}

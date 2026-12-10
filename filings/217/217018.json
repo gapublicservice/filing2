@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98241,
+      "bytes": 208428,
+      "fetched": "2026-12-10T08:44:00+00:00",
+      "name": "55483 Jackson EMC Order.docx",
+      "sha256": "47da6fbf2f950a3b3f018740629e44d35c772ed867856f36fd85bc9743f0b9e1",
+      "text": "docx",
+      "text_file": "text/217/217018/98241.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217018/98241"
+    },
+    {
+      "attachment_id": 98242,
+      "bytes": 839521,
+      "fetched": "2026-12-10T08:44:02+00:00",
+      "name": "217018.pdf",
+      "sha256": "83828959cc1fd57f53c3bb6ef703666db190e7ff5db37eafb578576c7a244629",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217018/98242"
+    }
+  ],
+  "dockets": [
+    55483
+  ],
+  "document_id": 217018,
+  "filed_date": "2024-01-11",
+  "read": "2026-12-10"
+}

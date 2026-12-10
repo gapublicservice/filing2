@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102134,
+      "bytes": 622134,
+      "fetched": "2026-12-10T07:14:51+00:00",
+      "name": "habersham_emc_year_end_4_30_2024_cam_notice_to_psc.pdf",
+      "sha256": "c221b30628f39ac6c1619a18c36fd9c366cfb2c3ba5f6f51ca1035fd71f1b069",
+      "text": "pdftotext",
+      "text_file": "text/220/220953/102134.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220953/102134"
+    }
+  ],
+  "dockets": [
+    42744
+  ],
+  "document_id": 220953,
+  "filed_date": "2025-01-13",
+  "read": "2026-12-10"
+}

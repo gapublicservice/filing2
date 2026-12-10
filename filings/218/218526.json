@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99600,
+      "bytes": 41527,
+      "fetched": "2026-12-10T08:13:37+00:00",
+      "name": "14675 Walton 144th Set.docx",
+      "sha256": "399721ec4df76b169ccf26ac195324a207f47b0f29b4db36cc7d0c89356fd184",
+      "text": "docx",
+      "text_file": "text/218/218526/99600.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218526/99600"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 218526,
+  "filed_date": "2024-04-30",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108334,
+      "bytes": 1007082,
+      "fetched": "2026-12-10T05:05:53+00:00",
+      "name": "tempo_telecom_ga_py_27_fcc_481_etc_compliance_efiled_062526.pdf",
+      "sha256": "fbb2bde65b13afe3d42464e99ffabc68aa0044d16a776761d26ce55557ec93f8",
+      "text": "pdftotext",
+      "text_file": "text/227/227034/108334.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227034/108334"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 227034,
+  "filed_date": "2026-06-25",
+  "read": "2026-12-10"
+}

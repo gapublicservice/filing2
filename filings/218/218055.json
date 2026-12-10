@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99092,
+      "bytes": 217757,
+      "fetched": "2026-12-10T08:22:56+00:00",
+      "name": "camden_commlettbundlesproject030124.pdf",
+      "sha256": "90ed0f657b0ee0dcab2dd97cbbf775a2e63f8551ed0d56a7a882743ec3db4216",
+      "text": "pdftotext",
+      "text_file": "text/218/218055/99092.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218055/99092"
+    }
+  ],
+  "dockets": [
+    55698
+  ],
+  "document_id": 218055,
+  "filed_date": "2024-03-01",
+  "read": "2026-12-10"
+}

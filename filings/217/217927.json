@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99009,
+      "bytes": 268726,
+      "fetched": "2026-12-10T08:25:32+00:00",
+      "name": "Docket 43820 Responses to STF 12.docx",
+      "sha256": "90f7c4ced89cf0d015bb73e53baf5d4c6c59c55e4c03bda56f29549f7bd12fba",
+      "text": "docx",
+      "text_file": "text/217/217927/99009.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217927/99009"
+    },
+    {
+      "attachment_id": 99010,
+      "bytes": 933381,
+      "fetched": "2026-12-10T08:25:34+00:00",
+      "name": "Docket 43820 Responses to STF 12..pdf",
+      "sha256": "f2f761c03cb5f9c547df418198c922f39766ba2ce2b64cf55bff6cf6792f392a",
+      "text": "pdftotext",
+      "text_file": "text/217/217927/99010.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217927/99010"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 217927,
+  "filed_date": "2024-03-11",
+  "read": "2026-12-10"
+}

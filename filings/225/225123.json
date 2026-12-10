@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106418,
+      "bytes": 516584,
+      "fetched": "2026-12-10T05:45:22+00:00",
+      "name": "dkt_44902_ifr_notification_dec_2025_pd.zip",
+      "sha256": "c7b6203839aa733c509cc142c51962fe7c67ce082d545ed4cb81771d8115b18e",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225123/106418.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225123/106418"
+    }
+  ],
+  "dockets": [
+    44902
+  ],
+  "document_id": 225123,
+  "filed_date": "2026-01-15",
+  "read": "2026-12-10"
+}

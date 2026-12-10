@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109075,
+      "bytes": 46055,
+      "fetched": "2026-12-10T04:48:45+00:00",
+      "name": "DN 21109 Staffs 47th Set of DRs - 6-months ending June 2026 - Gas South.docx",
+      "sha256": "0dd000cd346411e3fb257156a2fa358b9329566179a7ad98e74ca5b7501c0cee",
+      "text": "docx",
+      "text_file": "text/227/227811/109075.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227811/109075"
+    },
+    {
+      "attachment_id": 109076,
+      "bytes": 202766,
+      "fetched": "2026-12-10T04:48:46+00:00",
+      "name": "DN 21109 Staffs 47th Set of DRs - 6-months ending June 2026 - Gas South.pdf",
+      "sha256": "0adb30e3bae20e53d91b105f46823d9691a0c35bfd26b5874e090488a2a402ff",
+      "text": "pdftotext",
+      "text_file": "text/227/227811/109076.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227811/109076"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 227811,
+  "filed_date": "2026-08-19",
+  "read": "2026-12-10"
+}

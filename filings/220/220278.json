@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101446,
+      "bytes": 63113,
+      "fetched": "2026-12-10T07:32:23+00:00",
+      "name": "xoom_energy_georgia_llc_dkt_no__14675_28th_set_drs_q2_2024_-_public_disclosure.zip",
+      "sha256": "8dd954f6a2f4ba64ffa888f78deb3e797941273e91b34ef6800b717432fc24ec",
+      "text": "zip (2 read)",
+      "text_file": "text/220/220278/101446.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220278/101446"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 220278,
+  "filed_date": "2024-10-24",
+  "read": "2026-12-10"
+}

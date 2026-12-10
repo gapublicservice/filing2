@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100250,
+      "bytes": 2771811,
+      "fetched": "2026-12-10T07:58:55+00:00",
+      "name": "uaf_electronic_filing_letter_to_tanner (2).pdf",
+      "sha256": "9126a1e48030fe6e47c40cb1c5b3f76a0219d1ef984a825ad1ac07df019bd384",
+      "text": "pdftotext",
+      "text_file": "text/219/219191/100250.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219191/100250"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 219191,
+  "filed_date": "2024-06-28",
+  "read": "2026-12-10"
+}

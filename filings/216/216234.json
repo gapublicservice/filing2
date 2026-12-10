@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97457,
+      "bytes": 58793,
+      "fetched": "2026-12-10T09:03:45+00:00",
+      "name": "gas_south_comments_on_sqm_nopr.zip",
+      "sha256": "79006af5f99fec335b92d390392cc3f4c2de81186d64f6fb0155e20af333937e",
+      "text": "zip (2 read)",
+      "text_file": "text/216/216234/97457.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216234/97457"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 216234,
+  "filed_date": "2023-11-03",
+  "read": "2026-12-10"
+}

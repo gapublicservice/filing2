@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107901,
+      "bytes": 124416,
+      "fetched": "2026-12-10T05:15:08+00:00",
+      "name": "DN 42953 Staff's 25th Set of DRs - 3-months ending March 2026 CENNAT.doc",
+      "sha256": "447f6147a949862685610d864e2fa26a7753940840d1901f06756691761ef101",
+      "text": "doc (antiword)",
+      "text_file": "text/226/226641/107901.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226641/107901"
+    }
+  ],
+  "dockets": [
+    42953
+  ],
+  "document_id": 226641,
+  "filed_date": "2026-05-18",
+  "read": "2026-12-10"
+}

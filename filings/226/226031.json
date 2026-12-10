@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107363,
+      "bytes": 80550,
+      "fetched": "2026-12-10T05:26:52+00:00",
+      "name": "public_disclosure_carbon_offset_georgia_report (2).zip",
+      "sha256": "8418e2c0dabf50bd26619105bba04d892c0f841d72195ac73ed505b778fc657e",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/226/226031/107363.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226031/107363"
+    }
+  ],
+  "dockets": [
+    9536
+  ],
+  "document_id": 226031,
+  "filed_date": "2026-03-27",
+  "read": "2026-12-10"
+}

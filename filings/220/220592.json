@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101761,
+      "bytes": 57989,
+      "fetched": "2026-12-10T07:23:55+00:00",
+      "name": "mpg_sqm_report_september_and_october_2024.zip",
+      "sha256": "27ad18cc6863762aa8195bb197bbd56c7c630d1469fd61d797faaf725fbd457b",
+      "text": "zip (2 read)",
+      "text_file": "text/220/220592/101761.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220592/101761"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 220592,
+  "filed_date": "2024-12-02",
+  "read": "2026-12-10"
+}

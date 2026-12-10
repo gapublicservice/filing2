@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107876,
+      "bytes": 332345,
+      "fetched": "2026-12-10T05:15:37+00:00",
+      "name": "DN 43510 AGL Amended USF 2026 Plan-II Final Order.docx",
+      "sha256": "1058989825780b0da491262348ec4e77cb2853d9d26d9132011e20bf5157aa56",
+      "text": "docx",
+      "text_file": "text/226/226611/107876.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226611/107876"
+    },
+    {
+      "attachment_id": 107877,
+      "bytes": 1613693,
+      "fetched": "2026-12-10T05:15:38+00:00",
+      "name": "226611.pdf",
+      "sha256": "5254ba1989097a0733c94058ef6a17d01a5f439efe5802eb8eaf96dd2608e126",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226611/107877"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 226611,
+  "filed_date": "2026-05-15",
+  "read": "2026-12-10"
+}

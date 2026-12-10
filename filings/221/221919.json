@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103017,
+      "bytes": 447234,
+      "fetched": "2026-12-10T06:55:56+00:00",
+      "name": "simwood_inc_contact_and_escalation_information_update.pdf",
+      "sha256": "895ca74910e0601e9070086e57a25c622f70cc9bf1b5d83fb3c781344bab5df8",
+      "text": "pdftotext",
+      "text_file": "text/221/221919/103017.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221919/103017"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221919,
+  "filed_date": "2025-03-20",
+  "read": "2026-12-10"
+}

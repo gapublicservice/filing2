@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108721,
+      "bytes": 69632,
+      "fetched": "2026-12-10T04:56:51+00:00",
+      "name": "57219 Lte Wireless Inc. 08-04-2026.doc",
+      "sha256": "e357542cb4e4c3ca22cc7d42d6571e0b99676b8b3e20d8aef41e7808cd067b51",
+      "text": "doc (antiword)",
+      "text_file": "text/227/227454/108721.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227454/108721"
+    },
+    {
+      "attachment_id": 108722,
+      "bytes": 1465251,
+      "fetched": "2026-12-10T04:56:53+00:00",
+      "name": "227454.pdf",
+      "sha256": "a6e84f2a6ff0adf80ea349c9d27b202f1ee23c50b701de646236d0469d46299b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227454/108722"
+    }
+  ],
+  "dockets": [
+    57219
+  ],
+  "document_id": 227454,
+  "filed_date": "2026-08-04",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106775,
+      "bytes": 207691,
+      "fetched": "2026-12-10T05:38:09+00:00",
+      "name": "DKT 3382 FCR Over Under Jan 2026 PD.pdf",
+      "sha256": "763d5fdc965bfe46d44a2c2a969989252bf8f4449f9633a043da328316ef4824",
+      "text": "pdftotext",
+      "text_file": "text/225/225486/106775.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225486/106775"
+    }
+  ],
+  "dockets": [
+    3382
+  ],
+  "document_id": 225486,
+  "filed_date": "2026-02-19",
+  "read": "2026-12-10"
+}

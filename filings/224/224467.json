@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105743,
+      "bytes": 2197930,
+      "fetched": "2026-12-10T06:01:25+00:00",
+      "name": "pd_brightspeed_occ_ixc_application_exhibits_verification.zip",
+      "sha256": "b70b2ddbd89994025b0ad166e9b87fcae18d01f34b37aa844066f1a1f58edddd",
+      "text": "not read yet: zip (11 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/224/224467/105743.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224467/105743"
+    }
+  ],
+  "dockets": [
+    56667
+  ],
+  "document_id": 224467,
+  "filed_date": "2025-11-12",
+  "read": "2026-12-10"
+}

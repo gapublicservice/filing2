@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103496,
+      "bytes": 167071,
+      "fetched": "2026-12-10T06:47:07+00:00",
+      "name": "blue_ridgecommlettgfbusslandressl062225.pdf",
+      "sha256": "47f0cbc6f6f97de0d713b180d61798b394c0914ab7fd70d1cd2de9d3519ca2fb",
+      "text": "pdftotext",
+      "text_file": "text/222/222345/103496.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222345/103496"
+    }
+  ],
+  "dockets": [
+    56192
+  ],
+  "document_id": 222345,
+  "filed_date": "2025-04-22",
+  "read": "2026-12-10"
+}

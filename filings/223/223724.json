@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105005,
+      "bytes": 289263,
+      "fetched": "2026-12-10T06:18:08+00:00",
+      "name": "net_sales_july_2025_pd.zip",
+      "sha256": "944ef6d5f2f4805410010d88f75f1561fa44b3fbb3092ae3087421d67f5aa43f",
+      "text": "zip (4 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/223/223724/105005.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223724/105005"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 223724,
+  "filed_date": "2025-08-18",
+  "read": "2026-12-10"
+}

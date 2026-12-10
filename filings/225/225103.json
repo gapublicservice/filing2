@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106389,
+      "bytes": 81611,
+      "fetched": "2026-12-10T05:45:48+00:00",
+      "name": "Charter Fiberlink - Georgia, LLC__Semi-Annual Lifeline Subscriber Report (PUBLIC DISCLOSURE VERSION) (2026-01-14).docx",
+      "sha256": "b7bcf4cd42303fee39be8dbc4a2781107a77e1393676aac5ecf4e334620f7c42",
+      "text": "docx",
+      "text_file": "text/225/225103/106389.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225103/106389"
+    },
+    {
+      "attachment_id": 106390,
+      "bytes": 271309,
+      "fetched": "2026-12-10T05:45:50+00:00",
+      "name": "Charter Fiberlink - Georgia, LLC__Semi-Annual Lifeline Subscriber Report (PUBLIC DISCLOSURE VERSION) (2026-01-14).pdf",
+      "sha256": "b6d05a63931c22aec113f835391b14965df122d46b7aa4ef6d306151e3cae66e",
+      "text": "pdftotext",
+      "text_file": "text/225/225103/106390.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225103/106390"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225103,
+  "filed_date": "2026-01-14",
+  "read": "2026-12-10"
+}

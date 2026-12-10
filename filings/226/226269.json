@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107587,
+      "bytes": 244912,
+      "fetched": "2026-12-10T05:22:22+00:00",
+      "name": "DN 56293 Axpo US LLC - Final Order 4-21-2026.docx",
+      "sha256": "dbcd9f024275edb9e85035b3f0a417253a111ae0661267ba230e2b4a159dce45",
+      "text": "docx",
+      "text_file": "text/226/226269/107587.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226269/107587"
+    },
+    {
+      "attachment_id": 107588,
+      "bytes": 4329972,
+      "fetched": "2026-12-10T05:22:25+00:00",
+      "name": "226269.pdf",
+      "sha256": "a675527b35f4c3c4f9fff75f1176379e9f7c55790d709e369543a2b0e08c11c3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226269/107588"
+    }
+  ],
+  "dockets": [
+    56293
+  ],
+  "document_id": 226269,
+  "filed_date": "2026-04-21",
+  "read": "2026-12-10"
+}

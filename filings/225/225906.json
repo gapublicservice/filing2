@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107192,
+      "bytes": 1072614,
+      "fetched": "2026-12-10T05:29:13+00:00",
+      "name": "comsouth_-_second_data_request-_uaf_yr_31.zip",
+      "sha256": "66d0c60829c40af91b6036d28a8fdd7271358401782ed6928b4caa72a0518b94",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225906/107192.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225906/107192"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 225906,
+  "filed_date": "2026-03-18",
+  "read": "2026-12-10"
+}

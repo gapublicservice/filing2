@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109468,
+      "bytes": 3388582,
+      "fetched": "2026-12-10T04:39:25+00:00",
+      "name": "dn37086-js26-009 sylvania response form filed 9-1-2026.pdf",
+      "sha256": "58faea4943e0882f7c9c0707f850c618a33168679cd326184e4da4273712b58b",
+      "text": "ocr (tesseract; 12 pages), after pdftotext found little text",
+      "text_file": "text/228/228284/109468.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228284/109468"
+    }
+  ],
+  "dockets": [
+    37086
+  ],
+  "document_id": 228284,
+  "filed_date": "2026-09-02",
+  "read": "2026-12-10"
+}

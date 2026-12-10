@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110340,
+      "bytes": 131584,
+      "fetched": "2026-12-10T04:05:05+00:00",
+      "name": "DN 24849 Staff's 35th Set of DRs - 9-Months Ending Sept 2026,3rd Q 2026 - Stream.doc",
+      "sha256": "4a0cc13c25ea7aab7a09c18de4963de323df74f9ccd8a220700def7197e844db",
+      "text": "doc (antiword)",
+      "text_file": "text/229/229420/110340.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229420/110340"
+    }
+  ],
+  "dockets": [
+    24849
+  ],
+  "document_id": 229420,
+  "filed_date": "2026-11-12",
+  "read": "2026-12-10"
+}

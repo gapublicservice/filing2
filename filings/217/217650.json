@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98788,
+      "bytes": 206835,
+      "fetched": "2026-12-10T08:31:37+00:00",
+      "name": "Docket 55536 Blue Ridge Tariff Order February 20 2024.docx",
+      "sha256": "119634930e23d4d3b3b545b653bf91e98ace381c196ae284825dfeae97ec1861",
+      "text": "docx",
+      "text_file": "text/217/217650/98788.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217650/98788"
+    },
+    {
+      "attachment_id": 98789,
+      "bytes": 326433,
+      "fetched": "2026-12-10T08:31:39+00:00",
+      "name": "217650.pdf",
+      "sha256": "7db7182b6b5f05a926d52561f74cd90c061cce013d87ea134cf0cf7f6be15b85",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217650/98789"
+    }
+  ],
+  "dockets": [
+    55536
+  ],
+  "document_id": 217650,
+  "filed_date": "2024-02-20",
+  "read": "2026-12-10"
+}

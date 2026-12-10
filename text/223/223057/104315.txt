@@ -1,0 +1,1480 @@
+Electronic Filing
+
+
+June 19, 2025
+
+Ms. Sallie Tanner
+Executive Secretary
+Georgia Public Service Commission
+244 Washington Street S.W.
+Atlanta, Georgia 30334
+
+Dear Ms. Tanner,
+
+Attached are the following revisions to the Telcove Operations LLC Georgia Tariff No. 3, submitted with a
+June 19, 2025, issue date and a proposed effective date of July 3, 2025.
+
+  Section     Revised Pages
+  5           First Revised Page 50 through Page 58
+  5           Second Revised Page 68 through Page 70
+  5           First Revised Page 71 through Page 78
+  5           Second Revised Page No. 79 and Page 80
+  5           First Revised Page 81 through Page 87
+  5           Second Revised Page No. 88
+
+This filing grandfathers Dedicated Access Services effective July 3, 2025. A grandfathered service is one
+that is no longer sold, and availability is limited to lines currently in service at existing locations. Current
+customers are being notified of this change.
+
+If you have questions or need additional information, please reach out to me.
+
+Sincerely,
+
+
+Jim Adams
+
+
+GA2025-02
+
+
+                                                    JIM ADAMS
+                                                    Senior Government Operations Analyst
+                                                    Email: jim.adams@lumen.com | Phone: (303) 223-8411
+
+TelCove Operations, LLC                                                     GA P.S.C. Tariff No.3
+                                                                                     SECTION 5
+                                                                           First Revised Page 50
+                                                                       Replaces Original Page 50
+
+
+   SECTION 5 - SERVICE DESCRIPTIONS AND TECHNICAL STANDARDS
+
+
+   5.1    General
+
+          The various types of Company service offerings are described below. Company
+          services are billed at predetermined monthly rates. Recurring charges are billed in
+          advance of the month in which service is performed. In addition, the optional features
+          and any extraordinary installation costs other than recurring and non- recurring
+          charges may apply as described herein. Customers requesting these services may
+          subscribe to services on a month-to-month basis, or for term discount plans of 1 to
+          5 years. Customers subscribing to a term discount plan may receive a discount on
+          charges for these arrangements. Agreements for services in excess of 5 years will
+          be negotiated on an ICB. All arrangements will be filed with the Commission prior to
+          service.
+
+   5.2    Service Configurations
+
+          There are two types of service configurations over which Company’s services are
+          provided: point-to-point service and multipoint service.
+
+          (A)       Point-To-Point Service – GRANDFATHERED [1]                                        (C)
+
+                    Point-To-Point Service connects two Customer-designated premises, either
+                    on a directly connected basis, or through a hub where multiplexing functions
+                    are performed.
+                                                                                                      (C)
+         (B)        Multipoint Service – GRANDFATHERED
+
+                    Multipoint Services connect three or more Customer designated premises
+                    through a Company hub. There is no limitation on the number of locations
+                    connected via multipoint service. However, when more than three points
+                    are provided in tandem, the quality of service may be degraded. Multipoint
+                    service may be provided where technically possible. If Company determines
+                    that the requested characteristics for a multipoint service are not compatible,
+                    the Customer will be advised and given the opportunity to change the order
+                    within 60 days.
+                                                                                                      (N)
+[1] Effective July 3, 2025, Dedicated Access Services will no longer be available to new
+    customers or for new orders from existing customers, including any Moves, Adds or
+    Changes. Customers with services under existing contracts will continue to be
+    supported as required until the expiration of the contract. Contracts will not be                 (N)
+    renewed. Service terms will expire at the end of the current applicable service term.
+
+
+ISSUED: June 19, 2025                                                   EFFECTIVE: July 3, 2025
+
+                          Issued by:      Director of Regulatory Affairs
+                                          121 Champion Way
+                                          Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                  GA P.S.C. Tariff No.3
+                                                                                  SECTION 5
+                                                                        First Revised Page 51
+                                                                    Replaces Original Page 51
+
+
+   SECTION 5 - SERVICE DESCRIPTIONS AND TECHNICAL STANDARDS
+
+
+    5.3   Service Descriptions and Technical Specifications
+
+          The following service descriptions and technical specifications will apply to
+          Company’s services. When references to Bellcore Technical Publications on file with
+          the Commission are made for performance criteria, the criteria will be considered
+          objectives for Company’s performance. In no case should the reference to these
+          Bellcore standards be construed as creating any warranties on the part of Company.
+          Technical publications are available for review by the Customer upon request.
+
+          5.3.1   Voice Grade Service (DS-0) – GRANDFATHERED                                       (C)
+
+                  A Voice Grade Facility is a channel which provides voice frequency
+                  transmission capability in the normal frequency range of 300 to 3000 HZ and
+                  may be terminated as analog two-wire or four-wire, or where facilities permit,
+                  as a four-wire in a digital format when used in conjunction with another
+                  Voice Grade Facility termination at the other end. Voice Grade Facilities
+                  are provided between Customer designated locations or between a
+                  Customer designated location and a Company’s hub.
+
+                  Transmission specifications are defined in Bellcore Technical Reference TR-
+                  TSY-000335, issue 2 and PUB 41004, Table 4, and those publications
+                  referenced therein for Voice Grade frequency (300-3000hertz Voice Grade
+                  Transmission).
+
+
+ISSUED: June 19, 2025                                                EFFECTIVE: July 3, 2025
+
+                       Issued by:      Director of Regulatory Affairs
+                                       121 Champion Way
+                                       Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                 GA P.S.C. Tariff No.3
+                                                                                 SECTION 5
+                                                                       First Revised Page 52
+                                                                   Replaces Original Page 52
+
+
+   SECTION 5 - SERVICE DESCRIPTIONS AND TECHNICAL STANDARDS
+
+
+    5.3   Service Descriptions and Technical Specifications (Cont’d)
+
+                                                                                                 (C)
+          5.3.2      Digital Data Service (DDS) – GRANDFATHERED
+
+                     A Digital Data Channel is a channel for duplex four-wire transmission
+                     of synchronous serial data at rates of 2.4, 4.8, 9.6, 19.2, 56, or 64
+                     Kbps. The actual bit rate is a function of the channel interface selected
+                     by the Customer. The channel provides synchronous service with
+                     timing provided by Company, through Company facilities to the
+                     Customer in the received bit stream. Digital Data channels are
+                     provided only between Customer designated locations and/or
+                     between Customer designated locations and a Company’s hub.
+
+          5.3.3      DS-1 Service – GRANDFATHERED                                                (C)
+
+                     DS-1 Service, or Digital Signal Level 1 Service, is a channel for the
+                     transmission of 1.5644 Mbps data. The actual bit rate and framing format
+                     is a function of the channel interface selected by the Customer. DS-1
+                     Channels are provided between Customer designated locations and
+                     between Customer designated locations and a Company’s hub.
+
+                     Technical standards are defined in Bellcore Technical Reference TR-
+                     NPL-000054, TR-TSY-000342, TR-TSY-000194, and PUB 62508,
+                     PUB 62411, PUB 62411A.
+
+
+ISSUED: June 19, 2025                                               EFFECTIVE: July 3, 2025
+
+                      Issued by:      Director of Regulatory Affairs
+                                      121 Champion Way
+                                      Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                  GA P.S.C. Tariff No.3
+                                                                                  SECTION 5
+                                                                        First Revised Page 53
+                                                                    Replaces Original Page 53
+
+
+   SECTION 5 - SERVICE DESCRIPTIONS AND TECHNICAL STANDARDS
+
+
+    5.3   Service Descriptions and Technical Specifications (Cont’d)
+
+          5.3.4     DS-3 Service – GRANDFATHERED                                                   (C)
+
+                    DS-3 Service, or Digital Signal Level 3 Service, is a channel for the
+                    transmission of 44.736 Mbps data. The actual bit rate and framing format is
+                    a function of the channel interface selected by the Customer. DS-3
+                    Channels are provided between Customer designated locations and/or
+                    between Customer designated locations and a Company’s hub. DS-3
+                    service is provided with an electrical interface. As an option, this service
+                    may be provided to a Customer with an optical interface at the Customer’s
+                    premises. Services with this option will terminate in Company’s Optical
+                    Line Terminating Equipment (OLTE) located in Company’s hub. The
+                    OLTE located at the Customer’s premises is subject to the mutual
+                    agreement of the parties, and must be compatible with the OLTE located in
+                    Company’s hub. The optical interface option is available only where
+                    facilities permit, and is offered on an Individual Case Basis (ICB)
+
+                    Technical standards are defined in Bellcore Technical Reference TR-
+                    NPL-000054, TR-TSY-000342, TR-TSY-000194, and PUB 62508, PUB
+                    62411, PUB 62411A.
+                                                                                                   (C)
+          5.3.5     DS-3 (X3), (X9), or (X12), (X24) Services – GRANDFATHERED
+
+                    DS-3 services may be ordered in multiples of 3 (X3), 9 (X9), or 12 (X12)
+                    (X24). These services are offered in the same configuration as DS-3
+                    service (i.e. either electrical or optical interface), and with the same
+                    technical specifications. These services will be provided initially on an
+                    ICB.
+
+
+ISSUED: June 19, 2025                                                EFFECTIVE: July 3, 2025
+
+                       Issued by:      Director of Regulatory Affairs
+                                       121 Champion Way
+                                       Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                               GA P.S.C. Tariff No.3
+                                                                               SECTION 5
+                                                                     First Revised Page 54
+                                                                 Replaces Original Page 54
+
+
+   SECTION 5 – SERVICE DESCRIPTIONS AND TECHNICAL STANDARDS
+
+                5.3       Service Descriptions and Technical Specifications (Cont’d)
+           5.3.6 Fractional DS-1 Service (NOC) – GRANDFATHERED
+                                                                                               (C)
+                 Fractional DS-1 service consists of 2 to 24 DS-0 or DDS channels
+                 between two Customer designated locations, utilizing DS-1 level facilities,
+                 and multiplexing arrangements.
+
+
+ISSUED: June 19, 2025                                             EFFECTIVE: July 3, 2025
+
+                      Issued by:      Director of Regulatory Affairs
+                                      121 Champion Way
+                                      Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                  GA P.S.C. Tariff No.3
+                                                                                  SECTION 5
+                                                                        First Revised Page 55
+                                                                    Replaces Original Page 55
+
+
+   SECTION 5 - SERVICE DESCRIPTIONS AND TECHNICAL STANDARDS
+
+
+    5.3    Service Descriptions and Technical Specifications (Cont’d)
+
+           5.3.7   Multiplexing Services – GRANDFATHERED                                         (C)
+
+                   Multiplexing is provided in the following configurations:
+
+
+                   M13 Multiplexing (ICB)
+
+                   An arrangement that converts a 44.736 Mbps channel into 28 DS-1
+                   channels using digital time division multiplexing.
+
+                   DS-1 to DS-0 Multiplexing
+
+                   An arrangement that converts a 1.544 Mbps channel into 24 channels for
+                   use with Voice Grade Facilities or DDS.
+
+
+ISSUED: June 19, 2025                                                 EFFECTIVE: July 3, 2025
+
+                       Issued by:      Director of Regulatory Affairs
+                                       121 Champion Way
+                                       Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                  GA P.S.C. Tariff No.3
+                                                                                  SECTION 5
+                                                                        First Revised Page 56
+                                                                    Replaces Original Page 56
+
+
+   SECTION 5 - SERVICE DESCRIPTIONS AND TECHNICAL STANDARDS
+
+    5.3   Service Descriptions and Technical Specifications (Cont’d)
+          5.3.8     Private Local SONET Ring (PLSR) – GRANDFATHERED                                 (C)
+
+
+                    Private Local SONET Ring (PLSR) service is a local channelized service
+                    providing an optical fiber based self-healing digital channel for two-way
+                    transmission. The architecture of PLSR is designed to increase the
+                    reliability and availability for customer’s private line and access services.
+                    The initial offering of PLSR will provide dedicated private SONET Ring
+                    networking between various customer sites and Company nodes. A
+                    dedicated fiber ring architecture is the preferred transport medium
+                    consisting of optical/electrical elements (OC-n fiber muxes) dedicated to
+                    the Company end-user customer.
+                    Private Local SONET Ring (PLSR) high-bandwidth services provide
+                    customers with the high-quality point-to-point circuits and real-time
+                    restoration necessitated by mission- critical applications.
+                    The Company’s initial PLSR offering consists of the following restorable
+                    service types:
+                                            •   OC-3
+
+                                            •   OC-12
+                                                                                                    (C)
+                                            •   OC-48
+
+          5.3.9     Private Local SONET Ring (PLSR) Concatenated (c) – GRANDFATHERED
+
+                    Private Local SONET Ring (PLSR) Concatenated (c) service allocates
+                    unchannelized service, providing an optical fiber based self-healing
+                    digital two-way transmission. Concatenation is a method of delivering
+                    very large amounts of bandwidth by bonding multiple sub rate channels
+                    within a SONET payload.
+                    Unlike channelized PLSR services which provides "network handoff's"
+                    to demarcations, such as DS1 and DS3 terminations, concatenated
+                    PLSR services provides the total ordered bandwidth within the same
+                    channel delivered. OC-3(c) service delivers approximately 155.52Mbps,
+                    OC-12(c) delivers approximately 622.08Mbps and OC-48(c) is
+                    approximately 2.488Mbps via an optical delivery.
+                    The Company's PLSR(c) offering consists of the following restorable
+                    service types:
+                                      • OC-3(c)
+
+                                           •    OC-12(c)
+
+                                           •    OC-48(c)
+
+                    Note:
+                     • Minimum network SONET availability to provide OC-3(c) must be OC-12
+
+                      • Minimum network SONET availability to provide OC-12(c) must be OC-48
+
+                      • Minimum network SONET availability to provide OC-48(c) must be OC-192
+
+ISSUED: June 19, 2025                                  EFFECTIVE: July 3, 2025
+
+                    Issued by:   Director of Regulatory Affairs
+                                 121 Champion Way
+                                 Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                  GA P.S.C. Tariff No.3
+                                                                                  SECTION 5
+                                                                        First Revised Page 57
+                                                                    Replaces Original Page 57
+
+
+   SECTION 5 - SERVICE DESCRIPTIONS AND TECHNICAL STANDARDS
+
+
+    5.3   Service Descriptions and Technical Specifications (Cont’d)
+
+          5.3.10 Inter City Private Line Service – GRANDFATHERED                                   (C)
+
+                  Inter-City Private Line Service provides large capacity point-to-point private
+                  data facilities to those subscribers whose businesses require the exchange
+                  of high volumes of data. This dedicated service is designed to deliver DS-1.
+                  DS-3, OC-3, and OC-12 services between two customer designated
+                  demarcation points utilizing TelCove’s Dense Wavelength Division
+                  Multiplexing (DWDM) backbone transport network.
+
+                  1.    DS-1 and DS-3 Service
+
+                        DS-1 and DS-3 Service are high capacity point-to-point private line
+                        service designed for the simultaneous full-duplex transmission of
+                        digital signals at nominal speeds of 1.5644 and 44.736 Mbps
+                        respectively.
+
+                  2.    OC-3 Service
+
+                        OC-3 Service is a high capacity point-to-point private line service
+                        designed for the simultaneous full-duplex transmission of digital
+                        signals based on the Synchronous Optical Network (SONET)
+                        standard at a nominal speed of 155 Mbps.
+
+                  3.    OC-12 Service
+
+                        OC-12 Service is a high capacity point-to-point private line service
+                        designed for the simultaneous full-duplex transmission of digital
+                        signals based on the Synchronous Optical Network (SONET)
+                        standard at a nominal speed of 622 Mbps.
+
+
+ISSUED: June 19, 2025                                                EFFECTIVE: July 3, 2025
+
+                       Issued by:      Director of Regulatory Affairs
+                                       121 Champion Way
+                                       Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                     GA P.S.C. Tariff No.3
+                                                                                     SECTION 5
+                                                                           First Revised Page 58
+                                                                       Replaces Original Page 58
+
+
+   SECTION 5 - SERVICE DESCRIPTIONS AND TECHNICAL STANDARDS
+
+
+    5.3    Service Descriptions and Technical Specifications (Cont’d)
+
+                                                                                                       (C)
+           5.3.10   Inter City Private Line Service – GRANDFATHERED (Cont’d)
+
+                    4.     Rates and Charges
+
+                           Monthly recurring charges are mileage based and include local
+                           access charges from TelCove’s point of presence to the
+                           subscriber’s demarcation point.
+
+                    5.     Installation Interval
+
+                           The installation interval for Inter-City Private Line Service will be
+                           determined on an individual case basis (ICB). There will be no
+                           installation charge for any facility with a term equal to or greater than
+                           three years.
+
+
+ISSUED: June 19, 2025                                                   EFFECTIVE: July 3, 2025
+
+                         Issued by:     Director of Regulatory Affairs
+                                        121 Champion Way
+                                        Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                    GA P.S.C. Tariff No.3
+                                                                                     SECTION 6
+                                                                       Second Revised Page 68
+                                                                 Replaces First Revised Page 68
+
+
+                              SECTION 6 - RATES AND CHARGES
+
+
+     6.1    Dedicated Facilities – GRANDFATHERED                                                    (C)
+
+            6.1.1   Charges for Changes to Pending Orders, Service Rearrangements and
+                    Expedite Charges
+
+                    From time to time, customers may request changes to pending orders,
+                    rearrangements to existing service, and order completion to standard
+                    intervals. In these cases, the Customer will be required to reimburse
+                    Company for the increased expenses incurred on an ICB.
+
+            6.1.2   Point-To-Point and Multipoint Services
+
+                    (a)        Voice Grade (VF) Services
+
+
+                    Recurring Charges - Term                                    Non-Recurring
+
+                    Monthly      2 Yr.        3 Yr.      5 Yr.        7 Yr.       First   Add’l
+
+ 2 Wire Voice
+ Grade Per Point     $40.50    $26.10[R]    $26.10[R]   $24.75[R]   $24.75[R]   $328.50   $107.54
+ of Termination       $0.00        $0.00        $0.00       $0.00       $0.00     $0.00     $0.00
+ End Channel
+ Mileage (Add’l.     $24.30      $19.80       $19.80      $17.10      $17.10     $99.00    $99.00
+ ½ M)                 $1.53       $1.13        $1.13       $0.85       $0.85      $0.00     $0.00
+ Fixed
+ Mileage
+ Per Mile
+ Charge
+ 4 Wire Voice
+ Grade Per Point     $58.50    $39.60[R]    $39.60[R]   $35.24[R]   $35.24[R]   $243.00   $112.67
+ of Termination       $0.00        $0.00        $0.00       $0.00       $0.00     $0.00     $0.00
+ End Channel
+ Mileage (Add’l.     $24.30      $19.80       $19.80      $17.10      $17.10     $99.00    $99.00
+ ½ M)                 $1.53       $1.13        $1.13       $0.85       $0.85      $0.00     $0.00
+ Fixed
+ Mileage
+ Per Mile
+ Charge
+
+
+ISSUED: June 19, 2025                                                   EFFECTIVE: July 3, 2025
+
+                          Issued by:       Director of Regulatory Affairs
+                                           121 Champion Way
+                                           Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                      GA P.S.C. Tariff No.3
+                                                                                       SECTION 6
+                                                                         Second Revised Page 69
+                                                                   Replaces First Revised Page 69
+
+
+                                     SECTION 6 - RATES AND CHARGES
+
+    6.2      Dedicated Facilities – GRANDFATHERED (Cont’d)                                                  (C)
+
+             6.2.2      Point-To-Point and Multipoint Services (Cont’d)
+                        (b)      Digital Data Service (DDS)
+
+                                      Recurring Charges – Term                          Non-Recurring
+                                      Monthly    2 Yr.    3 Yr.     5 Yr.      7 Yr.      First   Add’l.
+      2.4 kbps - DDS
+      Per Point of Termination End    $73.13 $50.40[R] $50.40[R] $48.60[R] $48.60[R] $405.00      $270.00
+      Channel Mileage (Add’l. ½        $0.00     $0.00     $0.00     $0.00     $0.00   $0.00        $0.00
+      M)
+      Fixed Mileage Per               $17.10     $14.40   $14.40    $13.50     $13.50   $54.00     $54.00
+      Mile Charge
+                                       $1.62      $1.26    $1.26     $0.86      $0.86    $0.00      $0.00
+
+      4.8 kbps - DDS
+      Per Point of Termination End    $73.13 $50.40[R] $50.40[R] $48.60[R] $48.60[R] $405.00      $270.00
+      Channel Mileage (Add’l. ½        $0.00     $0.00     $0.00     $0.00     $0.00   $0.00        $0.00
+      M)
+      Fixed Mileage Per               $17.10     $14.40   $14.40    $13.50     $13.50   $54.00     $54.00
+      Mile Charge
+                                       $1.62      $1.26    $1.26     $0.86      $0.86    $0.00      $0.00
+
+      9.6 kbps - DDS
+      Per Point of Termination End    $73.13 $50.40[R] $50.40[R] $48.60[R] $48.60[R] $405.00      $270.00
+      Channel Mileage (Add’l. ½        $0.00     $0.00     $0.00     $0.00     $0.00   $0.00        $0.00
+      M)
+      Fixed Mileage Per               $17.10     $14.40   $14.40    $13.50     $13.50   $54.00     $54.00
+      Mile Charge
+                                       $1.62      $1.26    $1.26     $0.86      $0.86    $0.00      $0.00
+
+      19.2 kbps - DDS
+      Per Point of Termination End    $73.13 $50.40[R] $50.40[R] $48.60[R] $48.60[R] $405.00      $270.00
+      Channel Mileage (Add’l. ½        $0.00     $0.00     $0.00     $0.00     $0.00   $0.00        $0.00
+      M)
+      Fixed Mileage Per               $17.10     $14.40   $14.40    $13.50     $13.50   $54.00     $54.00
+      Mile Charge
+                                       $1.62      $1.26    $1.26     $0.86      $0.86    $0.00      $0.00
+
+      56 kbps - DDS
+      Per Point of Termination End $114.75 $76.50[R] $76.50[R] $72.00[R] $72.00[R] $468.00        $315.00
+      Channel Mileage (Add’l. ½      $0.00     $0.00     $0.00     $0.00     $0.00   $0.00          $0.00
+      M)
+      Fixed Mileage Per             $33.75   $21.15    $21.15    $18.45    $18.45 $54.00           $54.00
+      Mile Charge
+                                       $3.38      $2.48    $2.48     $1.71      $1.71    $0.00      $0.00
+
+      64 kbps - DDS
+      Per Point of Termination End $114.75 $76.50[R] $76.50[R] $72.00[R] $72.00[R] $468.00        $315.00
+      Channel Mileage (Add’l. ½      $0.00     $0.00     $0.00     $0.00     $0.00   $0.00          $0.00
+      M)
+      Fixed Mileage Per             $33.75   $21.15    $21.15    $18.45    $18.45 $54.00           $54.00
+      Mile Charge
+                                       $3.38      $2.48    $2.48     $1.71      $1.71    $0.00      $0.00
+
+
+ISSUED: June 19, 2025                                                       EFFECTIVE: July 3, 2025
+
+                           Issued by:          Director of Regulatory Affairs
+                                               121 Champion Way
+                                               Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                    GA P.S.C. Tariff No.3
+                                                                                     SECTION 6
+                                                                       Second Revised Page 70
+                                                                 Replaces First Revised Page 70
+
+
+                               SECTION 6 - RATES AND CHARGES
+
+      6.2       Dedicated Facilities – GRANDFATHERED (Cont’d)                                                 (C)
+            6.2.2   Point-To-Point and Multipoint Services (Cont’d)
+
+                    (c)        DS-1 Services
+
+
+                              Recurring Charges - Term                                 Non-
+                                                                                       Recurring
+                               Monthly      2 Yr.      3 Yr.      5 Yr.       7 Yr.       First      Add’l.
+
+       DS-1
+       Per Point of          $151.20 $111.60[R] $111.60[R] $108.00[R] $108.00[R] $585.00          $247.50
+       Termination
+       End Channel           $0.00       $0.00      $0.00      $0.00       $0.00      $0.00       $0.00
+       Mileage
+        (Add’l. 1/2 M)
+
+       Office Channel        $20.25      $6.75      $6.75      $5.94       $5.09      $153.00     $153.00
+       Interface
+       Customer Channel
+
+        Interface            $25.20      $11.03     $9.90      $9.90       $8.55      $153.00     $153.00
+
+       Fixed Mileage         $67.50      $63.00     $63.00     $58.50      $58.50     $117.00     $117.00
+
+       Per Mile Charge       $14.40      $4.41      $4.41      $3.51       $3.51      $0.00       $0.00
+
+
+ISSUED: June 19, 2025                                                     EFFECTIVE: July 3, 2025
+
+                          Issued by:        Director of Regulatory Affairs
+                                            121 Champion Way
+                                            Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                     GA P.S.C. Tariff No.3
+                                                                                     SECTION 6
+                                                                           First Revised Page 71
+                                                                       Replaces Original Page 71
+
+
+                               SECTION 6 - RATES AND CHARGES
+
+     6.2   Dedicated Facilities – GRANDFATHERED (Cont’d)                                                (C)
+           6.2.2    Point-To-Point and Multipoint Services (Cont’d)
+                    (d)       DS-3 Services
+
+
+                              Recurring Charges – Term                             Non-Recurring
+
+                              Monthly   2 Yr.      3 Yr.     5 Yr.       7 Yr.     First   Add’l.
+  DS-3
+  System Termination         $1,656.00 $1,109.25 $1,109.25   $994.50     $879.75 $270.00      $270.00
+  End Channel Mileage         $198.00 $118.58 $118.58        $103.28      $87.98   $0.00        $0.00
+   (Add’l. 1/2 M)
+  Office Channel Interface      $97.20    $59.40    $59.40    $59.40      $59.40 $162.00      $162.00
+  Customer Channel Interface $97.20       $59.40    $59.40    $59.40      $59.40 $211.50      $211.50
+  Fixed Mileage (0-8 Miles) $1,143.00 $703.80 $703.80        $550.80     $436.05 $171.00      $171.00
+  Fixed Mileage (9-25 Miles) $1,305.00 $860.63 $860.63       $707.63     $592.88 $171.00      $171.00
+  Fixed Mileage (26+ Miles) $1,530.00 $1,002.15 $1,002.15    $849.15     $696.15 $171.00      $171.00
+  Mile Charge (0-8 Miles)       $85.50    $42.08    $42.08    $34.43      $26.78   $0.00        $0.00
+  MIle Charge (9-25 Miles)      $85.50    $42.08    $42.08    $34.43      $26.78   $0.00        $0.00
+  Mile Charge (26+ Miles)       $85.50    $42.08    $42.08    $34.43      $26.78   $0.00        $0.00
+  DS-3 (X3)
+  System Termination         $3,375.00 $2,348.55 $2,348.55 $2,119.05 $1,889.55 $270.00        $270.00
+  End Channel Mileage         $198.00 $118.58 $118.58 $103.28           $87.98   $0.00          $0.00
+   (Add’l. 1/2 M)
+  Office Channel Interface      $97.20    $59.40    $59.40    $59.40    $59.40 $162.00        $162.00
+  Customer Channel Interface $97.20       $59.40    $59.40    $59.40    $59.40 $211.50        $211.50
+  Fixed Mileage (0-8 Miles) $1,143.00 $703.80 $703.80 $550.80 $436.05 $171.00                 $171.00
+  Fixed Mileage (9-25 MIles) $1,305.00 $860.63 $860.63 $707.63 $592.88 $171.00                $171.00
+  Fixed Mileage (26+ Miles) $1,530.00 $1,002.15 $1,002.15 $849.15 $696.15 $171.00             $171.00
+  Mile Charge (0-8 Miles)       $85.50    $42.08    $42.08    $34.43    $26.78   $0.00          $0.00
+  MIle Charge (9-25 Miles)      $85.50    $42.08    $42.08    $34.43    $26.78   $0.00          $0.00
+  MIle Charge (26+ Miles)       $85.50    $42.08    $42.08    $34.43    $26.78   $0.00          $0.00
+  DS-3 (X12)
+  System Termination         $5,040.00 $3,855.60 $3,855.60 $3,511.35 $3,167.10 $270.00        $270.00
+  End Channel Mileage         $198.00 $118.58 $118.58 $103.28           $87.98   $0.00          $0.00
+   (Add’l. 1/2 M)
+  Office Channel Interface      $97.20    $59.40    $59.40    $59.40    $59.40 $162.00        $162.00
+  Customer Channel Interface $97.20       $59.40    $59.40    $59.40    $59.40 $211.50        $211.50
+  Per 28 DS-1 Channel Sys.    $495.00 $414.00 $391.50 $382.50 $382.50 $261.00                 $261.00
+  Fixed Mileage (0-8 Miles) $1,143.00 $703.80 $703.80 $550.80 $436.05 $171.00                 $171.00
+  Fixed Mileage (9-25 MIles) $1,305.00 $860.63 $860.63 $707.63 $592.88 $171.00                $171.00
+  Fixed Mileage (26+ Miles) $1,530.00 $1,002.15 $1,002.15 $849.15 $696.15 $171.00             $171.00
+  Mile Charge (0-8 Miles)       $85.50    $42.08    $42.08    $34.43    $26.78   $0.00          $0.00
+  MIle Charge (9-25 Miles)      $85.50    $42.08    $42.08    $34.43    $26.78   $0.00          $0.00
+  MIle Charge (26+ Miles)       $85.50    $42.08    $42.08    $34.43    $26.78   $0.00          $0.00
+
+
+ISSUED: June 19, 2025                                                  EFFECTIVE: July 3, 2025
+
+                         Issued by:     Director of Regulatory Affairs
+                                        121 Champion Way
+                                        Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                  GA P.S.C. Tariff No.3
+                                                                                  SECTION 6
+                                                                        First Revised Page 72
+                                                                    Replaces Original Page 72
+
+
+                              SECTION 6 - RATES AND CHARGES
+
+                                                                                                        (C)
+      6.2    Dedicated Facilities – GRANDFATHERED (Cont’d)
+
+             6.2.2    Point-To-Point and Multipoint Services (Cont’d)
+
+                      (d)            DS-3 Services (Cont’d)
+
+                              Recurring Charges - Term                              Non-Recurring
+
+                               Monthly     2 Yr.     3 Yr.      5 Yr.       7 Yr.     First    Add’l.
+
+   DS-3 (X24)
+   System Termination         $9,000.00 $6,647.85 $6,647.85 $6,035.85 $5,423.85     $270.00   $270.00
+   End Channel Mileage         $198.00 $118.58 $118.58 $103.28           $87.98       $0.00     $0.00
+    (Add’l. 1/2 M)
+   Office Channel Interface      $97.20    $59.40    $59.40    $59.40    $59.40     $162.00   $162.00
+   Customer Channel Interface $97.20       $59.40    $59.40    $59.40    $59.40     $211.50   $211.50
+   Per 28 DS-1 Channel Sys.    $495.00 $414.00 $391.50 $382.50 $382.50                $0.00     $0.00
+   Fixed Mileage (0-8 Miles) $1,143.00 $703.80 $703.80 $550.80 $436.05              $171.00   $171.00
+   Fixed Mileage (9-25 MIles) $1,305.00 $860.63 $860.63 $707.63 $592.88             $171.00   $171.00
+   Fixed Mileage (26+ Miles) $1,530.00 $1,002.15 $1,002.15 $849.15 $696.15          $171.00   $171.00
+   Mile Charge (0-8 Miles)       $85.50    $42.08    $42.08    $34.43    $26.78       $0.00     $0.00
+   MIle Charge (9-25 Miles)      $85.50    $42.08    $42.08    $34.43    $26.78       $0.00     $0.00
+   MIle Charge (26+ Miles)       $85.50    $42.08    $42.08    $34.43    $26.78       $0.00     $0.00
+
+
+ISSUED: June 19, 2025                                                   EFFECTIVE: July 3, 2025
+
+                        Issued by:       Director of Regulatory Affairs
+                                         121 Champion Way
+                                         Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                            GA P.S.C. Tariff No.3
+                                                                                            SECTION 6
+                                                                                  First Revised Page 73
+                                                                              Replaces Original Page 73
+
+
+                                 SECTION 6 - RATES AND CHARGES
+
+                                                                                                                     (C)
+    6.2    Dedicated Facilities – GRANDFATHERED (Cont’d)
+
+           6.2.3     Optional Features and Functions
+
+
+                            Recurring Charges - Term                                       Non-Recurring
+
+          Multiplexing       Monthly       2 Yr.        3 Yr.       5 Yr.        7 Yr.       First         Add’l.
+
+          DS3-DS1            $649.17      $583.52     $583.52      $519.34      $519.34       $130.91      $526.32
+          Multiplexing       $166.50      $153.90     $153.90      $150.30      $150.30       $121.50      $121.50
+          DS1-DS0             $20.25        $6.75       $6.75        $5.94        $5.09       $153.00      $153.00
+          Multiplexing
+          Office               $25.20       $11.03        $9.90       $9.90        $8.55      $153.00      $153.00
+          Channel
+          Interface
+            DS-1
+          Customer
+            Channel
+            Interface
+            DS-1
+
+
+                                                                                                                     (C)
+           6.2.4     Private Local SONET Ring (PLSR) Service – GRANDFATHERED
+
+
+                             Recurring Charges – Term                                      Non-Recurring
+
+                            Monthly       2 Yr.        3 Yr.        5 Yr.        7 Yr.        First       Add’l.
+          OC-3
+          SONET Ring           NOC          $0.00        $0.00        $0.00       $0.00        $0.00        $0.00
+          SONET Node           NOC      $1,852.20    $1,334.70    $1,075.50   $1,075.50    $5,294.70    $5,294.70
+          Fixed Mileage        NOC          $0.00        $0.00        $0.00       $0.00        $0.00        $0.00
+          (0-8 Mi.)
+          Fixed Mileage        NOC         $0.00        $0.00        $0.00        $0.00        $0.00        $0.00
+          (9-25 Mi.)
+          Fixed Mileage        NOC         $0.00        $0.00        $0.00        $0.00        $0.00        $0.00
+          (26+Mi.)
+          Mile Charge (0-      NOC       $463.50      $317.70      $212.40      $144.00        $0.00        $0.00
+          8 Mi.)
+          Mile Charge (9-      NOC       $463.50      $317.70      $212.40      $144.00        $0.00        $0.00
+          25 Mi.)
+          Mile Charge          NOC       $463.50      $317.70      $212.40      $144.00        $0.00        $0.00
+          (26+ Mi.)
+
+
+ISSUED: June 19, 2025                                                         EFFECTIVE: July 3, 2025
+
+                            Issued by:       Director of Regulatory Affairs
+                                             121 Champion Way
+                                             Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                    GA P.S.C. Tariff No.3
+                                                                                    SECTION 6
+                                                                          First Revised Page 74
+                                                                      Replaces Original Page 74
+
+
+                                   SECTION 6 - RATES AND CHARGES
+
+    6.2    Dedicated Facilities – GRANDFATHERED (Cont’d)                                                    (C)
+
+
+           6.2.4    Private Local SONET Ring (PLSR) Service (Cont’d)
+
+                                 Recurring Charges – Term                       Non-Recurring
+
+                                Monthly    2 Yr.    3 Yr.     5 Yr.     7 Yr.      First    Add’l.
+     OC-12
+     SONET Ring                   NOC     $0.00     $0.00     $0.00     $0.00       $0.00           $0.00
+     SONET Node                   NOC $2,727.00 $1,940.40 $1,548.00 $1,548.00   $7,941.60       $7,941.60
+     Fixed Mileage (0-8 Mi.)      NOC     $0.00     $0.00     $0.00     $0.00       $0.00           $0.00
+     Fixed Mileage (9-25 Mi.)     NOC     $0.00     $0.00     $0.00     $0.00       $0.00           $0.00
+     Fixed Mileage (26+Mi.)       NOC     $0.00     $0.00     $0.00     $0.00       $0.00           $0.00
+     Mile Charge (0-8 Mi.)        NOC $675.00 $530.10 $423.90 $292.50               $0.00           $0.00
+     Mile Charge (9-25 Mi.)       NOC $675.00 $530.10 $423.90 $292.50               $0.00           $0.00
+     Mile Charge (26+ Mi.)        NOC $675.00 $530.10 $423.90 $292.50               $0.00           $0.00
+     OC-48
+     SONET Ring                   NOC     $0.00     $0.00     $0.00     $0.00      $0.00         $0.00
+     SONET Node                   NOC $6,122.70 $4,374.00 $3,494.70 $3,494.70 $10,350.00    $10,350.00
+     Fixed Mileage (0-8 Mi.)      NOC     $0.00     $0.00     $0.00     $0.00      $0.00         $0.00
+     Fixed Mileage (9-25 Mi.)     NOC     $0.00     $0.00     $0.00     $0.00      $0.00         $0.00
+     Fixed Mileage (26+Mi.)       NOC     $0.00     $0.00     $0.00     $0.00      $0.00         $0.00
+     Mile Charge (0-8 Mi.)        NOC $1,107.00 $741.60 $592.20 $400.50            $0.00         $0.00
+     Mile Charge (9-25 Mi.)       NOC $1,107.00 $741.60 $592.20 $400.50            $0.00         $0.00
+     Mile Charge (26+ Mi.)        NOC $1,107.00 $741.60 $592.20 $400.50            $0.00         $0.00
+
+     Service Channels
+     OC-3                         NOC $2,556.00 $1,715.40 $1,144.80 $775.80         $0.00          $0.00
+     OC-12                        NOC $5,416.20 $3,627.00 $2,430.00 $1,800.00       $0.00          $0.00
+     STS-1                        NOC $477.00 $318.60 $255.60 $171.00               $0.00          $0.00
+     STS-3                        NOC $2,556.00 $1,715.40 $1,144.80 $775.80         $0.00          $0.00
+     DS-1                         NOC    $79.20    $54.00    $43.20    $27.00       $0.00          $0.00
+     DS-3                         NOC $477.00 $318.60 $255.60 $171.00               $0.00          $0.00
+
+
+ISSUED: June 19, 2025                                                 EFFECTIVE: July 3, 2025
+
+                         Issued by:        Director of Regulatory Affairs
+                                           121 Champion Way
+                                           Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                                     GA P.S.C. Tariff No.3
+                                                                                                     SECTION 6
+                                                                                           First Revised Page 75
+                                                                                       Replaces Original Page 75
+
+
+                                     SECTION 6 - RATES AND CHARGES
+                                                                                                                              (C)
+   6.2      Dedicated Facilities – GRANDFATHERED (Cont’d)
+
+                                  6.2.4       Private Local SONET Ring (PLSR) Service (Cont’d)
+
+
+                                   Recurring Charges – Term                                          Non-Recurring
+
+                                    Monthly         2 Yr.        3 Yr.        5 Yr.         7 Yr.       First        Add’l.
+     OC-3
+     System Termination            $3,506.82     $2,349.00    $2,349.00    $2,106.00     $1,863.00    $571.76     $571.76
+     End Channel Mileage             $419.29       $251.10      $251.10      $218.70       $186.30      $0.00       $0.00
+     Office Channel Interface        $205.84       $125.79      $125.79      $125.79       $125.79    $343.06     $343.06
+     Customer Channel Interface      $205.84       $125.79      $125.79      $125.79       $125.79    $447.88     $447.88
+     Fixed Mileage (0-8 Mi.)       $2,420.47     $1,490.40    $1,490.40    $1,166.40       $923.40    $362.12     $362.12
+     Fixed Mileage (9-25 Mi.)      $2,763.53     $1,822.50    $1,822.50    $1,498.50     $1,255.50    $362.12     $362.12
+     Fixed Mileage (26+Mi.)        $3,240.00     $2,122.20    $2,122.20    $1,798.20     $1,474.20    $362.12     $362.12
+     Mile Charge (0-8 Mi.)           $181.06        $89.10       $89.10       $72.90        $56.70      $0.00       $0.00
+     Mile Charge (9-25 Mi.)          $181.06        $89.10       $89.10       $72.90        $56.70      $0.00       $0.00
+     Mile Charge (26+ Mi.)           $181.06        $89.10       $89.10       $72.90        $56.70      $0.00       $0.00
+     OC-12
+     System Termination         $14,027.29       $9,396.00    $9,396.00    $8,424.00     $7,452.00   $2,287.06   $2,287.06
+     End Channel Mileage         $1,677.18       $1,004.40    $1,004.40      $874.80       $745.20       $0.00       $0.00
+     Office Channel Interface      $823.34         $503.15      $503.15      $503.15       $503.15   $1,372.24   $1,372.24
+     Customer Channel Interface    $823.34         $503.15      $503.15      $503.15       $503.15   $1,791.53   $1,791.53
+     Fixed Mileage (0-8 Mi.)     $9,681.88       $5,961.60    $5,961.60    $4,665.60     $3,693.60   $1,448.47   $1,448.47
+     Fixed Mileage (9-25 Mi.)   $11,054.12       $7,290.00    $7,290.00    $5,994.00     $5,022.00   $1,448.47   $1,448.47
+     Fixed Mileage (26+Mi.)     $12,960.00       $8,488.80    $8,488.80    $7,192.80     $5,896.80   $1,448.47   $1,448.47
+     Mile Charge (0-8 Mi.)         $724.24         $356.40      $356.40      $291.60       $226.80       $0.00       $0.00
+     Mile Charge (9-25 Mi.)        $724.24         $356.40      $356.40      $291.60       $226.80       $0.00       $0.00
+     Mile Charge (26+ Mi.)         $724.24         $356.40      $356.40      $291.60       $226.80       $0.00       $0.00
+     OC-48
+     System Termination        $56,109.18       $37,584.00   $37,584.00   $33,696.00    $29,808.00   $9,148.24   $9,148.24
+     End Channel Mileage        $6,708.71        $4,017.60    $4,017.60    $3,499.20     $2,980.80       $0.00       $0.00
+     Office Channel Interface   $3,293.36        $2,012.61    $2,012.61    $2,012.61     $2,012.61   $5,488.94   $5,488.94
+     Customer Channel Interface $3,293.36        $2,012.61    $2,012.61    $2,012.61     $2,012.61   $7,166.12   $7,166.12
+     Fixed Mileage (0-8 Mi.)   $38,727.53       $23,846.40   $23,846.40   $18,662.40    $14,774.40   $5,793.88   $5,793.88
+     Fixed Mileage (9-25 Mi.)  $44,216.47       $29,160.00   $29,160.00   $23,976.00    $20,088.00   $5,793.88   $5,793.88
+     Fixed Mileage (26+Mi.)    $51,840.00       $33,955.20   $33,955.20   $28,771.20    $23,587.20   $5,793.88   $5,793.88
+     Mile Charge (0-8 Mi.)      $2,896.94        $1,425.60    $1,425.60    $1,166.40       $907.20       $0.00       $0.00
+     Mile Charge (9-25 Mi.)     $2,896.94        $1,425.60    $1,425.60    $1,166.40       $907.20       $0.00       $0.00
+     Mile Charge (26+ Mi.)      $2,896.94        $1,425.60    $1,425.60    $1,166.40       $907.20       $0.00       $0.00
+
+
+ISSUED: June 19, 2025                                                                  EFFECTIVE: July 3, 2025
+
+                           Issued by:             Director of Regulatory Affairs
+                                                  121 Champion Way
+                                                  Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                                GA P.S.C. Tariff No.3
+                                                                                                SECTION 6
+                                                                                      First Revised Page 76
+                                                                                  Replaces Original Page 76
+
+
+                                  SECTION 6 - RATES AND CHARGES
+                                                                                                                        (C)
+   6.2        Dedicated Facilities – GRANDFATHERED (Cont’d)
+
+              6.2.4   Private Local SONET Ring (PLSR) Service Concatenated
+
+                                Recurring Charges – Term                                        Non-Recurring
+
+                                 Monthly        2 Yr.        3 Yr.       5 Yr.        7 Yr.         First    Add’l.
+     OC-3C
+     System Termination        $3,506.82     $2,349.00    $2,349.00   $2,106.00    $1,863.00    $571.76      $571.76
+     End Channel Mileage         $419.29       $251.10      $251.10     $218.70      $186.30      $0.00        $0.00
+     Office Channel Interface    $205.84       $125.79      $125.79     $125.79      $125.79    $343.06      $343.06
+     Customer Channel Interface $205.84        $125.79      $125.79     $125.79      $125.79    $447.88      $447.88
+     Fixed Mileage (0-8 Mi.)   $2,420.47     $1,490.40    $1,490.40   $1,166.40      $923.40    $362.12      $362.12
+     Fixed Mileage (9-25 Mi.)  $2,763.53     $1,822.50    $1,822.50   $1,498.50    $1,255.50    $362.12      $362.12
+     Fixed Mileage (26+Mi.)    $3,240.00     $2,122.20    $2,122.20   $1,798.20    $1,474.20    $362.12      $362.12
+     Mile Charge (0-8 Mi.)       $181.06        $89.10       $89.10      $72.90       $56.70      $0.00        $0.00
+     Mile Charge (9-25 Mi.)      $181.06        $89.10       $89.10      $72.90       $56.70      $0.00        $0.00
+     Mile Charge (26+ Mi.)       $181.06        $89.10       $89.10      $72.90       $56.70      $0.00        $0.00
+     OC-12C
+     System Termination        $14,027.29    $9,396.00    $9,396.00   $8,424.00    $7,452.00   $2,287.06    $2,287.06
+     End Channel Mileage        $1,677.18    $1,004.40    $1,004.40     $874.80      $745.20       $0.00        $0.00
+     Office Channel Interface     $823.34      $503.15      $503.15     $503.15      $503.15   $1,372.24    $1,372.24
+     Customer Channel Interface $823.34        $503.15      $503.15     $503.15      $503.15   $1,791.53    $1,791.53
+     Fixed Mileage (0-8 Mi.)    $9,681.88    $5,961.60    $5,961.60   $4,665.60    $3,693.60   $1,448.47    $1,448.47
+     Fixed Mileage (9-25 Mi.)  $11,054.12    $7,290.00    $7,290.00   $5,994.00    $5,022.00   $1,448.47    $1,448.47
+     Fixed Mileage (26+Mi.)    $12,960.00    $8,488.80    $8,488.80   $7,192.80    $5,896.80   $1,448.47    $1,448.47
+     Mile Charge (0-8 Mi.)        $724.24      $356.40      $356.40     $291.60      $226.80       $0.00        $0.00
+     Mile Charge (9-25 Mi.)       $724.24      $356.40      $356.40     $291.60      $226.80       $0.00        $0.00
+     Mile Charge (26+ Mi.)        $724.24      $356.40      $356.40     $291.60      $226.80       $0.00        $0.00
+     OC-48C
+     System Termination        $56,109.18   $37,584.00   $37,584.00 $33,696.00 $29,808.00      $9,148.24    $9,148.24
+     End Channel Mileage        $6,708.71    $4,017.60    $4,017.60 $3,499.20 $2,980.80            $0.00        $0.00
+     Office Channel Interface   $3,293.36    $2,012.61    $2,012.61 $2,012.61 $2,012.61        $5,488.94    $5,488.94
+     Customer Channel Interface $3,293.36    $2,012.61    $2,012.61 $2,012.61 $2,012.61        $7,166.12    $7,166.12
+     Fixed Mileage (0-8 Mi.)   $38,727.53   $23,846.40   $23,846.40 $18,662.40 $14,774.40      $5,793.88    $5,793.88
+     Fixed Mileage (9-25 Mi.)  $44,216.47   $29,160.00   $29,160.00 $23,976.00 $20,088.00      $5,793.88    $5,793.88
+     Fixed Mileage (26+Mi.)    $51,840.00   $33,955.20   $33,955.20 $28,771.20 $23,587.20      $5,793.88    $5,793.88
+     Mile Charge (0-8 Mi.)      $2,896.94    $1,425.60    $1,425.60 $1,166.40     $907.20          $0.00        $0.00
+     Mile Charge (9-25 Mi.)     $2,896.94    $1,425.60    $1,425.60 $1,166.40     $907.20          $0.00        $0.00
+     Mile Charge (26+ Mi.)      $2,896.94    $1,425.60    $1,425.60 $1,166.40     $907.20          $0.00        $0.00
+
+
+ISSUED: June 19, 2025                                                             EFFECTIVE: July 3, 2025
+
+                           Issued by:         Director of Regulatory Affairs
+                                              121 Champion Way
+                                              Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                             GA P.S.C. Tariff No.3
+                                                                             SECTION 6
+                                                                   First Revised Page 77
+                                                               Replaces Original Page 77
+
+
+                              SECTION 6 - RATES AND CHARGES
+
+                                                                                               (C)
+   6.2   Dedicated Facilities – GRANDFATHERED (Cont’d)
+
+         6.2.5   Inter-City Private Line (ICPL) Service
+
+
+          Monthly Recurring Charges
+          Mileage between 1-199         200-499    500-999    1,000-     1,501+
+          networked cities                                    1,500
+          DS-1               $975.00    $1,300.00 $1,800.00 $2,200.00 $2,500.00
+          DS-3               $5,250.00 $7,000.00 $9,660.00 $11,700.00 $13,100.00
+          OC-3               $12,000.00 $16,000.00 $22,000.00 $26,900.00 $30,000.00
+          OC-12              $33,000.00 $44,000.00 $60,700.00 $74,000.00 $81,000.00
+
+          Non Recurring (Installation) Charges
+          Mileage between          1-199     200-499 500-999 1,000-                1,501+
+          networked cities                                       1,500
+          DS-1                     $98.00    $130.00 $180.00 $220.00               $250.00
+          DS-3                     $525.00 $700.00 $966.00 $1,170.00               $1,310.00
+          OC-3                     $1,200.00 $1,600.00 $2,200.00 $2,690.00         $3,000.00
+          OC-12                    $3,300.00 $4,400.00 $6,070.00 $7,400.00         $8,100.00
+
+
+ISSUED: June 19, 2025                                          EFFECTIVE: July 3, 2025
+
+                       Issued by:        Director of Regulatory Affairs
+                                         121 Champion Way
+                                         Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                             GA P.S.C. Tariff No.3
+                                                                             SECTION 6
+                                                                   First Revised Page 78
+                                                               Replaces Original Page 78
+
+
+                              SECTION 6 - RATES AND CHARGES
+
+   6.2   Dedicated Facilities – GRANDFATHERED (Cont’d)                                      (C)
+
+         6.2.6 Reserved for Future Use
+
+
+ISSUED: June 19, 2025                                          EFFECTIVE: July 3, 2025
+2004
+
+                        Issued by:       Director of Regulatory Affairs
+                                         121 Champion Way
+                                         Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                        GA P.S.C. Tariff No.3
+                                                                         SECTION 6
+                                                           Second Revised Page 79
+                                                     Replaces First Revised Page 79
+
+
+                          SECTION 6 - RATES AND CHARGES
+
+    6.2   Dedicated Facilities – GRANDFATHERED (Cont’d)                                (C)
+
+          6.2.6     Reserved for Future Use
+
+
+ISSUED: June 19, 2025                                      EFFECTIVE: July 3, 2025
+
+                    Issued by:     Director of Regulatory Affairs
+                                   121 Champion Way
+                                   Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                    GA P.S.C. Tariff No.3
+                                                                                     SECTION 6
+                                                                       Second Revised Page 80
+                                                                 Replaces First Revised Page 80
+
+
+                                  SECTION 6 - RATES AND CHARGES
+
+
+    6.3       Inter-Office Link – GRANDFATHERED                                                            (C)
+
+              6.3.1    Point-To-Point and Multipoint Services (Cont’d)
+
+                       (a)      DS-1 Services
+
+
+                             Recurring Charges - Term                                  Non-Recurring
+
+                              Monthly     2 Yr.      3 Yr.       5 Yr.      7 Yr.        First    Add’l.
+          DS-1
+          Per Point of        $168.00 $124.00[R]    $124.00[R] $120.00[R] $120.00[R]   $650.00   $275.00
+          Termination
+          End Channel           $0.00       $0.00       $0.00      $0.00       $0.00     $0.00     $0.00
+          Mileage
+            (Add’l. 1/2 M)
+          Office Channel       $22.50       $7.50       $7.50      $6.60       $5.65   $170.00   $170.00
+          Interface
+          Customer
+          Channel
+            Interface          $28.00      $12.25      $11.00     $11.00       $9.50   $170.00   $170.00
+          Fixed Mileage        $75.00      $70.00      $70.00     $65.00      $65.00   $130.00   $130.00
+          Per Mile Charge      $16.00       $4.90       $4.90      $3.90       $3.90     $0.00     $0.00
+
+
+ISSUED: June 19, 2025                                                    EFFECTIVE: July 3, 2025
+
+                             Issued by:      Director of Regulatory Affairs
+                                             121 Champion Way
+                                             Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                                          GA P.S.C. Tariff No.3
+                                                                                                          SECTION 6
+                                                                                                First Revised Page 81
+                                                                                            Replaces Original Page 81
+                                                 SECTION 6 - RATES AND CHARGES
+    6.3          Inter-Office Link – GRANDFATHERED (Cont’d)                                                                                       (C)
+
+                 6.3.1      Point-To-Point and Multipoint Services (Cont’d)
+                            (b)       DS-3 Services
+
+                            Recurring Charges - Term                                                         Non-Recurring
+
+                            Monthly      2 Yr.            3 Yr.            5 Yr.            7 Yr.            First             Add’l.
+
+  DS-3
+  System Termination        $1,840.00      $1,232.50       $1,232.50         $1,105.00          $977.50              $300.00            $300.00
+  End Channel Mileage        $220.00        $131.75         $131.75           $114.75            $97.75                $0.00              $0.00
+    (Add’l. 1/2 M)
+  Office Channel              $108.00            $66.00           $66.00           $66.00           $66.00           $180.00            $180.00
+  Interface
+  Customer Channel            $108.00            $66.00           $66.00           $66.00           $66.00           $235.00            $235.00
+  Interface
+  Fixed Mileage (0-8        $1,270.00        $782.00         $782.00           $612.00          $484.50              $190.00            $190.00
+  Miles)
+  Fixed Mileage (9-25       $1,450.00        $956.25         $956.25           $786.25          $658.75              $190.00            $190.00
+  MIles)
+  Fixed Mileage (26+        $1,700.00      $1,113.50       $1,113.50           $943.50          $773.50              $190.00            $190.00
+  Miles)
+  Mile Charge (0-8 Miles)      $95.00            $46.75           $46.75           $38.25           $29.75             $0.00              $0.00
+  MIle Charge (9-25            $95.00            $46.75           $46.75           $38.25           $29.75             $0.00              $0.00
+  Miles)
+  Mile Charge (26+ Miles)      $95.00            $46.75           $46.75           $38.25           $29.75             $0.00              $0.00
+
+  DS-3 (X3)
+  System Termination        $3,750.00      $2,609.50       $2,609.50         $2,354.50        $2,099.50              $300.00            $300.00
+  End Channel Mileage        $220.00        $131.75         $131.75           $114.75            $97.75                $0.00              $0.00
+    (Add’l. 1/2 M)
+  Office Channel              $108.00            $66.00           $66.00           $66.00           $66.00           $180.00            $180.00
+  Interface
+  Customer Channel            $108.00            $66.00           $66.00           $66.00           $66.00           $235.00            $235.00
+  Interface
+  Fixed Mileage (0-8        $1,270.00        $782.00         $782.00           $612.00          $484.50              $190.00            $190.00
+  Miles)
+  Fixed Mileage (9-25       $1,450.00        $956.25         $956.25           $786.25          $658.75              $190.00            $190.00
+  MIles)
+  Fixed Mileage (26+        $1,700.00      $1,113.50       $1,113.50           $943.50          $773.50              $190.00            $190.00
+  Miles)
+  Mile Charge (0-8 Miles)      $95.00            $46.75           $46.75           $38.25           $29.75             $0.00              $0.00
+  MIle Charge (9-25            $95.00            $46.75           $46.75           $38.25           $29.75             $0.00              $0.00
+  Miles)
+  MIle Charge (26+             $95.00            $46.75           $46.75           $38.25           $29.75             $0.00              $0.00
+  Miles)
+
+  DS-3 (X12)
+  System Termination        $5,600.00      $4,284.00       $4,284.00         $3,901.50        $3,519.00              $300.00            $300.00
+  End Channel Mileage        $220.00        $131.75         $131.75           $114.75            $97.75                $0.00              $0.00
+    (Add’l. 1/2 M)
+  Office Channel              $108.00            $66.00           $66.00           $66.00           $66.00           $180.00            $180.00
+  Interface
+  Customer Channel            $108.00            $66.00           $66.00           $66.00           $66.00           $235.00            $235.00
+  Interface
+  Per 28 DS-1 Channel         $550.00        $460.00         $435.00           $425.00          $425.00              $290.00            $290.00
+  Sys.
+  Fixed Mileage (0-8        $1,270.00        $782.00         $782.00           $612.00          $484.50              $190.00            $190.00
+  Miles)
+  Fixed Mileage (9-25       $1,450.00        $956.25         $956.25           $786.25          $658.75              $190.00            $190.00
+  MIles)
+  Fixed Mileage (26+        $1,700.00      $1,113.50       $1,113.50           $943.50          $773.50              $190.00            $190.00
+  Miles)
+  Mile Charge (0-8 Miles)      $95.00            $46.75           $46.75           $38.25           $29.75             $0.00              $0.00
+  MIle Charge (9-25            $95.00            $46.75           $46.75           $38.25           $29.75             $0.00              $0.00
+  Miles)
+  MIle Charge (26+             $95.00            $46.75           $46.75           $38.25           $29.75             $0.00              $0.00
+  Miles)
+
+ISSUED: June 19, 2025                                  EFFECTIVE: July 3, 2025
+
+                    Issued by:   Director of Regulatory Affairs
+                                 121 Champion Way
+                                 Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                      GA P.S.C. Tariff No.3
+                                                                                      SECTION 6
+                                                                            First Revised Page 82
+                                                                        Replaces Original Page 82
+
+
+                                  SECTION 6 - RATES AND CHARGES
+
+
+    6.3     Inter-Office Link – GRANDFATHERED (Cont’d)                                                          (C)
+
+            6.3.1    Point-To-Point and Multipoint Services (Cont’d)
+
+                     (b)      DS-3 Services (Cont’d)
+
+                           Recurring Charges - Term                                         Non-Recurring
+
+                             Monthly        2 Yr.      3 Yr.        5 Yr.        7 Yr.       First     Add’l.
+
+
+    DS-3 (X24)
+    System Termination      $10,000.00    $7,386.50   $7,386.50   $6,706.50     $6,026.50   $300.00   $300.00
+    End Channel Mileage        $220.00      $131.75    $131.75      $114.75        $97.75     $0.00     $0.00
+      (Add’l. 1/2 M)
+    Office Channel            $108.00        $66.00     $66.00      $66.00        $66.00    $180.00   $180.00
+    Interface
+    Customer Channel          $108.00        $66.00     $66.00      $66.00        $66.00    $235.00   $235.00
+    Interface
+    Per 28 DS-1 Channel       $550.00       $460.00    $435.00     $425.00       $425.00      $0.00     $0.00
+    Sys.
+    Fixed Mileage (0-8       $1,270.00      $782.00    $782.00     $612.00       $484.50    $190.00   $190.00
+    Miles)
+    Fixed Mileage (9-25      $1,450.00      $956.25    $956.25     $786.25       $658.75    $190.00   $190.00
+    MIles)
+    Fixed Mileage (26+       $1,700.00    $1,113.50   $1,113.50    $943.50       $773.50    $190.00   $190.00
+    Miles)
+    Mile Charge (0-8           $95.00        $46.75     $46.75      $38.25        $29.75      $0.00     $0.00
+    Miles)
+    MIle Charge (9-25          $95.00        $46.75     $46.75      $38.25        $29.75      $0.00     $0.00
+    Miles)
+    MIle Charge (26+           $95.00        $46.75     $46.75      $38.25        $29.75      $0.00     $0.00
+    Miles)
+
+
+ISSUED: June 19, 2025                                                       EFFECTIVE: July 3, 2025
+
+                           Issued by:       Director of Regulatory Affairs
+                                            121 Champion Way
+                                            Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                             GA P.S.C. Tariff No.3
+                                                                                             SECTION 6
+                                                                                   First Revised Page 83
+                                                                               Replaces Original Page 83
+
+
+                                  SECTION 6 - RATES AND CHARGES
+
+                                                                                                                      (C)
+    6.3      Inter-Office Link – GRANDFATHERED (Cont’d)
+
+             6.3.2       Optional Features and Functions
+
+
+                             Recurring Charges - Term                                        Non-Recurring
+
+          Multiplexing        Monthly       2 Yr.         3 Yr.       5 Yr.        7 Yr.        First       Add’l.
+
+          DS3-DS1             $721.30     $648.36       $648.36      $577.04      $577.04       $145.45     $584.80
+          Multiplexing        $185.00     $171.00       $171.00      $167.00      $167.00       $135.00     $135.00
+          DS1-DS0              $22.50       $7.50         $7.50        $6.60        $5.65       $170.00     $170.00
+          Multiplexing
+          Office                $28.00       $12.25       $11.00       $11.00        $9.50      $170.00     $170.00
+          Channel
+          Interface
+            DS-1
+          Customer
+            Channel
+            Interface
+            DS-1
+
+
+             6.3.3       Private Local SONET Ring (PLSR) Service
+
+
+                             Recurring Charges – Term                                        Non-Recurring
+
+                            Monthly       2 Yr.         3 Yr.        5 Yr.        7 Yr.         First       Add’l.
+          OC-3
+          SONET Ring           NOC          $0.00         $0.00        $0.00        $0.00        $0.00        $0.00
+          SONET Node           NOC      $2,058.00     $1,483.00    $1,195.00    $1,195.00    $5,883.00    $5,883.00
+          Fixed Mileage        NOC          $0.00         $0.00        $0.00        $0.00        $0.00        $0.00
+          (0-8 Mi.)
+          Fixed Mileage        NOC         $0.00         $0.00        $0.00        $0.00         $0.00       $0.00
+          (9-25 Mi.)
+          Fixed Mileage        NOC         $0.00         $0.00        $0.00        $0.00         $0.00       $0.00
+          (26+Mi.)
+          Mile Charge (0-      NOC       $515.00       $353.00      $236.00      $160.00         $0.00       $0.00
+          8 Mi.)
+          Mile Charge (9-      NOC       $515.00       $353.00      $236.00      $160.00         $0.00       $0.00
+          25 Mi.)
+          Mile Charge          NOC       $515.00       $353.00      $236.00      $160.00         $0.00       $0.00
+          (26+ Mi.)
+
+
+ISSUED: June 19, 2025                                                           EFFECTIVE: July 3, 2025
+
+                            Issued by:      Director of Regulatory Affairs
+                                            121 Champion Way
+                                            Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                          GA P.S.C. Tariff No.3
+                                                                                          SECTION 6
+                                                                                First Revised Page 84
+                                                                            Replaces Original Page 84
+
+
+                                   SECTION 6 - RATES AND CHARGES
+
+    6.3        Inter-Office Link – GRANDFATHERED (Cont’d)                                                         (C)
+
+
+               6.3.3        Private Local SONET Ring (PLSR) Service (Cont’d)
+
+                             Recurring Charges – Term                                   Non-Recurring
+
+                             Monthly     2 Yr.        3 Yr.       5 Yr.       7 Yr.       First         Add’l.
+          OC-12
+          SONET Ring           NOC         $0.00        $0.00       $0.00       $0.00        $0.00        $0.00
+          SONET Node           NOC     $3,030.00    $2,156.00   $1,720.00   $1,720.00    $8,824.00    $8,824.00
+          Fixed Mileage        NOC         $0.00        $0.00       $0.00       $0.00        $0.00        $0.00
+          (0-8 Mi.)
+          Fixed Mileage        NOC        $0.00        $0.00       $0.00       $0.00        $0.00         $0.00
+          (9-25 Mi.)
+          Fixed Mileage        NOC        $0.00        $0.00       $0.00       $0.00        $0.00         $0.00
+          (26+Mi.)
+          Mile Charge (0-      NOC      $750.00      $589.00     $471.00     $325.00        $0.00         $0.00
+          8 Mi.)
+          Mile Charge (9-      NOC      $750.00      $589.00     $471.00     $325.00        $0.00         $0.00
+          25 Mi.)
+          Mile Charge          NOC      $750.00      $589.00     $471.00     $325.00        $0.00         $0.00
+          (26+ Mi.)
+          OC-48
+          SONET Ring           NOC         $0.00        $0.00       $0.00       $0.00        $0.00        $0.00
+          SONET Node           NOC     $6,803.00    $4,860.00   $3,883.00   $3,883.00   $11,500.00   $11,500.00
+          Fixed Mileage        NOC         $0.00        $0.00       $0.00       $0.00        $0.00        $0.00
+          (0-8 Mi.)
+          Fixed Mileage        NOC        $0.00        $0.00       $0.00       $0.00        $0.00         $0.00
+          (9-25 Mi.)
+          Fixed Mileage        NOC        $0.00        $0.00       $0.00       $0.00        $0.00         $0.00
+          (26+Mi.)
+          Mile Charge (0-      NOC     $1,230.00     $824.00     $658.00     $445.00        $0.00         $0.00
+          8 Mi.)
+          Mile Charge (9-      NOC     $1,230.00     $824.00     $658.00     $445.00        $0.00         $0.00
+          25 Mi.)
+          Mile Charge          NOC     $1,230.00     $824.00     $658.00     $445.00        $0.00         $0.00
+          (26+ Mi.)
+
+          Service
+          Channels             NOC     $2,840.00    $1,906.00   $1,272.00    $862.00        $0.00         $0.00
+          OC-3
+          OC-12                NOC     $6,018.00    $4,030.00   $2,700.00   $2,000.00       $0.00         $0.00
+          STS-1                NOC      $530.00      $354.00     $284.00     $190.00        $0.00         $0.00
+          STS-3                NOC     $2,840.00    $1,906.00   $1,272.00    $862.00        $0.00         $0.00
+          DS-1                 NOC        $88.00       $60.00      $48.00      $30.00       $0.00         $0.00
+          DS-3                 NOC      $530.00      $354.00     $284.00     $190.00        $0.00         $0.00
+
+
+ISSUED: June 19, 2025                                                        EFFECTIVE: July 3, 2025
+
+                             Issued by:          Director of Regulatory Affairs
+                                                 121 Champion Way
+                                                 Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                                    GA P.S.C. Tariff No.3
+                                                                                                    SECTION 6
+                                                                                          First Revised Page 85
+                                                                                      Replaces Original Page 85
+
+
+                                             SECTION 6 - RATES AND CHARGES
+
+    6.3     Inter-Office Link – GRANDFATHERED (Cont’d)                                                                             (C)
+            6.3.3       Private Local SONET Ring (PLSR) Service (Cont’d)
+
+                               Recurring Charges – Term                                               Non-Recurring
+
+                               Monthly          2 Yr.        3 Yr.         5 Yr.          7 Yr.         First           Add’l.
+     OC-3
+     System Termination          $3,896.47     $2,610.00     $2,610.00    $2,340.00       $2,070.00      $635.29        $635.29
+     End Channel Mileage          $465.88        $279.00      $279.00      $243.00          $207.00        $0.00          $0.00
+     Office Channel               $228.71        $139.76      $139.76      $139.76          $139.76      $381.18        $381.18
+     Interface
+     Customer Channel             $228.71        $139.76      $139.76      $139.76          $139.76     $497.65         $497.65
+     Interface
+     Fixed Mileage (0-8 Mi.)     $2,689.41     $1,656.00     $1,656.00    $1,296.00       $1,026.00      $402.35        $402.35
+     Fixed Mileage (9-25         $3,070.59     $2,025.00     $2,025.00    $1,665.00       $1,395.00      $402.35        $402.35
+     Mi.)
+     Fixed Mileage (26+Mi.)      $3,600.00     $2,358.00     $2,358.00    $1,998.00       $1,638.00     $402.35         $402.35
+     Mile Charge (0-8 Mi.)        $201.18          $99.00       $99.00       $81.00          $63.00        $0.00           $0.00
+     Mile Charge (9-25 Mi.)       $201.18          $99.00       $99.00       $81.00          $63.00        $0.00           $0.00
+     Mile Charge (26+ Mi.)        $201.18          $99.00       $99.00       $81.00          $63.00        $0.00          $0.00
+     OC-12
+     System Termination         $15,585.88    $10,440.00    $10,440.00    $9,360.00       $8,280.00    $2,541.18       $2,541.18
+     End Channel Mileage         $1,863.53     $1,116.00     $1,116.00     $972.00          $828.00        $0.00          $0.00
+     Office Channel               $914.82        $559.06      $559.06      $559.06          $559.06    $1,524.71       $1,524.71
+     Interface
+     Customer Channel             $914.82        $559.06      $559.06      $559.06          $559.06    $1,990.59       $1,990.59
+     Interface
+     Fixed Mileage (0-8 Mi.)    $10,757.65     $6,624.00     $6,624.00    $5,184.00       $4,104.00    $1,609.41       $1,609.41
+     Fixed Mileage (9-25        $12,282.35     $8,100.00     $8,100.00    $6,660.00       $5,580.00    $1,609.41       $1,609.41
+     Mi.)
+     Fixed Mileage (26+Mi.)     $14,400.00     $9,432.00     $9,432.00    $7,992.00       $6,552.00    $1,609.41       $1,609.41
+     Mile Charge (0-8 Mi.)        $804.71        $396.00      $396.00      $324.00          $252.00        $0.00          $0.00
+     Mile Charge (9-25 Mi.)       $804.71        $396.00      $396.00      $324.00          $252.00        $0.00          $0.00
+     Mile Charge (26+ Mi.)        $804.71        $396.00      $396.00      $324.00          $252.00        $0.00          $0.00
+     OC-48
+     System Termination         $62,343.53    $41,760.00    $41,760.00   $37,440.00      $33,120.00   $10,164.71      $10,164.71
+     End Channel Mileage         $7,454.12     $4,464.00     $4,464.00    $3,888.00       $3,312.00        $0.00          $0.00
+     Office Channel              $3,659.29     $2,236.24     $2,236.24    $2,236.24       $2,236.24    $6,098.82       $6,098.82
+     Interface
+     Customer Channel            $3,659.29     $2,236.24     $2,236.24    $2,236.24       $2,236.24    $7,962.35       $7,962.35
+     Interface
+     Fixed Mileage (0-8 Mi.)    $43,030.59    $26,496.00    $26,496.00   $20,736.00      $16,416.00    $6,437.65       $6,437.65
+     Fixed Mileage (9-25        $49,129.41    $32,400.00    $32,400.00   $26,640.00      $22,320.00    $6,437.65       $6,437.65
+     Mi.)
+     Fixed Mileage (26+Mi.)     $57,600.00    $37,728.00    $37,728.00   $31,968.00      $26,208.00    $6,437.65       $6,437.65
+     Mile Charge (0-8 Mi.)       $3,218.82     $1,584.00     $1,584.00    $1,296.00       $1,008.00        $0.00          $0.00
+     Mile Charge (9-25 Mi.)      $3,218.82     $1,584.00     $1,584.00    $1,296.00       $1,008.00        $0.00          $0.00
+     Mile Charge (26+ Mi.)       $3,218.82     $1,584.00     $1,584.00    $1,296.00       $1,008.00        $0.00          $0.00
+
+
+ISSUED: June 19, 2025                                                                 EFFECTIVE: July 3, 2025
+
+                                Issued by:          Director of Regulatory Affairs
+                                                    121 Champion Way
+                                                    Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                                  GA P.S.C. Tariff No.3
+                                                                                                  SECTION 6
+                                                                                        First Revised Page 86
+                                                                                    Replaces Original Page 86
+
+
+                                            SECTION 6 - RATES AND CHARGES
+
+    6.3     Inter-Office Link – GRANDFATHERED (Cont’d)                                                                            (C)
+            6.3.4      Private Local SONET Ring (PLSR) Service Concatenated
+
+                              Recurring Charges – Term                                                Non-Recurring
+
+                              Monthly          2 Yr.          3 Yr.         5 Yr.         7 Yr.          First          Add’l.
+    OC-3C
+    System Termination          $3,896.47       $2,610.00     $2,610.00    $2,340.00      $2,070.00     $635.29        $635.29
+    End Channel Mileage           $465.88         $279.00       $279.00     $243.00        $207.00         $0.00          $0.00
+    Office Channel                $228.71         $139.76       $139.76     $139.76        $139.76      $381.18        $381.18
+    Interface
+    Customer Channel              $228.71         $139.76       $139.76     $139.76        $139.76      $497.65        $497.65
+    Interface
+    Fixed Mileage (0-8 Mi.)     $2,689.41       $1,656.00     $1,656.00    $1,296.00      $1,026.00     $402.35        $402.35
+    Fixed Mileage (9-25         $3,070.59       $2,025.00     $2,025.00    $1,665.00      $1,395.00     $402.35        $402.35
+    Mi.)
+    Fixed Mileage (26+Mi.)      $3,600.00       $2,358.00     $2,358.00    $1,998.00      $1,638.00     $402.35        $402.35
+    Mile Charge (0-8 Mi.)         $201.18          $99.00        $99.00       $81.00         $63.00        $0.00          $0.00
+    Mile Charge (9-25 Mi.)        $201.18          $99.00        $99.00       $81.00         $63.00        $0.00          $0.00
+    Mile Charge (26+ Mi.)         $201.18          $99.00        $99.00       $81.00         $63.00        $0.00          $0.00
+    OC-12C
+    System Termination         $15,585.88      $10,440.00    $10,440.00    $9,360.00      $8,280.00    $2,541.18      $2,541.18
+    End Channel Mileage         $1,863.53       $1,116.00     $1,116.00     $972.00        $828.00         $0.00          $0.00
+    Office Channel                $914.82         $559.06       $559.06     $559.06        $559.06     $1,524.71      $1,524.71
+    Interface
+    Customer Channel              $914.82         $559.06       $559.06     $559.06        $559.06     $1,990.59      $1,990.59
+    Interface
+    Fixed Mileage (0-8 Mi.)    $10,757.65       $6,624.00     $6,624.00    $5,184.00      $4,104.00    $1,609.41      $1,609.41
+    Fixed Mileage (9-25        $12,282.35       $8,100.00     $8,100.00    $6,660.00      $5,580.00    $1,609.41      $1,609.41
+    Mi.)
+    Fixed Mileage (26+Mi.)     $14,400.00       $9,432.00     $9,432.00    $7,992.00      $6,552.00    $1,609.41      $1,609.41
+    Mile Charge (0-8 Mi.)         $804.71         $396.00       $396.00     $324.00        $252.00         $0.00          $0.00
+    Mile Charge (9-25 Mi.)        $804.71         $396.00       $396.00     $324.00        $252.00         $0.00          $0.00
+    Mile Charge (26+ Mi.)         $804.71         $396.00       $396.00     $324.00        $252.00         $0.00          $0.00
+    OC-48C
+    System Termination         $62,343.53      $41,760.00    $41,760.00   $37,440.00     $33,120.00   $10,164.71   $10,164.71
+    End Channel Mileage         $7,454.12       $4,464.00     $4,464.00    $3,888.00      $3,312.00        $0.00          $0.00
+    Office Channel              $3,659.29       $2,236.24     $2,236.24    $2,236.24      $2,236.24    $6,098.82      $6,098.82
+    Interface
+    Customer Channel            $3,659.29       $2,236.24     $2,236.24    $2,236.24      $2,236.24    $7,962.35      $7,962.35
+    Interface
+    Fixed Mileage (0-8 Mi.)    $43,030.59      $26,496.00    $26,496.00   $20,736.00     $16,416.00    $6,437.65      $6,437.65
+    Fixed Mileage (9-25        $49,129.41      $32,400.00    $32,400.00   $26,640.00     $22,320.00    $6,437.65      $6,437.65
+    Mi.)
+    Fixed Mileage (26+Mi.)     $57,600.00      $37,728.00    $37,728.00   $31,968.00     $26,208.00    $6,437.65      $6,437.65
+    Mile Charge (0-8 Mi.)       $3,218.82       $1,584.00     $1,584.00    $1,296.00      $1,008.00        $0.00          $0.00
+    Mile Charge (9-25 Mi.)      $3,218.82       $1,584.00     $1,584.00    $1,296.00      $1,008.00        $0.00          $0.00
+    Mile Charge (26+ Mi.)       $3,218.82       $1,584.00     $1,584.00    $1,296.00      $1,008.00        $0.00          $0.00
+
+
+ISSUED: June 19, 2025                                                                  EFFECTIVE: July 3, 2025
+
+                                Issued by:             Director of Regulatory Affairs
+                                                       121 Champion Way
+                                                       Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                                GA P.S.C. Tariff No.3
+                                                                                SECTION 6
+                                                                      First Revised Page 87
+                                                                  Replaces Original Page 87
+
+
+                             SECTION 6 - RATES AND CHARGES
+    6.3   Inter-Office Link – GRANDFATHERED (Cont’d)                                              (C)
+
+          6.3.5    Inter-City Private Line (ICPL) Service
+
+
+          Monthly Recurring Charges
+          Mileage        1-199           200-499       500-999         1,000-1,500   1,501+
+          between
+          networked
+          cities
+          DS-1           $1,083.00       $1,444.00     $2,000.00       $2,444.00     $2,778.00
+          DS-3           $5,833.00       $7,778.00     $10,733.00      $13,000.00    $14,566.00
+          OC-3           $13,333.00      $17,778.00    $24,444.00      $29,889.00    $33,333.00
+          OC-12          $36,667.00      $48,889.00    $67,444.00      $82,222.00    $90,000.00
+
+          Non Recurring (Installation) Charges
+          Mileage          1-199        200-499         500-999        1,000-1,500   1,501+
+          between
+          networked cities
+          DS-1             $108.00      $144.00         $200.00        $244.00       $278.00
+          DS-3             $583.00      $778.00         $1,073.00      $1,300.00     $1,456.00
+          OC-3             $1,333.00    $1,778.00       $2,444.00      $2,989.00     $3,333.00
+          OC-12            $3,667.00    $4,889.00       $6,744.00      $8,222.00     $9,000.00
+
+
+ISSUED: June 19, 2025                                               EFFECTIVE: July 3, 2025
+
+                      Issued by:     Director of Regulatory Affairs
+                                     121 Champion Way
+                                     Canonsburg, Pennsylvania 15317
+
+TelCove Operations, LLC                                          GA P.S.C. Tariff No.3
+                                                                           SECTION 6
+                                                             Second Revised Page 88
+                                                       Replaces First Revised Page 88
+
+
+                          SECTION 6 - RATES AND CHARGES
+
+    6.3   Inter-Office Link – GRANDFATHERED (Cont’d)                                     (C)
+
+          6.3.6     Reserved for Future Use
+
+
+ISSUED: June 19, 2025                                        EFFECTIVE: July 3, 2025
+
+                    Issued by:     Director of Regulatory Affairs
+                                   121 Champion Way
+                                   Canonsburg, Pennsylvania 15317

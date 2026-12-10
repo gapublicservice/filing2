@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100557,
+      "bytes": 57168,
+      "fetched": "2026-12-10T07:51:53+00:00",
+      "name": "ga_transaction_consummation.pdf",
+      "sha256": "ad04bace8d2a806308ab74658354349f8eeae80a185642b127b7063ea8a1b01e",
+      "text": "pdftotext",
+      "text_file": "text/219/219486/100557.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219486/100557"
+    }
+  ],
+  "dockets": [
+    41090,
+    41091
+  ],
+  "document_id": 219486,
+  "filed_date": "2024-07-29",
+  "read": "2026-12-10"
+}

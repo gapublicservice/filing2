@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99706,
+      "bytes": 3189777,
+      "fetched": "2026-12-10T08:11:10+00:00",
+      "name": "sace_42310-42311_withdrawal_and_substitution.zip",
+      "sha256": "e714c8eda32cefc1db56fcdab3923511d535abc122c324f6b4eef6eae6de0454",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/218/218631/99706.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218631/99706"
+    }
+  ],
+  "dockets": [
+    42310,
+    42311
+  ],
+  "document_id": 218631,
+  "filed_date": "2024-05-10",
+  "read": "2026-12-10"
+}

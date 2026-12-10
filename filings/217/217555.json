@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98696,
+      "bytes": 293609,
+      "fetched": "2026-12-10T08:33:13+00:00",
+      "name": "public_service_-_transmittal_letter_hb_168_-_02152024.pdf",
+      "sha256": "74d6e5b33c668d3a5090352133988b226c08ff93f8fcecd38c725ce823682d83",
+      "text": "pdftotext",
+      "text_file": "text/217/217555/98696.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217555/98696"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 217555,
+  "filed_date": "2024-02-15",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110066,
+      "bytes": 240257,
+      "fetched": "2026-12-10T04:15:26+00:00",
+      "name": "docket_43510_resubmission_cherokee_noc_10152026.zip",
+      "sha256": "3e699ba20d6a76b0361aea19f5ab40e7ed40741c54cdd5e09ec47726dcbf1ffa",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/229/229151/110066.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229151/110066"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 229151,
+  "filed_date": "2026-10-15",
+  "read": "2026-12-10"
+}

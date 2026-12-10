@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100276,
+      "bytes": 2525181,
+      "fetched": "2026-12-10T07:58:15+00:00",
+      "name": "2024_07_01_44880_gipl_application_for_leave_to_intervene.pdf",
+      "sha256": "4e6c6df5043cd256c125992db65fdce1fd99668d87424700e8636deb0941f98b",
+      "text": "pdftotext",
+      "text_file": "text/219/219217/100276.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219217/100276"
+    }
+  ],
+  "dockets": [
+    44880
+  ],
+  "document_id": 219217,
+  "filed_date": "2024-07-01",
+  "read": "2026-12-10"
+}

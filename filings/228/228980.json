@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109901,
+      "bytes": 390528,
+      "fetched": "2026-12-10T04:21:27+00:00",
+      "name": "planters_etc_application_9_29_2026.pdf",
+      "sha256": "a05402ee60b2fdd78c27dc38f020cd75db98ae39074c36066a4280069248808d",
+      "text": "pdftotext",
+      "text_file": "text/228/228980/109901.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228980/109901"
+    }
+  ],
+  "dockets": [
+    24507
+  ],
+  "document_id": 228980,
+  "filed_date": "2026-09-30",
+  "read": "2026-12-10"
+}

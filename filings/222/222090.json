@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103250,
+      "bytes": 381565,
+      "fetched": "2026-12-10T06:52:52+00:00",
+      "name": "wci_2025_dkt_u-14232_annual_customer_service_escalation_contact_update.pdf",
+      "sha256": "3f6769a4d7048d59ddf42fbefbd3d5a12c83caad25285263fbb87700671c7cde",
+      "text": "pdftotext",
+      "text_file": "text/222/222090/103250.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222090/103250"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 222090,
+  "filed_date": "2025-03-31",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109623,
+      "bytes": 714649,
+      "fetched": "2026-12-10T04:36:16+00:00",
+      "name": "att_ga_and_new_cingular_filed.pdf",
+      "sha256": "5cfad712b823d84d2d330882c46e25dc0c8b00a80b97f7b7757e3d53c0de7bd9",
+      "text": "pdftotext",
+      "text_file": "text/228/228372/109623.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228372/109623"
+    }
+  ],
+  "dockets": [
+    20996
+  ],
+  "document_id": 228372,
+  "filed_date": "2026-09-10",
+  "read": "2026-12-10"
+}

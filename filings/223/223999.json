@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105308,
+      "bytes": 98304,
+      "fetched": "2026-12-10T06:11:47+00:00",
+      "name": "DN 56177 Final Order Adopting AGL's 2025-2028 CSP Stipulation Sep 17 2025.doc",
+      "sha256": "14d11bc971da719fd14b570214a0d71c14145478953569f0ace1f6ad690ae887",
+      "text": "doc (antiword)",
+      "text_file": "text/223/223999/105308.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223999/105308"
+    },
+    {
+      "attachment_id": 105315,
+      "bytes": 4791135,
+      "fetched": "2026-12-10T06:11:49+00:00",
+      "name": "223999(f).pdf",
+      "sha256": "1123ab594d2518022595d52d5cba1f615d970f30fa6906ad5bec2e55de4dd4ab",
+      "text": "pdftotext",
+      "text_file": "text/223/223999/105315.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223999/105315"
+    }
+  ],
+  "dockets": [
+    56177
+  ],
+  "document_id": 223999,
+  "filed_date": "2025-09-17",
+  "read": "2026-12-10"
+}

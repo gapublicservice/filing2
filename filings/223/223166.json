@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104389,
+      "bytes": 1512679,
+      "fetched": "2026-12-10T06:29:47+00:00",
+      "name": "crown_castle_fiber_llc_and_fiber_assetco_llc_-_georgia_ga_transfer_of_control_transfer_of_assets_and_financing_notice.pdf",
+      "sha256": "16166551f2381ee10aa3a85233318f41cef01ed944035dbbb40fbc39b1740f45",
+      "text": "pdftotext",
+      "text_file": "text/223/223166/104389.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223166/104389"
+    }
+  ],
+  "dockets": [
+    41721,
+    56279
+  ],
+  "document_id": 223166,
+  "filed_date": "2025-06-30",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97767,
+      "bytes": 620444,
+      "fetched": "2026-12-10T08:57:09+00:00",
+      "name": "conterra_-_georgia_ga_financing_application_12_01_2023.pdf",
+      "sha256": "15fe8686b674152a4f08834c2662af77a87cfaaad84ef800bfa2ed74e0fa6ec3",
+      "text": "pdftotext",
+      "text_file": "text/216/216537/97767.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216537/97767"
+    }
+  ],
+  "dockets": [
+    36596
+  ],
+  "document_id": 216537,
+  "filed_date": "2023-12-01",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102456,
+      "bytes": 1590130,
+      "fetched": "2026-12-10T07:08:30+00:00",
+      "name": "walton_gas_sqm_-_january_2025.pdf",
+      "sha256": "1abae769b68842a0413a17bab79bc843e0986ce5d64f048d845d37045ebccf9d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221290/102456"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 221290,
+  "filed_date": "2025-02-03",
+  "read": "2026-12-10"
+}

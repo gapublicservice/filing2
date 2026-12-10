@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98511,
+      "bytes": 775988,
+      "fetched": "2026-12-10T08:38:27+00:00",
+      "name": "DN37022-217304 AT23-041 Andersonville Clear_Cont Viol Rpt Filed 2-2-2024.pdf",
+      "sha256": "30d9a436bc6d090b25aad39d6aeaaafecd74e87b4ff7314fd783860976f69db8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217304/98511"
+    }
+  ],
+  "dockets": [
+    37022
+  ],
+  "document_id": 217304,
+  "filed_date": "2024-02-02",
+  "read": "2026-12-10"
+}

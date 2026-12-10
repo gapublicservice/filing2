@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102979,
+      "bytes": 222488,
+      "fetched": "2026-12-10T06:57:23+00:00",
+      "name": "annual_contact_information_update_ga_2025_stratus_networks.pdf",
+      "sha256": "24be5fbbca0edd3835316941014d319505ee5e4ed416eb00cd525eb373023683",
+      "text": "pdftotext",
+      "text_file": "text/221/221853/102979.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221853/102979"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 221853,
+  "filed_date": "2025-03-17",
+  "read": "2026-12-10"
+}

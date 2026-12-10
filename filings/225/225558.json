@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106822,
+      "bytes": 2471598,
+      "fetched": "2026-12-10T05:37:00+00:00",
+      "name": "brantley_2025_yr_31_uaf_staffs_first_set_of_data_requests_pd.zip",
+      "sha256": "c383bb2353078b2b7dc144332199a06bb160000fea336019dbb9bd99088b929d",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/225/225558/106822.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225558/106822"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 225558,
+  "filed_date": "2026-02-24",
+  "read": "2026-12-10"
+}

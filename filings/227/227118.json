@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108401,
+      "bytes": 210149,
+      "fetched": "2026-12-10T05:03:45+00:00",
+      "name": "57165 Kauneonga LLC 07-07-2026.docx",
+      "sha256": "55298ad97d8b15be8a00d521cad6edee9eb5336e5207caccd00cc37427692490",
+      "text": "docx",
+      "text_file": "text/227/227118/108401.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227118/108401"
+    },
+    {
+      "attachment_id": 108402,
+      "bytes": 658778,
+      "fetched": "2026-12-10T05:03:47+00:00",
+      "name": "227118.pdf",
+      "sha256": "c2fa2d9e81de56e03c452e3da672240b5f1074836f3cecb16146948d1908dad5",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227118/108402"
+    }
+  ],
+  "dockets": [
+    57165
+  ],
+  "document_id": 227118,
+  "filed_date": "2026-07-07",
+  "read": "2026-12-10"
+}

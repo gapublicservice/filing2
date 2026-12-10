@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106791,
+      "bytes": 208601,
+      "fetched": "2026-12-10T05:37:44+00:00",
+      "name": "56823 Mitchell EMC Order.docx",
+      "sha256": "94f9b908285dfdb167f8dc04656991addfd6bbcf46f3f12ab5cde39e83777526",
+      "text": "docx",
+      "text_file": "text/225/225506/106791.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225506/106791"
+    },
+    {
+      "attachment_id": 106792,
+      "bytes": 753154,
+      "fetched": "2026-12-10T05:37:45+00:00",
+      "name": "225506.pdf",
+      "sha256": "176a5906ed3d89c8b0cbd8d6fb2713d347e0b38b721245552497a5f9628049c8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225506/106792"
+    }
+  ],
+  "dockets": [
+    56823
+  ],
+  "document_id": 225506,
+  "filed_date": "2026-02-20",
+  "read": "2026-12-10"
+}

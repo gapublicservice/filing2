@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107264,
+      "bytes": 703173,
+      "fetched": "2026-12-10T05:28:06+00:00",
+      "name": "digitalbridge_group_inc__switch_business_georgia_transfer_of_control_notification.pdf",
+      "sha256": "ec95c1fc533a41a2c123e07838a828f4b970852f48622744ae69cfa826f92672",
+      "text": "pdftotext",
+      "text_file": "text/225/225960/107264.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225960/107264"
+    }
+  ],
+  "dockets": [
+    42119
+  ],
+  "document_id": 225960,
+  "filed_date": "2026-03-20",
+  "read": "2026-12-10"
+}

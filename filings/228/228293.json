@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109489,
+      "bytes": 88660,
+      "fetched": "2026-12-10T04:38:42+00:00",
+      "name": "mansfield_power_gas_llcs_august_2026_sqm_report.zip",
+      "sha256": "bbbee1369d8778c85bc2f96b876272fb821a8cbc294fb4db25d63c15e106b8db",
+      "text": "zip (1 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/228/228293/109489.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228293/109489"
+    },
+    {
+      "attachment_id": 109509,
+      "bytes": 60845,
+      "fetched": "2026-12-10T04:38:43+00:00",
+      "name": "202608_Service Quality Metric_Cover Letter.docx",
+      "sha256": "14f812e386935421680b541b8e04063eeaf97a0919a9265f702034a2cca25c10",
+      "text": "docx",
+      "text_file": "text/228/228293/109509.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228293/109509"
+    },
+    {
+      "attachment_id": 109510,
+      "bytes": 49407,
+      "fetched": "2026-12-10T04:38:44+00:00",
+      "name": "202608_Service Quality Metric_Cover Letter.pdf",
+      "sha256": "b068148a287fedac046ba7a2f766255f6c4cde7143721b15d686e7de35e0d0a1",
+      "text": "pdftotext",
+      "text_file": "text/228/228293/109510.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228293/109510"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 228293,
+  "filed_date": "2026-09-03",
+  "read": "2026-12-10"
+}

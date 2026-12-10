@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108447,
+      "bytes": 281451,
+      "fetched": "2026-12-10T05:01:56+00:00",
+      "name": "ess_rfp_17th_revised_evaluation_team_list.zip",
+      "sha256": "319b4d7999cf2030b66cfd888259c31927170947a5a3621273fecd17f7186a03",
+      "text": "zip (2 read)",
+      "text_file": "text/227/227191/108447.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227191/108447"
+    }
+  ],
+  "dockets": [
+    56139
+  ],
+  "document_id": 227191,
+  "filed_date": "2026-07-09",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107212,
+      "bytes": 770929,
+      "fetched": "2026-12-10T05:28:49+00:00",
+      "name": "digitalbridge_group_inc__knology_of_georgia_et_al_transfer_of_control_notification.pdf",
+      "sha256": "447fd1845aa8b2ae470d14e9a6f9453c1241d72e859b877ed9030d6e76c86835",
+      "text": "pdftotext",
+      "text_file": "text/225/225926/107212.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225926/107212"
+    }
+  ],
+  "dockets": [
+    3,
+    7584
+  ],
+  "document_id": 225926,
+  "filed_date": "2026-03-19",
+  "read": "2026-12-10"
+}

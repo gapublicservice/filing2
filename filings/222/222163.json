@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103335,
+      "bytes": 51589,
+      "fetched": "2026-12-10T06:51:03+00:00",
+      "name": "response_to_aos_noi_4-3-25.zip",
+      "sha256": "c24162909380d53eebe04cf009429d8c731ba3bb7c06c632cfb2e744a7472c59",
+      "text": "zip (2 read)",
+      "text_file": "text/222/222163/103335.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222163/103335"
+    }
+  ],
+  "dockets": [
+    3783
+  ],
+  "document_id": 222163,
+  "filed_date": "2025-04-03",
+  "read": "2026-12-10"
+}

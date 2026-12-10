@@ -1,0 +1,115 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97410,
+      "bytes": 2374426,
+      "fetched": "2026-12-10T09:04:49+00:00",
+      "name": "29849.Application Units 3&4 JSH Attachment 2 Project Performance Curves and Calculations -PD.pdf",
+      "sha256": "d30bd3326b3a35cff83bd21eb57a8b73fab94b905b8e896161e7cb04457a18c9",
+      "text": "pdftotext",
+      "text_file": "text/216/216173/97410.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216173/97410"
+    },
+    {
+      "attachment_id": 97411,
+      "bytes": 143946,
+      "fetched": "2026-12-10T09:04:50+00:00",
+      "name": "29849.Application Units 3&4 JSH Attachment 3 Bibliography.pdf",
+      "sha256": "2aadd6228980f85c42172354d54a1e5581575e413ce94cb30422043ce9424c21",
+      "text": "pdftotext",
+      "text_file": "text/216/216173/97411.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216173/97411"
+    },
+    {
+      "attachment_id": 97412,
+      "bytes": 8566378,
+      "fetched": "2026-12-10T09:04:52+00:00",
+      "name": "29849.Application Units 3&4 JSH Report -PD.pdf",
+      "sha256": "ece31c62fc5fc0a5c6cfd192c653119a71a5bf38736da05feb06031a5480a213",
+      "text": "pdftotext",
+      "text_file": "text/216/216173/97412.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216173/97412"
+    },
+    {
+      "attachment_id": 97413,
+      "bytes": 321138,
+      "fetched": "2026-12-10T09:04:53+00:00",
+      "name": "29849.Application Units 3&4 JSH Testimony -PD.pdf",
+      "sha256": "cec70638a263ae5c3a0163ae276d1028d2855847eaac1268c9f19e904c001590",
+      "text": "pdftotext",
+      "text_file": "text/216/216173/97413.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216173/97413"
+    },
+    {
+      "attachment_id": 97414,
+      "bytes": 445195,
+      "fetched": "2026-12-10T09:04:55+00:00",
+      "name": "29849.Application Units 3&4 JSH Attachment 1 CVs of J.S. Held Engagement Personnel.pdf",
+      "sha256": "3b2b048783c7aac8b6d7ea4e0d46df3da6e96e67a20e9e8e2046412284b238b5",
+      "text": "pdftotext",
+      "text_file": "text/216/216173/97414.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216173/97414"
+    },
+    {
+      "attachment_id": 97439,
+      "bytes": 0,
+      "fetched": "2026-12-10T09:04:56+00:00",
+      "name": "29849. JSH Attachment 3 -Application Units 3&4 Bibliography.docx",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text": "failed: BadZipFile",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216173/97439"
+    },
+    {
+      "attachment_id": 97440,
+      "bytes": 0,
+      "fetched": "2026-12-10T09:04:57+00:00",
+      "name": "29849. JSH Attachment 1 -Application Units 3&4 CVs of J.S. Held Engagement Personnel.docx",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text": "failed: BadZipFile",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216173/97440"
+    },
+    {
+      "attachment_id": 97441,
+      "bytes": 0,
+      "fetched": "2026-12-10T09:04:59+00:00",
+      "name": "29849. JSH Attachment 2 -Application Units 3&4 Project Performance Curves and Calculations -PD.docx",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text": "failed: BadZipFile",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216173/97441"
+    },
+    {
+      "attachment_id": 97442,
+      "bytes": 0,
+      "fetched": "2026-12-10T09:05:00+00:00",
+      "name": "29849. JSH Report -Application Units 3&4 -PD.docx",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text": "failed: BadZipFile",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216173/97442"
+    },
+    {
+      "attachment_id": 97443,
+      "bytes": 0,
+      "fetched": "2026-12-10T09:05:02+00:00",
+      "name": "29849. JSH Testimony -Application Units 3&4 -PD.docx",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text": "failed: BadZipFile",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216173/97443"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 216173,
+  "filed_date": "2023-10-27",
+  "read": "2026-12-10"
+}

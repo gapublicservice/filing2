@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105557,
+      "bytes": 274523,
+      "fetched": "2026-12-10T06:05:53+00:00",
+      "name": "billed_fcr_sep_2025_pd.zip",
+      "sha256": "5ea9cecd5e931b7b19c5f754110ddc436f5cf3533fb710fd246f3be7bb83f79e",
+      "text": "zip (4 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/224/224276/105557.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224276/105557"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 224276,
+  "filed_date": "2025-10-16",
+  "read": "2026-12-10"
+}

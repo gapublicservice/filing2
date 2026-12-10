@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107771,
+      "bytes": 638665,
+      "fetched": "2026-12-10T05:19:14+00:00",
+      "name": "dn37040-226406 dj25-028 covington public awareness inspection filed 4-28-2026.pdf",
+      "sha256": "aeffe883571f1f041f8651f102b8a86abfc252d86185fa8106d870046e089e38",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226406/107771"
+    }
+  ],
+  "dockets": [
+    37040
+  ],
+  "document_id": 226406,
+  "filed_date": "2026-04-28",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99069,
+      "bytes": 112842,
+      "fetched": "2026-12-10T08:23:46+00:00",
+      "name": "upn-segra_-_georgia_ga_notice_of_trade_name_3_15_2024.pdf",
+      "sha256": "763567b88b5c8cac4bf922391f71540743b5358db0d6649cc412207222a2cd4d",
+      "text": "pdftotext",
+      "text_file": "text/218/218021/99069.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218021/99069"
+    }
+  ],
+  "dockets": [
+    27232
+  ],
+  "document_id": 218021,
+  "filed_date": "2024-03-18",
+  "read": "2026-12-10"
+}

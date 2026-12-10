@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109990,
+      "bytes": 1001532,
+      "fetched": "2026-12-10T04:18:20+00:00",
+      "name": "gpcs_request_to_amend_beaver_creek_solar_ppa.zip",
+      "sha256": "ebe96511f63596bf86337177c0a505b96261c8231ab49795b138f71a2d951a30",
+      "text": "zip (3 read)",
+      "text_file": "text/229/229065/109990.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229065/109990"
+    }
+  ],
+  "dockets": [
+    56181
+  ],
+  "document_id": 229065,
+  "filed_date": "2026-10-08",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105194,
+      "bytes": 6571888,
+      "fetched": "2026-12-10T06:14:30+00:00",
+      "name": "petition_craward_county_cwsp.zip",
+      "sha256": "1fa5f5efeb670db208a21504da471e3ba41ed211512da69c779c744ca5b0a7b1",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/223/223874/105194.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223874/105194"
+    }
+  ],
+  "dockets": [
+    29280
+  ],
+  "document_id": 223874,
+  "filed_date": "2025-09-05",
+  "read": "2026-12-10"
+}

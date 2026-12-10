@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98369,
+      "bytes": 6390688,
+      "fetched": "2026-12-10T08:41:14+00:00",
+      "name": "hamilton_ga_relay_bid_public_disclsoure_documents.zip",
+      "sha256": "9a39be9bd0a19029486395cba31695f56183bad54a68e7298f42c8cf229db5c2",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 2 trade-secret-marked files skipped)",
+      "text_file": "text/217/217178/98369.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217178/98369"
+    }
+  ],
+  "dockets": [
+    44669
+  ],
+  "document_id": 217178,
+  "filed_date": "2024-01-25",
+  "read": "2026-12-10"
+}

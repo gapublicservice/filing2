@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107668,
+      "bytes": 579847,
+      "fetched": "2026-12-10T05:21:20+00:00",
+      "name": "dn37027-226310 JJ25-031 Blakely DIMP Insp Filed 4-21-2026.pdf",
+      "sha256": "985ddbdf1453673ee78e910085df468e95a75fd46ee0775eac919123b718ddc1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226310/107668"
+    }
+  ],
+  "dockets": [
+    37027
+  ],
+  "document_id": 226310,
+  "filed_date": "2026-04-21",
+  "read": "2026-12-10"
+}

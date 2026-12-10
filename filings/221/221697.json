@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102865,
+      "bytes": 861002,
+      "fetched": "2026-12-10T07:00:12+00:00",
+      "name": "DN37037-221697 JJ24-045 Colquitt Operator Qual Insp Filed 3-5-2025.pdf",
+      "sha256": "620b31d29c1e6861e044387680f1c7e1d694c18410177d58342772649e0d2950",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221697/102865"
+    }
+  ],
+  "dockets": [
+    37037
+  ],
+  "document_id": 221697,
+  "filed_date": "2025-03-05",
+  "read": "2026-12-10"
+}

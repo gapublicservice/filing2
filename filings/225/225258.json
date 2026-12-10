@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106525,
+      "bytes": 1621409,
+      "fetched": "2026-12-10T05:42:59+00:00",
+      "name": "boomerang_ga_py25_fcc_555_efiled_012926.pdf",
+      "sha256": "ba247a01f8fc748e8bbbda742aae82b251b0df153e646601a11519ba4cfe7234",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225258/106525"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225258,
+  "filed_date": "2026-01-29",
+  "read": "2026-12-10"
+}

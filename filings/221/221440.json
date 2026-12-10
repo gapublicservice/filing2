@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102557,
+      "bytes": 792618,
+      "fetched": "2026-12-10T07:05:58+00:00",
+      "name": "darien_ga_uaf_data_requests_year_30-public_disclosure.zip",
+      "sha256": "d4cbabdd69da1ca0928805e25b1f55c46f912ff3f714e7d591f2cc596dc18a11",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/221/221440/102557.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221440/102557"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 221440,
+  "filed_date": "2025-02-13",
+  "read": "2026-12-10"
+}

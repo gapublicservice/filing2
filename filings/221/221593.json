@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102726,
+      "bytes": 592034,
+      "fetched": "2026-12-10T07:02:46+00:00",
+      "name": "telecom_one_ga_family_violence_protection_affidavit_efiled_022625.pdf",
+      "sha256": "7451928c5023e5ea9e8a4c5bd8049346968d8fbd441486c2a16d099ac03d1144",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221593/102726"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 221593,
+  "filed_date": "2025-02-26",
+  "read": "2026-12-10"
+}

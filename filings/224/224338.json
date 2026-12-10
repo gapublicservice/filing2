@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105630,
+      "bytes": 326382,
+      "fetched": "2026-12-10T06:04:24+00:00",
+      "name": "dc_blox-dcb_fiber_ga_psc_toc_notice_10_24_2025.pdf",
+      "sha256": "9854ba56c74e8fea2e55cf64b5c01726fab1fefb7103b3304ff5c05a8c8d08ff",
+      "text": "pdftotext",
+      "text_file": "text/224/224338/105630.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224338/105630"
+    }
+  ],
+  "dockets": [
+    55273,
+    56216
+  ],
+  "document_id": 224338,
+  "filed_date": "2025-10-24",
+  "read": "2026-12-10"
+}

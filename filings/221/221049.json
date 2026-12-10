@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102227,
+      "bytes": 247237,
+      "fetched": "2026-12-10T07:12:39+00:00",
+      "name": "public_service_-_local_tariff_revised_pages_hb_168_-_2024_01_21_2025_update_final.pdf",
+      "sha256": "41847d932129041baa7ecc18477e772b4ec529de9ec016137d3f6ff211dd3194",
+      "text": "pdftotext",
+      "text_file": "text/221/221049/102227.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221049/102227"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 221049,
+  "filed_date": "2025-01-21",
+  "read": "2026-12-10"
+}

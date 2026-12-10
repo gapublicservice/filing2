@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108077,
+      "bytes": 236936,
+      "fetched": "2026-12-10T05:12:02+00:00",
+      "name": "57154 CARES 2025 CERTIFICATION AND FEE PROCEDURAL AND SCHEDULING ORDER FINAL 622026.docx",
+      "sha256": "73caba1d5d79670af56b5aab10d4af7f59b38472a94da8012d8628ef819dadb7",
+      "text": "docx",
+      "text_file": "text/226/226770/108077.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226770/108077"
+    },
+    {
+      "attachment_id": 108078,
+      "bytes": 3205202,
+      "fetched": "2026-12-10T05:12:04+00:00",
+      "name": "226770.pdf",
+      "sha256": "df89056075969c7c028561bc65b96ac3c58cbb812dc71d8df98b69c3a060aa76",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226770/108078"
+    }
+  ],
+  "dockets": [
+    57154
+  ],
+  "document_id": 226770,
+  "filed_date": "2026-06-02",
+  "read": "2026-12-10"
+}

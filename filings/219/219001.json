@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 100025,
+      "bytes": 546371,
+      "fetched": "2026-12-10T08:03:08+00:00",
+      "name": "DN45145-219001 GUFPA PSC 24-26376 Charter Fiberlink-Georgia LLC_ Req Extension of Time Filed 6-10-2024.pdf",
+      "sha256": "12002f7d9ea294ce094508967daacf89672ac4b50e25d2627053c36c42a2510c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219001/100025"
+    }
+  ],
+  "dockets": [
+    45145
+  ],
+  "document_id": 219001,
+  "filed_date": "2024-06-10",
+  "read": "2026-12-10"
+}

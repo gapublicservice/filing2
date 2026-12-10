@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106551,
+      "bytes": 2183214,
+      "fetched": "2026-12-10T05:42:35+00:00",
+      "name": "docket_15326_2026_aglc_ciac_gross-up_01302026.zip",
+      "sha256": "a31c9b38f46c796b0ca2221fd61690554f0aa3a82f8339bf9665b74a534d2a2f",
+      "text": "zip (3 read)",
+      "text_file": "text/225/225276/106551.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225276/106551"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 225276,
+  "filed_date": "2026-01-30",
+  "read": "2026-12-10"
+}

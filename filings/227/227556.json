@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108872,
+      "bytes": 512314,
+      "fetched": "2026-12-10T04:53:49+00:00",
+      "name": "letter_to_georgia.pdf",
+      "sha256": "6d4b4fb853602eefc8b5ed6f2fede833b1f04392a00de5d281a4403a12f1eee6",
+      "text": "pdftotext",
+      "text_file": "text/227/227556/108872.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227556/108872"
+    }
+  ],
+  "dockets": [
+    42602
+  ],
+  "document_id": 227556,
+  "filed_date": "2026-08-12",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107816,
+      "bytes": 446043,
+      "fetched": "2026-12-10T05:17:12+00:00",
+      "name": "camilla_docket_37031_insp_jj25033.pdf",
+      "sha256": "792661f7e0414b99d332b59e6111186df0c0ea243a4ba72e335c289312bbeebd",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226517/107816"
+    }
+  ],
+  "dockets": [
+    37031
+  ],
+  "document_id": 226517,
+  "filed_date": "2026-05-11",
+  "read": "2026-12-10"
+}

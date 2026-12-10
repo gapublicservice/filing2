@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101002,
+      "bytes": 42839,
+      "fetched": "2026-12-10T07:42:48+00:00",
+      "name": "stream_georgia_gas_spe_llc_monthly_marketer_form_-_september_2024.zip",
+      "sha256": "d6e0b67b586179f96486acbfb9f1dc5adbde91764da309ca4c9dc0e8f677b117",
+      "text": "zip (2 read)",
+      "text_file": "text/219/219839/101002.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219839/101002"
+    }
+  ],
+  "dockets": [
+    24849
+  ],
+  "document_id": 219839,
+  "filed_date": "2024-08-27",
+  "read": "2026-12-10"
+}

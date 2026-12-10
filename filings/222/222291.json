@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103462,
+      "bytes": 241469,
+      "fetched": "2026-12-10T06:48:24+00:00",
+      "name": "pineland_-_local_tariff_-_revised_pages_april_2025.zip",
+      "sha256": "8214f988343a149df43409b8b5e69a4263bbb8f88d03c9496fbac1df5b6882eb",
+      "text": "zip (2 read)",
+      "text_file": "text/222/222291/103462.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222291/103462"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 222291,
+  "filed_date": "2025-04-15",
+  "read": "2026-12-10"
+}

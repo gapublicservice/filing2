@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98539,
+      "bytes": 429604,
+      "fetched": "2026-12-10T08:37:00+00:00",
+      "name": "24_02_06_final_nrocc_post_hearing_brief.pdf",
+      "sha256": "2c6ea786bbe24cfc1fe717f15a9eb3974aa30f1f22ee0cef5a8efa5c29b22088",
+      "text": "pdftotext",
+      "text_file": "text/217/217358/98539.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217358/98539"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 217358,
+  "filed_date": "2024-02-06",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102280,
+      "bytes": 207960,
+      "fetched": "2026-12-10T07:11:27+00:00",
+      "name": "6998 Deltacom LLC 1-23-25.docx",
+      "sha256": "e69bb36ba12fa296d4e3fd8e348b2308dbb5463be8e075028f980c0433e972bb",
+      "text": "docx",
+      "text_file": "text/221/221093/102280.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221093/102280"
+    },
+    {
+      "attachment_id": 102281,
+      "bytes": 325842,
+      "fetched": "2026-12-10T07:11:29+00:00",
+      "name": "221093.pdf",
+      "sha256": "6c00f8d3ce36598bc828f624b4fdee19372383e0c0272129639cd4cf73797f8a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221093/102281"
+    }
+  ],
+  "dockets": [
+    6998
+  ],
+  "document_id": 221093,
+  "filed_date": "2025-01-23",
+  "read": "2026-12-10"
+}

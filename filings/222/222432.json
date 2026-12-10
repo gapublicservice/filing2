@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103686,
+      "bytes": 929057,
+      "fetched": "2026-12-10T06:45:39+00:00",
+      "name": "DN37095-222432 DC24-008 Unadilla Follow Up Filed 5-1-2025.pdf",
+      "sha256": "81c79755f5eeac6455175c23339bf3a013e9396844c4ce7be00443700e184282",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222432/103686"
+    }
+  ],
+  "dockets": [
+    37095
+  ],
+  "document_id": 222432,
+  "filed_date": "2025-05-01",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103173,
+      "bytes": 41849,
+      "fetched": "2026-12-10T06:54:31+00:00",
+      "name": "madison_response_37067_03252025.docx",
+      "sha256": "252a637d625bdaba372bc68c3a090fbc40ad82d983e83344c6534c9760be2ebb",
+      "text": "docx",
+      "text_file": "text/222/222018/103173.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222018/103173"
+    }
+  ],
+  "dockets": [
+    37067
+  ],
+  "document_id": 222018,
+  "filed_date": "2025-03-26",
+  "read": "2026-12-10"
+}

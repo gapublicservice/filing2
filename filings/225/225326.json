@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106604,
+      "bytes": 136934,
+      "fetched": "2026-12-10T05:41:35+00:00",
+      "name": "ga36946assuranceform555ltr020426.pdf",
+      "sha256": "0bff94bf0c133c6bf79bb94bce453192b0c37238b82088c9fd2be8c72b5fc62d",
+      "text": "pdftotext",
+      "text_file": "text/225/225326/106604.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225326/106604"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 225326,
+  "filed_date": "2026-02-04",
+  "read": "2026-12-10"
+}

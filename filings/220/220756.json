@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101940,
+      "bytes": 308479,
+      "fetched": "2026-12-10T07:19:36+00:00",
+      "name": "fng_3rd_q_2024_docket_55516_-1st_set_dr_public.xlsx",
+      "sha256": "bc4866298b4559d1851e78134dcd18d508df86b9acdf47fdccef77e40f10013d",
+      "text": "xlsx",
+      "text_file": "text/220/220756/101940.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220756/101940"
+    }
+  ],
+  "dockets": [
+    55516
+  ],
+  "document_id": 220756,
+  "filed_date": "2024-12-18",
+  "read": "2026-12-10"
+}

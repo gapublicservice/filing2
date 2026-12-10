@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107484,
+      "bytes": 209205,
+      "fetched": "2026-12-10T05:24:20+00:00",
+      "name": "55739 Asset Black 04-07-2026.docx",
+      "sha256": "a7e0bf39b645abb1731e4f1f61e36feea69a08848931c819e38cc7f3d51cb28e",
+      "text": "docx",
+      "text_file": "text/226/226151/107484.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226151/107484"
+    },
+    {
+      "attachment_id": 107485,
+      "bytes": 315407,
+      "fetched": "2026-12-10T05:24:22+00:00",
+      "name": "226151.pdf",
+      "sha256": "db03aef9f1a02db01b8b7dbac5e507010ce4f4e362289d95c4a18010565b9e2d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226151/107485"
+    }
+  ],
+  "dockets": [
+    44437
+  ],
+  "document_id": 226151,
+  "filed_date": "2026-04-07",
+  "read": "2026-12-10"
+}

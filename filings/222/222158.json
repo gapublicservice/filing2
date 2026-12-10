@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 103329,
+      "bytes": 140756,
+      "fetched": "2026-12-10T06:51:07+00:00",
+      "name": "ga_-_fcc_form_555_filing_2023_for_refiling_in_2025.pdf",
+      "sha256": "6b42f4e6b301a0f9d18239fad37dcb95fd6b801afd2391400607d87675b317ca",
+      "text": "pdftotext",
+      "text_file": "text/222/222158/103329.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222158/103329"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 222158,
+  "filed_date": "2025-04-02",
+  "read": "2026-12-10"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 104322,
+      "bytes": 234914,
+      "fetched": "2026-12-10T06:31:55+00:00",
+      "name": "2025-06_20_prefiled_rebuttal_testimony_of_satya_madivala.pdf",
+      "sha256": "c49358f6b7a7649968b0d228dfc8ef0e4d99277e852ede2833f32859b5947061",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223064/104322"
+    }
+  ],
+  "dockets": [
+    55973
+  ],
+  "document_id": 223064,
+  "filed_date": "2025-06-20",
+  "read": "2026-12-10"
+}

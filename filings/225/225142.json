@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106447,
+      "bytes": 358072,
+      "fetched": "2026-12-10T05:44:56+00:00",
+      "name": "blue_ridge_cam_documents_2025a (1).zip",
+      "sha256": "8a822b7b5990943d2c4b146dca8c30550913c392a12c6ccde89995768d7ee6a8",
+      "text": "not read yet: zip (1 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/225/225142/106447.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225142/106447"
+    }
+  ],
+  "dockets": [
+    42744
+  ],
+  "document_id": 225142,
+  "filed_date": "2026-01-20",
+  "read": "2026-12-10"
+}

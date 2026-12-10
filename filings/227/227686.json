@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109010,
+      "bytes": 72467,
+      "fetched": "2026-12-10T04:50:18+00:00",
+      "name": "docket_43510_usf_quarterly_report_08172026.zip",
+      "sha256": "6a7e1e5a5c3fed217f4588b7272ae936db225162b1c370b825634e10bc2b46b2",
+      "text": "zip (2 read)",
+      "text_file": "text/227/227686/109010.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227686/109010"
+    },
+    {
+      "attachment_id": 109016,
+      "bytes": 96235,
+      "fetched": "2026-12-10T04:50:19+00:00",
+      "name": "Docket 43510 USF Quarterly Report.docx",
+      "sha256": "bafa910c08ccd359f3d03d750e40226ccbdbd18ebe2be03a422628eea9e2cc7e",
+      "text": "docx",
+      "text_file": "text/227/227686/109016.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227686/109016"
+    },
+    {
+      "attachment_id": 109017,
+      "bytes": 96837,
+      "fetched": "2026-12-10T04:50:21+00:00",
+      "name": "Docket 43510 USF Quarterly Report.pdf",
+      "sha256": "98a9b140c9184dedbbda46c892a04a2d8c5e09c3e4cfb994a3f8e13c2524d6dd",
+      "text": "pdftotext",
+      "text_file": "text/227/227686/109017.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227686/109017"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 227686,
+  "filed_date": "2026-08-17",
+  "read": "2026-12-10"
+}

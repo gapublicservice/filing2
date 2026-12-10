@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98394,
+      "bytes": 614530,
+      "fetched": "2026-12-10T08:40:17+00:00",
+      "name": "GA NBG SoS Ltr 0124.pdf",
+      "sha256": "82e8b0c5b45b92fbcaeb52357b37026a5c297dac09428f0c3eecc7f3f303f23a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217219/98394"
+    },
+    {
+      "attachment_id": 98395,
+      "bytes": 1495274,
+      "fetched": "2026-12-10T08:40:18+00:00",
+      "name": "GA NBG SoS Tariff 0124.pdf",
+      "sha256": "152803e3d6eb43f7f27952fde11ecb32f167cff8fda6483359d22df5dd72ba3e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217219/98395"
+    }
+  ],
+  "dockets": [
+    55539
+  ],
+  "document_id": 217219,
+  "filed_date": "2024-01-26",
+  "read": "2026-12-10"
+}

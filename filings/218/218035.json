@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99080,
+      "bytes": 600094,
+      "fetched": "2026-12-10T08:23:31+00:00",
+      "name": "DN45146-218035 GUFPA PSC24-26368 Georgia Windstream NOPV Filed 3-19-2024.pdf",
+      "sha256": "edde1777f43a82c122856b116c38b53b167c9c37e4a10cd255f857b63ee4c864",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218035/99080"
+    }
+  ],
+  "dockets": [
+    45146
+  ],
+  "document_id": 218035,
+  "filed_date": "2024-03-19",
+  "read": "2026-12-10"
+}

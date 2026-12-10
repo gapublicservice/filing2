@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105289,
+      "bytes": 5023124,
+      "fetched": "2026-12-10T06:12:26+00:00",
+      "name": "georgia_quarterly_update_2025_q2_-_final_-_2025-09-15.zip",
+      "sha256": "0cb968028517539e472614b35c1dcf018d3e741d240505dae2aedce514c4fe54",
+      "text": "zip (3 read)",
+      "text_file": "text/223/223974/105289.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223974/105289"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 223974,
+  "filed_date": "2025-09-15",
+  "read": "2026-12-10"
+}

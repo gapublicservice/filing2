@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98541,
+      "bytes": 226255,
+      "fetched": "2026-12-10T08:36:57+00:00",
+      "name": "zayo_group_-_electric_lightwave_-_georgia_-_request_for_cancellation_electric_lightwave_certificate.pdf",
+      "sha256": "50731bf1bd404e7bda7f6be6141dd4fc655c694c1ed5be665556688277fd3196",
+      "text": "pdftotext",
+      "text_file": "text/217/217360/98541.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217360/98541"
+    }
+  ],
+  "dockets": [
+    9559,
+    33613
+  ],
+  "document_id": 217360,
+  "filed_date": "2024-02-06",
+  "read": "2026-12-10"
+}

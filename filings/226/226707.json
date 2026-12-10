@@ -1,0 +1,24 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107959,
+      "bytes": 1926818,
+      "fetched": "2026-12-10T05:13:35+00:00",
+      "name": "ga_toc_financing_motion_for_confidentiality_public_efiling_5_22_26.zip",
+      "sha256": "091344156ff366d0240abc65757891b58eb5e77b015d662d8de28d6643b623a2",
+      "text": "zip (2 read)",
+      "text_file": "text/226/226707/107959.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226707/107959"
+    }
+  ],
+  "dockets": [
+    15395,
+    18171,
+    18172,
+    19382
+  ],
+  "document_id": 226707,
+  "filed_date": "2026-05-22",
+  "read": "2026-12-10"
+}

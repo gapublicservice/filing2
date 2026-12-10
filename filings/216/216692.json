@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97900,
+      "bytes": 137154,
+      "fetched": "2026-12-10T08:52:07+00:00",
+      "name": "QF19-63 Raymond Hayes FINAL.pdf",
+      "sha256": "61fcc8f97e959f5e1790514a7a621f0cfa4c505c6241ddf794216cf084502049",
+      "text": "pdftotext",
+      "text_file": "text/216/216692/97900.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216692/97900"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216692,
+  "filed_date": "2023-12-08",
+  "read": "2026-12-10"
+}

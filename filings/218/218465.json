@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 99563,
+      "bytes": 137436,
+      "fetched": "2026-12-10T08:14:40+00:00",
+      "name": "pdd_dn15296_southstars_quarterly_sqm_march_2024.zip",
+      "sha256": "e1fada7320432b7532a20fd70c62fbd6e95ad12cd39bc342fd6ddd9f7f5a8bd9",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/218/218465/99563.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218465/99563"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 218465,
+  "filed_date": "2024-04-25",
+  "read": "2026-12-10"
+}

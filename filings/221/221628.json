@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 102790,
+      "bytes": 594716,
+      "fetched": "2026-12-10T07:01:55+00:00",
+      "name": "DN37092-221628 RS24-030 Toccoa Public Awareness Insp Filed 2-27-2025.pdf",
+      "sha256": "b4b7771ba05366bbcdba07a4af9bbef202d5253d0ed7973d48d81b44dd52ffc2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221628/102790"
+    }
+  ],
+  "dockets": [
+    37092
+  ],
+  "document_id": 221628,
+  "filed_date": "2025-02-27",
+  "read": "2026-12-10"
+}

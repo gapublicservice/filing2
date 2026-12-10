@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101158,
+      "bytes": 902883,
+      "fetched": "2026-12-10T07:40:01+00:00",
+      "name": "DN37067-219963 JS24-003 Madison Inspection Rept Filed 9-17-2024.pdf",
+      "sha256": "54866af3e05b1421e3b4b75b6509ae98d59424456a103afa24b00d7415f367c2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/219963/101158"
+    }
+  ],
+  "dockets": [
+    37067
+  ],
+  "document_id": 219963,
+  "filed_date": "2024-09-17",
+  "read": "2026-12-10"
+}

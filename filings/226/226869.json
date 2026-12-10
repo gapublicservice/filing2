@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 108213,
+      "bytes": 4680564,
+      "fetched": "2026-12-10T05:09:39+00:00",
+      "name": "comsouth_ga_2026_caf-icc_data_collection_pd.zip",
+      "sha256": "f38bef5b5032616d163a51494324e3818f6f559f648136fb8e11b027f3700edb",
+      "text": "not read yet: zip (3 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/226/226869/108213.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226869/108213"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 226869,
+  "filed_date": "2026-06-15",
+  "read": "2026-12-10"
+}

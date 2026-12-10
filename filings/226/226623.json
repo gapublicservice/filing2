@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107881,
+      "bytes": 115986,
+      "fetched": "2026-12-10T05:15:32+00:00",
+      "name": "gapsc_docket_37039_document_226402_-_jj25-054_-_dimp_inspection_response.pdf",
+      "sha256": "55e1ebf64d58c5dff9e61b32ac340cd50251171e298c3ea0184eceb7db199f4a",
+      "text": "pdftotext",
+      "text_file": "text/226/226623/107881.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226623/107881"
+    }
+  ],
+  "dockets": [
+    37039
+  ],
+  "document_id": 226623,
+  "filed_date": "2026-05-15",
+  "read": "2026-12-10"
+}

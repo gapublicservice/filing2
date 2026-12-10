@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98790,
+      "bytes": 206983,
+      "fetched": "2026-12-10T08:31:34+00:00",
+      "name": "Docket 55538 Camden Telephone Tariff Order February 20 2024.docx",
+      "sha256": "1183d57b8ce3cff5316efceb5f1fa7b1b11d21449bc7cc623d76ef84576aa2b5",
+      "text": "docx",
+      "text_file": "text/217/217651/98790.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217651/98790"
+    },
+    {
+      "attachment_id": 98791,
+      "bytes": 327055,
+      "fetched": "2026-12-10T08:31:36+00:00",
+      "name": "217651.pdf",
+      "sha256": "3fd273da0df2c4cb5fcdb438f52123a7af2644b073f23c467a8d33dd1fc709b8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217651/98791"
+    }
+  ],
+  "dockets": [
+    55538
+  ],
+  "document_id": 217651,
+  "filed_date": "2024-02-20",
+  "read": "2026-12-10"
+}

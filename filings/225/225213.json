@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 106491,
+      "bytes": 343569,
+      "fetched": "2026-12-10T05:43:37+00:00",
+      "name": "mitchell_emc_cfc_cover_letter_jan_2026.pdf",
+      "sha256": "d6fcfd84e030fd8eee81abe5e4d051b7b7ad0f489e5e2e29e2c4bfa3e5ce0559",
+      "text": "pdftotext",
+      "text_file": "text/225/225213/106491.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225213/106491"
+    }
+  ],
+  "dockets": [
+    56823
+  ],
+  "document_id": 225213,
+  "filed_date": "2026-01-26",
+  "read": "2026-12-10"
+}

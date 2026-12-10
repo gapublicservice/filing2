@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 98349,
+      "bytes": 104642,
+      "fetched": "2026-12-10T08:41:53+00:00",
+      "name": "ga_pay_tel_letter_of_consummation.pdf",
+      "sha256": "5fc362d5d070c8e398dbfed1c0247dfc716e1395feda9d6adf7274f46bef7779",
+      "text": "pdftotext",
+      "text_file": "text/217/217153/98349.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217153/98349"
+    }
+  ],
+  "dockets": [
+    7772
+  ],
+  "document_id": 217153,
+  "filed_date": "2024-01-23",
+  "read": "2026-12-10"
+}

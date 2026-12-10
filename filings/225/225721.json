@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 107002,
+      "bytes": 14804093,
+      "fetched": "2026-12-10T05:33:28+00:00",
+      "name": "rocco_sucession_notice_gpsc_3-6-26.pdf",
+      "sha256": "7797399930dc19c70747fcb7da2af9a45a55527e90b6c2e7ec47c9154232a5d1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225721/107002"
+    }
+  ],
+  "dockets": [
+    19479,
+    43922
+  ],
+  "document_id": 225721,
+  "filed_date": "2026-03-06",
+  "read": "2026-12-10"
+}

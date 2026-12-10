@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97887,
+      "bytes": 137792,
+      "fetched": "2026-12-10T08:52:26+00:00",
+      "name": "QF19-1697 Shawnee Solar Farm FINAL.pdf",
+      "sha256": "405c2a30abf1bf917d8785175c5396298352710e5c3ee52513ceb14659acab5f",
+      "text": "pdftotext",
+      "text_file": "text/216/216679/97887.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216679/97887"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 216679,
+  "filed_date": "2023-12-08",
+  "read": "2026-12-10"
+}

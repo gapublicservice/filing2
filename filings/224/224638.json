@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105897,
+      "bytes": 205192,
+      "fetched": "2026-12-10T05:57:28+00:00",
+      "name": "proposed_revisions_to_bess_requirements_11_25_25.zip",
+      "sha256": "7441b341d5f35793d546cc013bb54e7b08e3a77a40c14e912b8483f1386a73fe",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/224/224638/105897.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224638/105897"
+    }
+  ],
+  "dockets": [
+    45084
+  ],
+  "document_id": 224638,
+  "filed_date": "2025-11-25",
+  "read": "2026-12-10"
+}

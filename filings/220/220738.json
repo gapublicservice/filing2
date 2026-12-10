@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 101919,
+      "bytes": 3134114,
+      "fetched": "2026-12-10T07:20:11+00:00",
+      "name": "mtn_infrastructure_et_al__georgia_transfer_of_control_notice.pdf",
+      "sha256": "30777f092a0d05697ee55c284c0106cd4cb70660617e179ea8333a784fa6d16c",
+      "text": "pdftotext",
+      "text_file": "text/220/220738/101919.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220738/101919"
+    }
+  ],
+  "dockets": [
+    55857
+  ],
+  "document_id": 220738,
+  "filed_date": "2024-12-17",
+  "read": "2026-12-10"
+}

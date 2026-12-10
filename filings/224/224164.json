@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105456,
+      "bytes": 223980,
+      "fetched": "2026-12-10T06:08:38+00:00",
+      "name": "56293 Axpo PSO Oct 7 2025.docx",
+      "sha256": "4dbd7accd19da2ae2822b2de7280b8991fcccc52ab26f5027a27f3768819e9be",
+      "text": "docx",
+      "text_file": "text/224/224164/105456.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224164/105456"
+    },
+    {
+      "attachment_id": 105460,
+      "bytes": 2438237,
+      "fetched": "2026-12-10T06:08:40+00:00",
+      "name": "224164.pdf",
+      "sha256": "dbef13bcb94f7126ff031449a0ba2d3aced1547341c29b76a217310387524912",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224164/105460"
+    }
+  ],
+  "dockets": [
+    56293
+  ],
+  "document_id": 224164,
+  "filed_date": "2025-10-07",
+  "read": "2026-12-10"
+}

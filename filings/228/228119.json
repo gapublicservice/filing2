@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 109273,
+      "bytes": 250163,
+      "fetched": "2026-12-10T04:44:13+00:00",
+      "name": "ripple_fiber_-_letter_to_georgia_spc_august_25_2026.pdf",
+      "sha256": "25485e0a9352b6925342bd8eea2e39ece087c08a6b64a22924ecbd8e957c25c5",
+      "text": "pdftotext",
+      "text_file": "text/228/228119/109273.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228119/109273"
+    }
+  ],
+  "dockets": [
+    55341
+  ],
+  "document_id": 228119,
+  "filed_date": "2026-08-26",
+  "read": "2026-12-10"
+}

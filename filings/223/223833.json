@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 105135,
+      "bytes": 225936,
+      "fetched": "2026-12-10T06:15:34+00:00",
+      "name": "customer-service-contact-information-company-contact-escalation-list_frontier.pdf",
+      "sha256": "697dd5007871857b8cdea0c94193f25b631e92ca7b0cc736bf21ca06ad0ce6ce",
+      "text": "pdftotext",
+      "text_file": "text/223/223833/105135.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223833/105135"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 223833,
+  "filed_date": "2025-08-29",
+  "read": "2026-12-10"
+}

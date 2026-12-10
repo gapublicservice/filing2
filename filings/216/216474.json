@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97695,
+      "bytes": 212364,
+      "fetched": "2026-12-10T08:58:18+00:00",
+      "name": "45045 Substitution of Hearing Officer.docx",
+      "sha256": "36e2b3fbca5d3a3e7a4a68621cc35e648c2019816dd93f7d0b2064a94307cec1",
+      "text": "docx",
+      "text_file": "text/216/216474/97695.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216474/97695"
+    },
+    {
+      "attachment_id": 97696,
+      "bytes": 384827,
+      "fetched": "2026-12-10T08:58:20+00:00",
+      "name": "216474.pdf",
+      "sha256": "c1233bb298e0cb54dc492720de2a3f26d44f1af2357225ccab30ce36289ee0cc",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216474/97696"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 216474,
+  "filed_date": "2023-11-27",
+  "read": "2026-12-10"
+}
