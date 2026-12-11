@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74621,
+      "bytes": 518883,
+      "fetched": "2026-12-11T05:40:07+00:00",
+      "name": "DN37090-192879 DJ22-052 Thomson NoViol Filed 1-24-2023.pdf",
+      "sha256": "7a3e085c746a63c7116186fad19dc1513304f563b5aacde3a4aabb5bf71f45ce",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192879/74621"
+    }
+  ],
+  "dockets": [
+    37090
+  ],
+  "document_id": 192879,
+  "filed_date": "2023-01-24",
+  "read": "2026-12-11"
+}

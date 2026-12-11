@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87129,
+      "bytes": 1074714,
+      "fetched": "2026-12-11T04:32:20+00:00",
+      "name": "docket_31536_sre_tariffs.pdf",
+      "sha256": "81723d10527ddb3805104c749ae4521c8ea4fccbaf1ce76392f287396dc5daaa",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205764/87129"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 205764,
+  "filed_date": "2023-09-22",
+  "read": "2026-12-11"
+}

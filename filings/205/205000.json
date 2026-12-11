@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86340,
+      "bytes": 329804,
+      "fetched": "2026-12-11T04:52:35+00:00",
+      "name": "june_30_2023_lifeline_semi-annual_subscriber_report.pdf",
+      "sha256": "8556f9e05a44169a8853ac1827161ab5a405f84b12bc0d13ebd31745f8d5a21e",
+      "text": "pdftotext",
+      "text_file": "text/205/205000/86340.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205000/86340"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 205000,
+  "filed_date": "2023-07-05",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74396,
+      "bytes": 43918,
+      "fetched": "2026-12-11T05:45:19+00:00",
+      "name": "stream_georgia_gas_spe_llcs_january_2023_monthly_pricing_report_submission.zip",
+      "sha256": "1b02a475be5f113cc80ee24e544455863404820fe7415e9adba37799421e68f0",
+      "text": "zip (2 read)",
+      "text_file": "text/192/192618/74396.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192618/74396"
+    }
+  ],
+  "dockets": [
+    24849
+  ],
+  "document_id": 192618,
+  "filed_date": "2022-12-28",
+  "read": "2026-12-11"
+}

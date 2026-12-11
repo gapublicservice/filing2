@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75266,
+      "bytes": 28261,
+      "fetched": "2026-12-11T05:22:10+00:00",
+      "name": "access_one_2022_financials.pdf",
+      "sha256": "1468bcec9ff865fdcc2f5cef9541c3a2b78732973c47df874a52854cd0b87109",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193667/75266"
+    }
+  ],
+  "dockets": [
+    10328,
+    22801
+  ],
+  "document_id": 193667,
+  "filed_date": "2023-03-20",
+  "read": "2026-12-11"
+}

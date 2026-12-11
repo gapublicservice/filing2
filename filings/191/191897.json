@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73650,
+      "bytes": 628195,
+      "fetched": "2026-12-11T06:01:51+00:00",
+      "name": "at_t_ga_and_level_3_telecom_of_georgia_lp-amendment.pdf",
+      "sha256": "47d0cfb1dc0bc3a637874e91a79ec40e6e9d3f992d784291e87b5c481c7d1e14",
+      "text": "pdftotext",
+      "text_file": "text/191/191897/73650.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191897/73650"
+    }
+  ],
+  "dockets": [
+    26786
+  ],
+  "document_id": 191897,
+  "filed_date": "2022-10-24",
+  "read": "2026-12-11"
+}

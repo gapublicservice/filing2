@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73497,
+      "bytes": 454723,
+      "fetched": "2026-12-11T06:04:43+00:00",
+      "name": "public_intrado_safety_georgia_toc_app_wbk_final10_06_22.pdf",
+      "sha256": "5099acca2209afdba3a2d650db8728e472b222b5695d23d256c73b0425c68527",
+      "text": "pdftotext",
+      "text_file": "text/191/191737/73497.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191737/73497"
+    }
+  ],
+  "dockets": [
+    31688
+  ],
+  "document_id": 191737,
+  "filed_date": "2022-10-11",
+  "read": "2026-12-11"
+}

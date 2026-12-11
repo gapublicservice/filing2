@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86526,
+      "bytes": 156183,
+      "fetched": "2026-12-11T04:47:56+00:00",
+      "name": "ga_amx_q2_2023_and_semi_annual_e-filing_7_17_23.pdf",
+      "sha256": "5d7154547f834f3d0b802dded6db9bc72650f87a4ea97f8c6da6e28d92a41b9e",
+      "text": "pdftotext",
+      "text_file": "text/205/205148/86526.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205148/86526"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 205148,
+  "filed_date": "2023-07-17",
+  "read": "2026-12-11"
+}

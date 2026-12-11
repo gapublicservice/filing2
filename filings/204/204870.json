@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86197,
+      "bytes": 211871,
+      "fetched": "2026-12-11T04:55:53+00:00",
+      "name": "55206-Jefferson ORDER.docx",
+      "sha256": "aa262900edf88645d50d930c164c94a1cde2e103ad0e71ce5e16c16fdde42307",
+      "text": "docx",
+      "text_file": "text/204/204870/86197.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204870/86197"
+    }
+  ],
+  "dockets": [
+    55206
+  ],
+  "document_id": 204870,
+  "filed_date": "2023-06-20",
+  "read": "2026-12-11"
+}

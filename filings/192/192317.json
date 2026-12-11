@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74072,
+      "bytes": 823057,
+      "fetched": "2026-12-11T05:52:47+00:00",
+      "name": "liberty_psng_pbr_november_2022_redacted.zip",
+      "sha256": "676ef91682a06efb1f10085bfc7722faf7a5bfc1d06a1dd9937ae09feddb7ceb",
+      "text": "zip (2 read)",
+      "text_file": "text/192/192317/74072.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192317/74072"
+    }
+  ],
+  "dockets": [
+    43811
+  ],
+  "document_id": 192317,
+  "filed_date": "2022-12-05",
+  "read": "2026-12-11"
+}

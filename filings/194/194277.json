@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75734,
+      "bytes": 650596,
+      "fetched": "2026-12-11T05:09:34+00:00",
+      "name": "DN37052-194277 AT23-008 Fitzgerald ViolLt Filed 5-1-2023.pdf",
+      "sha256": "5e05cc090e42cdb648983221e41894ea5238fbc6f1e64089a2608a30a896bdee",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194277/75734"
+    }
+  ],
+  "dockets": [
+    37052
+  ],
+  "document_id": 194277,
+  "filed_date": "2023-05-01",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75594,
+      "bytes": 324582,
+      "fetched": "2026-12-11T05:13:19+00:00",
+      "name": "georgia_nextgen_annual_report_-letter_2022-signed.pdf",
+      "sha256": "6acead237445de28cf7aac6c12d600a07b633f322b0dbf26732fd871f51650d3",
+      "text": "pdftotext",
+      "text_file": "text/194/194075/75594.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194075/75594"
+    }
+  ],
+  "dockets": [
+    32442
+  ],
+  "document_id": 194075,
+  "filed_date": "2023-04-17",
+  "read": "2026-12-11"
+}

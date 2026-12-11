@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75249,
+      "bytes": 216238,
+      "fetched": "2026-12-11T05:22:27+00:00",
+      "name": "gas_south_answers_to_the_33rd_set_of_data_requests.zip",
+      "sha256": "af0ba89d889350050e0f149c58446d0b369548cdb8bc049413c3677da027eb1b",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/193/193647/75249.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193647/75249"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 193647,
+  "filed_date": "2023-03-15",
+  "read": "2026-12-11"
+}

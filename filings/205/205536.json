@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86835,
+      "bytes": 616575,
+      "fetched": "2026-12-11T04:38:30+00:00",
+      "name": "gmec_hearing_request_responses.zip",
+      "sha256": "0c2ebd474c0d22b1af3ac0ad8e0aaea87c0413cefdb8ed3ba3521452db71c1b8",
+      "text": "zip (3 read)",
+      "text_file": "text/205/205536/86835.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205536/86835"
+    }
+  ],
+  "dockets": [
+    45199
+  ],
+  "document_id": 205536,
+  "filed_date": "2023-08-24",
+  "read": "2026-12-11"
+}

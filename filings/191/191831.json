@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73568,
+      "bytes": 57831,
+      "fetched": "2026-12-11T06:02:54+00:00",
+      "name": "umgc_poc_update.docx",
+      "sha256": "f5685783e7046cac401f79168e3e82a77c8581d2cc7c01bf1db5df73134492aa",
+      "text": "docx",
+      "text_file": "text/191/191831/73568.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191831/73568"
+    }
+  ],
+  "dockets": [
+    44235
+  ],
+  "document_id": 191831,
+  "filed_date": "2022-10-19",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,19 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74473,
+      "bytes": 194287,
+      "fetched": "2026-12-11T05:43:00+00:00",
+      "name": "dkt_44280_stf-wg-8.zip",
+      "sha256": "60d10fe7e1d721fba066be7c3a5bd5f62f18871c542debc4c9220eb2f81468d0",
+      "text": "not read yet: zip (6 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/192/192733/74473.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192733/74473"
+    }
+  ],
+  "dockets": [],
+  "document_id": 192733,
+  "filed_date": "2023-01-13",
+  "read": "2026-12-11"
+}

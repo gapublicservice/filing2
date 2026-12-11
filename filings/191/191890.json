@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73644,
+      "bytes": 2466542,
+      "fetched": "2026-12-11T06:02:00+00:00",
+      "name": "ga_qtrly_and_semi-annual_2019-2021_-_redacted.pdf",
+      "sha256": "66f9d0c3f1c6264b28bd5e5a37665d39d0e59c2271e55795bfc81feb3ce88728",
+      "text": "pdftotext",
+      "text_file": "text/191/191890/73644.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191890/73644"
+    }
+  ],
+  "dockets": [
+    26282
+  ],
+  "document_id": 191890,
+  "filed_date": "2022-10-24",
+  "read": "2026-12-11"
+}

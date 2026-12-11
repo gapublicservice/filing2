@@ -1,0 +1,44 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74963,
+      "bytes": 372609,
+      "fetched": "2026-12-11T05:31:10+00:00",
+      "name": "PD Oliver-Nacoochee-Burton-Sinclair Schedule 12-31-22_redacted.pdf",
+      "sha256": "b337b66a1d002b7337c9261e6bbd511056c86b4e7a260c894cc2a2cb9df410b1",
+      "text": "pdftotext",
+      "text_file": "text/193/193316/74963.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193316/74963"
+    },
+    {
+      "attachment_id": 74964,
+      "bytes": 788141,
+      "fetched": "2026-12-11T05:31:12+00:00",
+      "name": "DKT 42310 Hydro Mod 2022-12 PD_redacted.pdf",
+      "sha256": "597912855a3168e4641d8d8241bb09c3e2b90205eed36b7bd74424a5f3a256f6",
+      "text": "pdftotext",
+      "text_file": "text/193/193316/74964.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193316/74964"
+    },
+    {
+      "attachment_id": 74973,
+      "bytes": 1369495,
+      "fetched": "2026-12-11T05:31:13+00:00",
+      "name": "DKT 42310 Hydro Mod 2022-12 PD (2).zip",
+      "sha256": "e36fc59c6dbcc767a1ed1daef9ba9b5008f91549198f5e48bb75753b20416438",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/193/193316/74973.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193316/74973"
+    }
+  ],
+  "dockets": [
+    42310,
+    44160
+  ],
+  "document_id": 193316,
+  "filed_date": "2023-02-15",
+  "read": "2026-12-11"
+}

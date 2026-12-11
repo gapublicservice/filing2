@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75238,
+      "bytes": 208536,
+      "fetched": "2026-12-11T05:23:10+00:00",
+      "name": "VCM 27 HR Georgia Watch Cover Letter.docx",
+      "sha256": "5296ad800350e5a5961ac08927361eaf2869aec1b2c9427e2e4f29f8e2b321dd",
+      "text": "docx",
+      "text_file": "text/193/193606/75238.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193606/75238"
+    },
+    {
+      "attachment_id": 75239,
+      "bytes": 106584,
+      "fetched": "2026-12-11T05:23:12+00:00",
+      "name": "VCM 27 Hearing Request Response Georgia Watch.docx",
+      "sha256": "32c9937c5bdf09fd81e5ff0267949adc9629aa8690cace74e490094855f050a5",
+      "text": "docx",
+      "text_file": "text/193/193606/75239.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193606/75239"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 193606,
+  "filed_date": "2023-03-15",
+  "read": "2026-12-11"
+}

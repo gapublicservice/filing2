@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75782,
+      "bytes": 307909,
+      "fetched": "2026-12-11T05:08:04+00:00",
+      "name": "response_to_the_garrett_intervenors_objection_to_petitioners_proposed_procedural_order (1).pdf",
+      "sha256": "cd7e6d5e30e61dfd5f294578f39d4d19269dc719f29284098390b3d52c35b594",
+      "text": "pdftotext",
+      "text_file": "text/194/194352/75782.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194352/75782"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 194352,
+  "filed_date": "2023-05-05",
+  "read": "2026-12-11"
+}

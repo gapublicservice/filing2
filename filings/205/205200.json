@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86569,
+      "bytes": 55051671,
+      "fetched": "2026-12-11T04:46:46+00:00",
+      "name": "PRE-FILED DIRECT TESTIMONY OF GREGORY D. TEAGUE with exhibits.PDF",
+      "sha256": "44ae9ca251647d893cf24ee23c6978d3aba641aae0eac3e1195ddb17b618f960",
+      "text": "pdftotext",
+      "text_file": "text/205/205200/86569.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205200/86569"
+    },
+    {
+      "attachment_id": 86573,
+      "bytes": 66028,
+      "fetched": "2026-12-11T04:46:46+00:00",
+      "name": "PRE-FILED DIRECT TESTIMONY OF GREGORY D. TEAGUE (02603643-7xBE13C).DOCX",
+      "sha256": "8c31464d6a544d3e3a4a7b7502ddc00b4746e0708db47e7ddc24423163a95a49",
+      "text": "docx",
+      "text_file": "text/205/205200/86573.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205200/86573"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205200,
+  "filed_date": "2023-07-21",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86698,
+      "bytes": 637871,
+      "fetched": "2026-12-11T04:42:12+00:00",
+      "name": "ga_q2-22_cover_letter_and_non-usage_report_redacted.zip",
+      "sha256": "240f6437de0b50c1f1bc3042cfb45ef34282f421ca4572ac10fad654c80aef29",
+      "text": "zip (2 read)",
+      "text_file": "text/205/205394/86698.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205394/86698"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 205394,
+  "filed_date": "2023-08-10",
+  "read": "2026-12-11"
+}

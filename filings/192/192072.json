@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73925,
+      "bytes": 2392988,
+      "fetched": "2026-12-11T05:57:52+00:00",
+      "name": "DN37022-192072 AT22-043 Andersonville NOA filed 11-10-2022.pdf",
+      "sha256": "5b862a5639f312e5a901e49a5193a44c1fdb7868bd08c31a78b69d300fe6ad2e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192072/73925"
+    }
+  ],
+  "dockets": [
+    37022
+  ],
+  "document_id": 192072,
+  "filed_date": "2022-11-10",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73486,
+      "bytes": 19243,
+      "fetched": "2026-12-11T06:04:52+00:00",
+      "name": "DN 43510-Attachment-STF-10-1.xlsx",
+      "sha256": "e8cffaa9c5e629faacc875622dabd9125b8224cd5f9e07bebf118a23ea1ba7ee",
+      "text": "xlsx",
+      "text_file": "text/191/191728/73486.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191728/73486"
+    },
+    {
+      "attachment_id": 73487,
+      "bytes": 21310,
+      "fetched": "2026-12-11T06:04:54+00:00",
+      "name": "DN 43510 Staff's 10th Set of DRs.docx",
+      "sha256": "116f00e7c65ea0e7ea790e72547b99ea9488bfb497537b972e7da319f289169c",
+      "text": "docx",
+      "text_file": "text/191/191728/73487.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191728/73487"
+    },
+    {
+      "attachment_id": 73488,
+      "bytes": 28785,
+      "fetched": "2026-12-11T06:04:55+00:00",
+      "name": "43510 crtsvc Staff's 10th Set of DRs 10.6.2022.docx",
+      "sha256": "14962e94b835e8fba8d38034dd3205e9882bdde0563a3e29756fffcab612d770",
+      "text": "docx",
+      "text_file": "text/191/191728/73488.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191728/73488"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 191728,
+  "filed_date": "2022-10-06",
+  "read": "2026-12-11"
+}

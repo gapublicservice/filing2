@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97395,
+      "bytes": 146073,
+      "fetched": "2026-12-11T04:01:10+00:00",
+      "name": "Petition to Hold in Abeyance.pdf",
+      "sha256": "d7d56fe0b87950155359de430a9fa42a6223409a33fedf40565bc18a36dbd475",
+      "text": "pdftotext",
+      "text_file": "text/216/216168/97395.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216168/97395"
+    },
+    {
+      "attachment_id": 97396,
+      "bytes": 24311,
+      "fetched": "2026-12-11T04:01:11+00:00",
+      "name": "Petition to Hold in Abeyance.docx",
+      "sha256": "9708fdae03f6bff922b8b280f3e77701c11650548c9bdbfc5202c1fe4ad4ea87",
+      "text": "docx",
+      "text_file": "text/216/216168/97396.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216168/97396"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 216168,
+  "filed_date": "2023-10-27",
+  "read": "2026-12-11"
+}

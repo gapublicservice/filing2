@@ -1,0 +1,41 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86445,
+      "bytes": 209652,
+      "fetched": "2026-12-11T04:50:38+00:00",
+      "name": "55233 Teleport Communications of GA LLC 7-6-23.dotx",
+      "sha256": "b0d9537f1d534bb80ce170f942eeca4ecdb50d53ca336ff0ff07e4fcd11706d4",
+      "text": "not read: .dotx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205058/86445"
+    },
+    {
+      "attachment_id": 86446,
+      "bytes": 472647,
+      "fetched": "2026-12-11T04:50:40+00:00",
+      "name": "attsafetyvalve-wellstar.pdf",
+      "sha256": "2093ba2e884bce8065fe75f9b9de003c1761a82fbedc45cbd70ada69caf4015b",
+      "text": "pdftotext",
+      "text_file": "text/205/205058/86446.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205058/86446"
+    },
+    {
+      "attachment_id": 86447,
+      "bytes": 1459681,
+      "fetched": "2026-12-11T04:50:41+00:00",
+      "name": "205058.pdf",
+      "sha256": "46cbf851eb8824b1291e8ae41ac94da7e00459baafcefe9e176e916a933ed7f8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205058/86447"
+    }
+  ],
+  "dockets": [
+    55233
+  ],
+  "document_id": 205058,
+  "filed_date": "2023-07-10",
+  "read": "2026-12-11"
+}

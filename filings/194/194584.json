@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75965,
+      "bytes": 1173397,
+      "fetched": "2026-12-11T05:02:31+00:00",
+      "name": "docket_16193_quarterly_usf_deposits_05242023.zip",
+      "sha256": "b78372ffc548c5ef12c73b58decb7377ce2ffcc8cd3feb0a35c34a695aabba7e",
+      "text": "zip (3 read)",
+      "text_file": "text/194/194584/75965.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194584/75965"
+    }
+  ],
+  "dockets": [
+    16193
+  ],
+  "document_id": 194584,
+  "filed_date": "2023-05-25",
+  "read": "2026-12-11"
+}

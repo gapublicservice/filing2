@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75679,
+      "bytes": 409470,
+      "fetched": "2026-12-11T05:10:44+00:00",
+      "name": "Nelson Ball Final FS 2022.pdf",
+      "sha256": "ede8bcdd40ea87e29de86c5529a2c70c6d824ddc0290806b39b7e3ebbb41d60c",
+      "text": "pdftotext",
+      "text_file": "text/194/194222/75679.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194222/75679"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 194222,
+  "filed_date": "2023-04-27",
+  "read": "2026-12-11"
+}

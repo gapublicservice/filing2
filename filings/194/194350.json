@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75779,
+      "bytes": 226860,
+      "fetched": "2026-12-11T05:08:08+00:00",
+      "name": "45085 LiveOak Fiber LLC 5-2-23.docx",
+      "sha256": "d956b9ec3f6a729b1b71fa18bb0ecdec2cd314726cd9a5aa3766253c5f8af8e0",
+      "text": "docx",
+      "text_file": "text/194/194350/75779.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194350/75779"
+    },
+    {
+      "attachment_id": 75780,
+      "bytes": 2449304,
+      "fetched": "2026-12-11T05:08:10+00:00",
+      "name": "194350.pdf",
+      "sha256": "c4db72b917a926938d22a50727a03437d2dc042fa10cbf5a8cc0b8046bf2a8db",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194350/75780"
+    }
+  ],
+  "dockets": [
+    45085
+  ],
+  "document_id": 194350,
+  "filed_date": "2023-05-05",
+  "read": "2026-12-11"
+}

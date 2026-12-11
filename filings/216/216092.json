@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97335,
+      "bytes": 239529,
+      "fetched": "2026-12-11T04:04:03+00:00",
+      "name": "DN 8044 Final Order Adopting Rules 515-7-3-.03.docx",
+      "sha256": "08760d89fc4adf4697e4b7d38fbfd6ee02dcc28813372f09694d58adfb14e6a6",
+      "text": "docx",
+      "text_file": "text/216/216092/97335.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216092/97335"
+    },
+    {
+      "attachment_id": 97336,
+      "bytes": 5027900,
+      "fetched": "2026-12-11T04:04:33+00:00",
+      "name": "216092.pdf",
+      "sha256": "cbb9e85381288187299790a4495386a42eefbc85836ee42a4df33f94ae6e0f6a",
+      "text": "ocr (tesseract; 14 pages)",
+      "text_file": "text/216/216092/97336.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216092/97336"
+    }
+  ],
+  "dockets": [
+    8044
+  ],
+  "document_id": 216092,
+  "filed_date": "2023-10-19",
+  "read": "2026-12-11"
+}

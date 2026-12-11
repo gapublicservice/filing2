@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97254,
+      "bytes": 535794,
+      "fetched": "2026-12-11T04:25:55+00:00",
+      "name": "DN44940-215937 JB23-014 AGL Informal Conf Filed 10-12-2023.pdf",
+      "sha256": "9dc7a6206ff6eb9d73944a50763754f24417e2ed07e1d02b3ef4e47914fdc3d2",
+      "text": "ocr (tesseract; 7 pages)",
+      "text_file": "text/215/215937/97254.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215937/97254"
+    }
+  ],
+  "dockets": [
+    44940
+  ],
+  "document_id": 215937,
+  "filed_date": "2023-10-12",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74283,
+      "bytes": 61420,
+      "fetched": "2026-12-11T05:48:06+00:00",
+      "name": "psc_compliance_report_15296u_november_2022_true_natural_gas_public_disclosure.zip",
+      "sha256": "9c5cb05215d28b371bd3e178dc9c8763e2cd34d2b2ba941a223f34ba22a11f40",
+      "text": "zip (2 read; 1 not read: 1 .xls)",
+      "text_file": "text/192/192512/74283.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192512/74283"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 192512,
+  "filed_date": "2022-12-21",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86556,
+      "bytes": 426925,
+      "fetched": "2026-12-11T04:46:56+00:00",
+      "name": "benjamin_j__tarbutton_iii.pdf",
+      "sha256": "06f305dc43d58a57a80a3151c8c9a14dc89822fa2cfe2dbc35f8c82c7445dd37",
+      "text": "pdftotext",
+      "text_file": "text/205/205196/86556.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205196/86556"
+    },
+    {
+      "attachment_id": 86577,
+      "bytes": 57278,
+      "fetched": "2026-12-11T04:46:58+00:00",
+      "name": "PRE-FILED DIRECT TESTIMONY BENJAMIN J. TARBUTTON, III (02603644-3xBE13C).DOCX",
+      "sha256": "359e1779798da5291306fb0f62f40ad0f266dee177573531dceaa116c1905769",
+      "text": "docx",
+      "text_file": "text/205/205196/86577.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205196/86577"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205196,
+  "filed_date": "2023-07-21",
+  "read": "2026-12-11"
+}

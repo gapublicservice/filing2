@@ -1,0 +1,23 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74382,
+      "bytes": 77725,
+      "fetched": "2026-12-11T05:45:41+00:00",
+      "name": "gc_pivotal_notice_of_consummation.zip",
+      "sha256": "e123873120be3d82825a50226d855f477dad22d603d677860a5825ea1394437c",
+      "text": "zip (2 read)",
+      "text_file": "text/192/192595/74382.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192595/74382"
+    }
+  ],
+  "dockets": [
+    33605,
+    33606,
+    38867
+  ],
+  "document_id": 192595,
+  "filed_date": "2023-01-05",
+  "read": "2026-12-11"
+}

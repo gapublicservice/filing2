@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86861,
+      "bytes": 13404597,
+      "fetched": "2026-12-11T04:38:16+00:00",
+      "name": "pre-filed_responsive_testimony_of_donald_garrett_sr__03405115xa0b3b.pdf",
+      "sha256": "12108b5c01db71fa564a7981115383e7e0e10da809f7718704ef284905c25476",
+      "text": "pdftotext",
+      "text_file": "text/205/205546/86861.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205546/86861"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205546,
+  "filed_date": "2023-08-25",
+  "read": "2026-12-11"
+}

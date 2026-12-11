@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75404,
+      "bytes": 302584,
+      "fetched": "2026-12-11T05:17:37+00:00",
+      "name": "intellifiber_networks_2023_dkt_u-14232_annual_customer_service_escalation_contact_update.pdf",
+      "sha256": "cbb7c7deaa591ffb728de23b428d29a56bcd1a3a462b41e720385ad6b8f792d2",
+      "text": "pdftotext",
+      "text_file": "text/193/193880/75404.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193880/75404"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 193880,
+  "filed_date": "2023-03-31",
+  "read": "2026-12-11"
+}

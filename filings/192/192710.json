@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74559,
+      "bytes": 971704,
+      "fetched": "2026-12-11T05:43:33+00:00",
+      "name": "DN37074-192710 JJ22-016 Ocilla Viol Civil Penalty NOA LOC Filed 1-12-2023.pdf",
+      "sha256": "915bbc946bec8884aba9ed27d086d9c31616f5b024b10f9c6248204cf49b25ac",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192710/74559"
+    }
+  ],
+  "dockets": [
+    37074
+  ],
+  "document_id": 192710,
+  "filed_date": "2023-01-12",
+  "read": "2026-12-11"
+}

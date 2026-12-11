@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73692,
+      "bytes": 57932,
+      "fetched": "2026-12-11T06:00:35+00:00",
+      "name": "att-uaf_quarterly_payment_notice.docx",
+      "sha256": "163c9424a937d403a34befedcb3dd2dcb66f7046ac4a5abbfb2b04373c1bd7f9",
+      "text": "docx",
+      "text_file": "text/191/191953/73692.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191953/73692"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 191953,
+  "filed_date": "2022-10-28",
+  "read": "2026-12-11"
+}

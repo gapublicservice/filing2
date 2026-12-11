@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75038,
+      "bytes": 137369,
+      "fetched": "2026-12-11T05:28:35+00:00",
+      "name": "dn15296_sqm_jan_2023_public_disclosure.zip",
+      "sha256": "7572a1d9d57dfe19dfbfa89761181b5d4c78d21a6474afc384ac050565c70784",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/193/193424/75038.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193424/75038"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 193424,
+  "filed_date": "2023-02-24",
+  "read": "2026-12-11"
+}

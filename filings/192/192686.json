@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74446,
+      "bytes": 204618,
+      "fetched": "2026-12-11T05:44:08+00:00",
+      "name": "ga36946assurance3qrpt011123.pdf",
+      "sha256": "2c732fd8356fced944077bcdc2ea9ea39405520b35ab14531cf11700f5ffb19c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192686/74446"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 192686,
+  "filed_date": "2023-01-11",
+  "read": "2026-12-11"
+}

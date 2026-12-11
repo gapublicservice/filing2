@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74016,
+      "bytes": 510049,
+      "fetched": "2026-12-11T05:54:49+00:00",
+      "name": "DN 44319 Joint Motion to Approve AMA Stipulation 2022 PUBLIC DISCLOSURE Version.pdf",
+      "sha256": "f4be29d2e039f9b0cc53eab494b5fcaecbde05f0c57b24d14564e413e947cb69",
+      "text": "pdftotext",
+      "text_file": "text/192/192224/74016.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192224/74016"
+    }
+  ],
+  "dockets": [
+    16193,
+    44319
+  ],
+  "document_id": 192224,
+  "filed_date": "2022-11-21",
+  "read": "2026-12-11"
+}

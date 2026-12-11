@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75397,
+      "bytes": 50369,
+      "fetched": "2026-12-11T05:17:48+00:00",
+      "name": "gas_south_february_2023_sqm_reports.zip",
+      "sha256": "a41edd8c0f3c755d59cc74d0cd1897f2dcce4e5527afc8a290b5f2ab41986e96",
+      "text": "zip (2 read)",
+      "text_file": "text/193/193873/75397.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193873/75397"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 193873,
+  "filed_date": "2023-03-31",
+  "read": "2026-12-11"
+}

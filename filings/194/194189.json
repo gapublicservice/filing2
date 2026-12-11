@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75670,
+      "bytes": 1567742,
+      "fetched": "2026-12-11T05:11:13+00:00",
+      "name": "formm2022.pdf",
+      "sha256": "64ba518c5201c894bacd0b835774098879fd901f4b27060c9e8d94f93e76b34e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194189/75670"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 194189,
+  "filed_date": "2023-04-26",
+  "read": "2026-12-11"
+}

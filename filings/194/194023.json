@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75485,
+      "bytes": 1563445,
+      "fetched": "2026-12-11T05:14:28+00:00",
+      "name": "fcr-26_errata_pd.zip",
+      "sha256": "fa59ec017c5c2fa1c2b3c6898cedc2aeb74d2ff07799d430e0d872b067772ece",
+      "text": "zip (5 read)",
+      "text_file": "text/194/194023/75485.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194023/75485"
+    }
+  ],
+  "dockets": [
+    44902
+  ],
+  "document_id": 194023,
+  "filed_date": "2023-04-10",
+  "read": "2026-12-11"
+}

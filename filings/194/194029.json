@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75491,
+      "bytes": 1360191,
+      "fetched": "2026-12-11T05:14:18+00:00",
+      "name": "liberty_psng_hedging_-_q1_2023_-_public.pdf",
+      "sha256": "fc8da1366cc0aed5ed3874a8d29c62cd4b8d011b5fe5a789e5ac6f61758548e4",
+      "text": "pdftotext",
+      "text_file": "text/194/194029/75491.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194029/75491"
+    }
+  ],
+  "dockets": [
+    44392
+  ],
+  "document_id": 194029,
+  "filed_date": "2023-04-11",
+  "read": "2026-12-11"
+}

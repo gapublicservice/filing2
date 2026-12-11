@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73423,
+      "bytes": 38400,
+      "fetched": "2026-12-11T06:06:42+00:00",
+      "name": "crg_intervention_vcm_27.doc",
+      "sha256": "e3bff946c3be65cf55b2ea96bfb0774dec62f79f748a4da38854e4a820fe1578",
+      "text": "doc (antiword)",
+      "text_file": "text/191/191658/73423.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191658/73423"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 191658,
+  "filed_date": "2022-09-30",
+  "read": "2026-12-11"
+}

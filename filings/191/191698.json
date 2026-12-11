@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73450,
+      "bytes": 233992,
+      "fetched": "2026-12-11T06:05:43+00:00",
+      "name": "29849.27 VCM Proposed PSO-Final 2.docx",
+      "sha256": "1d50126e768d42d86ede943385d1189e313d58c6454f99bf30be8eabbb4c2a84",
+      "text": "docx",
+      "text_file": "text/191/191698/73450.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191698/73450"
+    },
+    {
+      "attachment_id": 73451,
+      "bytes": 4728254,
+      "fetched": "2026-12-11T06:05:45+00:00",
+      "name": "191698.pdf",
+      "sha256": "bebfeca57e04cb88dbe9dfb92fc47dc5a8d251bb13a17d3abdcbf211ed73014b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191698/73451"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 191698,
+  "filed_date": "2022-10-04",
+  "read": "2026-12-11"
+}

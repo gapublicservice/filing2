@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86472,
+      "bytes": 2417073,
+      "fetched": "2026-12-11T04:50:07+00:00",
+      "name": "DN37070-205075 KR23-007 Monroe Clear_ContViolRpt Filed 7-11-2023.pdf",
+      "sha256": "367cad147a292e8771bc4812d95d7d66bdbd46e71a5ff16b76400b0f7193bfcb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205075/86472"
+    }
+  ],
+  "dockets": [
+    37070
+  ],
+  "document_id": 205075,
+  "filed_date": "2023-07-11",
+  "read": "2026-12-11"
+}

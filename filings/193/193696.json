@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75295,
+      "bytes": 27215,
+      "fetched": "2026-12-11T05:21:27+00:00",
+      "name": "wimactel_2022_financials.pdf",
+      "sha256": "632b63dee3e52d12021d9c607f3be2b4e74e4fa13648cf09d7f7c15fe17fb33e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193696/75295"
+    }
+  ],
+  "dockets": [
+    32327,
+    32332
+  ],
+  "document_id": 193696,
+  "filed_date": "2023-03-20",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74523,
+      "bytes": 1678654,
+      "fetched": "2026-12-11T05:41:56+00:00",
+      "name": "walton_emc_natural_gas_-_statement_of_compliance_with_cost_allocation_manual_-_dn_15727-u.docx",
+      "sha256": "635cb9ad26c84dee9a4616b477ae1d47f5982864aa3d2967257dc0c4d4e499b3",
+      "text": "docx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192776/74523"
+    }
+  ],
+  "dockets": [
+    15727
+  ],
+  "document_id": 192776,
+  "filed_date": "2023-01-17",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75745,
+      "bytes": 614173,
+      "fetched": "2026-12-11T05:09:02+00:00",
+      "name": "application_to_intervene_-_marvin_and_patricia_smith_03319006xa0b3b.pdf",
+      "sha256": "147da7311486f46474170766012e5601ed123b83eedf158788e9b31177ad9209",
+      "text": "pdftotext",
+      "text_file": "text/194/194318/75745.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194318/75745"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 194318,
+  "filed_date": "2023-05-02",
+  "read": "2026-12-11"
+}

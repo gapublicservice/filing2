@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 85994,
+      "bytes": 263837,
+      "fetched": "2026-12-11T05:01:30+00:00",
+      "name": "GA Camden 8YY Ltr 0623.pdf",
+      "sha256": "1c024c9150eb7ca38f7ca6fcebe3597d8adb1d885e81057e5f5a8c6281789c77",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204622/85994"
+    },
+    {
+      "attachment_id": 85995,
+      "bytes": 76231,
+      "fetched": "2026-12-11T05:01:32+00:00",
+      "name": "GA Camden 8YY Tariff 0623.pdf",
+      "sha256": "c38330565e738d3066cf040f23011a5b72a36b9eda9bb3dc6ef8aa5ab8b0452e",
+      "text": "pdftotext",
+      "text_file": "text/204/204622/85995.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204622/85995"
+    }
+  ],
+  "dockets": [
+    55211
+  ],
+  "document_id": 204622,
+  "filed_date": "2023-05-31",
+  "read": "2026-12-11"
+}

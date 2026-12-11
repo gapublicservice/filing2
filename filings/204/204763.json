@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86104,
+      "bytes": 10723809,
+      "fetched": "2026-12-11T04:58:09+00:00",
+      "name": "psc_usda_packet.pdf",
+      "sha256": "ea5ec0f185b086ed39d20ea1afb3e7d6af1e78aa3ddb40fb4307c17cb607f279",
+      "text": "pdftotext",
+      "text_file": "text/204/204763/86104.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204763/86104"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 204763,
+  "filed_date": "2023-06-12",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86554,
+      "bytes": 4235536,
+      "fetched": "2026-12-11T04:47:01+00:00",
+      "name": "07.20.23 Amended Petition For Approval to Acquire Real Estate by Condemnation (02615150xBE13C).PDF",
+      "sha256": "0aa91a9e93558bf76872867ccb9a0a7984673f54aef74102f0b0a51f61ba2352",
+      "text": "pdftotext",
+      "text_file": "text/205/205194/86554.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205194/86554"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205194,
+  "filed_date": "2023-07-20",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86785,
+      "bytes": 5051171,
+      "fetched": "2026-12-11T04:40:11+00:00",
+      "name": "puretalk_ga_ixc_registration_public_ver_efiled_081823.pdf",
+      "sha256": "182ab7612443ef1066e3e0f9fa3a4704561411836159b471a7b387a15d6822c1",
+      "text": "pdftotext",
+      "text_file": "text/205/205479/86785.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205479/86785"
+    }
+  ],
+  "dockets": [
+    55342
+  ],
+  "document_id": 205479,
+  "filed_date": "2023-08-18",
+  "read": "2026-12-11"
+}

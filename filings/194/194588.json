@@ -1,0 +1,52 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75971,
+      "bytes": 233381,
+      "fetched": "2026-12-11T05:02:20+00:00",
+      "name": "Docket No. 44902 Order Adopting Stipulation.docx",
+      "sha256": "07b1d2cc6f2c2fcfdc686f55c411ac249347a9c846b0f9600756bc8cafc8e6f7",
+      "text": "docx",
+      "text_file": "text/194/194588/75971.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194588/75971"
+    },
+    {
+      "attachment_id": 75972,
+      "bytes": 162159,
+      "fetched": "2026-12-11T05:02:21+00:00",
+      "name": "Exhibit 1 FCR-26 Stipulation.pdf",
+      "sha256": "5755795b4d6a4595a1e2e04036a96b8c2c9b90fadac34cea5d8a1759016c5327",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194588/75972"
+    },
+    {
+      "attachment_id": 75973,
+      "bytes": 89776,
+      "fetched": "2026-12-11T05:02:23+00:00",
+      "name": "Attachment A to the Stipulation - IFR Language.pdf",
+      "sha256": "b0b0d38eb92f355f671f19cc3b90d14ac16a68b77b36622daf3f0905b98955f2",
+      "text": "pdftotext",
+      "text_file": "text/194/194588/75973.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194588/75973"
+    },
+    {
+      "attachment_id": 75974,
+      "bytes": 5365484,
+      "fetched": "2026-12-11T05:02:25+00:00",
+      "name": "194588.pdf",
+      "sha256": "f2f8a654c3cdf26472a7e62397c47877a4ea2c9064acdc8ddb03845a78a53dfd",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194588/75974"
+    }
+  ],
+  "dockets": [
+    44902
+  ],
+  "document_id": 194588,
+  "filed_date": "2023-05-25",
+  "read": "2026-12-11"
+}

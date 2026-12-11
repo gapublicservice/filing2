@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73695,
+      "bytes": 89687,
+      "fetched": "2026-12-11T06:00:30+00:00",
+      "name": "xoom_tos_102522_final (1).zip",
+      "sha256": "bcea3ee5a74da50ce43c91793f096b0f0ec5b544dc112034c9411f0024991835",
+      "text": "zip (2 read)",
+      "text_file": "text/191/191956/73695.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191956/73695"
+    }
+  ],
+  "dockets": [
+    40797
+  ],
+  "document_id": 191956,
+  "filed_date": "2022-10-31",
+  "read": "2026-12-11"
+}

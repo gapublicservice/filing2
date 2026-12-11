@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73921,
+      "bytes": 959507,
+      "fetched": "2026-12-11T05:57:46+00:00",
+      "name": "DN37077-192076 AT22-013 Quitman ViolLt with Penalty NOA WL LOC Filed 11-10-2022.pdf",
+      "sha256": "ca35607f46cc320e760a62aa402560a1119ead9d65478a891f3285629d055a7b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192076/73921"
+    }
+  ],
+  "dockets": [
+    37077
+  ],
+  "document_id": 192076,
+  "filed_date": "2022-11-10",
+  "read": "2026-12-11"
+}

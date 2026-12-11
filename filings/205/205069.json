@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86478,
+      "bytes": 3005472,
+      "fetched": "2026-12-11T04:50:16+00:00",
+      "name": "DN37076-205069 JB23-007 Perry Clear_ContViolRpt Filed 7-11-2023.pdf",
+      "sha256": "2123ad518b5dae5cdf92cd86f0e792fad75d44767fb00ecd8bf44afefa603dae",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205069/86478"
+    }
+  ],
+  "dockets": [
+    37076
+  ],
+  "document_id": 205069,
+  "filed_date": "2023-07-11",
+  "read": "2026-12-11"
+}

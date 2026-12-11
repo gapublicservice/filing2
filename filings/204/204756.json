@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86100,
+      "bytes": 4186318,
+      "fetched": "2026-12-11T04:58:14+00:00",
+      "name": "at_t_ga_and_earthgrid_pbc-agreement.pdf",
+      "sha256": "11bb6d49690a4ba101a46cc5fd0d91aa6ec046e42b0be8a8ad6baac518172315",
+      "text": "pdftotext",
+      "text_file": "text/204/204756/86100.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204756/86100"
+    }
+  ],
+  "dockets": [
+    55232
+  ],
+  "document_id": 204756,
+  "filed_date": "2023-06-12",
+  "read": "2026-12-11"
+}

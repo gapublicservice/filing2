@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74157,
+      "bytes": 181824,
+      "fetched": "2026-12-11T05:51:29+00:00",
+      "name": "stream_georgia_usf_annual_report_public_disclosure_2022.zip",
+      "sha256": "354b7baf51498e89d61384a62aa96706f3a1d7352961a133330230450f3b3c86",
+      "text": "zip (2 read)",
+      "text_file": "text/192/192393/74157.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192393/74157"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 192393,
+  "filed_date": "2022-12-12",
+  "read": "2026-12-11"
+}

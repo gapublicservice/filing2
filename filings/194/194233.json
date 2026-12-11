@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75688,
+      "bytes": 143673,
+      "fetched": "2026-12-11T05:10:31+00:00",
+      "name": "network_telephone_llc_financials_-_public.pdf",
+      "sha256": "0415f907eb8e1c6370296ba406e9bb8eb296508807b395ea1f285faa1fccb03a",
+      "text": "pdftotext",
+      "text_file": "text/194/194233/75688.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194233/75688"
+    }
+  ],
+  "dockets": [
+    9471
+  ],
+  "document_id": 194233,
+  "filed_date": "2023-04-27",
+  "read": "2026-12-11"
+}

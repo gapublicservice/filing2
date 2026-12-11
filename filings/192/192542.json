@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74309,
+      "bytes": 737844,
+      "fetched": "2026-12-11T05:47:30+00:00",
+      "name": "im_telecom_-_ga_etc_expansion_petition.pdf",
+      "sha256": "bbe27e677c95cad428722298417d2ad5f3b9eb5ac28ac784104bc90fa8c80ab0",
+      "text": "pdftotext",
+      "text_file": "text/192/192542/74309.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192542/74309"
+    }
+  ],
+  "dockets": [
+    40193
+  ],
+  "document_id": 192542,
+  "filed_date": "2022-12-30",
+  "read": "2026-12-11"
+}

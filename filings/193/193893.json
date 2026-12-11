@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75408,
+      "bytes": 301368,
+      "fetched": "2026-12-11T05:17:21+00:00",
+      "name": "talk_america_2023_dkt_u-14232_annual_customer_service_escalation_contact_update.pdf",
+      "sha256": "706a2f279bb839b5d52d4de2f5f305788b1003d3c0d769cdbc7e7810c1bb45d5",
+      "text": "pdftotext",
+      "text_file": "text/193/193893/75408.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193893/75408"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 193893,
+  "filed_date": "2023-03-31",
+  "read": "2026-12-11"
+}

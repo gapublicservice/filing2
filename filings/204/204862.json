@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86184,
+      "bytes": 1016791,
+      "fetched": "2026-12-11T04:56:12+00:00",
+      "name": "verified_application_for_leave_to_intervene_of_john_briggs_and_georgia_ann_briggs_03357265xa0b3b.pdf",
+      "sha256": "123932fb67abf07262ce2c0f86848a7a14a0be34252b427b1fed98928c0f5172",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204862/86184"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 204862,
+  "filed_date": "2023-06-20",
+  "read": "2026-12-11"
+}

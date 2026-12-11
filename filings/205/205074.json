@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86473,
+      "bytes": 850361,
+      "fetched": "2026-12-11T04:50:08+00:00",
+      "name": "DN37070-205074 KR23-008 Monroe Observed Issue Filed 7-11-2023.pdf",
+      "sha256": "adc9b5460523e86fda16c377b21922753a47760745dc93ce234fb6aa2fa41579",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205074/86473"
+    }
+  ],
+  "dockets": [
+    37070
+  ],
+  "document_id": 205074,
+  "filed_date": "2023-07-11",
+  "read": "2026-12-11"
+}

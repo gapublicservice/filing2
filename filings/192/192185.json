@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73970,
+      "bytes": 46140,
+      "fetched": "2026-12-11T05:55:38+00:00",
+      "name": "43085 - 2020 DG RFP PPAs - Group 11 Order.docx",
+      "sha256": "3e15d4031eabc137086829889a6514fe582ff0edc65b3d6719a1d4874c127911",
+      "text": "docx",
+      "text_file": "text/192/192185/73970.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192185/73970"
+    },
+    {
+      "attachment_id": 73971,
+      "bytes": 987559,
+      "fetched": "2026-12-11T05:55:40+00:00",
+      "name": "192185.pdf",
+      "sha256": "f1d7caed19d79cfe5ea5c7fdc35ced857bc39de93330dcc1cdbb52ac7d2848c5",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192185/73971"
+    }
+  ],
+  "dockets": [
+    43085
+  ],
+  "document_id": 192185,
+  "filed_date": "2022-11-22",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73581,
+      "bytes": 1477016,
+      "fetched": "2026-12-11T06:02:35+00:00",
+      "name": "flint_emc_cover_letter_for_gemc_authorization.pdf",
+      "sha256": "b5c765ca6c6a1591f97062c00b64490c14b4839a449c106f83100524e12d806e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191841/73581"
+    }
+  ],
+  "dockets": [
+    44717
+  ],
+  "document_id": 191841,
+  "filed_date": "2022-10-20",
+  "read": "2026-12-11"
+}

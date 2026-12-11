@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86304,
+      "bytes": 318360,
+      "fetched": "2026-12-11T04:53:12+00:00",
+      "name": "gas_south_cost_allocation_annual_filing_2023.zip",
+      "sha256": "d8778d58a6ccd10a175b125a2d18d719b04ddc127d6e14e0a9546f65ff215aca",
+      "text": "zip (2 read)",
+      "text_file": "text/204/204965/86304.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204965/86304"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 204965,
+  "filed_date": "2023-06-30",
+  "read": "2026-12-11"
+}

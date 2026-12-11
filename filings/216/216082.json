@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97323,
+      "bytes": 409108,
+      "fetched": "2026-12-11T04:05:51+00:00",
+      "name": "grp_proxy_price_petition_final.zip",
+      "sha256": "cf6fea1eb4fdd8fd847fbcf9743d992c04959d7d43ef257452b2d1363015bafe",
+      "text": "zip (3 read)",
+      "text_file": "text/216/216082/97323.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216082/97323"
+    }
+  ],
+  "dockets": [
+    19279,
+    27488
+  ],
+  "document_id": 216082,
+  "filed_date": "2023-10-17",
+  "read": "2026-12-11"
+}

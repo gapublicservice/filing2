@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97337,
+      "bytes": 110176,
+      "fetched": "2026-12-11T04:04:03+00:00",
+      "name": "southstars_dn_9574_october_2023_de_minimus.zip",
+      "sha256": "285835f56a03ebb25d07074cfbd22b68e7ce2c2fd39ddf8f88756b1966c1ddde",
+      "text": "zip (2 read)",
+      "text_file": "text/216/216093/97337.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216093/97337"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 216093,
+  "filed_date": "2023-10-19",
+  "read": "2026-12-11"
+}

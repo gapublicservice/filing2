@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75943,
+      "bytes": 242494,
+      "fetched": "2026-12-11T05:03:14+00:00",
+      "name": "bp_broadband-point_-_georgia_toc_consummation_notice_05-18-23.pdf",
+      "sha256": "b42d10f15c0093a854f111784c1dcdb85bde0b62e3f4dfdaeca9da1b776dded5",
+      "text": "pdftotext",
+      "text_file": "text/194/194546/75943.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194546/75943"
+    }
+  ],
+  "dockets": [
+    43116
+  ],
+  "document_id": 194546,
+  "filed_date": "2023-05-18",
+  "read": "2026-12-11"
+}

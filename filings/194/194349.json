@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75777,
+      "bytes": 220427,
+      "fetched": "2026-12-11T05:08:11+00:00",
+      "name": "44561 29324 Order Approving Waiver to 80 ft in Cobb CWSP May 2023.docx",
+      "sha256": "abfc15db6483bd95a8aa269a6c1f1a53316966c885896951d99919685c2627f7",
+      "text": "docx",
+      "text_file": "text/194/194349/75777.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194349/75777"
+    },
+    {
+      "attachment_id": 75778,
+      "bytes": 2013135,
+      "fetched": "2026-12-11T05:08:13+00:00",
+      "name": "194349.pdf",
+      "sha256": "1ca2adc0d1fa76b2026e85937253100ac9c2e9c45936eb9fecc59cdf48ea8728",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194349/75778"
+    },
+    {
+      "attachment_id": 86008,
+      "bytes": 2912267,
+      "fetched": "2026-12-11T05:08:14+00:00",
+      "name": "29324 and 44561 Attachement to Order May 2023.pdf",
+      "sha256": "d8695a3f79653496489107c514a6d1c231e68d5eafdb66212234d69043a3b850",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194349/86008"
+    }
+  ],
+  "dockets": [
+    29324,
+    44561
+  ],
+  "document_id": 194349,
+  "filed_date": "2023-05-05",
+  "read": "2026-12-11"
+}

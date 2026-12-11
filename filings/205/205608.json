@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86955,
+      "bytes": 211725,
+      "fetched": "2026-12-11T04:36:41+00:00",
+      "name": "55335 Central Georgia Order.docx",
+      "sha256": "6c543c77ec69142b0548d70299be12b49c972792d69dd1261e0305fa793027af",
+      "text": "docx",
+      "text_file": "text/205/205608/86955.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205608/86955"
+    },
+    {
+      "attachment_id": 97200,
+      "bytes": 771037,
+      "fetched": "2026-12-11T04:36:43+00:00",
+      "name": "205608(f).pdf",
+      "sha256": "ecf4af219259c5f03e73ef9eaf17d9ca70b817f82da3afe3ab8329d177577087",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205608/97200"
+    }
+  ],
+  "dockets": [
+    55335
+  ],
+  "document_id": 205608,
+  "filed_date": "2023-09-05",
+  "read": "2026-12-11"
+}

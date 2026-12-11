@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75216,
+      "bytes": 2319365,
+      "fetched": "2026-12-11T05:23:44+00:00",
+      "name": "application_for_leave_to_intervene_-_44902_-_gam.zip",
+      "sha256": "e15857680997488ec7143bef967869912d76098300482597c7fbb7601ae039be",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/193/193587/75216.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193587/75216"
+    }
+  ],
+  "dockets": [
+    44902
+  ],
+  "document_id": 193587,
+  "filed_date": "2023-03-15",
+  "read": "2026-12-11"
+}

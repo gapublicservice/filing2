@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86771,
+      "bytes": 531118,
+      "fetched": "2026-12-11T04:40:32+00:00",
+      "name": "stream_georgia_gas_spe_llc_-_public_disclosure_dr_24849_response_21st_set.zip",
+      "sha256": "f289128feecab5e008b783e45086d15cbbccc9de3ba966d3c311851356650018",
+      "text": "zip (2 read; 1 not read: 1 .pptx)",
+      "text_file": "text/205/205463/86771.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205463/86771"
+    }
+  ],
+  "dockets": [
+    24849
+  ],
+  "document_id": 205463,
+  "filed_date": "2023-08-16",
+  "read": "2026-12-11"
+}

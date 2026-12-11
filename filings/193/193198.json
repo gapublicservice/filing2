@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74820,
+      "bytes": 283604,
+      "fetched": "2026-12-11T05:34:12+00:00",
+      "name": "darien_telephone_company_response_-_staffs_first_set_of_data_requests_docket_32235_-_2022_-_year_28.zip",
+      "sha256": "6fd31c652dbd932b41b49422d459de7255bad4edbbbd9a187ea631ab6a37ecb0",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/193/193198/74820.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193198/74820"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 193198,
+  "filed_date": "2023-02-10",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86343,
+      "bytes": 364637,
+      "fetched": "2026-12-11T04:52:30+00:00",
+      "name": "agl_petition_to_modify_econ-1_tariff.zip",
+      "sha256": "a9004d8180cf6a0cd90fcbe0c7054b1c438030b74f1f65f990cc789d228b1297",
+      "text": "zip (5 read)",
+      "text_file": "text/205/205003/86343.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205003/86343"
+    }
+  ],
+  "dockets": [
+    41559,
+    42315
+  ],
+  "document_id": 205003,
+  "filed_date": "2023-07-05",
+  "read": "2026-12-11"
+}

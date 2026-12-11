@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73466,
+      "bytes": 51346,
+      "fetched": "2026-12-11T06:05:24+00:00",
+      "name": "dn_15296_scana_ltr_of_withrawal_for_petition_for_waiver.pdf",
+      "sha256": "bb119270ec537c33bca154c7d591c75644d1c81be4f79379d2299940d4a8ac5c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191709/73466"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 191709,
+  "filed_date": "2022-10-05",
+  "read": "2026-12-11"
+}

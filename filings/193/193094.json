@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74795,
+      "bytes": 416097,
+      "fetched": "2026-12-11T05:36:00+00:00",
+      "name": "DN37034-193094 AT22-032 Sylvester Information Conf Filed 2-1-2023.pdf",
+      "sha256": "b47bb7cb997b274d65f795771923961b2a96bf605c0b0d4a56976729e9154ab6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193094/74795"
+    }
+  ],
+  "dockets": [
+    37034
+  ],
+  "document_id": 193094,
+  "filed_date": "2023-02-01",
+  "read": "2026-12-11"
+}

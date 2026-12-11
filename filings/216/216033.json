@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97289,
+      "bytes": 1016231,
+      "fetched": "2026-12-11T04:23:35+00:00",
+      "name": "hedging_q3_2023_psc_-_public_disclosure.zip",
+      "sha256": "b46862fbf30cc9dfc218d95aa32bbb58b923a5d6991420bf293633a9c5d53061",
+      "text": "zip (3 read; 6 trade-secret-marked files skipped)",
+      "text_file": "text/216/216033/97289.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216033/97289"
+    }
+  ],
+  "dockets": [
+    44392,
+    45083
+  ],
+  "document_id": 216033,
+  "filed_date": "2023-10-16",
+  "read": "2026-12-11"
+}

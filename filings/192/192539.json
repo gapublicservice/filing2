@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74307,
+      "bytes": 90983,
+      "fetched": "2026-12-11T05:47:33+00:00",
+      "name": "2022_uw_de_minimus_refund_check.pdf",
+      "sha256": "93a7c890932192e5e131018f705a7c50a25d0cb8a19c1eceda40f34ae95a27d4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192539/74307"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 192539,
+  "filed_date": "2022-12-29",
+  "read": "2026-12-11"
+}

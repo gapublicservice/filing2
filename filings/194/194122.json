@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75627,
+      "bytes": 307560,
+      "fetched": "2026-12-11T05:12:28+00:00",
+      "name": "annual_financial_reports_cchi_041923_uploaded.pdf",
+      "sha256": "61b24daad0ee6f753c0b53cf69cd0e305e0551d949f66ab3fac1d5fcc0f63968",
+      "text": "pdftotext",
+      "text_file": "text/194/194122/75627.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194122/75627"
+    }
+  ],
+  "dockets": [
+    1912
+  ],
+  "document_id": 194122,
+  "filed_date": "2023-04-19",
+  "read": "2026-12-11"
+}

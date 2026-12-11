@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73988,
+      "bytes": 342517,
+      "fetched": "2026-12-11T05:54:53+00:00",
+      "name": "tcemc_dec_2022_2_cfc_loans_psc_cover_letter_8.pdf",
+      "sha256": "e16fa925195f464b7093d1b9408b1c366d2e43f9b6df0f8b3dd84f395f36a7b9",
+      "text": "pdftotext",
+      "text_file": "text/192/192211/73988.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192211/73988"
+    }
+  ],
+  "dockets": [
+    44831
+  ],
+  "document_id": 192211,
+  "filed_date": "2022-11-23",
+  "read": "2026-12-11"
+}

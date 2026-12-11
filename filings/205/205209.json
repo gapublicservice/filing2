@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86581,
+      "bytes": 843749,
+      "fetched": "2026-12-11T04:46:24+00:00",
+      "name": "first_data_request_and_request_for_issuance_of_subpoena.zip",
+      "sha256": "b3286f2718aaf9d09067daf1d8c7aa75cba5de3bac05202380d7a5a4b084ed0d",
+      "text": "zip (3 read)",
+      "text_file": "text/205/205209/86581.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205209/86581"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205209,
+  "filed_date": "2023-07-25",
+  "read": "2026-12-11"
+}

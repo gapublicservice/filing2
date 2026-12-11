@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97244,
+      "bytes": 386048,
+      "fetched": "2026-12-11T04:29:28+00:00",
+      "name": "comcast_ga_access_revision.doc",
+      "sha256": "f6f44350a2fb5904bc4dc935b117e24888f056c1574b260d62df472796ca915c",
+      "text": "doc (antiword)",
+      "text_file": "text/215/215909/97244.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215909/97244"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 215909,
+  "filed_date": "2023-10-11",
+  "read": "2026-12-11"
+}

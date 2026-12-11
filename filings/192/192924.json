@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74671,
+      "bytes": 468157,
+      "fetched": "2026-12-11T05:39:01+00:00",
+      "name": "DN44884-192924 JH22-019 32Hundred Lenox ViolLt Filed 1-26-2023.pdf",
+      "sha256": "95d821229f0bab95d81d8f51c6187f51a2ca18b9fad843327b6788a84815aa71",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192924/74671"
+    }
+  ],
+  "dockets": [
+    44884
+  ],
+  "document_id": 192924,
+  "filed_date": "2023-01-26",
+  "read": "2026-12-11"
+}

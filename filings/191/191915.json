@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73750,
+      "bytes": 486115,
+      "fetched": "2026-12-11T06:01:30+00:00",
+      "name": "DN37044-191915 KR22-026 Decatur Cty Ind Air Pk NoViolLt Filed 10-26-2022.pdf",
+      "sha256": "b8eb569510da7cf162b33f8dbbf1fb58f1c8d4edbf4fa4d126070f3737daa21d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191915/73750"
+    }
+  ],
+  "dockets": [
+    37044
+  ],
+  "document_id": 191915,
+  "filed_date": "2022-10-26",
+  "read": "2026-12-11"
+}

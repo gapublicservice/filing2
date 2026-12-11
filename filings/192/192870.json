@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74628,
+      "bytes": 582970,
+      "fetched": "2026-12-11T05:40:19+00:00",
+      "name": "DN37024-192870 DJ22-005 AGL LOC Filed 1-24-2023.pdf",
+      "sha256": "1f383651548685f785dc3119259ff90e5b41834007d25fa27275782827c33b76",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192870/74628"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 192870,
+  "filed_date": "2023-01-24",
+  "read": "2026-12-11"
+}

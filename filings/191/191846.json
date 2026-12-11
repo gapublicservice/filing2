@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73730,
+      "bytes": 528886,
+      "fetched": "2026-12-11T06:02:27+00:00",
+      "name": "DN37617-191846 DL22-038 Southern Co NoViolLt Filed 10-20-2022.pdf",
+      "sha256": "af104fa021e523d7361bc9214805ac1d7e3d57a72b24cab21329c6a4650013c3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191846/73730"
+    }
+  ],
+  "dockets": [
+    37617
+  ],
+  "document_id": 191846,
+  "filed_date": "2022-10-20",
+  "read": "2026-12-11"
+}

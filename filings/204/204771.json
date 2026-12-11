@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86114,
+      "bytes": 619248,
+      "fetched": "2026-12-11T04:57:57+00:00",
+      "name": "tpa_cresswind_spring_haven_subdivision_moreland.pdf",
+      "sha256": "1275956f7fd0ab5fa1c566ecf5ff9d3433d72e6c21615e0fbe7b3e6fc119088a",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/204/204771/86114.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204771/86114"
+    }
+  ],
+  "dockets": [
+    55235
+  ],
+  "document_id": 204771,
+  "filed_date": "2023-06-13",
+  "read": "2026-12-11"
+}

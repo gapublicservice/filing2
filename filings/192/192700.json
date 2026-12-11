@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74552,
+      "bytes": 625041,
+      "fetched": "2026-12-11T05:43:47+00:00",
+      "name": "DN40051-192700 JS22-034 Reinhardt ClearViolRpt Filed 1-12-2023.pdf",
+      "sha256": "377b88077eb4ac5c8aabc510010c8040e67bc3beecf5a8f246af93fffc78a540",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192700/74552"
+    }
+  ],
+  "dockets": [
+    40051
+  ],
+  "document_id": 192700,
+  "filed_date": "2023-01-12",
+  "read": "2026-12-11"
+}

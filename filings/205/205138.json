@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86521,
+      "bytes": 254584,
+      "fetched": "2026-12-11T04:48:03+00:00",
+      "name": "july_2023_ga_semi-annual_ll_cover_letter_audit_report_docket_20728-u.pdf",
+      "sha256": "79453e28084d575ababdb0fe67764b12eef8f01e8691b3a63f76dd3840795d10",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/205/205138/86521.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205138/86521"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 205138,
+  "filed_date": "2023-07-17",
+  "read": "2026-12-11"
+}

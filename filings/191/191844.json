@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73728,
+      "bytes": 492730,
+      "fetched": "2026-12-11T06:02:30+00:00",
+      "name": "DN37062-191844 JB22-021 LaGrange NoViolLt Filed 10-20-2022.pdf",
+      "sha256": "53c8ae67c9053ebbfa02bba269fd45456ccb83d507fbfc8ff3ba3155ac1bcc62",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191844/73728"
+    }
+  ],
+  "dockets": [
+    37062
+  ],
+  "document_id": 191844,
+  "filed_date": "2022-10-20",
+  "read": "2026-12-11"
+}

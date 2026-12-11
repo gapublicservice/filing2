@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97332,
+      "bytes": 242078,
+      "fetched": "2026-12-11T04:04:34+00:00",
+      "name": "STF-PIA-25.DR-42310.Hydro.PD.docx",
+      "sha256": "77e5512fda83c127e64430a13182fb60ab973fafb219a597ee35b71341426f4c",
+      "text": "docx",
+      "text_file": "text/216/216091/97332.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216091/97332"
+    },
+    {
+      "attachment_id": 97333,
+      "bytes": 834283,
+      "fetched": "2026-12-11T04:04:35+00:00",
+      "name": "STF-PIA-25.DR-42310.PD-Bi-annual Hydro Modernization Report Period Ending 06.30.2023.docx",
+      "sha256": "683b56e37d4a31ab011d16fca6e9a86dcb3b54183200897f88811c44175f6a6b",
+      "text": "docx",
+      "text_file": "text/216/216091/97333.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216091/97333"
+    },
+    {
+      "attachment_id": 97334,
+      "bytes": 221953,
+      "fetched": "2026-12-11T04:04:37+00:00",
+      "name": "STF-PIA-25.DR-42310.PD-Construction Authorization.docx.pdf",
+      "sha256": "6ca5f891aab10c35e6e6a7443919613fb0a475931b4032ac389372a4e5f8e03d",
+      "text": "pdftotext",
+      "text_file": "text/216/216091/97334.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216091/97334"
+    }
+  ],
+  "dockets": [
+    42310
+  ],
+  "document_id": 216091,
+  "filed_date": "2023-10-19",
+  "read": "2026-12-11"
+}

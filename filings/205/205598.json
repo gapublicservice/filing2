@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86945,
+      "bytes": 281424,
+      "fetched": "2026-12-11T04:36:55+00:00",
+      "name": "agls_notice_of_filing_2024_plan.zip",
+      "sha256": "c13bb0fd6c8dfbb3d97c1dbdcb59fb31fcb0edaa761763551b243a358f81acd8",
+      "text": "zip (3 read)",
+      "text_file": "text/205/205598/86945.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205598/86945"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 205598,
+  "filed_date": "2023-09-01",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73678,
+      "bytes": 223749,
+      "fetched": "2026-12-11T06:00:55+00:00",
+      "name": "tracfone_ga_q3-2022_non-usage_report_-_redacted.pdf",
+      "sha256": "87352ff54705b79fda0afbc6cd1c5d1203717bee14c5aa39b1d4a05d997bd4a0",
+      "text": "pdftotext",
+      "text_file": "text/191/191941/73678.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191941/73678"
+    }
+  ],
+  "dockets": [
+    26282
+  ],
+  "document_id": 191941,
+  "filed_date": "2022-10-28",
+  "read": "2026-12-11"
+}

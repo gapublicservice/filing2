@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75613,
+      "bytes": 89600,
+      "fetched": "2026-12-11T05:12:47+00:00",
+      "name": "45008 CNS Networks LLC 04-18-23.doc",
+      "sha256": "22e233c490c6c52777124acfe271fd7c84e57d0c78888aa1b103318c1525a7a1",
+      "text": "doc (antiword)",
+      "text_file": "text/194/194112/75613.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194112/75613"
+    },
+    {
+      "attachment_id": 75614,
+      "bytes": 2628610,
+      "fetched": "2026-12-11T05:12:49+00:00",
+      "name": "194112.pdf",
+      "sha256": "7c1958b110aa749558a06cc8bd5a40302b5d3c91a320ff3c963884e1d1b3a259",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194112/75614"
+    }
+  ],
+  "dockets": [
+    45008
+  ],
+  "document_id": 194112,
+  "filed_date": "2023-04-18",
+  "read": "2026-12-11"
+}

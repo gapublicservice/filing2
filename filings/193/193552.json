@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75182,
+      "bytes": 97295,
+      "fetched": "2026-12-11T05:24:25+00:00",
+      "name": "customer-service-contact-information-company-contact-escalation-list_021722-alma_tel.pdf",
+      "sha256": "ece928d983bbba317ccc94aab9e3400787515a0d0b6709ed50a0a50113c09cad",
+      "text": "pdftotext",
+      "text_file": "text/193/193552/75182.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193552/75182"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 193552,
+  "filed_date": "2023-03-10",
+  "read": "2026-12-11"
+}

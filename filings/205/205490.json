@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86799,
+      "bytes": 1681840,
+      "fetched": "2026-12-11T04:39:49+00:00",
+      "name": "usf_electronic_filing_letter_to_psc_gtba_clec.pdf",
+      "sha256": "0c915a44289544c3662bc0088e1d0a44af08a42223e9fa21d2aa2e661837a2ca",
+      "text": "pdftotext",
+      "text_file": "text/205/205490/86799.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205490/86799"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 205490,
+  "filed_date": "2023-08-21",
+  "read": "2026-12-11"
+}

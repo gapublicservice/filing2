@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87074,
+      "bytes": 100913,
+      "fetched": "2026-12-11T04:33:37+00:00",
+      "name": "docket_16682_annual_interstate_capacity_09152023.zip",
+      "sha256": "bf469cb507fe05f0de8c115aba781cc463e8653b9523f050dbb560fad35493ad",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/205/205708/87074.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205708/87074"
+    }
+  ],
+  "dockets": [
+    16682
+  ],
+  "document_id": 205708,
+  "filed_date": "2023-09-15",
+  "read": "2026-12-11"
+}

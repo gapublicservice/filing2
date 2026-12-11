@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87118,
+      "bytes": 380700,
+      "fetched": "2026-12-11T04:32:33+00:00",
+      "name": "2023_09_20_29849_gipl_pse_prudency_application_for_leave_to_intervene_final.zip",
+      "sha256": "51abc77d509f09d20da62e42d22f9334d9c25636c902d446fee65f641dfe1d44",
+      "text": "zip (2 read)",
+      "text_file": "text/205/205753/87118.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205753/87118"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 205753,
+  "filed_date": "2023-09-20",
+  "read": "2026-12-11"
+}

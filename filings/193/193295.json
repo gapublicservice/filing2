@@ -1,0 +1,40 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74885,
+      "bytes": 208513,
+      "fetched": "2026-12-11T05:31:54+00:00",
+      "name": "4232 UWNEGA Letter Order 02-07-2023.dotx",
+      "sha256": "27f500fb994bb038c7b1252f49810dafbc01771bd223d3e72c71e044cd79b0df",
+      "text": "not read: .dotx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193295/74885"
+    },
+    {
+      "attachment_id": 74886,
+      "bytes": 469984,
+      "fetched": "2026-12-11T05:31:55+00:00",
+      "name": "psc_recommendation_and_petition_for_uwnega_211.pdf",
+      "sha256": "6a07f8c7a4dccfb4e9a6e53e641632ee9534531f3f67288c497e7c6d062a37bd",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193295/74886"
+    },
+    {
+      "attachment_id": 74887,
+      "bytes": 1685563,
+      "fetched": "2026-12-11T05:31:57+00:00",
+      "name": "193295.pdf",
+      "sha256": "09a984f0d045e841d319e6c7a2573ece7d0c780c9fa37b71a809ec28d1740245",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193295/74887"
+    }
+  ],
+  "dockets": [
+    4232
+  ],
+  "document_id": 193295,
+  "filed_date": "2023-02-13",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75133,
+      "bytes": 46059,
+      "fetched": "2026-12-11T05:25:30+00:00",
+      "name": "DN 42315 Staff's 40th Set of DRs - Final.docx",
+      "sha256": "2e8b8b90a03a98db10094cc6d51ecca91564afea81f880b5c2c12c9b9c5940fc",
+      "text": "docx",
+      "text_file": "text/193/193492/75133.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193492/75133"
+    },
+    {
+      "attachment_id": 75134,
+      "bytes": 166743,
+      "fetched": "2026-12-11T05:25:31+00:00",
+      "name": "Staff's 40th Set Public Disclosure Attachments.zip",
+      "sha256": "8fce543a84c901cafd673087f3527d6cd292f3d694e0221caf80fe523892e714",
+      "text": "zip (0 read; 6 trade-secret-marked files skipped)",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193492/75134"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 193492,
+  "filed_date": "2023-03-02",
+  "read": "2026-12-11"
+}

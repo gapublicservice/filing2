@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73419,
+      "bytes": 602069,
+      "fetched": "2026-12-11T06:06:46+00:00",
+      "name": "10_2022_cgemc_rates_effective_10_1_2022_public_psc_file.zip",
+      "sha256": "14c9fa0d4106ba24a17b23cdc622fc5a41f754e65310da38043b326f499f601e",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/191/191654/73419.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191654/73419"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 191654,
+  "filed_date": "2022-09-30",
+  "read": "2026-12-11"
+}

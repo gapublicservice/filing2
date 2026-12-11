@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73583,
+      "bytes": 21648661,
+      "fetched": "2026-12-11T06:02:22+00:00",
+      "name": "dkt_29849_vogtle_msr_sep_2022_pd.zip",
+      "sha256": "39b7ef8b79be097dfc0d4a956e68d7290b2d18d8f5c7bb50156063f791960433",
+      "text": "not read yet: zip (33 read; 1 not read: 1 scanned PDF, OCR time used up; 16 trade-secret-marked files skipped)",
+      "text_file": "text/191/191850/73583.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191850/73583"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 191850,
+  "filed_date": "2022-10-20",
+  "read": "2026-12-11"
+}

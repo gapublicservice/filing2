@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74790,
+      "bytes": 434219,
+      "fetched": "2026-12-11T05:36:11+00:00",
+      "name": "DN37019-193087 KR22-039 Adel ClearViolRpt Filed 2-1-2023.pdf",
+      "sha256": "a603a2021700f2cb50ffa65ee08770cf5dfb9b7efb46a68c12a2bff7cd2919dc",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193087/74790"
+    }
+  ],
+  "dockets": [
+    37019
+  ],
+  "document_id": 193087,
+  "filed_date": "2023-02-01",
+  "read": "2026-12-11"
+}

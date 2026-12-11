@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74636,
+      "bytes": 703325,
+      "fetched": "2026-12-11T05:40:22+00:00",
+      "name": "DN37022-192868 AT22-044 Andersonville ViolLt Filed 1-24-2023.pdf",
+      "sha256": "33281babd5d272ec7e7b97b76cd7a48be85e6351e3f2c9fe5189091d9d37e304",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192868/74636"
+    }
+  ],
+  "dockets": [
+    37022
+  ],
+  "document_id": 192868,
+  "filed_date": "2023-01-24",
+  "read": "2026-12-11"
+}

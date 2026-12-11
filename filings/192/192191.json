@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73982,
+      "bytes": 211329,
+      "fetched": "2026-12-11T05:55:20+00:00",
+      "name": "44713 Citizens for Free Enterprise 11-17-2022.dotx",
+      "sha256": "13a70a184ce7dcef12d0f32179b10af829a887bd0a39c5788357fe2ec36bdbea",
+      "text": "not read: .dotx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192191/73982"
+    },
+    {
+      "attachment_id": 73983,
+      "bytes": 640459,
+      "fetched": "2026-12-11T05:55:22+00:00",
+      "name": "192191.pdf",
+      "sha256": "fa0e711ac7a3814c836971e0b6d7610e22794c11be00bfb142d6efa1b8431aef",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192191/73983"
+    }
+  ],
+  "dockets": [
+    44713
+  ],
+  "document_id": 192191,
+  "filed_date": "2022-11-22",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75919,
+      "bytes": 2026578,
+      "fetched": "2026-12-11T05:03:50+00:00",
+      "name": "nelson_year_28_aup_report.pdf",
+      "sha256": "f024696da42515fbe822649ab949265516f0be7337abf2d67b44be68210d961f",
+      "text": "pdftotext",
+      "text_file": "text/194/194528/75919.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194528/75919"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 194528,
+  "filed_date": "2023-05-18",
+  "read": "2026-12-11"
+}

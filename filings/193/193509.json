@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75151,
+      "bytes": 79943,
+      "fetched": "2026-12-11T05:25:04+00:00",
+      "name": "dishwireline_llc_letter_re_rule_15-12-1-_signed.pdf",
+      "sha256": "bf50baa5818c659bbc6b06bedbddc9b2960f8dd2eb2d392e93c992a3a8dab36b",
+      "text": "pdftotext",
+      "text_file": "text/193/193509/75151.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193509/75151"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 193509,
+  "filed_date": "2023-03-06",
+  "read": "2026-12-11"
+}

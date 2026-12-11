@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74071,
+      "bytes": 739146,
+      "fetched": "2026-12-11T05:52:48+00:00",
+      "name": "at_t_georgia_and_peerless_network_of_georgia_llc_-amendment.pdf",
+      "sha256": "77211718b8cb1bd9c435362acc05827159441f90a8a689dbcdc5e6cf529c49b6",
+      "text": "pdftotext",
+      "text_file": "text/192/192315/74071.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192315/74071"
+    }
+  ],
+  "dockets": [
+    29881
+  ],
+  "document_id": 192315,
+  "filed_date": "2022-12-05",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74326,
+      "bytes": 4440811,
+      "fetched": "2026-12-11T05:47:11+00:00",
+      "name": "sumteremc_public_psc_file.zip",
+      "sha256": "bbf27f38ba3d835ec68fc847995bfc63f7daeebc36a96e68095b8978d15d4f09",
+      "text": "not read yet: zip (1 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/192/192551/74326.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192551/74326"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 192551,
+  "filed_date": "2023-01-03",
+  "read": "2026-12-11"
+}

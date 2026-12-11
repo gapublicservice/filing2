@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74114,
+      "bytes": 688200,
+      "fetched": "2026-12-11T05:51:59+00:00",
+      "name": "dkt_44846_distributed_energy_resource_der_customer_program_pilot.zip",
+      "sha256": "f28e0edf42e181801d38b076f92bc3553a1228879c5bdac389995775a4a39ed1",
+      "text": "zip (5 read)",
+      "text_file": "text/192/192354/74114.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192354/74114"
+    }
+  ],
+  "dockets": [
+    44846
+  ],
+  "document_id": 192354,
+  "filed_date": "2022-12-08",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74502,
+      "bytes": 225733,
+      "fetched": "2026-12-11T05:42:26+00:00",
+      "name": "44902 PSO GPC FCR-26 Final.docx",
+      "sha256": "6bd72a89fdf0714862783e73cdd1c68928fbfc88101a04df2b308810f2f84b96",
+      "text": "docx",
+      "text_file": "text/192/192757/74502.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192757/74502"
+    },
+    {
+      "attachment_id": 74503,
+      "bytes": 2867275,
+      "fetched": "2026-12-11T05:42:27+00:00",
+      "name": "192757.pdf",
+      "sha256": "370dc8c2d5d7ec518e81b56a7bdf65d6ec45a0b87dfa7fa19bd2ab61a82c2eec",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192757/74503"
+    }
+  ],
+  "dockets": [
+    44902
+  ],
+  "document_id": 192757,
+  "filed_date": "2023-01-17",
+  "read": "2026-12-11"
+}

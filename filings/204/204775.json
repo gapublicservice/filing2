@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86118,
+      "bytes": 2113510,
+      "fetched": "2026-12-11T04:57:51+00:00",
+      "name": "tpa_731_w_crawford_st_donalsonville.pdf",
+      "sha256": "0cf206feb61842798d98d42d8f677ab10fdaee204f61d5cc398bee7f9e07cc88",
+      "text": "pdftotext",
+      "text_file": "text/204/204775/86118.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204775/86118"
+    }
+  ],
+  "dockets": [
+    55237
+  ],
+  "document_id": 204775,
+  "filed_date": "2023-06-13",
+  "read": "2026-12-11"
+}

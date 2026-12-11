@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86509,
+      "bytes": 1787011,
+      "fetched": "2026-12-11T04:48:22+00:00",
+      "name": "ga_air_481_2023_e-filing_7_14_23.pdf",
+      "sha256": "99eebc3e785ac306895375c4a697685c875374719f20218974004475646ce213",
+      "text": "pdftotext",
+      "text_file": "text/205/205124/86509.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205124/86509"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 205124,
+  "filed_date": "2023-07-14",
+  "read": "2026-12-11"
+}

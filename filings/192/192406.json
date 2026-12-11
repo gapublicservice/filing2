@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74169,
+      "bytes": 3302824,
+      "fetched": "2026-12-11T05:50:40+00:00",
+      "name": "public_-_blue_ridge_telephone_co_2022_uaf_filing_docket_no_32235.zip",
+      "sha256": "f2a15867749de7ed3f9f200a298794dc836fd50e43c13cf28a065bb15926ccb8",
+      "text": "not read yet: zip (9 read; 2 not read: 2 scanned PDF, OCR time used up; 7 trade-secret-marked files skipped)",
+      "text_file": "text/192/192406/74169.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192406/74169"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 192406,
+  "filed_date": "2022-12-14",
+  "read": "2026-12-11"
+}

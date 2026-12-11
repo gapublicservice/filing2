@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75211,
+      "bytes": 404684,
+      "fetched": "2026-12-11T05:23:51+00:00",
+      "name": "eae_georgia_application (1).pdf",
+      "sha256": "fe32f1ca21005801b55bb127313dc2be4d027902691d3ed71b5bbe5a0d938252",
+      "text": "pdftotext",
+      "text_file": "text/193/193580/75211.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193580/75211"
+    }
+  ],
+  "dockets": [
+    44069,
+    44070
+  ],
+  "document_id": 193580,
+  "filed_date": "2023-03-10",
+  "read": "2026-12-11"
+}

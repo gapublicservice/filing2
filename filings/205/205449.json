@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86754,
+      "bytes": 211589,
+      "fetched": "2026-12-11T04:40:52+00:00",
+      "name": "55286 Satilla EMC ORDER.docx",
+      "sha256": "e97442c428a3a1ce92c77b1fd28955eefdc68cc4b3c132abbad322bc63f957ce",
+      "text": "docx",
+      "text_file": "text/205/205449/86754.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205449/86754"
+    },
+    {
+      "attachment_id": 86759,
+      "bytes": 759965,
+      "fetched": "2026-12-11T04:40:54+00:00",
+      "name": "205449.pdf",
+      "sha256": "ba645f94e284d17146159d9595c182a6d35c67a05378803849eb5797a248db2a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205449/86759"
+    }
+  ],
+  "dockets": [
+    55286
+  ],
+  "document_id": 205449,
+  "filed_date": "2023-08-15",
+  "read": "2026-12-11"
+}

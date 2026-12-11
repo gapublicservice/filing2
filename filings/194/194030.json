@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75501,
+      "bytes": 55868,
+      "fetched": "2026-12-11T05:14:16+00:00",
+      "name": "ssis_ga_dkt__13428_request_to_withdraw_efiled_041123.pdf",
+      "sha256": "54638fae749a0b2c31f6f11345bc122612c2b71b35bdad76ed5c17337278efe8",
+      "text": "pdftotext",
+      "text_file": "text/194/194030/75501.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194030/75501"
+    }
+  ],
+  "dockets": [
+    13428
+  ],
+  "document_id": 194030,
+  "filed_date": "2023-04-11",
+  "read": "2026-12-11"
+}

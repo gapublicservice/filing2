@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74735,
+      "bytes": 83267,
+      "fetched": "2026-12-11T05:36:20+00:00",
+      "name": "lifeline_report_-_1_2023.pdf",
+      "sha256": "501a58ac87aaf26686946156705fb5d9194753cb4bdd6a6b336abefe5eb3166f",
+      "text": "pdftotext",
+      "text_file": "text/193/193073/74735.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193073/74735"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 193073,
+  "filed_date": "2023-02-01",
+  "read": "2026-12-11"
+}

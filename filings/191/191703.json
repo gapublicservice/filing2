@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73458,
+      "bytes": 215838,
+      "fetched": "2026-12-11T06:05:34+00:00",
+      "name": "44614 Coastal Telecommunications LLC 10-04-2022.docx",
+      "sha256": "2d4bb7e5c2989e53043637d7cafa4b9fde0171dcfce60d6988b75efc029c263f",
+      "text": "docx",
+      "text_file": "text/191/191703/73458.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191703/73458"
+    },
+    {
+      "attachment_id": 73459,
+      "bytes": 1813968,
+      "fetched": "2026-12-11T06:05:36+00:00",
+      "name": "191703.pdf",
+      "sha256": "7fb3b9f8988454620728565e2f45ad708c76681d3397015282b43e9207c53665",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191703/73459"
+    }
+  ],
+  "dockets": [
+    44614
+  ],
+  "document_id": 191703,
+  "filed_date": "2022-10-04",
+  "read": "2026-12-11"
+}

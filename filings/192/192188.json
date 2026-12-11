@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73976,
+      "bytes": 222668,
+      "fetched": "2026-12-11T05:55:29+00:00",
+      "name": "44615 Order Tri-County Natural Gas Authority in Taliaferro.docx",
+      "sha256": "6e696821ebdf056eb6490cd5f949e88d5d0f35725eb1d48dc7d2cf8cfb00a246",
+      "text": "docx",
+      "text_file": "text/192/192188/73976.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192188/73976"
+    },
+    {
+      "attachment_id": 73977,
+      "bytes": 2529926,
+      "fetched": "2026-12-11T05:55:31+00:00",
+      "name": "192188.pdf",
+      "sha256": "14335736ca36b03b11765cd9fe63929566da2ee190d3a8697ef1a6a16a2a54a7",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192188/73977"
+    }
+  ],
+  "dockets": [
+    44615
+  ],
+  "document_id": 192188,
+  "filed_date": "2022-11-22",
+  "read": "2026-12-11"
+}

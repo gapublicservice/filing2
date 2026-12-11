@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75865,
+      "bytes": 520801,
+      "fetched": "2026-12-11T05:06:35+00:00",
+      "name": "DN37063-194420 KR23-012 Lawrenceville NoViolLtr Filed 5-12-2023.pdf",
+      "sha256": "9d3139dfd49ffa1bfd87e230626bcd8eae7c8279e63799fb0de211e7dbe5a285",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194420/75865"
+    }
+  ],
+  "dockets": [
+    37063
+  ],
+  "document_id": 194420,
+  "filed_date": "2023-05-12",
+  "read": "2026-12-11"
+}

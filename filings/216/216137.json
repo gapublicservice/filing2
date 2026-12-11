@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97373,
+      "bytes": 16536,
+      "fetched": "2026-12-11T04:02:59+00:00",
+      "name": "dn_15296_-_gngs_request_for_oral_argument.docx",
+      "sha256": "50c9743e60ba084d802be695e16045eaeec59a9a91a783f00cc65c704e31b604",
+      "text": "docx",
+      "text_file": "text/216/216137/97373.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216137/97373"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 216137,
+  "filed_date": "2023-10-24",
+  "read": "2026-12-11"
+}

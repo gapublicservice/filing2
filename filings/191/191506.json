@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73234,
+      "bytes": 872463,
+      "fetched": "2026-12-11T06:09:39+00:00",
+      "name": "cneg_ga_q2_22_financials_public.zip",
+      "sha256": "a0f422f2f2381d3732186beb7fffa08dfd68992559fe690394c1c2d6e8c5ff21",
+      "text": "zip (2 read)",
+      "text_file": "text/191/191506/73234.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191506/73234"
+    }
+  ],
+  "dockets": [
+    25425
+  ],
+  "document_id": 191506,
+  "filed_date": "2022-09-15",
+  "read": "2026-12-11"
+}

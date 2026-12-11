@@ -1,0 +1,41 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75804,
+      "bytes": 81489,
+      "fetched": "2026-12-11T05:07:11+00:00",
+      "name": "Scan2023-05-08_134438-2.pdf",
+      "sha256": "00d85cff25bf55cfafcdc308d114da9c273c44e8437f0d55c7a90de872337795",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194388/75804"
+    },
+    {
+      "attachment_id": 75805,
+      "bytes": 33711,
+      "fetched": "2026-12-11T05:07:13+00:00",
+      "name": "FCR- 26 Staff Proposed Order.docx",
+      "sha256": "53e94490523cef9f6e4755e1712706a700a0b62be0b567106ebc0787b8f12d5a",
+      "text": "docx",
+      "text_file": "text/194/194388/75805.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194388/75805"
+    },
+    {
+      "attachment_id": 75806,
+      "bytes": 162159,
+      "fetched": "2026-12-11T05:07:14+00:00",
+      "name": "Attachment A FCR-26 Stipulation.pdf",
+      "sha256": "5755795b4d6a4595a1e2e04036a96b8c2c9b90fadac34cea5d8a1759016c5327",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194388/75806"
+    }
+  ],
+  "dockets": [
+    44902
+  ],
+  "document_id": 194388,
+  "filed_date": "2023-05-08",
+  "read": "2026-12-11"
+}

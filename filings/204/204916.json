@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86251,
+      "bytes": 76288,
+      "fetched": "2026-12-11T04:54:34+00:00",
+      "name": "55200 Assingnment to Hearing Officer word doc.doc",
+      "sha256": "7252e4c56171ead4a4a8f16f132ef539b28974bcd1b4fd2f53253369f7fed843",
+      "text": "doc (antiword)",
+      "text_file": "text/204/204916/86251.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204916/86251"
+    },
+    {
+      "attachment_id": 86252,
+      "bytes": 360869,
+      "fetched": "2026-12-11T04:54:35+00:00",
+      "name": "204916.pdf",
+      "sha256": "d0844a99d4d0edcec6946a53e33b3a7a9dd94243e0087b4e68d28a646e618ea5",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204916/86252"
+    }
+  ],
+  "dockets": [
+    55200
+  ],
+  "document_id": 204916,
+  "filed_date": "2023-06-26",
+  "read": "2026-12-11"
+}

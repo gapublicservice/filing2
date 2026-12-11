@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87146,
+      "bytes": 220273,
+      "fetched": "2026-12-11T04:32:03+00:00",
+      "name": "jec_cover_letter_to_psc.pdf",
+      "sha256": "598fb2732f16bf9b584d53fa0be9bfaa3bf3280d4d7cf6251228bbcfeb58b550",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205800/87146"
+    }
+  ],
+  "dockets": [
+    55386
+  ],
+  "document_id": 205800,
+  "filed_date": "2023-09-27",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86644,
+      "bytes": 732699,
+      "fetched": "2026-12-11T04:43:41+00:00",
+      "name": "tpa_98_preservation_pkwy_perry.pdf",
+      "sha256": "2254961995a33640eb01fde48cff335e2f943ecf42de73207312474ea501b0e8",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/205/205321/86644.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205321/86644"
+    }
+  ],
+  "dockets": [
+    55287
+  ],
+  "document_id": 205321,
+  "filed_date": "2023-08-02",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73551,
+      "bytes": 1648554,
+      "fetched": "2026-12-11T06:03:23+00:00",
+      "name": "DN39513-191809 DL22-034 Tenaska NoViolLt Filed 10-17-2022.pdf",
+      "sha256": "ae8c41a59e479a3430db9d978b0f699151d236c70a76a0c119f7a8128e5dc912",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191809/73551"
+    }
+  ],
+  "dockets": [
+    39513
+  ],
+  "document_id": 191809,
+  "filed_date": "2022-10-17",
+  "read": "2026-12-11"
+}

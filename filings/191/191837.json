@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73574,
+      "bytes": 210878,
+      "fetched": "2026-12-11T06:02:44+00:00",
+      "name": "43319 Motorola Solutions Connectivity Inc 10-18-2022.docx",
+      "sha256": "1b923cbefe82f061ce867b7937ac16eac984cbb82215dd995942744ba3599dbb",
+      "text": "docx",
+      "text_file": "text/191/191837/73574.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191837/73574"
+    },
+    {
+      "attachment_id": 73575,
+      "bytes": 765309,
+      "fetched": "2026-12-11T06:02:45+00:00",
+      "name": "191837.pdf",
+      "sha256": "0a9dd8d51354de08e2f59d5460b24b087d9e666ea660c547a200b075b37fc84a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191837/73575"
+    }
+  ],
+  "dockets": [
+    43119
+  ],
+  "document_id": 191837,
+  "filed_date": "2022-10-18",
+  "read": "2026-12-11"
+}

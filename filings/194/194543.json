@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75939,
+      "bytes": 213693,
+      "fetched": "2026-12-11T05:03:18+00:00",
+      "name": "42625 - Cool Springs Solar - Third Amendment Order.docx",
+      "sha256": "eed1629dcc64cf3f882f02b844d6eaeb47b183eed0653a122a02cedf9398d211",
+      "text": "docx",
+      "text_file": "text/194/194543/75939.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194543/75939"
+    },
+    {
+      "attachment_id": 75940,
+      "bytes": 853038,
+      "fetched": "2026-12-11T05:03:20+00:00",
+      "name": "194543.pdf",
+      "sha256": "13f0c37f5c8af2191936b2b466faf632a09fd4ad6135e7f6f7119017270c9d56",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194543/75940"
+    }
+  ],
+  "dockets": [
+    42625
+  ],
+  "document_id": 194543,
+  "filed_date": "2023-05-16",
+  "read": "2026-12-11"
+}

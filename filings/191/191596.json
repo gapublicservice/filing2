@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73274,
+      "bytes": 72934,
+      "fetched": "2026-12-11T06:07:55+00:00",
+      "name": "docket_44093_agls_supplemental_responses_to_stf-01_09212022.zip",
+      "sha256": "c52a26e5ef6b5bdfddc7ce64adeb4ccafe268eb17415e85632577df4e274b147",
+      "text": "zip (2 read)",
+      "text_file": "text/191/191596/73274.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191596/73274"
+    }
+  ],
+  "dockets": [
+    44093
+  ],
+  "document_id": 191596,
+  "filed_date": "2022-09-21",
+  "read": "2026-12-11"
+}

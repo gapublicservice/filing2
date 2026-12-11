@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73512,
+      "bytes": 3905279,
+      "fetched": "2026-12-11T06:06:09+00:00",
+      "name": "DN44511-191685 AT22-029 Kennesaw NOA Filed 10-4-2022.pdf",
+      "sha256": "af1753026ffd05c01b7a5fcac21111a94d85ac55f7df3e4e0b3ede9371a16040",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191685/73512"
+    }
+  ],
+  "dockets": [
+    44511
+  ],
+  "document_id": 191685,
+  "filed_date": "2022-10-04",
+  "read": "2026-12-11"
+}

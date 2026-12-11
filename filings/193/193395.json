@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75009,
+      "bytes": 172417,
+      "fetched": "2026-12-11T05:29:17+00:00",
+      "name": "03_01_23_fca_ga_filing.pdf",
+      "sha256": "78fead12dcba8921db4c072f51d7de65d26073af944df6bf9bc85359b12f5223",
+      "text": "pdftotext",
+      "text_file": "text/193/193395/75009.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193395/75009"
+    }
+  ],
+  "dockets": [
+    45005
+  ],
+  "document_id": 193395,
+  "filed_date": "2023-02-22",
+  "read": "2026-12-11"
+}

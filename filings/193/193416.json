@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75030,
+      "bytes": 176332,
+      "fetched": "2026-12-11T05:28:46+00:00",
+      "name": "gas_authority_covington_walton_county_cert.zip",
+      "sha256": "05d5c38716024ce2c7e46b6a5e36b40a294fb6045fa8d07b7c394fb68f0c52db",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/193/193416/75030.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193416/75030"
+    }
+  ],
+  "dockets": [
+    30689
+  ],
+  "document_id": 193416,
+  "filed_date": "2023-02-24",
+  "read": "2026-12-11"
+}

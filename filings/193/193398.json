@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75012,
+      "bytes": 50520,
+      "fetched": "2026-12-11T05:29:13+00:00",
+      "name": "mwga_affidavit_-_19553.pdf",
+      "sha256": "5a929e173ceee7bbf23ba4ff003a991fd889a35fd3f111179e9cea4977a60104",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193398/75012"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 193398,
+  "filed_date": "2023-02-22",
+  "read": "2026-12-11"
+}

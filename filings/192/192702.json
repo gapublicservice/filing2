@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74554,
+      "bytes": 646153,
+      "fetched": "2026-12-11T05:43:44+00:00",
+      "name": "DN37054-192702 JS22-012 FtValley WarnLt Filed 1-12-2023.pdf",
+      "sha256": "682e5d93143eaad3cda4bc4369d3ee768b4303174eae2e70c38105deff052d6d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192702/74554"
+    }
+  ],
+  "dockets": [
+    37054
+  ],
+  "document_id": 192702,
+  "filed_date": "2023-01-12",
+  "read": "2026-12-11"
+}

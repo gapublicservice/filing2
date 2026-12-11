@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73902,
+      "bytes": 106594,
+      "fetched": "2026-12-11T05:56:47+00:00",
+      "name": "docket_42315_tariff_revision_franchise_recovery_rider_11152022.zip",
+      "sha256": "024d5875c950ddeb1b311399eb38a78e0c050956db6c7170913646c4decd2539",
+      "text": "zip (4 read)",
+      "text_file": "text/192/192121/73902.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192121/73902"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 192121,
+  "filed_date": "2022-11-15",
+  "read": "2026-12-11"
+}

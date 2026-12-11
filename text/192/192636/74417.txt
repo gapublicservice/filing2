@@ -1,0 +1,179 @@
+===== Public Disclosure/Canton - AGL_s Responses to Staff_s First Set of Data Requests.DOCX =====
+ STF-1-1Given the fact that AGLC had responded to a leak call earlier in the day and repaired a leak on the service line at this address, and in consideration of the fact that two individuals were transported by ambulance for treatment following the explosion, please explain why this event was not deemed as a significant event under 49 CFR §191.3 and reported to the NRC under the requirements of 49 CFR §191.5.
+RESPONSE:
+
+Earlier in the day on October 16, 2022, Atlanta Gas Light Company (“AGLC”) did respond to an outside leak call at 10161 E. Cherokee Dr., Canton, GA (“Premises”) and repaired a non-hazardous leak on the above-ground meter set service valve. AGLC checked for other leaks on its facilities (including bar holing at the building wall) and did not detect any other leaks.  
+
+AGLC responds further that it did not detect any leaks on its facilities when it responded to the subsequent explosion that occurred at Premises and determined that the explosion did not involve AGLC’s facilities, and therefore did not constitute an “incident” as defined by 49 CFR § 191.3 and was not reportable under 49 CFR § 191.5.
+
+This response was prepared by or under the supervision of Richard Slagle, Director of Compliance and Quality Assurance at Southern Company Gas, Richard Lonn, Director of Compliance and Pipeline Risk Management at Southern Company Gas, Julie Adkins, Chief Litigation Counsel at Southern Company Gas, and Robert S. Highsmith Jr., Holland & Knight LLP, outside counsel to Atlanta Gas Light Company.
+
+
+STF-1-2Please identify and provide copies of each Operations and Maintenance procedure which was performed by the Field Service Representative during the initial service call and leak repair at this location.
+RESPONSE:
+
+AGLC’s OPM is available on the secure PSC Sharepoint site. See the following sections:
+Sections 4.9 through 4.11 of Division II of AGLC’s OPM (Leak Investigation)
+Section 6.1 of Division II of AGLC’s OPM (Repair and Replacement)
+Section 13.4 of Division II of AGLC’s OPM (General Maintenance of Meter and Regulator Installations)
+
+
+This response was prepared by or under the supervision of Richard Slagle, Director of Compliance and Quality Assurance at Southern Company Gas, Richard Lonn, Director of Compliance and Pipeline Risk Management at Southern Company Gas, Julie Adkins, Chief Litigation Counsel at Southern Company Gas, and Robert S. Highsmith Jr., Holland & Knight LLP, outside counsel to Atlanta Gas Light Company.
+
+
+STF-1-3Please identify any other procedures or tasks outside of the Operations and Maintenance Procedures that the Field Service Representative performed during the initial service call and leak repair at this location.
+RESPONSE:
+
+AGLC identifies the following procedures or tasks: Meter Activation.
+
+
+This response was prepared by or under the supervision of Richard Slagle, Director of Compliance and Quality Assurance at Southern Company Gas, Richard Lonn, Director of Compliance and Pipeline Risk Management at Southern Company Gas, Julie Adkins, Chief Litigation Counsel at Southern Company Gas, and Robert S. Highsmith Jr., Holland & Knight LLP, outside counsel to Atlanta Gas Light Company.
+
+
+STF-1-4Please provide documentation of the Field Service Representative's qualification records for each Operations and Maintenance task and procedure he performed during his leak investigation and relighting of the customers equipment during the service call.
+RESPONSE:
+
+See the following qualification records for each Operations and Maintenance task and procedure performed during his leak investigation:
+019A Hazard Control
+032E Leak Investigation (Aboveground)
+033C AG leak repair
+059A Abnormal operating conditions
+005B Corrosion control meter sets
+
+See Trade Secret Attachment STF-1-4 Employee_OQ_Compliance.xls.
+
+AGLC responds further that there are no Operator Qualification requirements for any work beyond the end of jurisdictional piping.
+
+
+This response was prepared by or under the supervision of Richard Slagle, Director of Compliance and Quality Assurance at Southern Company Gas, Richard Lonn, Director of Compliance and Pipeline Risk Management at Southern Company Gas, Julie Adkins, Chief Litigation Counsel at Southern Company Gas, and Robert S. Highsmith Jr., Holland & Knight LLP, outside counsel to Atlanta Gas Light Company.
+
+
+STF-1-5Please provide documentation of the Field Service Representative's qualification records for any other task and procedure he performed during his leak investigation and relighting of the customers equipment during the service call.
+RESPONSE:
+
+None.
+
+
+This response was prepared by or under the supervision of Richard Slagle, Director of Compliance and Quality Assurance at Southern Company Gas, Richard Lonn, Director of Compliance and Pipeline Risk Management at Southern Company Gas, Julie Adkins, Chief Litigation Counsel at Southern Company Gas, and Robert S. Highsmith Jr., Holland & Knight LLP, outside counsel to Atlanta Gas Light Company.
+
+
+STF-1-6Please provide a copy of the AGLC failure investigation required under 49CFR §192.617. If this investigation is not complete, state why.
+RESPONSE:
+
+Because the explosion that occurred on October 16, 2022 involved a release of gas from customer facilities and was not a reportable “incident” as defined by 49 CFR § 191.3, a failure investigation requirement (49 CFR § 192.617) does not apply. See AGLC’s response to STF-1-1, which is incorporated herein by reference. 
+
+This response was prepared by or under the supervision of Richard Slagle, Director of Compliance and Quality Assurance at Southern Company Gas, Richard Lonn, Director of Compliance and Pipeline Risk Management at Southern Company Gas, Julie Adkins, Chief Litigation Counsel at Southern Company Gas, and Robert S. Highsmith Jr., Holland & Knight LLP, outside counsel to Atlanta Gas Light Company.
+
+
+STF-1-7Please provide a copy of all text messages to or from the Field Service Representative who performed the initial service call and leak repair at this location for the time period following the explosion on October 16 through October 17, 2022.
+RESPONSE:
+
+See Exhibit A and Exhibit B, attached.
+
+This response was prepared by or under the supervision of Richard Slagle, Director of Compliance and Quality Assurance at Southern Company Gas, Richard Lonn, Director of Compliance and Pipeline Risk Management at Southern Company Gas, Julie Adkins, Chief Litigation Counsel at Southern Company Gas, and Robert S. Highsmith Jr., Holland & Knight LLP, outside counsel to Atlanta Gas Light Company.
+
+
+STF-1-8The electronic meter reading record provided to Staff following the explosion does not indicate the correct local time.  Please explain why the electronic meter time is not correct.
+RESPONSE:
+
+Every Itron 100G datalogging ERT module contains an internal clock.  The time on the internal clock is ordinarily set when the Itron 100G is first programmed, typically during installation.  If it is not, or if it set to a time other than the local time (for example, if it is set to Central Time rather than Eastern Time), the internal clock will not indicate the correct local time.  Additionally, because the Itron 100G’s internal clock is not reset on a regular basis, the internal clock (or “electronic meter time”) drifts over time - i.e., the clock will run fast or slow.  For one or both of those reasons (collectively referred to below as “time drift”), in some places on the electronic meter reading record provided to Staff, the time indicated is something other than the correct local time.
+The correct local date and time is indicated on the electronic meter reading record provided to Staff, under “Reader Time” - i.e., data from the Itron 100G datalogging ERT module was downloaded via the Itron mobile reading device on 10/16/2022 at 10:05 p.m. Eastern Time. The consumption data downloaded from the Itron 100G and displayed on the record provided to Staff does not, however, match the “Reader Time” because the Itron mobile reading device and Itron 100G operate in a non-synchronized environment, not a time-synchronized environment. 
+In a non-synchronized environment, the Itron mobile reading device does not set the Itron 100G’s internal clock on a regular basis.  As a result, the Itron 100G’s internal clock drifts over time.  The extent of time drift within a 60-minute period is calculated when the Itron mobile reading device downloads data from the Itron 100G and is reflected on the electronic meter reading record provided to Staff, under “Time Drift.”  For more details about the way the Itron 100G functions and about time drift, see https://www.itron.com/-/media/feature/products/documents/white-paper/100g-dl-time-accuracy-101106wp01.pdf.  
+See AGLC’s response to STF-1-9 for an explanation of how time drift is accounted for when consumption data is downloaded from the Itron 100G.
+
+
+This response was prepared by or under the supervision of Richard Slagle, Director of Compliance and Quality Assurance at Southern Company Gas, Richard Lonn, Director of Compliance and Pipeline Risk Management at Southern Company Gas, Julie Adkins, Chief Litigation Counsel at Southern Company Gas, and Robert S. Highsmith Jr., Holland & Knight LLP, outside counsel to Atlanta Gas Light Company.
+
+
+STF-1-9The electronic meter reading record provided to Staff following the explosion does not indicate the correct local time.  Please provide a copy of the electronic meter reading record which reflects the correct local time and demonstrates the correct flow of gas usage for the actual time of day for the week of October 10 thru 17, 2022.
+RESPONSE:
+
+Other than the records already provided, AGLC does not have any other original documents showing the flow of gas usage at 10161 E. Cherokee Dr., Canton, GA, for the requested time-period.  
+
+The correct local date and time is indicated on the electronic meter reading record provided to Staff, under “Reader Time” - i.e., data from the Itron 100G datalogging ERT module was downloaded via the Itron mobile reading device on 10/16/2022 at 10:05 p.m. Eastern Time. The consumption data downloaded from the Itron 100G and displayed on the record provided to Staff does not, however, match the “Reader Time” because the Itron mobile reading device and Itron 100G operate in a non-synchronized environment, not a time-synchronized environment.  For more details, see AGLC’s response to STF-1-8.  
+ 
+Hourly gas consumption at 10161 E. Cherokee Drive for the requested time-period can be calculated, as follows:
+The Itron 100G contains the last 40 days of consumption data broken down by hourly intervals.  In a non-synchronized environment such as the one here, the Itron mobile reading device ties consumption data downloaded from the Itron 100G to a specific time.  The date and time when the Itron 100G data was downloaded to the Itron mobile reading device (i.e., the Reader Time) provides the specific time.  Here, the Reader Time was 10/16/2022 at 10:05:42 p.m. Eastern Time. That is, data was downloaded from the Itron 100G to the Itron mobile reading device at 10:05 p.m. ET on 10/16/2022 (i.e., at the correct local time).
+The internal clock on the Itron 100G tracks seconds since midnight.  As the internal clock passes through the top of the hour, a record of consumption for the last 60 minutes is recorded in a log with 960 total entries (24 hours a day for 40 days).  The “End Point Time” on the electronic meter reading record provided to Staff reflects the date and time of the Itron 100G’s internal clock at the point in time that the Itron mobile reading device downloaded data from the Itron 100G.  Here, the “End Point Time” was 10/17/2022 at 3:23:02 a.m.  
+By comparing the End Point Time of 10/17/2022 at 3:23:02 a.m. to the Reader Time of 10/16/2022 at 10:05:42 p.m., the Itron mobile reading device calculated the time drift to be 5 hours, 17 minutes, 20 seconds - i.e., the Itron 100G’s internal clock is 5:17:20 ahead of the internal clock in the Itron mobile reading device.  On the electronic meter reading record provided to Staff, “Time Drift” is shown as 17:20 (as opposed to 5:17:20) because the Itron 100G records consumption in 60-minute intervals (i.e., each time its internal clock passes what it reads to be the top of the hour), not 24-hour intervals.
+Once the amount of total time drift is known, the hourly consumption data downloaded from the Itron 100G can be adjusted accordingly.  For the purposes of responding to this Data Request, AGLC created the below chart to illustrate the hourly consumption data readings in correct local time for October 16-17, 2022:
+ 
+This response was prepared by or under the supervision of Richard Slagle, Director of Compliance and Quality Assurance at Southern Company Gas, Richard Lonn, Director of Compliance and Pipeline Risk Management at Southern Company Gas, Julie Adkins, Chief Litigation Counsel at Southern Company Gas, and Robert S. Highsmith Jr., Holland & Knight LLP, outside counsel to Atlanta Gas Light Company.
+
+
+Exhibit A
+
+
+Exhibit B
+
+
+===== Public Disclosure/Cover Letter for AGL_s Response to Staff_s First Set of Data Request - PUBLIC DISCLOSURE.DOCX =====
+
+1180 West Peachtree Street, Suite 1800 | Atlanta, GA 30309 | T 404.817.8500 | F 404.881.0470
+Holland & Knight LLP | www.hklaw.com
+Lindsey Sciavicco Williamson
+(404) 817-8561lindsey.williamson@hklaw.com
+
+
+January 6, 2023
+Via Alternative Electronic Filing
+Sallie Tanner
+Executive Secretary
+Georgia Public Service Commission
+244 Washington Street, SW
+Atlanta, GA  30334
+
+Re: FILING OF ATLANTA GAS LIGHT COMPANY'S RESPONSES TO STAFF’S FIRST SET OF DATA REQUESTs (public disclosure)
+Docket No. 37024
+
+Dear Ms. Tanner:
+Enclosed for filing please find Atlanta Gas Light Company’s Responses to Staff’s First Set of Data Requests.  A hard copy of the enclosed filing will be provided to the Georgia Public Service Commission in compliance with the Alternative Electronic Filing Procedure.  Thank you for your attention to this matter.  
+
+Sincerely yours,
+Holland & Knight LLP
+
+Lindsey Sciavicco Williamson
+
+EnclosuresAtlanta | Austin | Boston | Century City | Charlotte | Chicago | Dallas | Denver | Fort Lauderdale | Houston | Jacksonville | Lakeland Los Angeles | Miami | New York | Orlando | Portland | San Francisco | Stamford | Tallahassee | Tampa | TysonsWashington, D.C. | West Palm BeachAtlanta | Austin | Boston | Century City | Charlotte | Chicago | Dallas | Denver | Fort Lauderdale | Houston | Jacksonville | Lakeland Los Angeles | Miami | New York | Orlando | Portland | San Francisco | Stamford | Tallahassee | Tampa | TysonsWashington, D.C. | West Palm Beach
+Atlanta | Austin | Boston | Century City | Charlotte | Chicago | Dallas | Denver | Fort Lauderdale | Houston | Jacksonville | Lakeland Los Angeles | Miami | New York | Orlando | Portland | San Francisco | Stamford | Tallahassee | Tampa | TysonsWashington, D.C. | West Palm Beach
+
+Atlanta | Austin | Boston | Century City | Charlotte | Chicago | Dallas | Denver | Fort Lauderdale | Houston | Jacksonville | Lakeland Los Angeles | Miami | New York | Orlando | Portland | San Francisco | Stamford | Tallahassee | Tampa | TysonsWashington, D.C. | West Palm Beach
+
+
+===== Public Disclosure/KChow Affidavit 20230104.PDF =====
+AFFIDAVTT
+
+
+State of Georgia                                    Docket No. 3?024
+County of Fulton
+                                                    Responses to Staffls First Set of
+                                                    Data Requests Regarding the Natural
+                                                    Gas Explosion which occunpd at I 106l
+                                                    East Cherokee Drive in Canron, Georgia
+                                                    on October 16,2022
+
+
+        Kasey Chow, being duly sworn, declares, in her capacity as Senior Counsel, Regulatory
+for Southern Company Gas, parent company of Atlanta Gas Light Company, that the specifie
+information in the rccords filed with the Georgia Public Service Commiision on behalf of
+Atlanta Gas Light Company subject to Comrnission Rule 515"3- I -.1 I constitute trade secrers as
+defined in O.C.G.A. $ t0-t-761(4) because such information is not commonly known by or
+available to the public; derives economic value from not being generally known to, and nor b;ing
+readily ascertainable by proper means by, other penions who can obtain economic value from iti
+disclosure or use; and is the subject of efforts that arc reasonable under the circumstances to
+prevent its disclosure.
+
+
+                                              Atlanta Gas Light Company
+
+
+Subscribed and swom to before me, a
+Notary Public in and for the Srate and
+Couniy named above, this j&ay
+ofJanuary,2023.
+
+
+,,0d,o;**^ &n^, .,lo#-
+Notary Public
+                   Notary Publb, Dekalb CounW. Geomia
+                   My Commission Expires Dddmner iz,ZOZi

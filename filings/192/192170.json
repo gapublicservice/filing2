@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73951,
+      "bytes": 65168,
+      "fetched": "2026-12-11T05:56:05+00:00",
+      "name": "second_amended_petition_for_2023_usf.zip",
+      "sha256": "0ee1306f9bf6ccc101309a5cc580d3c8bc9815edefdf7ba8e84a97bcb1432b5e",
+      "text": "zip (2 read; 1 not read: 1 BadZipFile)",
+      "text_file": "text/192/192170/73951.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192170/73951"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 192170,
+  "filed_date": "2022-11-21",
+  "read": "2026-12-11"
+}

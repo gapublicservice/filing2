@@ -1,0 +1,52 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75582,
+      "bytes": 432298,
+      "fetched": "2026-12-11T05:13:33+00:00",
+      "name": "FCR testimony cover letter.pdf",
+      "sha256": "2cf7e2c2dc5f3110582e324da87202ed21aed179b0f3077e4ad25eda71b8fc2c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194063/75582"
+    },
+    {
+      "attachment_id": 75583,
+      "bytes": 107657,
+      "fetched": "2026-12-11T05:13:34+00:00",
+      "name": "44902 FCR-26 Hayet Newsome Final.docx",
+      "sha256": "6b35673cbf31c096ca42cbec5c6868e619f1b8320e774d73f480f25ee91a43a8",
+      "text": "docx",
+      "text_file": "text/194/194063/75583.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194063/75583"
+    },
+    {
+      "attachment_id": 75584,
+      "bytes": 162159,
+      "fetched": "2026-12-11T05:13:36+00:00",
+      "name": "FCR-26 Stipulation.pdf",
+      "sha256": "5755795b4d6a4595a1e2e04036a96b8c2c9b90fadac34cea5d8a1759016c5327",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194063/75584"
+    },
+    {
+      "attachment_id": 75585,
+      "bytes": 20334,
+      "fetched": "2026-12-11T05:13:37+00:00",
+      "name": "Attachment A to the Stipulation - IFR Language.DOCX",
+      "sha256": "22db4c2d4d48637fc2a9ac832e318a2b9f0a7ef4d6ab8439d7b6626b1c56b00f",
+      "text": "docx",
+      "text_file": "text/194/194063/75585.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194063/75585"
+    }
+  ],
+  "dockets": [
+    44902
+  ],
+  "document_id": 194063,
+  "filed_date": "2023-04-14",
+  "read": "2026-12-11"
+}

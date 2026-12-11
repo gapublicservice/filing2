@@ -1,0 +1,33 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75343,
+      "bytes": 232896,
+      "fetched": "2026-12-11T05:20:00+00:00",
+      "name": "DN 29322 30700 Bartow CWSP AGL Cert Draft Order Mar 2023.docx",
+      "sha256": "4b40b6a87f0180809fa3226cb3935c7db29c1cab23685607234604b3eb753b4e",
+      "text": "docx",
+      "text_file": "text/193/193752/75343.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193752/75343"
+    },
+    {
+      "attachment_id": 98485,
+      "bytes": 2447461,
+      "fetched": "2026-12-11T05:20:02+00:00",
+      "name": "193752(f).pdf",
+      "sha256": "167cbb0588bff13314d0bb8b6e0a3e3cc9a816c45dcaf269daadeca14e33dc05",
+      "text": "pdftotext",
+      "text_file": "text/193/193752/98485.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193752/98485"
+    }
+  ],
+  "dockets": [
+    29322,
+    30700
+  ],
+  "document_id": 193752,
+  "filed_date": "2023-03-24",
+  "read": "2026-12-11"
+}

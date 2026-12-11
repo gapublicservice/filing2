@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74168,
+      "bytes": 469993,
+      "fetched": "2026-12-11T05:50:40+00:00",
+      "name": "psc_recommendation_and_petition_for_uwnega_211.pdf",
+      "sha256": "1473a55e7291111301a04c939f0586613f8d3dc013fcc3014ecd34cd17397cad",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192405/74168"
+    }
+  ],
+  "dockets": [
+    4232
+  ],
+  "document_id": 192405,
+  "filed_date": "2022-12-14",
+  "read": "2026-12-11"
+}

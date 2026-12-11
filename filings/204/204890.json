@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86209,
+      "bytes": 209088,
+      "fetched": "2026-12-11T04:55:34+00:00",
+      "name": "29849. Cover Ltr. 28VCM.docx",
+      "sha256": "a005da142f489223da3e2b6642bf6ce4030813d2eb654e8225173c71ba266a90",
+      "text": "docx",
+      "text_file": "text/204/204890/86209.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204890/86209"
+    },
+    {
+      "attachment_id": 86210,
+      "bytes": 74117,
+      "fetched": "2026-12-11T04:55:35+00:00",
+      "name": "29849. S. Jones 28VCM.docx",
+      "sha256": "2070da18bf567347c9811584cb5a9325cc5e7618fd442a8ea7c09d3764fb8014",
+      "text": "docx",
+      "text_file": "text/204/204890/86210.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204890/86210"
+    },
+    {
+      "attachment_id": 86211,
+      "bytes": 276152,
+      "fetched": "2026-12-11T04:55:37+00:00",
+      "name": "29849. S. Jones 28VCM.pdf",
+      "sha256": "0cc186f008b63a0b7d3ef86547c16da83560e0a145e31bea529d5a064b34353c",
+      "text": "pdftotext",
+      "text_file": "text/204/204890/86211.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204890/86211"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 204890,
+  "filed_date": "2023-06-22",
+  "read": "2026-12-11"
+}

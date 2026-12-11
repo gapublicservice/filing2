@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74310,
+      "bytes": 143922,
+      "fetched": "2026-12-11T05:47:27+00:00",
+      "name": "crg_vcm_27_testimony.zip",
+      "sha256": "c26e3dfdae6233a6e4d7a9f1f1588a02225b8dfd81b257cc8224521b58a5993d",
+      "text": "zip (1 read; 1 not read: 1 .xls)",
+      "text_file": "text/192/192543/74310.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192543/74310"
+    },
+    {
+      "attachment_id": 74339,
+      "bytes": 21422,
+      "fetched": "2026-12-11T05:47:29+00:00",
+      "name": "Bradford Nuclear Const chart NRC.pdf",
+      "sha256": "12ba793f1646062632802b30df194e098f99d5310db39f68615f2e688e939b7c",
+      "text": "pdftotext",
+      "text_file": "text/192/192543/74339.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192543/74339"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 192543,
+  "filed_date": "2022-12-30",
+  "read": "2026-12-11"
+}

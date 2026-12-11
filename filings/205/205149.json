@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86527,
+      "bytes": 183003,
+      "fetched": "2026-12-11T04:47:54+00:00",
+      "name": "psc_extension_letter_june_1_2023_cb_sig.pdf",
+      "sha256": "8b773667017ebddd1abb6a2522b5d69f7d2fda64634253229bc4c39aa743e75c",
+      "text": "pdftotext",
+      "text_file": "text/205/205149/86527.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205149/86527"
+    }
+  ],
+  "dockets": [
+    28320
+  ],
+  "document_id": 205149,
+  "filed_date": "2023-07-18",
+  "read": "2026-12-11"
+}

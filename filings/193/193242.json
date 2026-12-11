@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74862,
+      "bytes": 9469476,
+      "fetched": "2026-12-11T05:33:11+00:00",
+      "name": "pstc_uaf_data_request_responses_-_public.zip",
+      "sha256": "1c9bb886c2456d2efbe9fef2e84a7893d0a59326ab231699565d726376106a81",
+      "text": "not read yet: zip (24 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/193/193242/74862.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193242/74862"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 193242,
+  "filed_date": "2023-02-10",
+  "read": "2026-12-11"
+}

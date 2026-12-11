@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86862,
+      "bytes": 4735143,
+      "fetched": "2026-12-11T04:38:14+00:00",
+      "name": "pre-filed_responsive_testimony_of_leo_briggs_03405116xa0b3b.pdf",
+      "sha256": "2c1bde7025056d8d74e8ea4743357496d1a37f374fb9e579f648bba1429df8e9",
+      "text": "pdftotext",
+      "text_file": "text/205/205547/86862.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205547/86862"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205547,
+  "filed_date": "2023-08-25",
+  "read": "2026-12-11"
+}

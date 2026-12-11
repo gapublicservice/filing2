@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73882,
+      "bytes": 103424,
+      "fetched": "2026-12-11T05:57:15+00:00",
+      "name": "DN 42953 Staff's 11th Set of DRs - 9-Months Ending Sep 2022 CENNAT.doc",
+      "sha256": "3095f56c073edef7ed74d6d86d2be9c0957278d45ee4a420c7e7cd46b32332f5",
+      "text": "doc (antiword)",
+      "text_file": "text/192/192101/73882.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192101/73882"
+    }
+  ],
+  "dockets": [
+    42953
+  ],
+  "document_id": 192101,
+  "filed_date": "2022-11-14",
+  "read": "2026-12-11"
+}

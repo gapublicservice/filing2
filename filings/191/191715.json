@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73472,
+      "bytes": 95370,
+      "fetched": "2026-12-11T06:05:16+00:00",
+      "name": "town_square_energy_price_report_-_oct_2022_-_with_cover_letter.pdf",
+      "sha256": "f3343073b53c3f661306935a14769ba9a0d2ed949ca7c0d6490ec612cbdcf7ab",
+      "text": "pdftotext",
+      "text_file": "text/191/191715/73472.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191715/73472"
+    }
+  ],
+  "dockets": [
+    41840
+  ],
+  "document_id": 191715,
+  "filed_date": "2022-10-04",
+  "read": "2026-12-11"
+}

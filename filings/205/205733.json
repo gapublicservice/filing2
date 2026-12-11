@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87100,
+      "bytes": 211942,
+      "fetched": "2026-12-11T04:32:59+00:00",
+      "name": "gtba_reply_final (1).pdf",
+      "sha256": "0b38f8aaf164170ff6fc5fa0fcb3147c601b004aefead3811ce3c8b9b9f4979e",
+      "text": "pdftotext",
+      "text_file": "text/205/205733/87100.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205733/87100"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 205733,
+  "filed_date": "2023-09-19",
+  "read": "2026-12-11"
+}

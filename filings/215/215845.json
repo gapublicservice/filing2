@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97189,
+      "bytes": 211154,
+      "fetched": "2026-12-11T04:30:43+00:00",
+      "name": "32466 Mobilitie LLC 10-03-2023.docx",
+      "sha256": "e7d743410ff72a196948ba54004edd81d5d63e92648343ad3c2116f917f766ad",
+      "text": "docx",
+      "text_file": "text/215/215845/97189.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215845/97189"
+    }
+  ],
+  "dockets": [
+    32466
+  ],
+  "document_id": 215845,
+  "filed_date": "2023-10-03",
+  "read": "2026-12-11"
+}

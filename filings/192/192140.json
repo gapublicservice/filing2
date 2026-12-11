@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73934,
+      "bytes": 2004589,
+      "fetched": "2026-12-11T05:56:24+00:00",
+      "name": "DN44673-192140 JS22-025 Silver Oak Apt Homes ViolLt Filed 11-10-2022.pdf",
+      "sha256": "2d7ab88fa831a5ea8222a34ec17f07e670ddb8de4d6e7651069025b2372d58ac",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192140/73934"
+    }
+  ],
+  "dockets": [
+    44673
+  ],
+  "document_id": 192140,
+  "filed_date": "2022-11-10",
+  "read": "2026-12-11"
+}

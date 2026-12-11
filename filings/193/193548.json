@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75178,
+      "bytes": 268223,
+      "fetched": "2026-12-11T05:24:31+00:00",
+      "name": "gpsc_-_custmer_service_contact_information_-_fcn_2023.pdf",
+      "sha256": "d288e145bcdf7a6c4323251e8351237032ee79fc8ba7e3bfe7a4d48023317bb5",
+      "text": "pdftotext",
+      "text_file": "text/193/193548/75178.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193548/75178"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 193548,
+  "filed_date": "2023-03-10",
+  "read": "2026-12-11"
+}

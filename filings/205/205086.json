@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86464,
+      "bytes": 152836,
+      "fetched": "2026-12-11T04:49:53+00:00",
+      "name": "bcm_one_and_wcs_-_georgia_notification.pdf",
+      "sha256": "741cef575df75837c79f5293e5a3d02b27429e2dc68d62ea39ade08695d345ce",
+      "text": "pdftotext",
+      "text_file": "text/205/205086/86464.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205086/86464"
+    }
+  ],
+  "dockets": [
+    26164,
+    27506
+  ],
+  "document_id": 205086,
+  "filed_date": "2023-07-12",
+  "read": "2026-12-11"
+}

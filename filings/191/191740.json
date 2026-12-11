@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73500,
+      "bytes": 535918,
+      "fetched": "2026-12-11T06:04:38+00:00",
+      "name": "spectrotel-grain_-_ga_psc_toc_and_financing_application_10_10_22.pdf",
+      "sha256": "5c5e9db7a628a230a9dae2d65a2436967efb0aa3f29bdcf08d2078752271ca4d",
+      "text": "pdftotext",
+      "text_file": "text/191/191740/73500.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191740/73500"
+    }
+  ],
+  "dockets": [
+    18172
+  ],
+  "document_id": 191740,
+  "filed_date": "2022-10-11",
+  "read": "2026-12-11"
+}

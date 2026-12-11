@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87133,
+      "bytes": 920563,
+      "fetched": "2026-12-11T04:32:14+00:00",
+      "name": "ga_psc_family_shelter_affidavit.pdf",
+      "sha256": "31aa741f9cb2210cbf1e74869108276ad17d393d1fcc81b2569cc0ecb04de365",
+      "text": "pdftotext",
+      "text_file": "text/205/205768/87133.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205768/87133"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 205768,
+  "filed_date": "2023-09-26",
+  "read": "2026-12-11"
+}

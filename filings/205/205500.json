@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86811,
+      "bytes": 21027,
+      "fetched": "2026-12-11T04:39:24+00:00",
+      "name": "DN 45199 GMEC Amended Procedural & Scheduling Order.docx",
+      "sha256": "a5cdebe6dbdd38f91ad18d74e691842d3155417bc80dd246878629a494332fa7",
+      "text": "docx",
+      "text_file": "text/205/205500/86811.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205500/86811"
+    },
+    {
+      "attachment_id": 86812,
+      "bytes": 532105,
+      "fetched": "2026-12-11T04:39:26+00:00",
+      "name": "205500.pdf",
+      "sha256": "2eee366c7861980fedb5bac2078419fb9c65b9d16944a0e352a44d1b6643e422",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205500/86812"
+    }
+  ],
+  "dockets": [
+    45199
+  ],
+  "document_id": 205500,
+  "filed_date": "2023-08-21",
+  "read": "2026-12-11"
+}

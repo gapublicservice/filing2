@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74210,
+      "bytes": 369886,
+      "fetched": "2026-12-11T05:49:48+00:00",
+      "name": "at_t_ga_and_fusion_cloud_services_llc-amendment.pdf",
+      "sha256": "64ce5733c2f763138766dea1913f5bf9d643cca8b38921e6a4256692a8a3f530",
+      "text": "pdftotext",
+      "text_file": "text/192/192439/74210.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192439/74210"
+    }
+  ],
+  "dockets": [
+    24173
+  ],
+  "document_id": 192439,
+  "filed_date": "2022-12-15",
+  "read": "2026-12-11"
+}

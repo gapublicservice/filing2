@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86524,
+      "bytes": 932791,
+      "fetched": "2026-12-11T04:47:59+00:00",
+      "name": "gram_2023_compliance_tariffs.zip",
+      "sha256": "65dd4dea3d40172bd798a88eed04a7d3973c9dd3f9896d27d88f4f8313c8c378",
+      "text": "zip (7 read)",
+      "text_file": "text/205/205144/86524.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205144/86524"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 205144,
+  "filed_date": "2023-07-17",
+  "read": "2026-12-11"
+}

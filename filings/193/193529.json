@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75166,
+      "bytes": 317314,
+      "fetched": "2026-12-11T05:24:46+00:00",
+      "name": "Lumen 2023 Docket 19553 Family Violence Shelter Affidavit - revised form.pdf",
+      "sha256": "7bdbfc76cb54d21ebedda84c8e13c1a0ea3294a05c8d3993e843aeed485c4d8e",
+      "text": "pdftotext",
+      "text_file": "text/193/193529/75166.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193529/75166"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 193529,
+  "filed_date": "2023-03-09",
+  "read": "2026-12-11"
+}

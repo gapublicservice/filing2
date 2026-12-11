@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74410,
+      "bytes": 127678,
+      "fetched": "2026-12-11T05:44:59+00:00",
+      "name": "wow_family_violence_shelter_2023_filing.pdf",
+      "sha256": "c0c4d798cc92de90abaa88f8d8d4d2a1cd7e2782860cd6e348bad3f62d2aac56",
+      "text": "pdftotext",
+      "text_file": "text/192/192632/74410.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192632/74410"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 192632,
+  "filed_date": "2023-01-06",
+  "read": "2026-12-11"
+}

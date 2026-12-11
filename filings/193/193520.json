@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75159,
+      "bytes": 2086308,
+      "fetched": "2026-12-11T05:24:52+00:00",
+      "name": "sc_sace_intervention_application_docket_44902.pdf",
+      "sha256": "564c2a6ac31a95940c9ee07ed81e44ec8370a2fe91f875d9d034afcdd270dd5c",
+      "text": "pdftotext",
+      "text_file": "text/193/193520/75159.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193520/75159"
+    }
+  ],
+  "dockets": [
+    44902
+  ],
+  "document_id": 193520,
+  "filed_date": "2023-03-08",
+  "read": "2026-12-11"
+}

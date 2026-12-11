@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73713,
+      "bytes": 245903,
+      "fetched": "2026-12-11T06:00:04+00:00",
+      "name": "ga_dkt_7892_-_86th_notice_of_corrective_action.pdf",
+      "sha256": "43cff7a79117173cc120499ac90dd005ad6d7b0010780d1dfa0b37cae91b5f98",
+      "text": "pdftotext",
+      "text_file": "text/191/191968/73713.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191968/73713"
+    }
+  ],
+  "dockets": [
+    7892
+  ],
+  "document_id": 191968,
+  "filed_date": "2022-11-01",
+  "read": "2026-12-11"
+}

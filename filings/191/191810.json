@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73552,
+      "bytes": 1706602,
+      "fetched": "2026-12-11T06:03:21+00:00",
+      "name": "DN44585-191810 JH22-023 Georgia College & State Univ NoViol Filed 10-17-2022.pdf",
+      "sha256": "9fa9a7ff272dafd9c358a009b30c5cf4e523ad50ca40d94c34d912bd7e603c49",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191810/73552"
+    }
+  ],
+  "dockets": [
+    44585
+  ],
+  "document_id": 191810,
+  "filed_date": "2022-10-17",
+  "read": "2026-12-11"
+}

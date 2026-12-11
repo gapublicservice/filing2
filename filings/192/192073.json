@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73923,
+      "bytes": 1638236,
+      "fetched": "2026-12-11T05:57:51+00:00",
+      "name": "DN44672-192073 JB22-019 UnivWestGA ViolLt Filed 11-10-2022.pdf",
+      "sha256": "8b481a54bb76bd041edcb620052e6be6993084fb58db62165293955c95b4b21d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192073/73923"
+    }
+  ],
+  "dockets": [
+    44672
+  ],
+  "document_id": 192073,
+  "filed_date": "2022-11-10",
+  "read": "2026-12-11"
+}

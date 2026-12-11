@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74192,
+      "bytes": 550195,
+      "fetched": "2026-12-11T05:50:15+00:00",
+      "name": "darien_telephone_company_-_2022_uaf_application.zip",
+      "sha256": "830cb9c26ca2fc8b5471b320617837c6a4badbfbed1f1941af242da76ab5bbef",
+      "text": "not read yet: zip (6 read; 1 not read: 1 scanned PDF, OCR time used up; 9 trade-secret-marked files skipped)",
+      "text_file": "text/192/192421/74192.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192421/74192"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 192421,
+  "filed_date": "2022-12-15",
+  "read": "2026-12-11"
+}

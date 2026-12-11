@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74672,
+      "bytes": 546533,
+      "fetched": "2026-12-11T05:38:58+00:00",
+      "name": "DN38046-192926 JH22-039 Buford Housing NOA filed 1-26-2023.pdf",
+      "sha256": "7a19df4f0f8aec1e202e50644d18b4aba2625f1adc0d03cedfd3dfde79409cd7",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192926/74672"
+    }
+  ],
+  "dockets": [
+    38046
+  ],
+  "document_id": 192926,
+  "filed_date": "2023-01-26",
+  "read": "2026-12-11"
+}

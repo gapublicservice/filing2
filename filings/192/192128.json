@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73909,
+      "bytes": 100998,
+      "fetched": "2026-12-11T05:56:39+00:00",
+      "name": "rpinterstatetrue-up_3q_2022_pd_for_dn43404.zip",
+      "sha256": "1096c2b2c4161dbd440a4679473e5a2615c5d0edb5969acff69fe658e0c58f8f",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/192/192128/73909.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192128/73909"
+    }
+  ],
+  "dockets": [
+    43404
+  ],
+  "document_id": 192128,
+  "filed_date": "2022-11-15",
+  "read": "2026-12-11"
+}

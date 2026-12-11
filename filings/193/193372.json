@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74985,
+      "bytes": 377130,
+      "fetched": "2026-12-11T05:30:05+00:00",
+      "name": "pd_gas_authority_claxton_3rd_supp_response_1st_drs.zip",
+      "sha256": "825c1ca4a2f6f8e01a147b510e0fbeefd8df2874b0f4c767100ba8759ef4e8c5",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/193/193372/74985.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193372/74985"
+    }
+  ],
+  "dockets": [
+    44093
+  ],
+  "document_id": 193372,
+  "filed_date": "2023-02-20",
+  "read": "2026-12-11"
+}

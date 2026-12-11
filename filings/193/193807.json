@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75367,
+      "bytes": 122822,
+      "fetched": "2026-12-11T05:18:58+00:00",
+      "name": "2020_comsouth_clec_annual_report_redacted.pdf",
+      "sha256": "4cced6cf2672c394ef8e8e608f7327c9c1aba5ed1c6ba3d9d991ff213dba409c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193807/75367"
+    }
+  ],
+  "dockets": [
+    11636
+  ],
+  "document_id": 193807,
+  "filed_date": "2023-03-28",
+  "read": "2026-12-11"
+}

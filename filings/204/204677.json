@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86056,
+      "bytes": 691805,
+      "fetched": "2026-12-11T05:00:11+00:00",
+      "name": "docket_40567_gdc_operator_response_forms_and_cover_letter_-_walker_sp.zip",
+      "sha256": "49ce774224f3fdbe45a41513e6bbef0f7e28189f5bbef53f038e2e5cfd49b3c1",
+      "text": "zip (3 read)",
+      "text_file": "text/204/204677/86056.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204677/86056"
+    }
+  ],
+  "dockets": [
+    40567
+  ],
+  "document_id": 204677,
+  "filed_date": "2023-06-06",
+  "read": "2026-12-11"
+}

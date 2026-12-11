@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73908,
+      "bytes": 76118,
+      "fetched": "2026-12-11T05:56:40+00:00",
+      "name": "public_disclosure_-_scana_-_dn_15296_-_sqm_october_2022_report_-_regulated_2.zip",
+      "sha256": "b46509c270b00bda5eafe2ce3151e83ea2f717d325ab2cc366c1f2808107de27",
+      "text": "zip (4 read)",
+      "text_file": "text/192/192127/73908.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192127/73908"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 192127,
+  "filed_date": "2022-11-15",
+  "read": "2026-12-11"
+}

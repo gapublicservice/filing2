@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86817,
+      "bytes": 215072,
+      "fetched": "2026-12-11T04:39:15+00:00",
+      "name": "DN 18638 Order Approving Atlanta Gas Light Companys Recalculated DDDC Factors for 2023.docx",
+      "sha256": "6d2bb3e59dd397e0da7f10ff94d1f5e17bc51ab4098ff75c44e3e800600bcd76",
+      "text": "docx",
+      "text_file": "text/205/205502/86817.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205502/86817"
+    },
+    {
+      "attachment_id": 86818,
+      "bytes": 1189403,
+      "fetched": "2026-12-11T04:39:17+00:00",
+      "name": "205502.pdf",
+      "sha256": "2ca6c1c55fe3c8c738c0bc74b6c82ed13e27219786007fa0f8a581da9ebe78cf",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205502/86818"
+    }
+  ],
+  "dockets": [
+    18638
+  ],
+  "document_id": 205502,
+  "filed_date": "2023-08-21",
+  "read": "2026-12-11"
+}

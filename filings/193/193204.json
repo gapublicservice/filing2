@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74826,
+      "bytes": 638089,
+      "fetched": "2026-12-11T05:34:03+00:00",
+      "name": "planters_rural_telephone_cooperative_response_-_staffs_first_set_of_data_requests_docket_32235_-_2022_-_year_28.zip",
+      "sha256": "d8d620d8ff11eb17affb8ca1d492c4b436c1d21aa3fc7ef9ada3f405cf7b38de",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/193/193204/74826.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193204/74826"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 193204,
+  "filed_date": "2023-02-10",
+  "read": "2026-12-11"
+}

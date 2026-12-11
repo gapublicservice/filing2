@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74159,
+      "bytes": 982401,
+      "fetched": "2026-12-11T05:50:51+00:00",
+      "name": "ga_onvoy_spectrum_ica (1).pdf",
+      "sha256": "aef4e31cf6d605a02414f659d5d23ac4f732df8cc28214f50e8b4d2c762e3f5a",
+      "text": "pdftotext",
+      "text_file": "text/192/192395/74159.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192395/74159"
+    }
+  ],
+  "dockets": [
+    44881
+  ],
+  "document_id": 192395,
+  "filed_date": "2022-12-12",
+  "read": "2026-12-11"
+}

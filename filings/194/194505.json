@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75889,
+      "bytes": 525630,
+      "fetched": "2026-12-11T05:04:35+00:00",
+      "name": "tpa_3552_pulaski_hwy_metter.pdf",
+      "sha256": "c3661a7a3c58fea6aa8b993c415a3125b6d722bb2c6e3c682f7268e46c87eb31",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/194/194505/75889.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194505/75889"
+    }
+  ],
+  "dockets": [
+    45198
+  ],
+  "document_id": 194505,
+  "filed_date": "2023-05-18",
+  "read": "2026-12-11"
+}

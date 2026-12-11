@@ -1,0 +1,41 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75551,
+      "bytes": 466700,
+      "fetched": "2026-12-11T05:13:48+00:00",
+      "name": "FCR stip cover.pdf",
+      "sha256": "3ba958d7a6aa010c4686dd2b1cd3785078417d724ca84bc340446ae262af1ea5",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194054/75551"
+    },
+    {
+      "attachment_id": 75552,
+      "bytes": 162159,
+      "fetched": "2026-12-11T05:13:49+00:00",
+      "name": "FCR-26 Stipulation.pdf",
+      "sha256": "5755795b4d6a4595a1e2e04036a96b8c2c9b90fadac34cea5d8a1759016c5327",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194054/75552"
+    },
+    {
+      "attachment_id": 75553,
+      "bytes": 20334,
+      "fetched": "2026-12-11T05:13:51+00:00",
+      "name": "Attachment A to the Stipulation - IFR Language.DOCX",
+      "sha256": "22db4c2d4d48637fc2a9ac832e318a2b9f0a7ef4d6ab8439d7b6626b1c56b00f",
+      "text": "docx",
+      "text_file": "text/194/194054/75553.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194054/75553"
+    }
+  ],
+  "dockets": [
+    44902
+  ],
+  "document_id": 194054,
+  "filed_date": "2023-04-13",
+  "read": "2026-12-11"
+}

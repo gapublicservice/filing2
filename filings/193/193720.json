@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75308,
+      "bytes": 213333,
+      "fetched": "2026-12-11T05:20:51+00:00",
+      "name": "grasshopper_ga_customer-service-contact-information2023.pdf",
+      "sha256": "a4a5d3e8a40574ea054c9e0a9be010087c7c58e1c068d764e2fe301588510aa5",
+      "text": "pdftotext",
+      "text_file": "text/193/193720/75308.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193720/75308"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 193720,
+  "filed_date": "2023-03-22",
+  "read": "2026-12-11"
+}

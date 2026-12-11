@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73752,
+      "bytes": 531122,
+      "fetched": "2026-12-11T06:01:33+00:00",
+      "name": "DN37098-191913 DL22-028 Warner Robins NoViolLt Filed 10-26-2022.pdf",
+      "sha256": "8fdfe73db9014c5b7667fdbf2dcedffa1685480e5f6615529cd28680a7fcc295",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191913/73752"
+    }
+  ],
+  "dockets": [
+    37098
+  ],
+  "document_id": 191913,
+  "filed_date": "2022-10-26",
+  "read": "2026-12-11"
+}

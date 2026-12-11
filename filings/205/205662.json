@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87029,
+      "bytes": 165063,
+      "fetched": "2026-12-11T04:35:06+00:00",
+      "name": "truconnect_georgia_etc_petition_as_filed.pdf",
+      "sha256": "fadec689c27790282fb66693011684061d68b2d6c11a1c1b9ae28b8a4b7a994d",
+      "text": "pdftotext",
+      "text_file": "text/205/205662/87029.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205662/87029"
+    }
+  ],
+  "dockets": [
+    38390
+  ],
+  "document_id": 205662,
+  "filed_date": "2023-09-11",
+  "read": "2026-12-11"
+}

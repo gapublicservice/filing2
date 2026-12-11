@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73985,
+      "bytes": 395942,
+      "fetched": "2026-12-11T05:55:19+00:00",
+      "name": "fusion_communications_ga_license_surrender_letter.pdf",
+      "sha256": "00501348ae49819c32a54c422f0821ee64794c848e11e1ae155dca6dbcb7602d",
+      "text": "pdftotext",
+      "text_file": "text/192/192193/73985.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192193/73985"
+    }
+  ],
+  "dockets": [
+    12331,
+    12333
+  ],
+  "document_id": 192193,
+  "filed_date": "2022-11-22",
+  "read": "2026-12-11"
+}

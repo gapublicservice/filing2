@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74894,
+      "bytes": 209671,
+      "fetched": "2026-12-11T05:31:42+00:00",
+      "name": "15479 ComSouth Telecommunications LLC dba Hargray 02-07-2023.dotx",
+      "sha256": "1ec0b9f0f9c2fad545f71e04529e503fa46abfcb275d20697e82c3e80976548f",
+      "text": "not read: .dotx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193299/74894"
+    },
+    {
+      "attachment_id": 74895,
+      "bytes": 1053864,
+      "fetched": "2026-12-11T05:31:43+00:00",
+      "name": "193299.pdf",
+      "sha256": "c04b66711cee3b505f0133af47f9d9a986781584aa2295b72c33397c202008cf",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193299/74895"
+    }
+  ],
+  "dockets": [
+    15479
+  ],
+  "document_id": 193299,
+  "filed_date": "2023-02-13",
+  "read": "2026-12-11"
+}

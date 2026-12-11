@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86561,
+      "bytes": 384242,
+      "fetched": "2026-12-11T04:46:36+00:00",
+      "name": "jeff_custer.pdf",
+      "sha256": "1586d5b1d92feb250d0e0a311810bb943122ce72aefcbbc257697db4955a79f4",
+      "text": "pdftotext",
+      "text_file": "text/205/205201/86561.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205201/86561"
+    },
+    {
+      "attachment_id": 86572,
+      "bytes": 47899,
+      "fetched": "2026-12-11T04:46:37+00:00",
+      "name": "PRE-FILED DIRECT TESTIMONY OF JEFFREY CUSTER (02606501-3xBE13C).DOCX",
+      "sha256": "21a63923c213b39d56439deb1824d9fd0e8c5609f39c4a867c5dc538ebc5f2ca",
+      "text": "docx",
+      "text_file": "text/205/205201/86572.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205201/86572"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205201,
+  "filed_date": "2023-07-21",
+  "read": "2026-12-11"
+}

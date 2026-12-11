@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75390,
+      "bytes": 501706,
+      "fetched": "2026-12-11T05:18:03+00:00",
+      "name": "southern_communications_services_-_annual_etc_filing_2023_-_public_disclosure.zip",
+      "sha256": "d17163f81919f7aed5475b5876a789172a3a44a85e5cb7d41964891d2d9c85d8",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/193/193863/75390.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193863/75390"
+    }
+  ],
+  "dockets": [
+    27241
+  ],
+  "document_id": 193863,
+  "filed_date": "2023-03-31",
+  "read": "2026-12-11"
+}

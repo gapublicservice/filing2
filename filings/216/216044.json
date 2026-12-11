@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97298,
+      "bytes": 158706,
+      "fetched": "2026-12-11T04:23:05+00:00",
+      "name": "consolidated_communications_press_release_101623.pdf",
+      "sha256": "2ed505726a4261c50bb5de9392ae6f3defdc57d544f3ee4ccc2dd0fb7747ca6f",
+      "text": "pdftotext",
+      "text_file": "text/216/216044/97298.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216044/97298"
+    }
+  ],
+  "dockets": [
+    1912
+  ],
+  "document_id": 216044,
+  "filed_date": "2023-10-16",
+  "read": "2026-12-11"
+}

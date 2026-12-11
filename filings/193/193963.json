@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75461,
+      "bytes": 700013,
+      "fetched": "2026-12-11T05:15:57+00:00",
+      "name": "public_-_im_telecom_second_supplement.pdf",
+      "sha256": "28b25a2a4524b27f6324b8c17ba02da8c556955eabd295542da3328095239326",
+      "text": "pdftotext",
+      "text_file": "text/193/193963/75461.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193963/75461"
+    }
+  ],
+  "dockets": [
+    40193
+  ],
+  "document_id": 193963,
+  "filed_date": "2023-04-06",
+  "read": "2026-12-11"
+}

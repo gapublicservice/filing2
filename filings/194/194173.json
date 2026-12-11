@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75660,
+      "bytes": 444231,
+      "fetched": "2026-12-11T05:11:25+00:00",
+      "name": "Verizon Business Warning Letter.pdf",
+      "sha256": "fa0df2f46aa0280e7e2374f3164327c152a2aa3a16acb22f3f7c59b7849ce954",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194173/75660"
+    }
+  ],
+  "dockets": [
+    45143
+  ],
+  "document_id": 194173,
+  "filed_date": "2023-04-24",
+  "read": "2026-12-11"
+}

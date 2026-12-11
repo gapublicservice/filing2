@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86147,
+      "bytes": 934187,
+      "fetched": "2026-12-11T04:57:06+00:00",
+      "name": "brantley_2023_caf_icc_data_collection_usac_data_report_docket_36946_public_disclosure.zip",
+      "sha256": "b27d22effc612541293ee963e73e510ccb18e2cfe86e69c1b25e4aac42d9a1d0",
+      "text": "zip (7 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/204/204821/86147.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204821/86147"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 204821,
+  "filed_date": "2023-06-16",
+  "read": "2026-12-11"
+}

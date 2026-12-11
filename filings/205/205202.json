@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86570,
+      "bytes": 3075185,
+      "fetched": "2026-12-11T04:46:33+00:00",
+      "name": "PRE-FILED DIRECT TESTIMONY OF SCOTT DICKSON with exhibit.PDF",
+      "sha256": "e60ab60df022dfca6a338753af888969fcea20e03760aefa5cae39dcd3bbe9d8",
+      "text": "pdftotext",
+      "text_file": "text/205/205202/86570.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205202/86570"
+    },
+    {
+      "attachment_id": 86571,
+      "bytes": 56590,
+      "fetched": "2026-12-11T04:46:35+00:00",
+      "name": "PRE-FILED DIRECT TESTIMONY OF SCOTT DICKSON (02606594-7xBE13C).DOCX",
+      "sha256": "e11b6e17bc54c39e531a559a650c0dd3cd04eedb2ac445662eae810f55b4e212",
+      "text": "docx",
+      "text_file": "text/205/205202/86571.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205202/86571"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205202,
+  "filed_date": "2023-07-21",
+  "read": "2026-12-11"
+}

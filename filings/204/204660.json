@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86040,
+      "bytes": 418348,
+      "fetched": "2026-12-11T05:00:35+00:00",
+      "name": "georgia_psc_tempo-insight_notice_letter.pdf",
+      "sha256": "4ee71baf85fcd68145a0638dcc7408ed4486c568f93b09ee0d4bd72d44d5413f",
+      "text": "pdftotext",
+      "text_file": "text/204/204660/86040.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204660/86040"
+    }
+  ],
+  "dockets": [
+    36360
+  ],
+  "document_id": 204660,
+  "filed_date": "2023-06-06",
+  "read": "2026-12-11"
+}

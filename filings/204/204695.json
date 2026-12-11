@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86335,
+      "bytes": 465863,
+      "fetched": "2026-12-11T04:59:51+00:00",
+      "name": "DN37088-204695 JH23-010 Tallapoosa ClearViolRpt Filed 6-8-23.pdf",
+      "sha256": "ac8736b60dd99652053ae2be3d003d6e76ec30873b05144e9769301a01873dd4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204695/86335"
+    }
+  ],
+  "dockets": [
+    37088
+  ],
+  "document_id": 204695,
+  "filed_date": "2023-06-08",
+  "read": "2026-12-11"
+}

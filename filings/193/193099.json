@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74788,
+      "bytes": 512295,
+      "fetched": "2026-12-11T05:35:53+00:00",
+      "name": "DN37070-193099 KR22-032 Monroe NoViol Filed 2-1-2023.pdf",
+      "sha256": "0cf51667e316d4fe98398ea3f66ff05589d1db3f449a51af49b72434ff0f44dd",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193099/74788"
+    }
+  ],
+  "dockets": [
+    37070
+  ],
+  "document_id": 193099,
+  "filed_date": "2023-02-01",
+  "read": "2026-12-11"
+}

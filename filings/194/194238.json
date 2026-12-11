@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75693,
+      "bytes": 143388,
+      "fetched": "2026-12-11T05:10:23+00:00",
+      "name": "windstream_fibernet_llc_financials_-_public.pdf",
+      "sha256": "bf5a0e7dd94f165abaad5c1562e9b83843c5a737a40ada736b104070c666712a",
+      "text": "pdftotext",
+      "text_file": "text/194/194238/75693.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194238/75693"
+    }
+  ],
+  "dockets": [
+    4517
+  ],
+  "document_id": 194238,
+  "filed_date": "2023-04-28",
+  "read": "2026-12-11"
+}

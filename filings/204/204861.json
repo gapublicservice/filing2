@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86183,
+      "bytes": 1284195,
+      "fetched": "2026-12-11T04:56:13+00:00",
+      "name": "verified_application_for_leave_to_intervene_of_sally_g__wells_03357282xa0b3b.pdf",
+      "sha256": "def10543a4bc3c334a547dd1c3e01af97f77a0241751cc2bfb1990138f74e23d",
+      "text": "pdftotext",
+      "text_file": "text/204/204861/86183.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204861/86183"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 204861,
+  "filed_date": "2023-06-20",
+  "read": "2026-12-11"
+}

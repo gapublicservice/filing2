@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86783,
+      "bytes": 1405423,
+      "fetched": "2026-12-11T04:40:14+00:00",
+      "name": "benchmark_ga_puc_registration_public_efiled_081823.pdf",
+      "sha256": "6de27e323b5a8894917d570a479c4ea03cb3e9a66eaf007f84b2774f0f11bac3",
+      "text": "pdftotext",
+      "text_file": "text/205/205477/86783.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205477/86783"
+    }
+  ],
+  "dockets": [
+    55340
+  ],
+  "document_id": 205477,
+  "filed_date": "2023-08-18",
+  "read": "2026-12-11"
+}

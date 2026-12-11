@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74852,
+      "bytes": 99397,
+      "fetched": "2026-12-11T05:33:24+00:00",
+      "name": "telecom_management_ga_family_violence_shelter_affidavit_efiled_021023.pdf",
+      "sha256": "d92c832b36527715271f3a3f1636e3909025de868d749032ed4cffa55e05dec4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193230/74852"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 193230,
+  "filed_date": "2023-02-10",
+  "read": "2026-12-11"
+}

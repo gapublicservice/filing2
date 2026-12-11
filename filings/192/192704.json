@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74560,
+      "bytes": 626137,
+      "fetched": "2026-12-11T05:43:41+00:00",
+      "name": "DN44903-192704 JJ22-041 Jonesboro Housing ViolRpt Filed 1-12-2023.pdf",
+      "sha256": "2c6a77e9981a32c4a7abd5281b4d5d6a3187bc4e4981c2134023f741344c1ffc",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192704/74560"
+    }
+  ],
+  "dockets": [
+    44903
+  ],
+  "document_id": 192704,
+  "filed_date": "2023-01-12",
+  "read": "2026-12-11"
+}

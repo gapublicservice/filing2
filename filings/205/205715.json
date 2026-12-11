@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87081,
+      "bytes": 20460,
+      "fetched": "2026-12-11T04:33:27+00:00",
+      "name": "dn_37369_staffs_16th_set_of_drs_-_cy_2023_public.xlsx",
+      "sha256": "2fe484f97783ca59e0237de333c9d543bc577aebc1696fbe10d6f3247e8a4b71",
+      "text": "xlsx",
+      "text_file": "text/205/205715/87081.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205715/87081"
+    }
+  ],
+  "dockets": [
+    37369
+  ],
+  "document_id": 205715,
+  "filed_date": "2023-09-15",
+  "read": "2026-12-11"
+}

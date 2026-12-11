@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75281,
+      "bytes": 25289,
+      "fetched": "2026-12-11T05:21:48+00:00",
+      "name": "magna5_2022_financials.pdf",
+      "sha256": "6f46b33c29029c195577e8d3b2be5cf97f4eaeb8dc7833902b53ac4b7c1e0099",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193682/75281"
+    }
+  ],
+  "dockets": [
+    41505,
+    41513
+  ],
+  "document_id": 193682,
+  "filed_date": "2023-03-20",
+  "read": "2026-12-11"
+}

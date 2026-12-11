@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74818,
+      "bytes": 693573,
+      "fetched": "2026-12-11T05:34:15+00:00",
+      "name": "brantley_telephone_company_response_-_staffs_first_set_of_data_requests_docket_32235_-_2022_-_year_28.zip",
+      "sha256": "f21babbd35fbc5604dd56f480b6c7bc886ba9b0c817b12a7b8ec0bb86ede21d1",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/193/193196/74818.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193196/74818"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 193196,
+  "filed_date": "2023-02-10",
+  "read": "2026-12-11"
+}

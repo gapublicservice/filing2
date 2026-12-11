@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73658,
+      "bytes": 3285082,
+      "fetched": "2026-12-11T06:01:42+00:00",
+      "name": "dn_44392_joint_motion_to_approve_the_addendum_to_stipulation_as_filed.zip",
+      "sha256": "86affd10f64bc31a88b0a62ea7c0e588f0898d8a00f59d1c5b1bfe7b128dbd57",
+      "text": "zip (2 read)",
+      "text_file": "text/191/191906/73658.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191906/73658"
+    }
+  ],
+  "dockets": [
+    44392
+  ],
+  "document_id": 191906,
+  "filed_date": "2022-10-25",
+  "read": "2026-12-11"
+}

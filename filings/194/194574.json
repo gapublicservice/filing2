@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75956,
+      "bytes": 494155,
+      "fetched": "2026-12-11T05:02:49+00:00",
+      "name": "docket_43713_trailwave_fiber_inc__georgia_petition_to_relinquish_etc_designation_05-23-23.pdf",
+      "sha256": "c0040be2b6efcde4a2c465fc0589771dee884452454227b8f6e42963864ce9b9",
+      "text": "pdftotext",
+      "text_file": "text/194/194574/75956.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194574/75956"
+    }
+  ],
+  "dockets": [
+    43713
+  ],
+  "document_id": 194574,
+  "filed_date": "2023-05-23",
+  "read": "2026-12-11"
+}

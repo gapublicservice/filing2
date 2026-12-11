@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86481,
+      "bytes": 301437,
+      "fetched": "2026-12-11T04:49:45+00:00",
+      "name": "starlink_services_biannual_lifeline_report_7-13-23.pdf",
+      "sha256": "22f3451a25ed65a4797f1682e399b5715c5caa593423be33e2837878f2bb8353",
+      "text": "pdftotext",
+      "text_file": "text/205/205096/86481.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205096/86481"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 205096,
+  "filed_date": "2023-07-14",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75280,
+      "bytes": 27470,
+      "fetched": "2026-12-11T05:21:49+00:00",
+      "name": "first_choice_technology_2022_financials.pdf",
+      "sha256": "4e1a5fcf23c258b71227f1ce4ee9eb7b24d8d410fe60881422e6986f781a2a03",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193681/75280"
+    }
+  ],
+  "dockets": [
+    23108
+  ],
+  "document_id": 193681,
+  "filed_date": "2023-03-20",
+  "read": "2026-12-11"
+}

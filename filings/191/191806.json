@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73548,
+      "bytes": 1570378,
+      "fetched": "2026-12-11T06:03:28+00:00",
+      "name": "DN37917-191806 DL22-031 Smarr NoViol Filed 10-17-2022.pdf",
+      "sha256": "e472dc06d9193eaff552bc1aba7e0a87cc2a7a52197ec863972a554a1be5d6d4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191806/73548"
+    }
+  ],
+  "dockets": [
+    37917
+  ],
+  "document_id": 191806,
+  "filed_date": "2022-10-17",
+  "read": "2026-12-11"
+}

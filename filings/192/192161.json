@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73940,
+      "bytes": 188072,
+      "fetched": "2026-12-11T05:56:12+00:00",
+      "name": "dn_9574_-_gng_filing_of_revised_t_cs_of_service_and_disclosure_statement.zip",
+      "sha256": "837698a737fd73852fbd17f1a84f952ec15eabbd20138b20f6ddb19f689b3741",
+      "text": "zip (3 read)",
+      "text_file": "text/192/192161/73940.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192161/73940"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 192161,
+  "filed_date": "2022-11-18",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73757,
+      "bytes": 1268663,
+      "fetched": "2026-12-11T05:59:28+00:00",
+      "name": "DN44706-191690_JH22-011_GA_Tech_Response signed.pdf",
+      "sha256": "e263fc323b139f8399a15a737183cbe3f4f4b002ce94c150bf6352ea78aaec05",
+      "text": "pdftotext",
+      "text_file": "text/192/192000/73757.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192000/73757"
+    },
+    {
+      "attachment_id": 73758,
+      "bytes": 845125,
+      "fetched": "2026-12-11T05:59:30+00:00",
+      "name": "NOA_Response_Cover_Letter_10-31-2022 signed.pdf",
+      "sha256": "d46431a522ec6ae78fccbb8759e1f0e55814c72964326ce03bfd5869fecbc809",
+      "text": "pdftotext",
+      "text_file": "text/192/192000/73758.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192000/73758"
+    }
+  ],
+  "dockets": [
+    44706
+  ],
+  "document_id": 192000,
+  "filed_date": "2022-11-03",
+  "read": "2026-12-11"
+}

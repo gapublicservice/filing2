@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74250,
+      "bytes": 186697,
+      "fetched": "2026-12-11T05:48:55+00:00",
+      "name": "gas_south_answers_to_32nd_set_of_drs_-_qtr_financials.zip",
+      "sha256": "48cb9a6afb635a1a4cce04abae0a73371197ddf8041b9eaa46db4a2569550821",
+      "text": "zip (2 read; 2 trade-secret-marked files skipped)",
+      "text_file": "text/192/192477/74250.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192477/74250"
+    }
+  ],
+  "dockets": [
+    21109
+  ],
+  "document_id": 192477,
+  "filed_date": "2022-12-19",
+  "read": "2026-12-11"
+}

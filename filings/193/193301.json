@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74898,
+      "bytes": 207581,
+      "fetched": "2026-12-11T05:31:36+00:00",
+      "name": "44779 Broadsmart Global Inc 02-07-2023.dotx",
+      "sha256": "e6622d6a13bfd73af571583bd7b0ab2b73641569e20c77f663f6b915e9731ba2",
+      "text": "not read: .dotx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193301/74898"
+    },
+    {
+      "attachment_id": 74899,
+      "bytes": 345777,
+      "fetched": "2026-12-11T05:31:37+00:00",
+      "name": "193301.pdf",
+      "sha256": "49b7fdebdc075534d9f46bbd113cc3507568c0abb62af2b8d990a829150e2601",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193301/74899"
+    }
+  ],
+  "dockets": [
+    44779
+  ],
+  "document_id": 193301,
+  "filed_date": "2023-02-13",
+  "read": "2026-12-11"
+}

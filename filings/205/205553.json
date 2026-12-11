@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86875,
+      "bytes": 2240270,
+      "fetched": "2026-12-11T04:38:04+00:00",
+      "name": "testimony_for_filing.zip",
+      "sha256": "974c900eadf186cbbeba40b99998c8c77ec61283ed80be100be6aefe09db7fbb",
+      "text": "zip (8 read)",
+      "text_file": "text/205/205553/86875.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205553/86875"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205553,
+  "filed_date": "2023-08-28",
+  "read": "2026-12-11"
+}

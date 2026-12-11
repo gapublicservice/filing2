@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74375,
+      "bytes": 460833,
+      "fetched": "2026-12-11T05:45:48+00:00",
+      "name": "family_violence_shelter_confid_prot_affidavit_-_alma_telephone_co_inc_2023.pdf",
+      "sha256": "831670a2b1800b1761235ac5a0a92c1a9959a8341e404ead30a7a32dd839035c",
+      "text": "pdftotext",
+      "text_file": "text/192/192590/74375.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192590/74375"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 192590,
+  "filed_date": "2023-01-04",
+  "read": "2026-12-11"
+}

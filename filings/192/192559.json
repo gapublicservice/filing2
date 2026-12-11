@@ -1,0 +1,107 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74333,
+      "bytes": 454503,
+      "fetched": "2026-12-11T05:46:50+00:00",
+      "name": "29849. Cover Ltr. 27VCM.pdf",
+      "sha256": "9530ea8ed3f40bb35a37b37818c7b09b1e88b1ad9a26ddb8dc9d102dbc050f94",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192559/74333"
+    },
+    {
+      "attachment_id": 74334,
+      "bytes": 1267184,
+      "fetched": "2026-12-11T05:46:51+00:00",
+      "name": "29849. COS 27VCM.pdf",
+      "sha256": "73a3f8d4242f288a44be529be2110687aff16dd972a92a8d160675be2861d87b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192559/74334"
+    },
+    {
+      "attachment_id": 74335,
+      "bytes": 272481,
+      "fetched": "2026-12-11T05:46:53+00:00",
+      "name": "29849. S. Jones 27VCM.pdf",
+      "sha256": "58df93217ebf3a19e2d07b7a399881c085a1b2a07aad3c98a0845f63be51e94d",
+      "text": "pdftotext",
+      "text_file": "text/192/192559/74335.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192559/74335"
+    },
+    {
+      "attachment_id": 74336,
+      "bytes": 1135586,
+      "fetched": "2026-12-11T05:46:54+00:00",
+      "name": "29849. Newsome-Hayet-Kollen 27VCM.pdf",
+      "sha256": "bf517fe58735867bea9d664ff20e2e5729a0ad9588fc85b74d7c4d49f46580d4",
+      "text": "pdftotext",
+      "text_file": "text/192/192559/74336.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192559/74336"
+    },
+    {
+      "attachment_id": 74337,
+      "bytes": 458102,
+      "fetched": "2026-12-11T05:46:56+00:00",
+      "name": "29849. Roetger-Jacobs 27VCM.PD.pdf",
+      "sha256": "93abd398413a5bfc767f51bad2ff8cb37761ddf706b9bb8758f104e0129ea912",
+      "text": "pdftotext",
+      "text_file": "text/192/192559/74337.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192559/74337"
+    },
+    {
+      "attachment_id": 74357,
+      "bytes": 70691,
+      "fetched": "2026-12-11T05:46:57+00:00",
+      "name": "29849. S. Jones 27VCM.docx",
+      "sha256": "86d9440e50c9a8ee67f92dbbb96da1d18d07f411f6cb8e082a1073cf0d6f798a",
+      "text": "docx",
+      "text_file": "text/192/192559/74357.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192559/74357"
+    },
+    {
+      "attachment_id": 74358,
+      "bytes": 576682,
+      "fetched": "2026-12-11T05:46:59+00:00",
+      "name": "29849. Newsome-Hayet-Kollen 27VCM.docx",
+      "sha256": "3eab597824ef233f33398fde3bfd7aac6e5f3002585582986af1d7f43ea908b2",
+      "text": "docx",
+      "text_file": "text/192/192559/74358.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192559/74358"
+    },
+    {
+      "attachment_id": 74359,
+      "bytes": 89059,
+      "fetched": "2026-12-11T05:47:00+00:00",
+      "name": "29849. Roetger-Jacobs 27VCM-PD.docx",
+      "sha256": "00bfe79a180d1ced7e0c4694f9951f87437cf30b86742bd6a43df71e04f13d0d",
+      "text": "docx",
+      "text_file": "text/192/192559/74359.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192559/74359"
+    },
+    {
+      "attachment_id": 74360,
+      "bytes": 208584,
+      "fetched": "2026-12-11T05:47:02+00:00",
+      "name": "29849. Cover Ltr. 27 VCM.docx",
+      "sha256": "c273e1c2edd81a4d521b3447be914c6af15e65a4e5dc87def6f9f74a4ba2f922",
+      "text": "docx",
+      "text_file": "text/192/192559/74360.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192559/74360"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 192559,
+  "filed_date": "2023-01-03",
+  "read": "2026-12-11"
+}

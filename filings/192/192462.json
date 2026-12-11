@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74233,
+      "bytes": 5402310,
+      "fetched": "2026-12-11T05:49:15+00:00",
+      "name": "tpa_2325_gees_mill_rd_conyers.pdf",
+      "sha256": "f1d31fe802981f3d3fd992243ee920a81c7a004b56dd6cfebdfd7fd4c7879ccb",
+      "text": "pdftotext",
+      "text_file": "text/192/192462/74233.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192462/74233"
+    }
+  ],
+  "dockets": [
+    44891
+  ],
+  "document_id": 192462,
+  "filed_date": "2022-12-16",
+  "read": "2026-12-11"
+}

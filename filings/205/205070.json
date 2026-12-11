@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86477,
+      "bytes": 877583,
+      "fetched": "2026-12-11T04:50:14+00:00",
+      "name": "DN37076-205070 JB23-005 Perry Informal Conf Filed 7-11-2023.pdf",
+      "sha256": "e7fbcf3cc95a4f56eb176880eeb7169574c0861da8d6dd0510113aa966186763",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205070/86477"
+    }
+  ],
+  "dockets": [
+    37076
+  ],
+  "document_id": 205070,
+  "filed_date": "2023-07-11",
+  "read": "2026-12-11"
+}

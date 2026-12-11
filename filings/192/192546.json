@@ -1,0 +1,33 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97542,
+      "bytes": 266540,
+      "fetched": "2026-12-11T05:47:21+00:00",
+      "name": "DN 44319 and DN 16193 Order Adopting Stipulation between Staff and AGL PUBLIC DISCLOSURE Dec 20 2022.pdf",
+      "sha256": "749fbbe04a2726219d695141d7bd00f190179837f8ec2f6718ffff4c9d7bd2ae",
+      "text": "pdftotext",
+      "text_file": "text/192/192546/97542.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192546/97542"
+    },
+    {
+      "attachment_id": 97544,
+      "bytes": 915925,
+      "fetched": "2026-12-11T05:47:23+00:00",
+      "name": "DN 44319 and DN 16193 Order Adopting Stipulation between Staff and AGL PUBLIC DISCLOSURE Dec 20 2022.pdf",
+      "sha256": "3c744b7e6bb088d827df21223af7fde6195580ab196c43e9fb03cd3c4676171b",
+      "text": "pdftotext",
+      "text_file": "text/192/192546/97544.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192546/97544"
+    }
+  ],
+  "dockets": [
+    16193,
+    44319
+  ],
+  "document_id": 192546,
+  "filed_date": "2022-12-30",
+  "read": "2026-12-11"
+}

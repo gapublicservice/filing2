@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74624,
+      "bytes": 439487,
+      "fetched": "2026-12-11T05:40:15+00:00",
+      "name": "DN37034-192872 DJ22-047 Sylvester ClearViolLt Filed 1-24-2023.pdf",
+      "sha256": "8759d4af22b6509935cb2839707c40eb500dc8fc1d240ea1747155e898ef85c7",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192872/74624"
+    }
+  ],
+  "dockets": [
+    37034
+  ],
+  "document_id": 192872,
+  "filed_date": "2023-01-24",
+  "read": "2026-12-11"
+}

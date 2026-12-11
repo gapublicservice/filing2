@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73661,
+      "bytes": 88008,
+      "fetched": "2026-12-11T06:01:38+00:00",
+      "name": "april_2022_audit_-_cam_compliance-1.zip",
+      "sha256": "539930c3c7c2f37ac210f518ebba9c2527bd20a83f5daf88134cbef76058b2e4",
+      "text": "not read yet: zip (0 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/191/191909/73661.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191909/73661"
+    }
+  ],
+  "dockets": [
+    42744
+  ],
+  "document_id": 191909,
+  "filed_date": "2022-10-26",
+  "read": "2026-12-11"
+}

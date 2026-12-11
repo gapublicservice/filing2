@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74596,
+      "bytes": 215165,
+      "fetched": "2026-12-11T05:39:49+00:00",
+      "name": "44847 Order Approving CARES Program Tariff.docx",
+      "sha256": "895bd90b737c8db2b3d3497184e08025905d36914062b5cede6e88433e4ee112",
+      "text": "docx",
+      "text_file": "text/192/192891/74596.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192891/74596"
+    },
+    {
+      "attachment_id": 74597,
+      "bytes": 2045492,
+      "fetched": "2026-12-11T05:39:50+00:00",
+      "name": "192891.pdf",
+      "sha256": "67e75f8c58b2ff8d88cb3702153b4085e7a46fda46ef576efbd84da659f7e6bf",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192891/74597"
+    }
+  ],
+  "dockets": [
+    44847
+  ],
+  "document_id": 192891,
+  "filed_date": "2023-01-24",
+  "read": "2026-12-11"
+}

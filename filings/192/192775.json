@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74522,
+      "bytes": 126111,
+      "fetched": "2026-12-11T05:41:57+00:00",
+      "name": "centurylink_communications_ga2023-01_filing_pkg.pdf",
+      "sha256": "34793951688b8c5c6dcf73515c0f5ba98890f06d5ba972e53b0c8c35f755edf7",
+      "text": "pdftotext",
+      "text_file": "text/192/192775/74522.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192775/74522"
+    }
+  ],
+  "dockets": [
+    44941
+  ],
+  "document_id": 192775,
+  "filed_date": "2023-01-17",
+  "read": "2026-12-11"
+}

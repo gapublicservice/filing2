@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74664,
+      "bytes": 481448,
+      "fetched": "2026-12-11T05:38:55+00:00",
+      "name": "DN37090-192929 JS22-007 Thomson ViolLt Filed 1-26-2023.pdf",
+      "sha256": "15b0bd925a16513aa71e439f5ba3d727a27d240a35b0d602ee4b2eaa006279c3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192929/74664"
+    }
+  ],
+  "dockets": [
+    37090
+  ],
+  "document_id": 192929,
+  "filed_date": "2023-01-26",
+  "read": "2026-12-11"
+}

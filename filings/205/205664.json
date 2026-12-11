@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87031,
+      "bytes": 961640,
+      "fetched": "2026-12-11T04:35:03+00:00",
+      "name": "notice_of_unavailability_for_b__maurer_03417643xa0b3b.pdf",
+      "sha256": "2825a5a395f27568c5d6e9ca22a6aad0dca3f0e7133808812edcd6a2035826ee",
+      "text": "pdftotext",
+      "text_file": "text/205/205664/87031.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205664/87031"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205664,
+  "filed_date": "2023-09-11",
+  "read": "2026-12-11"
+}

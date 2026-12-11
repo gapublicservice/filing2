@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73794,
+      "bytes": 2940190,
+      "fetched": "2026-12-11T05:58:52+00:00",
+      "name": "2022-10-27_viasat_-_ga_status_affidavit_final_11_7_2022_docx.pdf",
+      "sha256": "26b475f5470dd4a8ce7ce3b39e4b69784ef3acba549071aec2b3c04ec8c3b9f1",
+      "text": "pdftotext",
+      "text_file": "text/192/192028/73794.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192028/73794"
+    }
+  ],
+  "dockets": [
+    42135
+  ],
+  "document_id": 192028,
+  "filed_date": "2022-11-07",
+  "read": "2026-12-11"
+}

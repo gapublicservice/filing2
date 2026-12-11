@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73743,
+      "bytes": 714865,
+      "fetched": "2026-12-11T06:01:20+00:00",
+      "name": "DN44686-191922 JS22-028 The Coloisters Condo Assoc Inc NOA Filed 10-26-2022.pdf",
+      "sha256": "898ac486ee0d3506646c88d59f029835d5bd4f25aa6a6b5c4a42a186ee0128cc",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191922/73743"
+    }
+  ],
+  "dockets": [
+    44686
+  ],
+  "document_id": 191922,
+  "filed_date": "2022-10-26",
+  "read": "2026-12-11"
+}

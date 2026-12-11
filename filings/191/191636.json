@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73397,
+      "bytes": 208956,
+      "fetched": "2026-12-11T06:07:08+00:00",
+      "name": "41734 - Order Approving Consent for GA Solar 3.docx",
+      "sha256": "2c4c12edc8f16447a9df247e5aac4e144ce21afd1ab6ea9a59e877b4cbf8e5dd",
+      "text": "docx",
+      "text_file": "text/191/191636/73397.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191636/73397"
+    },
+    {
+      "attachment_id": 73398,
+      "bytes": 892750,
+      "fetched": "2026-12-11T06:07:10+00:00",
+      "name": "191636.pdf",
+      "sha256": "a9ecb839772dd1af254b45612e893f72f0227b4e1dd0f32d93e353252507dd37",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191636/73398"
+    }
+  ],
+  "dockets": [
+    41734
+  ],
+  "document_id": 191636,
+  "filed_date": "2022-09-26",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74418,
+      "bytes": 185034,
+      "fetched": "2026-12-11T05:44:47+00:00",
+      "name": "comsouth_telecom_llc_conversion_notice_1-6-2023.pdf",
+      "sha256": "c5e62a28a5f4240078a2d908c0bea54650dff590cad0e99d3281147fd28c789f",
+      "text": "pdftotext",
+      "text_file": "text/192/192637/74418.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192637/74418"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 192637,
+  "filed_date": "2023-01-06",
+  "read": "2026-12-11"
+}

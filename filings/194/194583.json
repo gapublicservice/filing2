@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75964,
+      "bytes": 168994,
+      "fetched": "2026-12-11T05:02:32+00:00",
+      "name": "ga_bsbb_letter.pdf",
+      "sha256": "b19dc26b8dda5307ab4195499076eec965a012485b2e3307c40472c7aa5ccb1e",
+      "text": "pdftotext",
+      "text_file": "text/194/194583/75964.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194583/75964"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 194583,
+  "filed_date": "2023-05-25",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75547,
+      "bytes": 514994,
+      "fetched": "2026-12-11T05:13:57+00:00",
+      "name": "second_revised_georgia_power_company_evaluation_team_list.zip",
+      "sha256": "a16c8d6234fbc8e658347f80c8204dba5f4deb0e7bf89a0586d83f1dea29909f",
+      "text": "not read yet: zip (3 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/194/194050/75547.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194050/75547"
+    }
+  ],
+  "dockets": [
+    44880
+  ],
+  "document_id": 194050,
+  "filed_date": "2023-04-13",
+  "read": "2026-12-11"
+}

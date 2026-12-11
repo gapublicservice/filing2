@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74087,
+      "bytes": 3003798,
+      "fetched": "2026-12-11T05:52:26+00:00",
+      "name": "granville_coa_37505-191813.zip",
+      "sha256": "9b64c8b8f11a1ddde725d57a6755a7aa62749800f623ce633600cb752be9ed2e",
+      "text": "zip (2 read)",
+      "text_file": "text/192/192333/74087.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192333/74087"
+    }
+  ],
+  "dockets": [
+    37505
+  ],
+  "document_id": 192333,
+  "filed_date": "2022-12-06",
+  "read": "2026-12-11"
+}

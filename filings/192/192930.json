@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74635,
+      "bytes": 212083,
+      "fetched": "2026-12-11T05:38:51+00:00",
+      "name": "DN 42959 - 2023 GRAM Final Order Adopting Stipulation.docx",
+      "sha256": "6496458d3b14f65d0cb04a44c735bed0781ede2f16fd68243ecca0800e85621a",
+      "text": "docx",
+      "text_file": "text/192/192930/74635.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192930/74635"
+    },
+    {
+      "attachment_id": 74639,
+      "bytes": 42236312,
+      "fetched": "2026-12-11T05:38:54+00:00",
+      "name": "192930.pdf",
+      "sha256": "f876c8fee752959dbd5ed1638cec883f1b213b51c69627d627b826830af0212b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192930/74639"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 192930,
+  "filed_date": "2023-01-26",
+  "read": "2026-12-11"
+}

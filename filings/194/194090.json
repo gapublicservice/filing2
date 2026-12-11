@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75606,
+      "bytes": 17734772,
+      "fetched": "2026-12-11T05:13:03+00:00",
+      "name": "ga_sage_q1_2023_efiling_public_4_17_23.pdf",
+      "sha256": "c059bdffa1f4d3256ccfeb13372cd396bd056ee831c90c3cb03f10a3161b8391",
+      "text": "pdftotext",
+      "text_file": "text/194/194090/75606.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194090/75606"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 194090,
+  "filed_date": "2023-04-17",
+  "read": "2026-12-11"
+}

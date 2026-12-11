@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73912,
+      "bytes": 286958,
+      "fetched": "2026-12-11T05:56:34+00:00",
+      "name": "dn_42959_staffs_15th_set_of_drs_-_psng_responses_-_filed_2022_11_15.zip",
+      "sha256": "68624a23c82df3b6744a04e2bdfa4dfa3673d5ce5ac12facd824bd0087dad188",
+      "text": "zip (2 read)",
+      "text_file": "text/192/192131/73912.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192131/73912"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 192131,
+  "filed_date": "2022-11-15",
+  "read": "2026-12-11"
+}

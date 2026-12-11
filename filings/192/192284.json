@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74101,
+      "bytes": 706919,
+      "fetched": "2026-12-11T05:53:31+00:00",
+      "name": "DN44687-192284 DL22-045 Louisville Housing NOA Filed 12-2-2022.pdf",
+      "sha256": "e1c9a2076b3a647cac4f0c4cbf2db0cadab683c9cbd6220c9120f273ad61d74a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192284/74101"
+    }
+  ],
+  "dockets": [
+    44687
+  ],
+  "document_id": 192284,
+  "filed_date": "2022-12-02",
+  "read": "2026-12-11"
+}

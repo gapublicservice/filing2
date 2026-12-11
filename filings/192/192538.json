@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74305,
+      "bytes": 86083,
+      "fetched": "2026-12-11T05:47:35+00:00",
+      "name": "docket_15295_annual_landu_report_12292022.zip",
+      "sha256": "d03a2d396ae7b7c94f063319b470146ea5b690817294d72bb510af38e2f43de3",
+      "text": "zip (3 read)",
+      "text_file": "text/192/192538/74305.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192538/74305"
+    }
+  ],
+  "dockets": [
+    15527
+  ],
+  "document_id": 192538,
+  "filed_date": "2022-12-29",
+  "read": "2026-12-11"
+}

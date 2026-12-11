@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86642,
+      "bytes": 248953,
+      "fetched": "2026-12-11T04:43:42+00:00",
+      "name": "DN 8044 515-7-3-.03 NOPR Redline Version.docx",
+      "sha256": "69f0fd4f6b4750a53dd3bc3721e9ac698589b49f5b8b258a44a42b53c5aca1e8",
+      "text": "docx",
+      "text_file": "text/205/205318/86642.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205318/86642"
+    },
+    {
+      "attachment_id": 86643,
+      "bytes": 6655848,
+      "fetched": "2026-12-11T04:43:44+00:00",
+      "name": "205318.pdf",
+      "sha256": "f3697f560531c49a22dc541b1a4f74bf407d35cacb725db51eb4697d0eaa077b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205318/86643"
+    }
+  ],
+  "dockets": [
+    8044
+  ],
+  "document_id": 205318,
+  "filed_date": "2023-08-01",
+  "read": "2026-12-11"
+}

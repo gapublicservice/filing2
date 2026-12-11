@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75913,
+      "bytes": 266790,
+      "fetched": "2026-12-11T05:03:57+00:00",
+      "name": "darien.zip",
+      "sha256": "5a4bb95f0027709c440af480f392a19912929d4e17d97b5f8c0fac974e53d11d",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up; 2 trade-secret-marked files skipped)",
+      "text_file": "text/194/194524/75913.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194524/75913"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 194524,
+  "filed_date": "2023-05-18",
+  "read": "2026-12-11"
+}

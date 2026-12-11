@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75684,
+      "bytes": 143125,
+      "fetched": "2026-12-11T05:10:37+00:00",
+      "name": "business_telecom_llc_financials_-_public.pdf",
+      "sha256": "540a427e6cc45b599448abb5c822d9b02ff8d7ca9188ce6af331e9b645c697bd",
+      "text": "pdftotext",
+      "text_file": "text/194/194229/75684.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194229/75684"
+    }
+  ],
+  "dockets": [
+    6328
+  ],
+  "document_id": 194229,
+  "filed_date": "2023-04-27",
+  "read": "2026-12-11"
+}

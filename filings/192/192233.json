@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74002,
+      "bytes": 247014,
+      "fetched": "2026-12-11T05:54:39+00:00",
+      "name": "agl_3rd_quarter_2022_-_quarterly_report.pdf",
+      "sha256": "cb742a3c1155d3f9e7085b74cb1664f861ef3d8a6b2a2b17db2bd2f1b9d4904e",
+      "text": "pdftotext",
+      "text_file": "text/192/192233/74002.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192233/74002"
+    }
+  ],
+  "dockets": [
+    2
+  ],
+  "document_id": 192233,
+  "filed_date": "2022-11-29",
+  "read": "2026-12-11"
+}

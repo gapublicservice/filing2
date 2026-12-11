@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86146,
+      "bytes": 710367,
+      "fetched": "2026-12-11T04:57:08+00:00",
+      "name": "alma_-_2022_caf_icc_data_collection_docket_36946_public_disclosure.zip",
+      "sha256": "2bf38c559fe3b624718cc5102f79ab5294f2e02a44bf96637163bb6de7587fe4",
+      "text": "zip (7 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/204/204820/86146.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204820/86146"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 204820,
+  "filed_date": "2023-06-16",
+  "read": "2026-12-11"
+}

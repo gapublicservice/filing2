@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74691,
+      "bytes": 342578,
+      "fetched": "2026-12-11T05:37:21+00:00",
+      "name": "mitchell_emc_psc_cover_letter.pdf",
+      "sha256": "0244a828156bb34bb3a102aaf8e8f4e9fa330f9d9a28dbc31de5520ea774cefe",
+      "text": "pdftotext",
+      "text_file": "text/193/193013/74691.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193013/74691"
+    }
+  ],
+  "dockets": [
+    44958
+  ],
+  "document_id": 193013,
+  "filed_date": "2023-01-30",
+  "read": "2026-12-11"
+}

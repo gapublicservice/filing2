@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97255,
+      "bytes": 1014689,
+      "fetched": "2026-12-11T04:24:37+00:00",
+      "name": "Docket No. 55308 Notice of Proposed Rulemaking_ (002).pdf",
+      "sha256": "6e618df86bf51673b494b508a4a11508b8471d4e30c45c2899abe9cb3020eb3e",
+      "text": "pdftotext",
+      "text_file": "text/215/215938/97255.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215938/97255"
+    },
+    {
+      "attachment_id": 97256,
+      "bytes": 11646557,
+      "fetched": "2026-12-11T04:25:40+00:00",
+      "name": "215938.pdf",
+      "sha256": "094aea7916da8cee99518cf52a3df6712a6d6a9288f929b72fe241ff6a2a119e",
+      "text": "ocr (tesseract; 31 pages)",
+      "text_file": "text/215/215938/97256.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215938/97256"
+    },
+    {
+      "attachment_id": 97493,
+      "bytes": 3067558,
+      "fetched": "2026-12-11T04:25:41+00:00",
+      "name": "Docket No. 55308 Notice of Proposed Rulemaking_ (002).docx",
+      "sha256": "392a04751239d983113fb986690004d8ff699fbbc2678109ee793c180cd4a1e2",
+      "text": "docx",
+      "text_file": "text/215/215938/97493.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215938/97493"
+    }
+  ],
+  "dockets": [
+    55308
+  ],
+  "document_id": 215938,
+  "filed_date": "2023-10-12",
+  "read": "2026-12-11"
+}

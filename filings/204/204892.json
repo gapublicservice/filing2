@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86215,
+      "bytes": 357776,
+      "fetched": "2026-12-11T04:55:25+00:00",
+      "name": "29849. Roetger-Jacobs 28VCM-PD.pdf",
+      "sha256": "40e98e8334a38d4ae8a2c8d75a65c7869a77ef4b27e7a2b6edb77956c27b9f6c",
+      "text": "pdftotext",
+      "text_file": "text/204/204892/86215.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204892/86215"
+    },
+    {
+      "attachment_id": 86216,
+      "bytes": 209088,
+      "fetched": "2026-12-11T04:55:26+00:00",
+      "name": "29849. Cover Ltr. 28VCM.docx",
+      "sha256": "a005da142f489223da3e2b6642bf6ce4030813d2eb654e8225173c71ba266a90",
+      "text": "docx",
+      "text_file": "text/204/204892/86216.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204892/86216"
+    },
+    {
+      "attachment_id": 86217,
+      "bytes": 82313,
+      "fetched": "2026-12-11T04:55:28+00:00",
+      "name": "29849. Roetger-Jacobs 28VCM-PD.docx",
+      "sha256": "e788074096d51f5226f59bc2132f6d21ffa05fe9cc874e0ba1eef6e137b8ae5e",
+      "text": "docx",
+      "text_file": "text/204/204892/86217.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204892/86217"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 204892,
+  "filed_date": "2023-06-22",
+  "read": "2026-12-11"
+}

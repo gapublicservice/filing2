@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73620,
+      "bytes": 1147569,
+      "fetched": "2026-12-11T06:02:14+00:00",
+      "name": "robert_harris_three_party-1.pdf",
+      "sha256": "45521ae4a9ba434857cad0d3e9955d2fa9c9b086c5263a4b399dd6df38f03f23",
+      "text": "pdftotext",
+      "text_file": "text/191/191881/73620.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191881/73620"
+    }
+  ],
+  "dockets": [
+    44733
+  ],
+  "document_id": 191881,
+  "filed_date": "2022-10-21",
+  "read": "2026-12-11"
+}

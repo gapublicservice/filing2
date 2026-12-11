@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75203,
+      "bytes": 213350,
+      "fetched": "2026-12-11T05:24:06+00:00",
+      "name": "incontact_ga_customer-service-contact-information_2023.pdf",
+      "sha256": "e7e7171370a48c4a5beb8e33e7e4c1292f93dcdb5b2f8706afce2e73e18350be",
+      "text": "pdftotext",
+      "text_file": "text/193/193572/75203.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193572/75203"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 193572,
+  "filed_date": "2023-03-13",
+  "read": "2026-12-11"
+}

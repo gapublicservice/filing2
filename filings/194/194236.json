@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75691,
+      "bytes": 143084,
+      "fetched": "2026-12-11T05:10:26+00:00",
+      "name": "us_lec_of_georgia_llc_financials_-_public.pdf",
+      "sha256": "3c13848be9c3ea95b9897ea3bdedaaa63c1adf6a76006b15f37ccdbd39abf0a5",
+      "text": "pdftotext",
+      "text_file": "text/194/194236/75691.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194236/75691"
+    }
+  ],
+  "dockets": [
+    7539
+  ],
+  "document_id": 194236,
+  "filed_date": "2023-04-28",
+  "read": "2026-12-11"
+}

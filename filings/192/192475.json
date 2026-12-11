@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74247,
+      "bytes": 393568,
+      "fetched": "2026-12-11T05:48:58+00:00",
+      "name": "fvs_confidentiality_protection_affidavid_signed_20221215.pdf",
+      "sha256": "997c1eca7cacc537abf3e377e1bd7af25b0a3a318669951156b4fa1b2eeb4040",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192475/74247"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 192475,
+  "filed_date": "2022-12-19",
+  "read": "2026-12-11"
+}

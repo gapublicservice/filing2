@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74228,
+      "bytes": 18172,
+      "fetched": "2026-12-11T05:49:22+00:00",
+      "name": "unclaimed_customer_deposit.zip",
+      "sha256": "dd6915753d3d3fa4b7308bf0e218ae30cec567410286a325c6ce850db4be3c2e",
+      "text": "zip (2 read)",
+      "text_file": "text/192/192457/74228.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192457/74228"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 192457,
+  "filed_date": "2022-12-16",
+  "read": "2026-12-11"
+}

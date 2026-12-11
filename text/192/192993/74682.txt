@@ -1,0 +1,307 @@
+===== 2023 AGLC CIAC Gross-Up.xlsx =====
+----- sheet: AGLC-CIAC -20yr Amor (2023 GR) -----
+Atlanta Gas Light Company
+2023 CIAC Gross-Up & Finance Factor Compliance Filing
+Docket 15326
+File - 2023 AGLC CIAC Gross-Up
+Tab - AGLC-CIAC -20yr Amor (2023 GRAM)
+Governing Cash Flow Stream Used to Determine Gross Up Factor:
+Cost to Serve =  Contribution prior to gross up (difference b/w cost to serve and allowable investment)
+plus  Gross Up Amount
+minus  Tax on Grossed Up Contribution
+plus  Allowable Investment
+plus  NPV benefit of Tax Depreciation Shield (tax depreciation of total asset value, i.e. cost to serve)
+Calculation Assumptions, no rounding unseen decimal places are being carried:
+1. Contribution prior to gross up is a function of the cost to serve and the allowable investment.
+2. Tax on contribution is a function of the grossed up contribution, which is a function of the allowable investment.
+3. Gross up amount is the unknown variable, and is a function of the contribution.
+4. Allowable investment varies per project based on the PSC approved allowable investment table.
+5. NPV benefit of tax depreciation shield is a function of the total cost to serve and always equals 20.36% of the cost to serve.
+The tax depreciation is fixed on a 20 year life, with fixed rates every year....see the attached sheet for the NPV
+calculation. Tax Depreciation is used rather than Book Depreciation because only cash flows are calculated in
+a financial analysis. As such, only tax depreciation has an effect on the actual cash payment to the IRS.
+6. The allowable investment table already calculates the tax depreciation shield for the portion of the asset value equal to the allowable
+investment. The calculations below incorporate the amount incremental to the contribution.
+Summary: If the allowable investment for a project is zero, the ratio of the cost to serve to the contribution prior to gross up is 1:1.
+As the allowable investment increases, the contribution prior to gross up decreases by the same amount, so that the sum
+of the two will always equal the cost to serve. Taxes are payed on the total contribution received. Tax Depreciation
+allows the company to recover taxes by reducing taxable income over the life of the asset equal to the absolute value of
+the cost to serve (asset); however, due to the time value of money, the company under-recovers the present value of the
+taxes. Given that the tax rate and the NPV of the tax depreciation shield remains unchanged regardless of the size of the
+project, a standard factor can be established to gross up the contribution and recover the tax payment lost by the time
+value of money.
+The formula can be derived based on the following assumptions:
+Cost to Serve      1,000
+Allowable Investment      0
+Tax Rate
+Federal    0.21
+State    0.05  0.25
+NPV of Tax Dep. Shield, per att sch.      0.14  20 Year MACRS
+Gross Up Amount  =(1-NPV) / (1-Tax Rate)    1.15
+Test Examples:
+(A)  (B)  (C)  (D)  (E)
+Cost to Serve      100  100  450  1,536  7,589
+Allowable Investment      0  52  220  682  925
+CIAC Prior to Gross Up      100  48  230  854  6,664
+Grossed-Up CIAC    1.15  115.32  55.35  265.24  984.84  7,684.98
+Tax on CIAC    0.25  -29.17  -14.00  -67.09  -249.12  -1,943.95
+Allowable Investment      0  52  220  682  925
+NPV Tax Depreciation Shield Benefit    0.14  13.85  6.65  31.86  118.28  922.98
+Total Funding by Customer and AGLC      100  100  450  1,536  7,589.00
+0  0  0  0  0
+----- sheet: NPV Tax Depr Shield (2023 GRAM) -----
+Atlanta Gas Light Company
+2023 CIAC Gross-Up & Finance Factor Compliance Filing
+Docket 15326
+File - 2023 AGLC CIAC Gross-Up
+Tab - NPV Tax Depr Shield (2023 GRAM)
+Assumptions for AGLC:
+Computation of 2023
+Cost to Serve  1,000
+Allowable Investment  0
+Initial CIAC (cost to serve less allowable investment)  1,000
+Tax Rate
+Federal  0.21
+State  0.05  0.06  Post 2025
+NPV Disc Rate >  0.07
+Calculation of Federal NPV Tax Shield  1  2  3  4  5  6  7  8  9  10  11  12  13  14  15  16  17  18  19  20  21
+Tax Depreciation rate, see MACRS  0.04  0.07  0.07  0.06  0.06  0.05  0.05  0.05  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.02
+Tax Depreciation  37.50  72.19  66.77  61.77  57.13  52.85  48.88  45.22  44.62  44.61  44.62  44.61  44.62  44.61  44.62  44.61  44.62  44.61  44.62  44.61  22.31
+State Benefit  -2.04  -3.93  -3.63  -3.50  -3.23  -2.99  -2.77  -2.56  -2.53  -2.53  -2.53  -2.53  -2.53  -2.53  -2.53  -2.53  -2.53  -2.53  -2.53  -2.53  -1.26
+Total Deduction  35.46  68.26  63.14  58.27  53.90  49.86  46.11  42.66  42.09  42.08  42.09  42.08  42.09  42.08  42.09  42.08  42.09  42.08  42.09  42.08  21.05
+Tax Shield (Tax Depreciation * Tax Rate)  7.45  14.34  13.26  12.24  11.32  10.47  9.68  8.96  8.84  8.84  8.84  8.84  8.84  8.84  8.84  8.84  8.84  8.84  8.84  8.84  4.42
+NPV Tax Shield  108.00
+Test Calculation of NPV Tax Shield
+Tax Depreciation rate (including state benefit)  0.04  0.07  0.06  0.06  0.05  0.05  0.05  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.02
+NPV Tax Depreciation rate  0.51
+NPV Federal Tax Shield  0.11
+Calculation of State NPV Tax Shield  1  2  3  4  5  6  7  8  9  10  11  12  13  14  15  16  17  18  19  20  21
+Tax Depreciation rate, see MACRS  0.04  0.07  0.07  0.06  0.06  0.05  0.05  0.05  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.02
+Tax Depreciation  37.50  72.19  66.77  61.77  57.13  52.85  48.88  45.22  44.62  44.61  44.62  44.61  44.62  44.61  44.62  44.61  44.62  44.61  44.62  44.61  22.31
+Tax Shield (Tax Depreciation * Tax Rate)  2.04  3.93  3.63  3.50  3.23  2.99  2.77  2.56  2.53  2.53  2.53  2.53  2.53  2.53  2.53  2.53  2.53  2.53  2.53  2.53  1.26
+NPV Tax Shield  30.50
+Test Calculation of NPV Tax Shield
+Tax Depreciation rate  0.04  0.07  0.07  0.06  0.06  0.05  0.05  0.05  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.02
+NPV Tax Depreciation rate  0.54
+NPV State Tax Shield  0.03
+NPV Tax Shield Factor per $100  138.50
+NPV Tax Shield Factor per $1.00  0.14
+----- sheet: Cost of Capital (2023 GRAM) -----
+Atlanta Gas Light Company
+2023 CIAC Gross-Up & Finance Factor Compliance Filing
+Docket 15326
+File - 2023 AGLC CIAC Gross-Up
+Tab - Cost of Capital (2023 GRAM)
+Atlanta Gas Light Company (AGLC)
+Schedule 10
+Capital Structure And Cost Of Capital (Projected)
+Test Period - 12 Months Ending December 31, 2023
+Line No.  Class of Capital  % to Total  Cost  Weighted Cost %  After-Tax
+(a)  (b)  (c)  (d)
+1  Short-Term Debt  0.05  0.01  0.00  0.00
+2  Long-Term Debt  0.39  0.04  0.02  0.01
+3  Common Equity  0.56  0.10  0.06  0.06
+4  Total  1    0.07  0.07
+----- sheet: Support --> -----
+Page intentionally blank.
+The information provided in the succeeding tabs are provided for comparison purposes and as additional support for the current tax ratio.
+----- sheet: AGLC-CIAC -20yr Amor (2022 GR) -----
+Atlanta Gas Light Company
+2022 CIAC Gross-Up & Finance Factor Compliance Filing
+Docket 15326
+File - 2022 AGLC CIAC Gross-Up
+Tab - AGLC-CIAC -20yr Amor (2022 GRAM)
+Governing Cash Flow Stream Used to Determine Gross Up Factor:
+Cost to Serve =  Contribution prior to gross up (difference b/w cost to serve and allowable investment)
+plus  Gross Up Amount
+minus  Tax on Grossed Up Contribution
+plus  Allowable Investment
+plus  NPV benefit of Tax Depreciation Shield (tax depreciation of total asset value, i.e. cost to serve)
+Calculation Assumptions, no rounding unseen decimal places are being carried:
+1. Contribution prior to gross up is a function of the cost to serve and the allowable investment.
+2. Tax on contribution is a function of the grossed up contribution, which is a function of the allowable investment.
+3. Gross up amount is the unknown variable, and is a function of the contribution.
+4. Allowable investment varies per project based on the PSC approved allowable investment table.
+5. NPV benefit of tax depreciation shield is a function of the total cost to serve and always equals 20.36% of the cost to serve.
+The tax depreciation is fixed on a 20 year life, with fixed rates every year....see the attached sheet for the NPV
+calculation. Tax Depreciation is used rather than Book Depreciation because only cash flows are calculated in
+a financial analysis. As such, only tax depreciation has an effect on the actual cash payment to the IRS.
+6. The allowable investment table already calculates the tax depreciation shield for the portion of the asset value equal to the allowable
+investment. The calculations below incorporate the amount incremental to the contribution.
+Summary: If the allowable investment for a project is zero, the ratio of the cost to serve to the contribution prior to gross up is 1:1.
+As the allowable investment increases, the contribution prior to gross up decreases by the same amount, so that the sum
+of the two will always equal the cost to serve. Taxes are payed on the total contribution received. Tax Depreciation
+allows the company to recover taxes by reducing taxable income over the life of the asset equal to the absolute value of
+the cost to serve (asset); however, due to the time value of money, the company under-recovers the present value of the
+taxes. Given that the tax rate and the NPV of the tax depreciation shield remains unchanged regardless of the size of the
+project, a standard factor can be established to gross up the contribution and recover the tax payment lost by the time
+value of money.
+The formula can be derived based on the following assumptions:
+Cost to Serve      1,000
+Allowable Investment      0
+Tax Rate
+Federal    0.21
+State    0.05  0.25
+NPV of Tax Dep. Shield, per att sch.      0.14  20 Year MACRS
+Gross Up Amount  =(1-NPV) / (1-Tax Rate)    1.15
+Test Examples:
+(A)  (B)  (C)  (D)  (E)
+Cost to Serve      100  100  450  1,536  7,589
+Allowable Investment      0  52  220  682  925
+CIAC Prior to Gross Up      100  48  230  854  6,664
+Grossed-Up CIAC    1.15  115.49  55.44  265.64  986.32  7,696.56
+Tax on CIAC    0.25  -29.21  -14.02  -67.19  -249.50  -1,946.88
+Allowable Investment      0  52  220  682  925
+NPV Tax Depreciation Shield Benefit    0.14  13.72  6.59  31.56  117.17  914.32
+Total Funding by Customer and AGLC      100  100.00  450  1,536.00  7,589.00
+0  0  0  0  0
+----- sheet: NPV Tax Depr Shield (2022 GRAM) -----
+Atlanta Gas Light Company
+2022 CIAC Gross-Up & Finance Factor Compliance Filing
+Docket 15326
+File - 2022 AGLC CIAC Gross-Up
+Tab - NPV Tax Depr Shield (2022 GRAM)
+Assumptions for AGLC:
+Computation of 2022
+Cost to Serve  1,000
+Allowable Investment  0
+Initial CIAC (cost to serve less allowable investment)  1,000
+Tax Rate
+Federal  0.21
+State  0.05  0.06  Post 2025
+NPV Disc Rate >  0.07
+Calculation of Federal NPV Tax Shield  1  2  3  4  5  6  7  8  9  10  11  12  13  14  15  16  17  18  19  20  21
+Tax Depreciation rate, see MACRS  0.04  0.07  0.07  0.06  0.06  0.05  0.05  0.05  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.02
+Tax Depreciation  37.50  72.19  66.77  61.77  57.13  52.85  48.88  45.22  44.62  44.61  44.62  44.61  44.62  44.61  44.62  44.61  44.62  44.61  44.62  44.61  22.31
+State Benefit  -2.04  -3.93  -3.63  -3.36  -3.23  -2.99  -2.77  -2.56  -2.53  -2.53  -2.53  -2.53  -2.53  -2.53  -2.53  -2.53  -2.53  -2.53  -2.53  -2.53  -1.26
+Total Deduction  35.46  68.26  63.14  58.41  53.90  49.86  46.11  42.66  42.09  42.08  42.09  42.08  42.09  42.08  42.09  42.08  42.09  42.08  42.09  42.08  21.05
+Tax Shield (Tax Depreciation * Tax Rate)  7.45  14.34  13.26  12.27  11.32  10.47  9.68  8.96  8.84  8.84  8.84  8.84  8.84  8.84  8.84  8.84  8.84  8.84  8.84  8.84  4.42
+NPV Tax Shield  107.08
+Test Calculation of NPV Tax Shield
+Tax Depreciation rate (including state benefit)  0.04  0.07  0.06  0.06  0.05  0.05  0.05  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.02
+NPV Tax Depreciation rate  0.51
+NPV Federal Tax Shield  0.11
+Calculation of State NPV Tax Shield  1  2  3  4  5  6  7  8  9  10  11  12  13  14  15  16  17  18  19  20  21
+Tax Depreciation rate, see MACRS  0.04  0.07  0.07  0.06  0.06  0.05  0.05  0.05  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.02
+Tax Depreciation  37.50  72.19  66.77  61.77  57.13  52.85  48.88  45.22  44.62  44.61  44.62  44.61  44.62  44.61  44.62  44.61  44.62  44.61  44.62  44.61  22.31
+Tax Shield (Tax Depreciation * Tax Rate)  2.04  3.93  3.63  3.36  3.23  2.99  2.77  2.56  2.53  2.53  2.53  2.53  2.53  2.53  2.53  2.53  2.53  2.53  2.53  2.53  1.26
+NPV Tax Shield  30.12
+Test Calculation of NPV Tax Shield
+Tax Depreciation rate  0.04  0.07  0.07  0.06  0.06  0.05  0.05  0.05  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.02
+NPV Tax Depreciation rate  0.54
+NPV State Tax Shield  0.03
+NPV Tax Shield Factor per $100  137.20
+NPV Tax Shield Factor per $1.00  0.14
+----- sheet: Cost of Capital (2022 GRAM)  -----
+Atlanta Gas Light Company
+2022 CIAC Gross-Up & Finance Factor Compliance Filing
+Docket 15326
+File - 2022 AGLC CIAC Gross-Up
+Tab - Cost of Capital (2022 GRAM)
+Schedule 10 filed in the Company's final 2022 GRAM Filing
+Atlanta Gas Light Company (AGLC)
+Schedule 10
+Capital Structure And Cost Of Capital (Projected)
+Twelve Months Ending December 31, 2022
+Class of Capital  % to Total  Cost  Weighted Cost %  After-Tax
+(a)  (b)  (c)  (d)
+Short-Term Debt  0.05  0.02  0.00  0.00
+Long-Term Debt  0.39  0.04  0.02  0.01
+Common Equity  0.56  0.10  0.06  0.06
+Total  1    0.08  0.07
+----- sheet: MACRS -----
+Atlanta Gas Light Company
+2022 CIAC Gross-Up & Finance Factor Compliance Filing
+Docket 15326
+File - 2022 AGLC CIAC Gross-Up
+Tab - MACRS
+20 Year MACRS
+Total  1  2  3  4  5  6  7  8  9  10  11  12  13  14  15  16  17  18  19  20  21
+Federal  1.00  0.04  0.07  0.07  0.06  0.06  0.05  0.05  0.05  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.02
+State  1.00  0.04  0.07  0.07  0.06  0.06  0.05  0.05  0.05  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.04  0.02
+
+===== 2023 AGLC Finance Factor.xlsx =====
+----- sheet: 2023 Finance Factor -----
+Atlanta Gas Light Company
+2023 CIAC Gross-Up & Finance Factor Compliance Filing
+Docket 15326
+File - 2023 AGLC Finance Factor
+Tab - 2023 Finance Factor
+Schedule 10 filed in the Company's final 2023 GRAM Filing
+Atlanta Gas Light Company (AGLC)
+Schedule 10
+Capital Structure And Cost Of Capital (Projected)
+Twelve Months Ending December 31, 2023
+Class of Capital  % to Total  Cost  Weighted Cost %  After-Tax
+(a)  (b)  (c)  (d)
+Short-Term Debt  0.05  0.01  0.00  0.00
+Long-Term Debt  0.39  0.04  0.02  0.01
+Common Equity  0.56  0.10  0.06  0.06
+Total  1    0.07  0.07
+Financing Factor
+Number of Days        30
+Days in year        365
+Financing Factor        0.01
+----- sheet: Support --> -----
+Page intentionally blank.
+The information provided in the succeeding tabs are provided for comparison purposes and as additional support for the current tax ratio.
+----- sheet: 2022 Finance Factor -----
+Atlanta Gas Light Company
+2022 CIAC Gross-Up & Finance Factor Compliance Filing
+Docket 15326
+File - 2022 AGLC Finance Factor
+Tab - 2022 Finance Factor
+Schedule 10 filed in the Company's final 2022 GRAM Filing
+Atlanta Gas Light Company (AGLC)
+Schedule 10
+Capital Structure And Cost Of Capital (Projected)
+Twelve Months Ending December 31, 2022
+Class of Capital  % to Total  Cost  Weighted Cost %  After-Tax
+(a)  (b)  (c)  (d)
+Short-Term Debt  0.05  0.02  0.00  0.00
+Long-Term Debt  0.39  0.04  0.02  0.01
+Common Equity  0.56  0.10  0.06  0.06
+Total  1    0.08  0.07
+Financing Factor
+Number of Days        30
+Days in year        365
+Financing Factor        0.01
+----- sheet: Current Tax Gross-Up -----
+Atlanta Gas Light Company
+2022 CIAC Gross-Up & Finance Factor Compliance Filing
+Docket 15326
+File - 2022 AGLC Finance Factor
+Tab - Current Tax Gross-Up
+Calculation of Statutory Effective Tax Rate
+Federal Statutory Rate      0.21
+State Statutory Rate      0.06
+Effective State Tax Rate=  (Tax Rate)/(1+Tax Rate)    0.05
+Federal=  (1-Effective State Rate) X Federal Rate    0.20
+Composite Tax Rate      0.25
+Gross-up Factor      0.75
+
+===== Docket 15326 Annual CIAC Compliance Cover Letter.docx =====
+January 27, 2023
+
+
+Ms. Sallie Tanner
+Executive Secretary
+Georgia Public Service Commission
+244 Washington Street                                           
+Atlanta, GA 30334
+
+
+Re: Atlanta Gas Light Company
+CIAC Gross-up and Finance Factor Compliance Filing 
+Docket No. 15326-U
+
+
+Dear Ms. Tanner,
+
+    Enclosed please find Atlanta Gas Light Company's Electronic Filing in the above referenced docket. 
+
+     Sincerely,
+
+
+  Elizabeth Wade
+  Chief Counsel

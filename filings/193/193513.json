@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75155,
+      "bytes": 62105,
+      "fetched": "2026-12-11T05:24:58+00:00",
+      "name": "hemc_cover_letter_for_psc_3_3_23_executed.pdf",
+      "sha256": "442d3815a1b2618aff136b1c717d060a4d128b93520c90f8ad66ffa128ec7748",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193513/75155"
+    }
+  ],
+  "dockets": [
+    45041
+  ],
+  "document_id": 193513,
+  "filed_date": "2023-03-07",
+  "read": "2026-12-11"
+}

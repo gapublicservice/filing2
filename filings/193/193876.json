@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75400,
+      "bytes": 303919,
+      "fetched": "2026-12-11T05:17:44+00:00",
+      "name": "business_telecom_2023_dkt_u-14232_annual_customer_service_escalation_contact_update.pdf",
+      "sha256": "19376645b7d788ca3ef754d807507fd0cb2cbddadb5dd162150b1449256865b9",
+      "text": "pdftotext",
+      "text_file": "text/193/193876/75400.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193876/75400"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 193876,
+  "filed_date": "2023-03-31",
+  "read": "2026-12-11"
+}

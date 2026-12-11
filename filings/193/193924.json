@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75433,
+      "bytes": 208383,
+      "fetched": "2026-12-11T05:16:37+00:00",
+      "name": "dkt_7892_-_force_majeure_lift.pdf",
+      "sha256": "096ae354c588835367617325091281a75e4207df0fef136a98842a68484c2328",
+      "text": "pdftotext",
+      "text_file": "text/193/193924/75433.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193924/75433"
+    }
+  ],
+  "dockets": [
+    7892
+  ],
+  "document_id": 193924,
+  "filed_date": "2023-04-04",
+  "read": "2026-12-11"
+}

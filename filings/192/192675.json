@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74442,
+      "bytes": 2007639,
+      "fetched": "2026-12-11T05:44:14+00:00",
+      "name": "cobb_emc_rate_tariffs.zip",
+      "sha256": "9b2f6a038c21ffaac3faa0a54e2ae4ef3ee5bf258db27643e6248b3155cbc61d",
+      "text": "not read yet: zip (24 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/192/192675/74442.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192675/74442"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 192675,
+  "filed_date": "2023-01-10",
+  "read": "2026-12-11"
+}

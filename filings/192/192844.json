@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74580,
+      "bytes": 687080,
+      "fetched": "2026-12-11T05:40:47+00:00",
+      "name": "uniti_financing_application_ga.pdf",
+      "sha256": "9cd406f0ab45f441b89e4b631238c98d8a25afc2fb6fcfa06096c6d9b0afad9a",
+      "text": "pdftotext",
+      "text_file": "text/192/192844/74580.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192844/74580"
+    }
+  ],
+  "dockets": [
+    18819,
+    27881,
+    38898,
+    38899,
+    43215
+  ],
+  "document_id": 192844,
+  "filed_date": "2023-01-20",
+  "read": "2026-12-11"
+}

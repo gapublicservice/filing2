@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75906,
+      "bytes": 359869,
+      "fetched": "2026-12-11T05:04:08+00:00",
+      "name": "bulloch_year_28_aup_report.pdf",
+      "sha256": "adaf5dfe433bcdd7139bdd547eb73b841b59cdb8e9230678177c70ce0048becb",
+      "text": "pdftotext",
+      "text_file": "text/194/194519/75906.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194519/75906"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 194519,
+  "filed_date": "2023-05-18",
+  "read": "2026-12-11"
+}

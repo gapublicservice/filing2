@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75184,
+      "bytes": 342547,
+      "fetched": "2026-12-11T05:24:22+00:00",
+      "name": "oremc_cfc_march_2023_psc_cover_letter_2.pdf",
+      "sha256": "8cca2b47a99bee912b3b301b4d631c13b1abebdb7778f5f8d432b5715fdfec5e",
+      "text": "pdftotext",
+      "text_file": "text/193/193554/75184.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193554/75184"
+    }
+  ],
+  "dockets": [
+    45050
+  ],
+  "document_id": 193554,
+  "filed_date": "2023-03-10",
+  "read": "2026-12-11"
+}

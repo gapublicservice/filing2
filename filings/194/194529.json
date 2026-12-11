@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75920,
+      "bytes": 209223,
+      "fetched": "2026-12-11T05:03:47+00:00",
+      "name": "23440 Integrated Services Inc 05-16-23.docx",
+      "sha256": "7b5bdd65350ad9504b7015954d7a4fb7a82c3c86a2c8547e58a9461127b42f24",
+      "text": "docx",
+      "text_file": "text/194/194529/75920.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194529/75920"
+    },
+    {
+      "attachment_id": 75921,
+      "bytes": 333132,
+      "fetched": "2026-12-11T05:03:48+00:00",
+      "name": "194529.pdf",
+      "sha256": "9b606951ab230342063199d2d971392316d5f1a60243c056368debcd266e60cd",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194529/75921"
+    }
+  ],
+  "dockets": [
+    23440
+  ],
+  "document_id": 194529,
+  "filed_date": "2023-05-16",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75271,
+      "bytes": 28386,
+      "fetched": "2026-12-11T05:22:03+00:00",
+      "name": "bcn_telecom_2022_financials.pdf",
+      "sha256": "e58e9401f2bf35d34a9f607c57544b6639f84ed76c89ae5a3a166a5fa3c7e530",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193672/75271"
+    }
+  ],
+  "dockets": [
+    9334,
+    11716
+  ],
+  "document_id": 193672,
+  "filed_date": "2023-03-20",
+  "read": "2026-12-11"
+}

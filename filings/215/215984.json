@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97262,
+      "bytes": 96285,
+      "fetched": "2026-12-11T04:24:18+00:00",
+      "name": "telrite_3q23_ga_etc_compliance_report_efiled_101323.pdf",
+      "sha256": "cea54b3afb14c46f3b08251958f05bba443697f63b69ff091e10c4d2466e5b2f",
+      "text": "pdftotext",
+      "text_file": "text/215/215984/97262.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215984/97262"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 215984,
+  "filed_date": "2023-10-13",
+  "read": "2026-12-11"
+}

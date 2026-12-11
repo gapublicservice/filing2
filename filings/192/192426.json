@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74197,
+      "bytes": 529062,
+      "fetched": "2026-12-11T05:50:07+00:00",
+      "name": "plant_telephone_company_-_2022_uaf_application.zip",
+      "sha256": "dd10703c5e19ff84bba51e3b9e49b34f623f1d3332d9f51c778ad0f2c0856784",
+      "text": "not read yet: zip (8 read; 2 not read: 1 scanned PDF, OCR time used up, 1 .xls; 6 trade-secret-marked files skipped)",
+      "text_file": "text/192/192426/74197.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192426/74197"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 192426,
+  "filed_date": "2022-12-15",
+  "read": "2026-12-11"
+}

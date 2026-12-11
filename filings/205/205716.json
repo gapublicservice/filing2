@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87082,
+      "bytes": 656089,
+      "fetched": "2026-12-11T04:33:26+00:00",
+      "name": "2022_irp_renewable_mw_transfer_petition.zip",
+      "sha256": "25f76839e5e137e14e5b6be115587c7e9507081ea900d3a25b4e84ce26060c7f",
+      "text": "zip (8 read)",
+      "text_file": "text/205/205716/87082.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205716/87082"
+    }
+  ],
+  "dockets": [
+    43895,
+    44160
+  ],
+  "document_id": 205716,
+  "filed_date": "2023-09-15",
+  "read": "2026-12-11"
+}

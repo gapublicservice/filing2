@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86825,
+      "bytes": 327626,
+      "fetched": "2026-12-11T04:38:45+00:00",
+      "name": "dsci_-_georgia_ga_2023_financing_letter.pdf",
+      "sha256": "8053be6250f4aba5d839792564793c7c8d06c727d6375a9b0b2e81001a32b8d2",
+      "text": "pdftotext",
+      "text_file": "text/205/205522/86825.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205522/86825"
+    }
+  ],
+  "dockets": [
+    28154
+  ],
+  "document_id": 205522,
+  "filed_date": "2023-08-22",
+  "read": "2026-12-11"
+}

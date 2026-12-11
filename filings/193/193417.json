@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75031,
+      "bytes": 201270,
+      "fetched": "2026-12-11T05:28:44+00:00",
+      "name": "gas_authority_lville_walton_county_cert_amd.zip",
+      "sha256": "317df55a5927a53ca909c58b6aff5a9eab8cbc73e9e9fa6feac6c878e9df0f1d",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/193/193417/75031.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193417/75031"
+    }
+  ],
+  "dockets": [
+    30690
+  ],
+  "document_id": 193417,
+  "filed_date": "2023-02-24",
+  "read": "2026-12-11"
+}

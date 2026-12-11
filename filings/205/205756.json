@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87121,
+      "bytes": 2647480,
+      "fetched": "2026-12-11T04:32:29+00:00",
+      "name": "brantley-_level_3_final_ica_9_20_2023.pdf",
+      "sha256": "cca7c9ad220e5a04f343e7ed42772ac49661ade47d2351b15faef17e02ccb565",
+      "text": "pdftotext",
+      "text_file": "text/205/205756/87121.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205756/87121"
+    }
+  ],
+  "dockets": [
+    55382
+  ],
+  "document_id": 205756,
+  "filed_date": "2023-09-21",
+  "read": "2026-12-11"
+}

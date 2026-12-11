@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73947,
+      "bytes": 55559,
+      "fetched": "2026-12-11T05:56:07+00:00",
+      "name": "psngs_responses_to_staff_set_15_in_dn_42959.zip",
+      "sha256": "416da4ebb8d9ef83617db40d3a7c95ce9e0a61c36b8a01948dcaecc9e9d0eb79",
+      "text": "zip (2 read)",
+      "text_file": "text/192/192168/73947.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192168/73947"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 192168,
+  "filed_date": "2022-11-18",
+  "read": "2026-12-11"
+}

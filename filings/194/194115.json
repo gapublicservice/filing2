@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75620,
+      "bytes": 39745,
+      "fetched": "2026-12-11T05:12:38+00:00",
+      "name": "04_18_23_proposed_notice_of_hearing_and_procedural_scheduling_order_02534741-2xbe13c.docx",
+      "sha256": "c596331c8c44d350935d4f1aa21fd96f49bb19034c40d57d7c5408033869e582",
+      "text": "docx",
+      "text_file": "text/194/194115/75620.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194115/75620"
+    },
+    {
+      "attachment_id": 75621,
+      "bytes": 188440,
+      "fetched": "2026-12-11T05:12:40+00:00",
+      "name": "04_18_23_cover_letter_to_sallie_tanner_w-proposed_procedural_scheduling_order_02555067xbe13c.pdf",
+      "sha256": "3952db705fca21f115c69cc02f94dce825d2ea216033f028172518c7f43cdf11",
+      "text": "pdftotext",
+      "text_file": "text/194/194115/75621.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194115/75621"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 194115,
+  "filed_date": "2023-04-18",
+  "read": "2026-12-11"
+}

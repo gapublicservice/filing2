@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86536,
+      "bytes": 1154885,
+      "fetched": "2026-12-11T04:47:45+00:00",
+      "name": "boomerang_-_georgia_-_as_filed_application_for_verizon_withdrawal.pdf",
+      "sha256": "5b4eeb9bdc64ab8d8b1c302b642e2f4fcd888a452b9f2641bf52747583653d56",
+      "text": "pdftotext",
+      "text_file": "text/205/205160/86536.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205160/86536"
+    }
+  ],
+  "dockets": [
+    35701
+  ],
+  "document_id": 205160,
+  "filed_date": "2023-07-19",
+  "read": "2026-12-11"
+}

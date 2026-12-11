@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75204,
+      "bytes": 77089,
+      "fetched": "2026-12-11T05:24:05+00:00",
+      "name": "dgen_update.pdf",
+      "sha256": "3c9ed2923171e6d4499fca0c985f7c93b08a753798cded615c950cd2fbd54186",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193574/75204"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 193574,
+  "filed_date": "2023-03-13",
+  "read": "2026-12-11"
+}

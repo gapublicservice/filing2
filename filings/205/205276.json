@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86620,
+      "bytes": 601698,
+      "fetched": "2026-12-11T04:44:45+00:00",
+      "name": "cneg_ga_q1_23_weighted_avg_as_efiled_public.pdf",
+      "sha256": "90fdcc4980a06563353a79bdd80c1fc7f92b053a0351ed0bb82e018894e6b732",
+      "text": "pdftotext",
+      "text_file": "text/205/205276/86620.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205276/86620"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 205276,
+  "filed_date": "2023-07-31",
+  "read": "2026-12-11"
+}

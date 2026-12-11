@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74550,
+      "bytes": 737614,
+      "fetched": "2026-12-11T05:43:48+00:00",
+      "name": "DN37036-192699 DL22-011 Cochran CA Non-Compliant Filed 1-12-2023.pdf",
+      "sha256": "23bb834ea46e6f65e62469c8629f6b29f86ab57f9d05088f732aeed0d7cad6af",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192699/74550"
+    }
+  ],
+  "dockets": [
+    37036
+  ],
+  "document_id": 192699,
+  "filed_date": "2023-01-12",
+  "read": "2026-12-11"
+}

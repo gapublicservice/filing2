@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86695,
+      "bytes": 133699,
+      "fetched": "2026-12-11T04:42:15+00:00",
+      "name": "docket_10473_marketshare_report_08102023.zip",
+      "sha256": "0430b830bdb81c90793bcefb5aa84eb13148000707b6543882c5c2da6f11517b",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/205/205391/86695.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205391/86695"
+    }
+  ],
+  "dockets": [
+    10473
+  ],
+  "document_id": 205391,
+  "filed_date": "2023-08-10",
+  "read": "2026-12-11"
+}

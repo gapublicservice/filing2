@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73245,
+      "bytes": 29130,
+      "fetched": "2026-12-11T06:08:30+00:00",
+      "name": "Docket 44093 Third Set of DRs CLAXTON 9-16-2022.docx",
+      "sha256": "49622ae86b8187b5952a78556cae71bdea20c4d8ffde4780c11fc9e51034bbbd",
+      "text": "docx",
+      "text_file": "text/191/191567/73245.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191567/73245"
+    }
+  ],
+  "dockets": [
+    44093
+  ],
+  "document_id": 191567,
+  "filed_date": "2022-09-16",
+  "read": "2026-12-11"
+}

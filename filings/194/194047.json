@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75545,
+      "bytes": 474123,
+      "fetched": "2026-12-11T05:13:59+00:00",
+      "name": "georgia_adad_e-application.pdf",
+      "sha256": "2ef31883ad4bced6b6f28003db33161bab3793e17c098f2306b99882bec745fa",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194047/75545"
+    }
+  ],
+  "dockets": [
+    43799
+  ],
+  "document_id": 194047,
+  "filed_date": "2023-04-11",
+  "read": "2026-12-11"
+}

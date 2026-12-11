@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86976,
+      "bytes": 55887,
+      "fetched": "2026-12-11T04:36:23+00:00",
+      "name": "ga_georgia_psc_commission_docket_32235_att_georgia_initial_brief_excluding_affiliate_revenues_for_uaf_universal_access_fund.docx",
+      "sha256": "1833bae7a4c82dae475b0a94b2008b85aa32a3568cbd0fa6537515ffb4fc71b9",
+      "text": "docx",
+      "text_file": "text/205/205622/86976.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205622/86976"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 205622,
+  "filed_date": "2023-09-05",
+  "read": "2026-12-11"
+}

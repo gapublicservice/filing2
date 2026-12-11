@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75304,
+      "bytes": 218528,
+      "fetched": "2026-12-11T05:20:56+00:00",
+      "name": "dkt_2663_oper_report_jan_2023_pd_errata.zip",
+      "sha256": "679efedee08737078af1a95054c1a9fad16b91020dc5c372bac56e207391bb8c",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/193/193712/75304.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193712/75304"
+    }
+  ],
+  "dockets": [
+    2663
+  ],
+  "document_id": 193712,
+  "filed_date": "2023-03-21",
+  "read": "2026-12-11"
+}

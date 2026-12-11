@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86339,
+      "bytes": 83272,
+      "fetched": "2026-12-11T04:52:36+00:00",
+      "name": "comsouth_telecommunications_report_lifelinesubscribers_june_30_2023.pdf",
+      "sha256": "eae163e5553d4cf87595005edf654edb782b5a98c926b2e25ce727716aa5ff37",
+      "text": "pdftotext",
+      "text_file": "text/204/204999/86339.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204999/86339"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 204999,
+  "filed_date": "2023-07-05",
+  "read": "2026-12-11"
+}

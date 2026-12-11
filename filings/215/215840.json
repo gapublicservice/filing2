@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97183,
+      "bytes": 20335,
+      "fetched": "2026-12-11T04:30:50+00:00",
+      "name": "cox_ga_telcom_tariff_revisions_eff_11-8-2023_efiling.docx",
+      "sha256": "44af4298eb3cfbc4638a04e58848efb3743c5f580ad99fd8cfa78466f44e5b8a",
+      "text": "docx",
+      "text_file": "text/215/215840/97183.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215840/97183"
+    }
+  ],
+  "dockets": [
+    55387
+  ],
+  "document_id": 215840,
+  "filed_date": "2023-10-03",
+  "read": "2026-12-11"
+}

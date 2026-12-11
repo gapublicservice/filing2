@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74274,
+      "bytes": 117695,
+      "fetched": "2026-12-11T05:48:20+00:00",
+      "name": "public_disclosure_-_remedial_action_plan.zip",
+      "sha256": "d17ccbfbd6fb6ef3c163a8d89ae91171e525e448752a13685d93ff519829afd1",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/192/192502/74274.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192502/74274"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 192502,
+  "filed_date": "2022-12-20",
+  "read": "2026-12-11"
+}

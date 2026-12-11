@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75866,
+      "bytes": 532578,
+      "fetched": "2026-12-11T05:06:34+00:00",
+      "name": "DN37101-194421 DJ23-001 Winder LOC Filed 5-12-2023.pdf",
+      "sha256": "59623e338ba278fa10942c3b9fad21c70790de093c36a0115ddf4b2d334af37f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194421/75866"
+    }
+  ],
+  "dockets": [
+    37101
+  ],
+  "document_id": 194421,
+  "filed_date": "2023-05-12",
+  "read": "2026-12-11"
+}

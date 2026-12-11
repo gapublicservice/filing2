@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75339,
+      "bytes": 214020,
+      "fetched": "2026-12-11T05:20:06+00:00",
+      "name": "18172 Spectrotel Services LLC 3-21-23.docx",
+      "sha256": "66d4c888e108b15e5f06d1dbd1c04d42aef0641c3566611ef5878d7d94f4b1d9",
+      "text": "docx",
+      "text_file": "text/193/193750/75339.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193750/75339"
+    },
+    {
+      "attachment_id": 75340,
+      "bytes": 776730,
+      "fetched": "2026-12-11T05:20:08+00:00",
+      "name": "193750.pdf",
+      "sha256": "901e5852c301a7e8e871bddb4d3c38d012c760bed735457e77f6f23930dc21f4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193750/75340"
+    }
+  ],
+  "dockets": [
+    18172
+  ],
+  "document_id": 193750,
+  "filed_date": "2023-03-21",
+  "read": "2026-12-11"
+}

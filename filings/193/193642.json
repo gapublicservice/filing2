@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75243,
+      "bytes": 343525,
+      "fetched": "2026-12-11T05:22:35+00:00",
+      "name": "psc_fin_tech_15969_q4_2022_true_natural_gas_public_disclosure.zip",
+      "sha256": "5afa836e8c1fdb7eda7449f776d864baf9ec1ba2c18d443d2d42b863b9ce82f1",
+      "text": "zip (2 read)",
+      "text_file": "text/193/193642/75243.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193642/75243"
+    }
+  ],
+  "dockets": [
+    15969
+  ],
+  "document_id": 193642,
+  "filed_date": "2023-03-15",
+  "read": "2026-12-11"
+}

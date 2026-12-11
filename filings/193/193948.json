@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75446,
+      "bytes": 42569,
+      "fetched": "2026-12-11T05:16:18+00:00",
+      "name": "stream_georgia_gas_spe_llcs_monthly_marketer_pricing_-_april_2023.zip",
+      "sha256": "d6e683fee72f5a7ce0298ebcb14aaa8f8b5968c4b17b96b2daaf25b6e1c83a95",
+      "text": "zip (2 read)",
+      "text_file": "text/193/193948/75446.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193948/75446"
+    }
+  ],
+  "dockets": [
+    24849
+  ],
+  "document_id": 193948,
+  "filed_date": "2023-03-21",
+  "read": "2026-12-11"
+}

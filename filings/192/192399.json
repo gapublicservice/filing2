@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74164,
+      "bytes": 53694,
+      "fetched": "2026-12-11T05:50:45+00:00",
+      "name": "psc_15326_15th_set_true_natural_gas_public_disclosure.zip",
+      "sha256": "5ccb1eb90a9cc3175bb1ad6db30c4b5b71df3402461484eb07304ef09d7b246e",
+      "text": "zip (3 read)",
+      "text_file": "text/192/192399/74164.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192399/74164"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 192399,
+  "filed_date": "2022-12-13",
+  "read": "2026-12-11"
+}

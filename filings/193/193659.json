@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75256,
+      "bytes": 829896,
+      "fetched": "2026-12-11T05:22:20+00:00",
+      "name": "liberty_psng_pbr_-_march_2023_-_public.zip",
+      "sha256": "79e860e42e08914cc367e2b61748333788336c4f768fb4ef3ad6a3dd9dc1db8f",
+      "text": "zip (2 read)",
+      "text_file": "text/193/193659/75256.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193659/75256"
+    }
+  ],
+  "dockets": [
+    44392
+  ],
+  "document_id": 193659,
+  "filed_date": "2023-03-17",
+  "read": "2026-12-11"
+}

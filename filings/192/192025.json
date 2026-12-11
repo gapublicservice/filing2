@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73791,
+      "bytes": 50176,
+      "fetched": "2026-12-11T05:58:56+00:00",
+      "name": "Price Report Nov 2022.doc",
+      "sha256": "0225aebca4ce010348b0163eda45335b3247c331b9e6cb81f6d690e63af18c93",
+      "text": "doc (antiword)",
+      "text_file": "text/192/192025/73791.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192025/73791"
+    }
+  ],
+  "dockets": [
+    41840
+  ],
+  "document_id": 192025,
+  "filed_date": "2022-11-04",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73577,
+      "bytes": 219605,
+      "fetched": "2026-12-11T06:02:39+00:00",
+      "name": "30702 and 29324 Final Order AGL Cert in Cobb and Cobb CWSP 2022.docx",
+      "sha256": "eaa7cc987cd2068fbfd20f17291714b09ed4dc231061b7a8241a2c2ac4b9aafb",
+      "text": "docx",
+      "text_file": "text/191/191838/73577.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191838/73577"
+    },
+    {
+      "attachment_id": 73578,
+      "bytes": 2353955,
+      "fetched": "2026-12-11T06:02:41+00:00",
+      "name": "191838.pdf",
+      "sha256": "74fb8a5962a5f731089ac9524e391fbc88673917f6a9854a77c23738045bf071",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191838/73578"
+    },
+    {
+      "attachment_id": 73665,
+      "bytes": 2680607,
+      "fetched": "2026-12-11T06:02:42+00:00",
+      "name": "29324 Cobb CWSP Exhibit A.pdf",
+      "sha256": "af30778e89a5ad07b3b2d33dc198b54b16cdc2f467d22f67d65bcb7ecab36a41",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191838/73665"
+    }
+  ],
+  "dockets": [
+    29324,
+    30702
+  ],
+  "document_id": 191838,
+  "filed_date": "2022-10-18",
+  "read": "2026-12-11"
+}

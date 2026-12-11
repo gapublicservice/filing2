@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74900,
+      "bytes": 209337,
+      "fetched": "2026-12-11T05:31:33+00:00",
+      "name": "44188 Dialpad.Cloud LLC 02-07-2023.docx",
+      "sha256": "39c5ec8fb1acb14c3ad7678545ca242739882a2d391dd75aae2ea2de1a05cccd",
+      "text": "docx",
+      "text_file": "text/193/193302/74900.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193302/74900"
+    },
+    {
+      "attachment_id": 74901,
+      "bytes": 679267,
+      "fetched": "2026-12-11T05:31:34+00:00",
+      "name": "193302.pdf",
+      "sha256": "88392e62ecadf875a6e120ede2bee3fe748f345f12e762d75cd81cf63f7f2e56",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193302/74901"
+    }
+  ],
+  "dockets": [
+    44188
+  ],
+  "document_id": 193302,
+  "filed_date": "2023-02-13",
+  "read": "2026-12-11"
+}

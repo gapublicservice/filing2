@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73259,
+      "bytes": 332391,
+      "fetched": "2026-12-11T06:08:14+00:00",
+      "name": "ga_arc_certification_filing_09_2022.pdf",
+      "sha256": "00241ac19514e1f64b5a986b7271b7ed4403f791f5f97a0d42dc411f09c88086",
+      "text": "pdftotext",
+      "text_file": "text/191/191580/73259.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191580/73259"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 191580,
+  "filed_date": "2022-09-19",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75080,
+      "bytes": 25010833,
+      "fetched": "2026-12-11T05:27:44+00:00",
+      "name": "DKT 44902 FCR-26 Initial Filing PD.zip",
+      "sha256": "17e2d31c76a4b71277cba1309d87d4a4096b8c25f22a5c29e3d0a666a7c5a0fa",
+      "text": "not read yet: zip (130 read; 12 not read: 5 scanned PDF, OCR time used up, 5 BadZipFile, 2 .xls; 1 trade-secret-marked files skipped)",
+      "text_file": "text/193/193456/75080.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193456/75080"
+    }
+  ],
+  "dockets": [
+    44902
+  ],
+  "document_id": 193456,
+  "filed_date": "2023-02-28",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73884,
+      "bytes": 108544,
+      "fetched": "2026-12-11T05:57:11+00:00",
+      "name": "DN 24849 Staff's 18th Set of DRs - 3rd Q 2022 - Stream.doc",
+      "sha256": "e319cc76c7f83e90a28bded0b0453a3d7d122741fb1230b2dc48be4f282d522f",
+      "text": "doc (antiword)",
+      "text_file": "text/192/192103/73884.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192103/73884"
+    }
+  ],
+  "dockets": [
+    24849
+  ],
+  "document_id": 192103,
+  "filed_date": "2022-11-14",
+  "read": "2026-12-11"
+}

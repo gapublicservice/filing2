@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75686,
+      "bytes": 143506,
+      "fetched": "2026-12-11T05:10:34+00:00",
+      "name": "intellifiber_networks_llc_financials_-_public.pdf",
+      "sha256": "725f1a78f0d5f8005aaf2a5362e74a3ad7310c996c406008d3ecf27893702b42",
+      "text": "pdftotext",
+      "text_file": "text/194/194231/75686.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194231/75686"
+    }
+  ],
+  "dockets": [
+    15374
+  ],
+  "document_id": 194231,
+  "filed_date": "2023-04-27",
+  "read": "2026-12-11"
+}

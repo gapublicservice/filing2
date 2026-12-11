@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75135,
+      "bytes": 290538,
+      "fetched": "2026-12-11T05:25:29+00:00",
+      "name": "billed_fcr_q4_2022.zip",
+      "sha256": "63a2b28c207112a9719cf034db0486a2d4b81f5c2fc19c73f0ecf2da4df41757",
+      "text": "zip (5 read)",
+      "text_file": "text/193/193493/75135.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193493/75135"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 193493,
+  "filed_date": "2023-03-06",
+  "read": "2026-12-11"
+}

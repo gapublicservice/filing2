@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86613,
+      "bytes": 628608,
+      "fetched": "2026-12-11T04:44:54+00:00",
+      "name": "ga_q2-2023_-_redacted_filing_updated_docket.pdf",
+      "sha256": "6e5883a2f40da0dbb63c2d6fe940dfb1f8cc5b07f9a6152ee9b13e5209eaebdd",
+      "text": "pdftotext",
+      "text_file": "text/205/205265/86613.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205265/86613"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 205265,
+  "filed_date": "2023-07-27",
+  "read": "2026-12-11"
+}

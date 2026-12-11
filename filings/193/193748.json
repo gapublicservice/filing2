@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75335,
+      "bytes": 212981,
+      "fetched": "2026-12-11T05:20:12+00:00",
+      "name": "18171 Spectrotel Services Inc Resale 3-21-23.docx",
+      "sha256": "856d273e6509a46741437eb98df2d5d5f573c489a46be2e4b9efdba5cc2ba121",
+      "text": "docx",
+      "text_file": "text/193/193748/75335.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193748/75335"
+    },
+    {
+      "attachment_id": 75338,
+      "bytes": 749012,
+      "fetched": "2026-12-11T05:20:14+00:00",
+      "name": "193748.pdf",
+      "sha256": "11b6a2e8c52f04d6d82dbe4ab6cb772efb0513092d703c2e02c918d6ebdc2dfd",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193748/75338"
+    }
+  ],
+  "dockets": [
+    18171
+  ],
+  "document_id": 193748,
+  "filed_date": "2023-03-21",
+  "read": "2026-12-11"
+}

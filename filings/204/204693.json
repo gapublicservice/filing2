@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86333,
+      "bytes": 1358898,
+      "fetched": "2026-12-11T04:59:54+00:00",
+      "name": "DN37038-204693 DJ23-003 Commerce Clear_Cont ViolRpt Filed 6-8-23.pdf",
+      "sha256": "8b76a3275e67d46d4357141bbd3d925d3e8d9d7d29e54c109c875b193bdf6126",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204693/86333"
+    }
+  ],
+  "dockets": [
+    37038
+  ],
+  "document_id": 204693,
+  "filed_date": "2023-06-08",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97242,
+      "bytes": 364680,
+      "fetched": "2026-12-11T04:29:31+00:00",
+      "name": "asset_black_and_dct_ga_notice_of_exempt_financing_10_10_23.pdf",
+      "sha256": "93b9cab917339999f2b84d24bed6acfedcc7687687153c8fb94479f44a98c594",
+      "text": "pdftotext",
+      "text_file": "text/215/215907/97242.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215907/97242"
+    }
+  ],
+  "dockets": [
+    17656,
+    44378
+  ],
+  "document_id": 215907,
+  "filed_date": "2023-10-10",
+  "read": "2026-12-11"
+}

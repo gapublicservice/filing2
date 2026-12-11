@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87024,
+      "bytes": 221116,
+      "fetched": "2026-12-11T04:35:17+00:00",
+      "name": "32235 Subpoena for Production of Documents.docx",
+      "sha256": "b5012cf81a2857ee66d66c924333b3dd5d6488fbd989f85dda12c205a3477658",
+      "text": "docx",
+      "text_file": "text/205/205658/87024.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205658/87024"
+    },
+    {
+      "attachment_id": 87025,
+      "bytes": 389206,
+      "fetched": "2026-12-11T04:35:19+00:00",
+      "name": "205658.pdf",
+      "sha256": "6dfe90f736f4927e762e923e1de8f76de6f1110a26e9b9be1f3d4f7f966a6aa8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205658/87025"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 205658,
+  "filed_date": "2023-09-08",
+  "read": "2026-12-11"
+}

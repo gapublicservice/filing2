@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74798,
+      "bytes": 452416,
+      "fetched": "2026-12-11T05:36:03+00:00",
+      "name": "DN37066-193092 JJ22-021 Lumpkin ClearViolLt Filed 2-1-2023.pdf",
+      "sha256": "13a59e761fe3ee00963f6b2bc43c53685ca1a08a7b3384e227c71d802357a121",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193092/74798"
+    }
+  ],
+  "dockets": [
+    37066
+  ],
+  "document_id": 193092,
+  "filed_date": "2023-02-01",
+  "read": "2026-12-11"
+}

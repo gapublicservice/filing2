@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86885,
+      "bytes": 299537,
+      "fetched": "2026-12-11T04:37:56+00:00",
+      "name": "08_28_23_amended_meet_confer_status_report_as_filed_02637986xbe13c.pdf",
+      "sha256": "bf312034bb293ebdbcf4d97ebe49cf2bbc48650f0d532ffe7127e69e2cf74774",
+      "text": "pdftotext",
+      "text_file": "text/205/205561/86885.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205561/86885"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205561,
+  "filed_date": "2023-08-28",
+  "read": "2026-12-11"
+}

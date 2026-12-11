@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97388,
+      "bytes": 1932288,
+      "fetched": "2026-12-11T04:02:29+00:00",
+      "name": "durand_expert_prudency_testimony.doc",
+      "sha256": "e4267c691fa6728c08c82e0c2b8e34888fd99a9db7a47f16da37613ab78a1315",
+      "text": "doc (antiword)",
+      "text_file": "text/216/216149/97388.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216149/97388"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 216149,
+  "filed_date": "2023-10-26",
+  "read": "2026-12-11"
+}

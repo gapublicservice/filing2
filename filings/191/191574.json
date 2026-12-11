@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73253,
+      "bytes": 3482017,
+      "fetched": "2026-12-11T06:08:21+00:00",
+      "name": "sept_2022_tpa_629_shinhoster_rd_metter (1).pdf",
+      "sha256": "2900e2f54a11356988405e3af7238432efc4e058dfb3efc895c919f6a4f3b270",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/191/191574/73253.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191574/73253"
+    }
+  ],
+  "dockets": [
+    44664
+  ],
+  "document_id": 191574,
+  "filed_date": "2022-09-19",
+  "read": "2026-12-11"
+}

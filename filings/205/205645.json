@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87004,
+      "bytes": 393788,
+      "fetched": "2026-12-11T04:35:47+00:00",
+      "name": "ga_dkt_7892_-_georgia_force_majeure_lift_hurricane_idalia_final.pdf",
+      "sha256": "321344db8449ee914b78dff356b15942e04f14a03aac1e1608583404960481d1",
+      "text": "pdftotext",
+      "text_file": "text/205/205645/87004.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205645/87004"
+    }
+  ],
+  "dockets": [
+    7892
+  ],
+  "document_id": 205645,
+  "filed_date": "2023-09-07",
+  "read": "2026-12-11"
+}

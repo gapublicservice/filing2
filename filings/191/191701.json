@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73456,
+      "bytes": 1442871,
+      "fetched": "2026-12-11T06:05:39+00:00",
+      "name": "psc_3rd_quarter_2022_report-1.pdf",
+      "sha256": "a750c0b632b786d0b48f052e63689932551d27de6b36489a94b3465729e602cb",
+      "text": "pdftotext",
+      "text_file": "text/191/191701/73456.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191701/73456"
+    }
+  ],
+  "dockets": [
+    11268
+  ],
+  "document_id": 191701,
+  "filed_date": "2022-10-05",
+  "read": "2026-12-11"
+}

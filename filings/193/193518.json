@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75157,
+      "bytes": 924936,
+      "fetched": "2026-12-11T05:24:56+00:00",
+      "name": "cneg_ga_financial_as_efiled_public.zip",
+      "sha256": "9eab8b13aeccf56bf9b87afda9051f74a86bb136da8668be8850556f5489646f",
+      "text": "zip (2 read)",
+      "text_file": "text/193/193518/75157.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193518/75157"
+    }
+  ],
+  "dockets": [
+    25425
+  ],
+  "document_id": 193518,
+  "filed_date": "2023-03-07",
+  "read": "2026-12-11"
+}

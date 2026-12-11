@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74823,
+      "bytes": 444910,
+      "fetched": "2026-12-11T05:34:07+00:00",
+      "name": "pembroke_telephone_response_-_staffs_first_set_of_data_requests_docket_32235_-_2022_-_year_28.zip",
+      "sha256": "f6e09d4468d8cffbb6ffdbe9b23f8aeee2c1b989a77a67f55d0ae2da9975b15e",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/193/193201/74823.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193201/74823"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 193201,
+  "filed_date": "2023-02-10",
+  "read": "2026-12-11"
+}

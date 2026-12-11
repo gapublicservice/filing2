@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74633,
+      "bytes": 490539,
+      "fetched": "2026-12-11T05:40:29+00:00",
+      "name": "DN39975-192863 AT22-052 SOWEGA NoViolLt Filed 1-24-2023.pdf",
+      "sha256": "d217a94160097097fd863f88fd4485cbefb59b3580902c90d1112fbadfacb28d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192863/74633"
+    }
+  ],
+  "dockets": [
+    39975
+  ],
+  "document_id": 192863,
+  "filed_date": "2023-01-24",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,50 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73702,
+      "bytes": 1486817,
+      "fetched": "2026-12-11T06:00:17+00:00",
+      "name": "6. DN 15326 USF June 2022 Bank Statement.pdf",
+      "sha256": "60796048eb404fafe1b8aae1b61961afe543e42386f088c680c5c917b26cde5b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191962/73702"
+    },
+    {
+      "attachment_id": 73703,
+      "bytes": 14252,
+      "fetched": "2026-12-11T06:00:18+00:00",
+      "name": "DN 15326 USF 2nd Q 2022 Bank Statement Filing Cover Letter.pdf",
+      "sha256": "550debc7474c5a5ca4d8b609c16e6635b91d26d8561cf665fb9b91e2add78813",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191962/73703"
+    },
+    {
+      "attachment_id": 73704,
+      "bytes": 1407946,
+      "fetched": "2026-12-11T06:00:20+00:00",
+      "name": "4. DN 15326 USF April 2022 Bank Statement.pdf",
+      "sha256": "c06c3a2bf1afc752546f4ba2179d07bf7c83eb5a09a0484e90b65791d1a80b1d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191962/73704"
+    },
+    {
+      "attachment_id": 73705,
+      "bytes": 1540769,
+      "fetched": "2026-12-11T06:00:21+00:00",
+      "name": "5. DN 15326 USF May 2022 Bank Statement.pdf",
+      "sha256": "27566dd97a8ad607186e563a19000257eb5421dcb2ec825272981e0e803decce",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191962/73705"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 191962,
+  "filed_date": "2022-11-01",
+  "read": "2026-12-11"
+}

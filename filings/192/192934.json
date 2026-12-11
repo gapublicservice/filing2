@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74647,
+      "bytes": 276365,
+      "fetched": "2026-12-11T05:38:43+00:00",
+      "name": "touchtone_ga_family_violence_202212_notarized.pdf",
+      "sha256": "bb935f74dabf802cb052adf31e4c15aa5664c806764479992a7a67b6c4806f96",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192934/74647"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 192934,
+  "filed_date": "2023-01-26",
+  "read": "2026-12-11"
+}

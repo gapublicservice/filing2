@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86470,
+      "bytes": 2050679,
+      "fetched": "2026-12-11T04:49:47+00:00",
+      "name": "georgia_name_change_filing_7_13_2023.pdf",
+      "sha256": "007ceb75ef9519eace3e810deb398ac8f7b493f9858bcae40223a2842621e73b",
+      "text": "pdftotext",
+      "text_file": "text/205/205093/86470.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205093/86470"
+    }
+  ],
+  "dockets": [
+    16091
+  ],
+  "document_id": 205093,
+  "filed_date": "2023-07-13",
+  "read": "2026-12-11"
+}

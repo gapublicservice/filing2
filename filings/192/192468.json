@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74239,
+      "bytes": 283199,
+      "fetched": "2026-12-11T05:49:07+00:00",
+      "name": "docket_43820_2022_q3_gram_srr_report_121622.zip",
+      "sha256": "c14f8fb5b453bc41b5a6a5a5f5555e7c2ac671d7896bea9176a3ef989bcc79a6",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/192/192468/74239.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192468/74239"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 192468,
+  "filed_date": "2022-12-16",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97300,
+      "bytes": 7246895,
+      "fetched": "2026-12-11T04:23:03+00:00",
+      "name": "tpa_121_jonquil_lane_ellijay.pdf",
+      "sha256": "ae23999765ae836d47fece97d751ac4a64ea6435c35bc082d9afa292c5f5e779",
+      "text": "ocr (tesseract; 4 pages), after pdftotext found little text",
+      "text_file": "text/216/216046/97300.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216046/97300"
+    }
+  ],
+  "dockets": [
+    55407
+  ],
+  "document_id": 216046,
+  "filed_date": "2023-10-17",
+  "read": "2026-12-11"
+}

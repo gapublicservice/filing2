@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74038,
+      "bytes": 118947,
+      "fetched": "2026-12-11T05:53:54+00:00",
+      "name": "trenton_-_docket_32235_hb_168_local_rate_increase_compliance_filing_12-1-22.zip",
+      "sha256": "07dc1c28702b85dc2a15ec25d659771f2b14380238ce947702182210b58cfe80",
+      "text": "zip (2 read)",
+      "text_file": "text/192/192267/74038.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192267/74038"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 192267,
+  "filed_date": "2022-12-01",
+  "read": "2026-12-11"
+}

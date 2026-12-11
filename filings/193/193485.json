@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75126,
+      "bytes": 602434,
+      "fetched": "2026-12-11T05:25:42+00:00",
+      "name": "spectrotel-grain_-_clarification_and_name_change_request_03_02_23.pdf",
+      "sha256": "f8445e3d36920df274bec7c2cb96edb6ceac95082eb6dca244b43ee1f12708d4",
+      "text": "pdftotext",
+      "text_file": "text/193/193485/75126.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193485/75126"
+    }
+  ],
+  "dockets": [
+    18172
+  ],
+  "document_id": 193485,
+  "filed_date": "2023-03-02",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75465,
+      "bytes": 226893,
+      "fetched": "2026-12-11T05:15:16+00:00",
+      "name": "DN 45083 Liberty Gas Supply Plan PSO 2023_2024.docx",
+      "sha256": "75e4a1343a76b41dda2f330d2002ddd394ad152d4470478cb682e3d9dfcc8829",
+      "text": "docx",
+      "text_file": "text/193/193992/75465.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193992/75465"
+    },
+    {
+      "attachment_id": 75466,
+      "bytes": 2626550,
+      "fetched": "2026-12-11T05:15:18+00:00",
+      "name": "193992.pdf",
+      "sha256": "8d371abc47c712f6efc7f7501fb090de43f2dffab99464ac1eb287c2dbb371ce",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193992/75466"
+    }
+  ],
+  "dockets": [
+    45083
+  ],
+  "document_id": 193992,
+  "filed_date": "2023-04-06",
+  "read": "2026-12-11"
+}

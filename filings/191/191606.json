@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73285,
+      "bytes": 257827,
+      "fetched": "2026-12-11T06:07:43+00:00",
+      "name": "at_t_ga_and_big_river_telephone_company_llc-amendment.pdf",
+      "sha256": "9d77b9d37285a89e61cbf2325025d2f9300425b739c770d0ed0398be2e7dffea",
+      "text": "pdftotext",
+      "text_file": "text/191/191606/73285.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191606/73285"
+    }
+  ],
+  "dockets": [
+    31027
+  ],
+  "document_id": 191606,
+  "filed_date": "2022-09-21",
+  "read": "2026-12-11"
+}

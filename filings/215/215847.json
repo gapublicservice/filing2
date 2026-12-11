@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97191,
+      "bytes": 101000,
+      "fetched": "2026-12-11T04:30:40+00:00",
+      "name": "net2phone_notice_of_service.pdf",
+      "sha256": "13132b13eb70bcc4bf7a208aa15fd3816a23dd14a4170496bc0eaa249850394b",
+      "text": "pdftotext",
+      "text_file": "text/215/215847/97191.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215847/97191"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 215847,
+  "filed_date": "2023-10-04",
+  "read": "2026-12-11"
+}

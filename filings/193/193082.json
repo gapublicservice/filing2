@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74737,
+      "bytes": 648223,
+      "fetched": "2026-12-11T05:36:17+00:00",
+      "name": "city_of_bainbridge_supplemental_response_to_georgia_public_service_commission_inquiries.pdf",
+      "sha256": "a4b8ff911beae9751e973691a30633fc35247e3bd7ee0d44fb9217e4537fb26b",
+      "text": "pdftotext",
+      "text_file": "text/193/193082/74737.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193082/74737"
+    }
+  ],
+  "dockets": [
+    44678
+  ],
+  "document_id": 193082,
+  "filed_date": "2023-02-01",
+  "read": "2026-12-11"
+}

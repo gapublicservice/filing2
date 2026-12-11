@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75010,
+      "bytes": 487380,
+      "fetched": "2026-12-11T05:29:16+00:00",
+      "name": "cbs_ga_adad_renewal_2023.pdf",
+      "sha256": "167f95308b0b56d4ddb32983f654af23c3560de9371c25ca5e72ec180e639bea",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193396/75010"
+    }
+  ],
+  "dockets": [
+    44235
+  ],
+  "document_id": 193396,
+  "filed_date": "2023-02-22",
+  "read": "2026-12-11"
+}

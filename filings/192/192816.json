@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74563,
+      "bytes": 1104993,
+      "fetched": "2026-12-11T05:41:17+00:00",
+      "name": "ga_name_change_packet.pdf",
+      "sha256": "820fe543ddf7a1f5d85e775545049ae13c2e51478d0d33e33b99e04b0ce234f8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192816/74563"
+    }
+  ],
+  "dockets": [
+    44127
+  ],
+  "document_id": 192816,
+  "filed_date": "2023-01-19",
+  "read": "2026-12-11"
+}

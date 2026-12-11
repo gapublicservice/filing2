@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74391,
+      "bytes": 110150,
+      "fetched": "2026-12-11T05:45:27+00:00",
+      "name": "agls_response_to_staffs_8th_drs.zip",
+      "sha256": "87e3ff3c1087f24d19f5d5ee2cca7a894b0250973dd6a9d92ea67e713569abe5",
+      "text": "zip (3 read)",
+      "text_file": "text/192/192613/74391.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192613/74391"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 192613,
+  "filed_date": "2023-01-05",
+  "read": "2026-12-11"
+}

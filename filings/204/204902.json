@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86227,
+      "bytes": 1703030,
+      "fetched": "2026-12-11T04:55:11+00:00",
+      "name": "2023_tri-county_submission_of_form_481_-_ga_psc.pdf",
+      "sha256": "326160f1fdb3fdd527dcd903a29232226b32c2e628809aa76747de48e1028f81",
+      "text": "pdftotext",
+      "text_file": "text/204/204902/86227.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204902/86227"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 204902,
+  "filed_date": "2023-06-26",
+  "read": "2026-12-11"
+}

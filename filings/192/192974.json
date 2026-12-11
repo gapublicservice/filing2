@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74676,
+      "bytes": 221929,
+      "fetched": "2026-12-11T05:37:55+00:00",
+      "name": "acn_2023_ga_family_violence_affidavit.pdf",
+      "sha256": "e5e837682d6522a401aa3e35b4a08373a6ce6d9be062c44993657f31fefca46c",
+      "text": "pdftotext",
+      "text_file": "text/192/192974/74676.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192974/74676"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 192974,
+  "filed_date": "2023-01-27",
+  "read": "2026-12-11"
+}

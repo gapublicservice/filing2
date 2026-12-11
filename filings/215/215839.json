@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97182,
+      "bytes": 165193,
+      "fetched": "2026-12-11T04:30:52+00:00",
+      "name": "wl_ga_psc_request_to_rescind.pdf",
+      "sha256": "2a84a08df622f3659254d8ef17d50ac95a90caae901a70070104b576285d0b27",
+      "text": "pdftotext",
+      "text_file": "text/215/215839/97182.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215839/97182"
+    }
+  ],
+  "dockets": [
+    43081,
+    43082
+  ],
+  "document_id": 215839,
+  "filed_date": "2023-10-03",
+  "read": "2026-12-11"
+}

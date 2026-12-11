@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73905,
+      "bytes": 3866410,
+      "fetched": "2026-12-11T05:56:45+00:00",
+      "name": "waverly-mediacom_transmittal_letter_1.pdf",
+      "sha256": "31d6546aea2f4460b4e9fba12569555d4cce9b0fbab652621e7bf884bb68e8c5",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/192/192124/73905.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192124/73905"
+    }
+  ],
+  "dockets": [
+    44799
+  ],
+  "document_id": 192124,
+  "filed_date": "2022-11-15",
+  "read": "2026-12-11"
+}

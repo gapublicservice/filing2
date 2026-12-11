@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75601,
+      "bytes": 69014,
+      "fetched": "2026-12-11T05:13:10+00:00",
+      "name": "docket_16193_usf_annual_compliance_filing_04172023.zip",
+      "sha256": "10b4e42e9da96c2660684c4db02ba4aa8f9246d49936fa920e5291ff58618136",
+      "text": "zip (3 read)",
+      "text_file": "text/194/194085/75601.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194085/75601"
+    }
+  ],
+  "dockets": [
+    16193
+  ],
+  "document_id": 194085,
+  "filed_date": "2023-04-17",
+  "read": "2026-12-11"
+}

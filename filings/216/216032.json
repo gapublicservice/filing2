@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97288,
+      "bytes": 1133853,
+      "fetched": "2026-12-11T04:23:36+00:00",
+      "name": "pro_hac_vice_application_for_michael_greenberg_03443111xa0b3b.pdf",
+      "sha256": "826d0b90565a1cae441bfb58531fd6545b4e1e7a5fc95536798cb4ed74fb0f91",
+      "text": "pdftotext",
+      "text_file": "text/216/216032/97288.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216032/97288"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 216032,
+  "filed_date": "2023-10-16",
+  "read": "2026-12-11"
+}

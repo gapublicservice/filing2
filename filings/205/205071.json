@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86476,
+      "bytes": 1245795,
+      "fetched": "2026-12-11T04:50:13+00:00",
+      "name": "DN37042-205071 JB23-002 Dalton Observed Issue Filed 7-11-2023.pdf",
+      "sha256": "5825bc8d99dff45d870b935913d2454c350d0aaf98a66ae401ae0c6bc642eab4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205071/86476"
+    }
+  ],
+  "dockets": [
+    37042
+  ],
+  "document_id": 205071,
+  "filed_date": "2023-07-11",
+  "read": "2026-12-11"
+}

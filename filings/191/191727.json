@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73483,
+      "bytes": 13875,
+      "fetched": "2026-12-11T06:04:57+00:00",
+      "name": "DN41560-Attachment-STF-9-1.xlsx",
+      "sha256": "ee8dfa36ae6ce5a118e4553c5dc8f98fb424a4b215282df0e3fd1bd35805c8f0",
+      "text": "xlsx",
+      "text_file": "text/191/191727/73483.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191727/73483"
+    },
+    {
+      "attachment_id": 73484,
+      "bytes": 24426,
+      "fetched": "2026-12-11T06:04:58+00:00",
+      "name": "DN 41560 Staff's 9th Set of DRs.docx",
+      "sha256": "528c6a2ab66ad458453985a81df8107f4833190a5c7f40ee85eb9431f61dc43a",
+      "text": "docx",
+      "text_file": "text/191/191727/73484.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191727/73484"
+    },
+    {
+      "attachment_id": 73485,
+      "bytes": 22641,
+      "fetched": "2026-12-11T06:05:00+00:00",
+      "name": "41560 certsvc Staff's 9th Set of DRs 10.06.2022.docx",
+      "sha256": "d7ee4680ddcb000a03b12bcdc57f9014f69f30b69a3e7c39bb5d68942077bcdd",
+      "text": "docx",
+      "text_file": "text/191/191727/73485.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191727/73485"
+    }
+  ],
+  "dockets": [
+    41560
+  ],
+  "document_id": 191727,
+  "filed_date": "2022-10-06",
+  "read": "2026-12-11"
+}

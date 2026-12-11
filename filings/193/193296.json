@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74888,
+      "bytes": 565816,
+      "fetched": "2026-12-11T05:31:51+00:00",
+      "name": "193296.pdf",
+      "sha256": "eadfbe1922cb3ebb781b6f7b9f6c1d1cb31dab356a92bfa14369aa27da7664db",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193296/74888"
+    },
+    {
+      "attachment_id": 74889,
+      "bytes": 208513,
+      "fetched": "2026-12-11T05:31:52+00:00",
+      "name": "4232 UWNEGA Letter Order 02-07-2023.dotx",
+      "sha256": "27f500fb994bb038c7b1252f49810dafbc01771bd223d3e72c71e044cd79b0df",
+      "text": "not read: .dotx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193296/74889"
+    }
+  ],
+  "dockets": [
+    4232
+  ],
+  "document_id": 193296,
+  "filed_date": "2023-02-13",
+  "read": "2026-12-11"
+}

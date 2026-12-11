@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74690,
+      "bytes": 33792,
+      "fetched": "2026-12-11T05:37:23+00:00",
+      "name": "gpsc_cover_letter_-_docket_19553.doc",
+      "sha256": "dc7449ac91b33521b69a3eb2e576da816419c0fecd7b821b743690ed40e9e20d",
+      "text": "doc (antiword)",
+      "text_file": "text/193/193012/74690.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193012/74690"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 193012,
+  "filed_date": "2023-01-30",
+  "read": "2026-12-11"
+}

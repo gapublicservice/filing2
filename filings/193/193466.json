@@ -1,0 +1,19 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75099,
+      "bytes": 125722,
+      "fetched": "2026-12-11T05:26:20+00:00",
+      "name": "georgia_-_intrado_safety_-_consummation_notice.pdf",
+      "sha256": "a48ee9ecf0af8dbdc191864589ba2d78dd6bd7edf64bebabf128053e5bd6188a",
+      "text": "pdftotext",
+      "text_file": "text/193/193466/75099.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193466/75099"
+    }
+  ],
+  "dockets": [],
+  "document_id": 193466,
+  "filed_date": "2023-03-01",
+  "read": "2026-12-11"
+}

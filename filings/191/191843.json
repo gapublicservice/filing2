@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73727,
+      "bytes": 656375,
+      "fetched": "2026-12-11T06:02:32+00:00",
+      "name": "DN37062-191843 JB22-022 LaGrange NOA Filed 10-20-2022.pdf",
+      "sha256": "d4c6a86618719c9215da831e6140295c6ed9d9d4a8cf689ee2f08d90e47fa2e4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191843/73727"
+    }
+  ],
+  "dockets": [
+    37062
+  ],
+  "document_id": 191843,
+  "filed_date": "2022-10-20",
+  "read": "2026-12-11"
+}

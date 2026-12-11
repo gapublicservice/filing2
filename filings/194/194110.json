@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75610,
+      "bytes": 213079,
+      "fetched": "2026-12-11T05:12:54+00:00",
+      "name": "43085 - 2020 DG RFP - Additional Sum Order (002).docx",
+      "sha256": "30697ec52f2fcde0e5df6a2d7a5725e5a085ed2496886c3427e9386f87daa1d8",
+      "text": "docx",
+      "text_file": "text/194/194110/75610.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194110/75610"
+    },
+    {
+      "attachment_id": 75669,
+      "bytes": 1073553,
+      "fetched": "2026-12-11T05:12:55+00:00",
+      "name": "194110(c).pdf",
+      "sha256": "cd489e8246bec6a9ec2c90451c55f2f477cdc54cd7fe390dcfbccc6ed05470ce",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194110/75669"
+    }
+  ],
+  "dockets": [
+    43085
+  ],
+  "document_id": 194110,
+  "filed_date": "2023-04-18",
+  "read": "2026-12-11"
+}

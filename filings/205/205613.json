@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86961,
+      "bytes": 207709,
+      "fetched": "2026-12-11T04:36:32+00:00",
+      "name": "43397 Cathect Comm Inc 09-05-23.docx",
+      "sha256": "2f3b6d17cf4c8aa1090d029e1043e329a2f088d18e518d1f0bb922371c0b6d8c",
+      "text": "docx",
+      "text_file": "text/205/205613/86961.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205613/86961"
+    },
+    {
+      "attachment_id": 86962,
+      "bytes": 325835,
+      "fetched": "2026-12-11T04:36:34+00:00",
+      "name": "205613.pdf",
+      "sha256": "e3797a197c057eee96a420ecfd0b1cfbc075df8604bdbfca62c05d85ff8bcbbf",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205613/86962"
+    }
+  ],
+  "dockets": [
+    43397
+  ],
+  "document_id": 205613,
+  "filed_date": "2023-09-05",
+  "read": "2026-12-11"
+}

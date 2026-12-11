@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86523,
+      "bytes": 84016,
+      "fetched": "2026-12-11T04:48:00+00:00",
+      "name": "docket_14317_sonp_report_07172023.zip",
+      "sha256": "a841f11e39b03061d15cae2617bb308c8577e960087e2c042472d6bf9719dc2d",
+      "text": "zip (3 read)",
+      "text_file": "text/205/205140/86523.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205140/86523"
+    }
+  ],
+  "dockets": [
+    14317
+  ],
+  "document_id": 205140,
+  "filed_date": "2023-07-17",
+  "read": "2026-12-11"
+}

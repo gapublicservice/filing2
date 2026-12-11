@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75756,
+      "bytes": 819124,
+      "fetched": "2026-12-11T05:08:46+00:00",
+      "name": "psc_annual_cam_2022_fuel_georgia_public_disclosure.zip",
+      "sha256": "f1a1a78d4df06ebaa20bd1242a578a3d9389a125c666c8eaef7b9d14eebcc4d8",
+      "text": "zip (2 read)",
+      "text_file": "text/194/194335/75756.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194335/75756"
+    }
+  ],
+  "dockets": [
+    42953
+  ],
+  "document_id": 194335,
+  "filed_date": "2023-05-04",
+  "read": "2026-12-11"
+}

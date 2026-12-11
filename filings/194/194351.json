@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75781,
+      "bytes": 209159,
+      "fetched": "2026-12-11T05:08:05+00:00",
+      "name": "13428 Single Source Integrated Services Inc 5-2-23.docx",
+      "sha256": "5f0d5ff5632309698eed3cf3ea0f9cd7bf102a02fdeabac10dca2f39e0f2432d",
+      "text": "docx",
+      "text_file": "text/194/194351/75781.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194351/75781"
+    },
+    {
+      "attachment_id": 75783,
+      "bytes": 334038,
+      "fetched": "2026-12-11T05:08:07+00:00",
+      "name": "194351.pdf",
+      "sha256": "45ed4e50d7f27b6fdedd41976120081523eb1dd376e42b9684439d9fa71e0409",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194351/75783"
+    }
+  ],
+  "dockets": [
+    13428
+  ],
+  "document_id": 194351,
+  "filed_date": "2023-05-05",
+  "read": "2026-12-11"
+}

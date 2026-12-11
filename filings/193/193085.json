@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74740,
+      "bytes": 141317,
+      "fetched": "2026-12-11T05:36:14+00:00",
+      "name": "custom_network_solutions_ga_family_violence_affidavit_2023.pdf",
+      "sha256": "beddf655132beef1964aa6c8c777b0557dccb7def396366d7b82fa7db6a6acad",
+      "text": "pdftotext",
+      "text_file": "text/193/193085/74740.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193085/74740"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 193085,
+  "filed_date": "2023-02-01",
+  "read": "2026-12-11"
+}

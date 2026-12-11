@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87054,
+      "bytes": 244887,
+      "fetched": "2026-12-11T04:34:34+00:00",
+      "name": "DN 8044 First Revised NOPR.docx",
+      "sha256": "0c0af2029d4815be92ff16c33faaf7e165ce1a0c86a5483d21c16073584368ee",
+      "text": "docx",
+      "text_file": "text/205/205684/87054.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205684/87054"
+    },
+    {
+      "attachment_id": 87055,
+      "bytes": 6486334,
+      "fetched": "2026-12-11T04:34:36+00:00",
+      "name": "205684.pdf",
+      "sha256": "3010387c68b5642efc52402dcb4372ffae2e403ed90eb4e894536384bfc906cf",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205684/87055"
+    }
+  ],
+  "dockets": [
+    8044
+  ],
+  "document_id": 205684,
+  "filed_date": "2023-09-13",
+  "read": "2026-12-11"
+}

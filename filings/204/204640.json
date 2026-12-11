@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86022,
+      "bytes": 70637,
+      "fetched": "2026-12-11T05:01:00+00:00",
+      "name": "ga2023-03_clc_ltr.pdf",
+      "sha256": "94c1869caab6c4d73ba724507d6de64fa274d8bc691895f037dbe3c318af0ada",
+      "text": "pdftotext",
+      "text_file": "text/204/204640/86022.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204640/86022"
+    }
+  ],
+  "dockets": [
+    55215
+  ],
+  "document_id": 204640,
+  "filed_date": "2023-06-02",
+  "read": "2026-12-11"
+}

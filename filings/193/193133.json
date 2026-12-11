@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74756,
+      "bytes": 11097422,
+      "fetched": "2026-12-11T05:35:19+00:00",
+      "name": "Copies Of Operator Response Form.pdf",
+      "sha256": "7889f8aa142d40b0c5792b389e442e3bd483d6219f11df0a4e78e632cd2db2b3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193133/74756"
+    },
+    {
+      "attachment_id": 74757,
+      "bytes": 2372313,
+      "fetched": "2026-12-11T05:35:20+00:00",
+      "name": "Operator Response Form.pdf",
+      "sha256": "d7d038a35eb8c51543313758ddc7b1b2cd8b008f683db852bfeaea25d84d8083",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193133/74757"
+    }
+  ],
+  "dockets": [
+    37054
+  ],
+  "document_id": 193133,
+  "filed_date": "2023-02-06",
+  "read": "2026-12-11"
+}

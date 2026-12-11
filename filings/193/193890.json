@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75407,
+      "bytes": 300855,
+      "fetched": "2026-12-11T05:17:25+00:00",
+      "name": "paetec_2023_dkt_u-14232_annual_customer_service_escalation_contact_update.pdf",
+      "sha256": "8c0a0ff7a624844c1228cf1dde1598f641e2f7e581d79c72743695eb76b53251",
+      "text": "pdftotext",
+      "text_file": "text/193/193890/75407.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193890/75407"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 193890,
+  "filed_date": "2023-03-31",
+  "read": "2026-12-11"
+}

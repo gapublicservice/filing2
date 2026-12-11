@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74041,
+      "bytes": 460432,
+      "fetched": "2026-12-11T05:53:50+00:00",
+      "name": "citizens-level_3_ica.pdf",
+      "sha256": "807d5680065a7e452b89e307a511fd54387a5d22dca89b7129a6120e2a023873",
+      "text": "pdftotext",
+      "text_file": "text/192/192270/74041.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192270/74041"
+    }
+  ],
+  "dockets": [
+    44848
+  ],
+  "document_id": 192270,
+  "filed_date": "2022-12-01",
+  "read": "2026-12-11"
+}

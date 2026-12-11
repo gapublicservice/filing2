@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74103,
+      "bytes": 213644,
+      "fetched": "2026-12-11T05:52:14+00:00",
+      "name": "13531 Brightspeed of GA LLC 12-06-22.dotx",
+      "sha256": "8a04e104328dfc15d184ce041a08a51a08fd361d2d99035c93fbc043a017b53d",
+      "text": "not read: .dotx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192344/74103"
+    },
+    {
+      "attachment_id": 74104,
+      "bytes": 987490,
+      "fetched": "2026-12-11T05:52:15+00:00",
+      "name": "192344.pdf",
+      "sha256": "b42a523c061d6c329d47bedd99cf86049a66f68be6700c45ce1911cd5ca82ca8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192344/74104"
+    }
+  ],
+  "dockets": [
+    13531
+  ],
+  "document_id": 192344,
+  "filed_date": "2022-12-06",
+  "read": "2026-12-11"
+}

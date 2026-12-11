@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86185,
+      "bytes": 1026854,
+      "fetched": "2026-12-11T04:56:10+00:00",
+      "name": "verified_application_for_leave_to_intervene_of_thomas_ahmad_lee_03357273xa0b3b.pdf",
+      "sha256": "59efc67f6ed981d4ab07c2386de3cddaa47c729735b7f2de87c62ffcf2f9aa81",
+      "text": "pdftotext",
+      "text_file": "text/204/204863/86185.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204863/86185"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 204863,
+  "filed_date": "2023-06-20",
+  "read": "2026-12-11"
+}

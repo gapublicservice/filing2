@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87080,
+      "bytes": 133241,
+      "fetched": "2026-12-11T04:33:28+00:00",
+      "name": "docket_42315_erc_tariff_revision_09152023.zip",
+      "sha256": "b53de452eaefb3b067d53cda87f9d89d7af0abbcf483ef8c794a4d3b741d233f",
+      "text": "zip (3 read)",
+      "text_file": "text/205/205714/87080.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205714/87080"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 205714,
+  "filed_date": "2023-09-15",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74459,
+      "bytes": 331665,
+      "fetched": "2026-12-11T05:43:18+00:00",
+      "name": "GA Camden Bundles Ltr 0123.pdf",
+      "sha256": "afa6bb7d9cbcef20d606d2c9d61c61c703729280ed77e7778db09a56901094f1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192722/74459"
+    },
+    {
+      "attachment_id": 74460,
+      "bytes": 157915,
+      "fetched": "2026-12-11T05:43:20+00:00",
+      "name": "GA Camden Bundles Tariff 0123.pdf",
+      "sha256": "1479b5cc97429956222e8c6f1740e32a47bdc9da355722f81c1eb35573e3c62c",
+      "text": "pdftotext",
+      "text_file": "text/192/192722/74460.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192722/74460"
+    }
+  ],
+  "dockets": [
+    44936
+  ],
+  "document_id": 192722,
+  "filed_date": "2023-01-12",
+  "read": "2026-12-11"
+}

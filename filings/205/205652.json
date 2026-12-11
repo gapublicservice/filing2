@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87013,
+      "bytes": 211706,
+      "fetched": "2026-12-11T04:35:34+00:00",
+      "name": "15479 Plant Telephone Company Inc 09-05-2023.docx",
+      "sha256": "dce94047eb38d80fe1b452b62267b15958ec3ba56e16d03c063bd0f986e71c49",
+      "text": "docx",
+      "text_file": "text/205/205652/87013.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205652/87013"
+    },
+    {
+      "attachment_id": 87014,
+      "bytes": 985452,
+      "fetched": "2026-12-11T04:35:35+00:00",
+      "name": "205652.pdf",
+      "sha256": "f4c4c44e5fbfe6e1bff806fe3869f06576626a23af11414631eec2c47fd6dbbb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205652/87014"
+    }
+  ],
+  "dockets": [
+    15479
+  ],
+  "document_id": 205652,
+  "filed_date": "2023-09-08",
+  "read": "2026-12-11"
+}

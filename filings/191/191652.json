@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73415,
+      "bytes": 215041,
+      "fetched": "2026-12-11T06:06:48+00:00",
+      "name": "44319 Order Adopting Stipulation Sep 20 2022.docx",
+      "sha256": "a876c3706c716e59da178b6d0937ca3e696cc2a5f755c2a13881f8ff81b5e8b9",
+      "text": "docx",
+      "text_file": "text/191/191652/73415.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191652/73415"
+    },
+    {
+      "attachment_id": 73416,
+      "bytes": 5857264,
+      "fetched": "2026-12-11T06:06:50+00:00",
+      "name": "191652.pdf",
+      "sha256": "c97946ec564ced92a0b20b46b280f007c5443b6d61278a51e6a49fbd8366e30f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191652/73416"
+    }
+  ],
+  "dockets": [
+    44319
+  ],
+  "document_id": 191652,
+  "filed_date": "2022-09-29",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75654,
+      "bytes": 374991,
+      "fetched": "2026-12-11T05:11:32+00:00",
+      "name": "GA LD Grandfather SBB Tariff 0523.pdf",
+      "sha256": "54f56a02d2ed00084ded6a556c286696f9004c10a1a4e8b77560b0edaa487801",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194168/75654"
+    },
+    {
+      "attachment_id": 75655,
+      "bytes": 218096,
+      "fetched": "2026-12-11T05:11:34+00:00",
+      "name": "GA LD Grandfather SBB Ltr 0523.pdf",
+      "sha256": "f0816dfe77a49775d30ba4dd8a9e612424319f0aeb22fa3a96b788ea91b514c0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194168/75655"
+    }
+  ],
+  "dockets": [
+    45144
+  ],
+  "document_id": 194168,
+  "filed_date": "2023-04-24",
+  "read": "2026-12-11"
+}

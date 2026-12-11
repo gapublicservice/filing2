@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75319,
+      "bytes": 45381,
+      "fetched": "2026-12-11T05:20:36+00:00",
+      "name": "14675 SCANA REGULATED – Staff’s 141st Set.docx",
+      "sha256": "ddd4e4b09d906ee0d248c14c38b44e5d641c97a91dafc218758fecbeb67f3db2",
+      "text": "docx",
+      "text_file": "text/193/193731/75319.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193731/75319"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 193731,
+  "filed_date": "2023-03-22",
+  "read": "2026-12-11"
+}

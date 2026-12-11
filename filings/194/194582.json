@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75963,
+      "bytes": 120424,
+      "fetched": "2026-12-11T05:02:33+00:00",
+      "name": "brightspeed_of_ga.pdf",
+      "sha256": "bc7c3dc8e68281119d8e64ee231402980d0bb1c65c2bc015216575c6059fb474",
+      "text": "pdftotext",
+      "text_file": "text/194/194582/75963.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194582/75963"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 194582,
+  "filed_date": "2023-05-25",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86834,
+      "bytes": 35784,
+      "fetched": "2026-12-11T04:38:32+00:00",
+      "name": "mwga_annual_usf_certification_2023.zip",
+      "sha256": "27bcd093cdf9c4f81bbce73f7205354abffdf81fd398e0aaf99238c71feed9be",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/205/205530/86834.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205530/86834"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 205530,
+  "filed_date": "2023-08-24",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86857,
+      "bytes": 3530132,
+      "fetched": "2026-12-11T04:38:22+00:00",
+      "name": "pre-filed_responsive_testimony_of_marvin_smith_jr__03405103xa0b3b.pdf",
+      "sha256": "dbf897703c315263bb6e3815862121727ac0ba70ad3ee897264ef3f719c14c25",
+      "text": "pdftotext",
+      "text_file": "text/205/205542/86857.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205542/86857"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205542,
+  "filed_date": "2023-08-25",
+  "read": "2026-12-11"
+}

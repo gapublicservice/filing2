@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86431,
+      "bytes": 3006765,
+      "fetched": "2026-12-11T04:50:52+00:00",
+      "name": "walton_emc_natural_gas_-_docket_14675_staff_141st_set_of_data_requests.docx",
+      "sha256": "aa4e872662a05be43012b9ec4fe3e2cda1ca7fa00e192c1b67a2655fb6111f67",
+      "text": "docx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205047/86431"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 205047,
+  "filed_date": "2023-07-10",
+  "read": "2026-12-11"
+}

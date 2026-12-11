@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74586,
+      "bytes": 584729,
+      "fetched": "2026-12-11T05:40:38+00:00",
+      "name": "tpa_villages_at_441_demorest.pdf",
+      "sha256": "bfcb12d2ba2c0899f40201d5103c0b7d32e23f6e01b0999626b171aa628d3185",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/192/192850/74586.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192850/74586"
+    }
+  ],
+  "dockets": [
+    44951
+  ],
+  "document_id": 192850,
+  "filed_date": "2023-01-23",
+  "read": "2026-12-11"
+}

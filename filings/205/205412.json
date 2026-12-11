@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86714,
+      "bytes": 775297,
+      "fetched": "2026-12-11T04:41:52+00:00",
+      "name": "dn_45083_ama_and_peaking_rfp_memo_-_public_disclosure_081423.zip",
+      "sha256": "22a3be20aaa42fad706e2776b534ee005ff19107a4d6f98fd2baeb59ecb33910",
+      "text": "zip (4 read; 3 trade-secret-marked files skipped)",
+      "text_file": "text/205/205412/86714.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205412/86714"
+    }
+  ],
+  "dockets": [
+    44392,
+    45083
+  ],
+  "document_id": 205412,
+  "filed_date": "2023-08-14",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86178,
+      "bytes": 121198,
+      "fetched": "2026-12-11T04:56:21+00:00",
+      "name": "docket_42315_marketer_true_up_reporter_06202023.zip",
+      "sha256": "c064ced28c93f134d05e4b58ebacd4d361b8a70f17932a5c86dfe057139c4a5f",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/204/204856/86178.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204856/86178"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 204856,
+  "filed_date": "2023-06-20",
+  "read": "2026-12-11"
+}

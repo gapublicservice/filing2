@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87015,
+      "bytes": 211421,
+      "fetched": "2026-12-11T04:35:31+00:00",
+      "name": "9185 TruVista 09-05-2023.docx",
+      "sha256": "56c3c4bb82df3e05e87afb2d91530513162c8f05f5ea40c8518515cdb2692afb",
+      "text": "docx",
+      "text_file": "text/205/205653/87015.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205653/87015"
+    },
+    {
+      "attachment_id": 87016,
+      "bytes": 790771,
+      "fetched": "2026-12-11T04:35:32+00:00",
+      "name": "205653.pdf",
+      "sha256": "a72677fe02bedbf28300e81ae8c62d49a4cd705909ada386df17706f4bb81851",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205653/87016"
+    }
+  ],
+  "dockets": [
+    9185
+  ],
+  "document_id": 205653,
+  "filed_date": "2023-09-08",
+  "read": "2026-12-11"
+}

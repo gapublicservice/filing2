@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75709,
+      "bytes": 1779508,
+      "fetched": "2026-12-11T05:10:02+00:00",
+      "name": "liberty_psng_quarterly_gram_report_-_q3_2022.zip",
+      "sha256": "54247f5a92c7bebf8405b46d2003ea500718fe27a04bf4c15c154b1dd716c887",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/194/194264/75709.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194264/75709"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 194264,
+  "filed_date": "2023-04-28",
+  "read": "2026-12-11"
+}

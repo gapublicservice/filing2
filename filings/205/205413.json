@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86715,
+      "bytes": 452441,
+      "fetched": "2026-12-11T04:41:51+00:00",
+      "name": "operator_response_form_-_js23-002_-_dalton_-_dimp_annual_review_-_8-14-2023.pdf",
+      "sha256": "40af798dc694c4f3fe020687cd0ca9d7aa9fdaad04a506616c1e68b3d0fb3c75",
+      "text": "pdftotext",
+      "text_file": "text/205/205413/86715.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205413/86715"
+    }
+  ],
+  "dockets": [
+    37042
+  ],
+  "document_id": 205413,
+  "filed_date": "2023-08-14",
+  "read": "2026-12-11"
+}

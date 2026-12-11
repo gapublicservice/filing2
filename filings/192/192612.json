@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74390,
+      "bytes": 763993,
+      "fetched": "2026-12-11T05:45:29+00:00",
+      "name": "public_disclosure_-_gng_response_to_140th_set_of_drs.zip",
+      "sha256": "6d6b146fcabda164879d626dda60f53f4eadf45cdf0d092ab0f1b60a55ad360a",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/192/192612/74390.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192612/74390"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 192612,
+  "filed_date": "2023-01-05",
+  "read": "2026-12-11"
+}

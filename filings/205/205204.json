@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86566,
+      "bytes": 232152,
+      "fetched": "2026-12-11T04:46:30+00:00",
+      "name": "getgo_ga_surrender_7-24.pdf",
+      "sha256": "272585de101eeffadcd3a44b024786b8e3186420350dc9064bd07e85444a5cd6",
+      "text": "pdftotext",
+      "text_file": "text/205/205204/86566.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205204/86566"
+    }
+  ],
+  "dockets": [
+    38042
+  ],
+  "document_id": 205204,
+  "filed_date": "2023-07-24",
+  "read": "2026-12-11"
+}

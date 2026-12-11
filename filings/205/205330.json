@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86655,
+      "bytes": 342584,
+      "fetched": "2026-12-11T04:43:24+00:00",
+      "name": "tri-state_psc_cover_letter.pdf",
+      "sha256": "6a88112c57a71f29432b5b374450f0e9975740134d52dd8261ee377fc31c916a",
+      "text": "pdftotext",
+      "text_file": "text/205/205330/86655.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205330/86655"
+    }
+  ],
+  "dockets": [
+    55289
+  ],
+  "document_id": 205330,
+  "filed_date": "2023-08-02",
+  "read": "2026-12-11"
+}

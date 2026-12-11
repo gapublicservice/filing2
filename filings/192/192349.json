@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74108,
+      "bytes": 3195142,
+      "fetched": "2026-12-11T05:52:04+00:00",
+      "name": "tpa_584_hunter_dr_talking_rock.pdf",
+      "sha256": "45295f9d3b4eff0aa30ccf5d60c697c97e977c168f3b85ae60e560ee2f62f571",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/192/192349/74108.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192349/74108"
+    }
+  ],
+  "dockets": [
+    44865
+  ],
+  "document_id": 192349,
+  "filed_date": "2022-12-07",
+  "read": "2026-12-11"
+}

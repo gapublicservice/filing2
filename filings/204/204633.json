@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86012,
+      "bytes": 2222525,
+      "fetched": "2026-12-11T05:01:13+00:00",
+      "name": "dn_45083_public_disclosure_june_1_2023_forecast.zip",
+      "sha256": "c32bc9d9c9d45deb5471945d8d045ff514e34d31efa338e83016b0ce80398e61",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/204/204633/86012.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204633/86012"
+    }
+  ],
+  "dockets": [
+    45083
+  ],
+  "document_id": 204633,
+  "filed_date": "2023-06-01",
+  "read": "2026-12-11"
+}

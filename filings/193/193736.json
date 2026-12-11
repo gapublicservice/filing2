@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75324,
+      "bytes": 531211,
+      "fetched": "2026-12-11T05:20:29+00:00",
+      "name": "gomdusaapplicationforgaapproval0322.pdf",
+      "sha256": "5d19f2e2b8ff066076ca263067c5f451415218c0e04889a569d9caa6ee68974a",
+      "text": "pdftotext",
+      "text_file": "text/193/193736/75324.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193736/75324"
+    }
+  ],
+  "dockets": [
+    45095
+  ],
+  "document_id": 193736,
+  "filed_date": "2023-03-23",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75289,
+      "bytes": 24448,
+      "fetched": "2026-12-11T05:21:36+00:00",
+      "name": "telecom_one_2022_financials.pdf",
+      "sha256": "f093738c64bd9fda2690393f86b32726cc86cbcce37b5c9146bc30ec13024f26",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193690/75289"
+    }
+  ],
+  "dockets": [
+    5701,
+    31054
+  ],
+  "document_id": 193690,
+  "filed_date": "2023-03-20",
+  "read": "2026-12-11"
+}

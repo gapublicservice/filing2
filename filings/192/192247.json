@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74017,
+      "bytes": 4873700,
+      "fetched": "2026-12-11T05:54:23+00:00",
+      "name": "public_disclosure_-_cherokee_lng_expansion.zip",
+      "sha256": "6b7b7816c9ca69bbda50360d4ee4d75d401c494ecf194e52df3f0bef9244b3f2",
+      "text": "not read yet: zip (3 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/192/192247/74017.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192247/74017"
+    }
+  ],
+  "dockets": [
+    43820
+  ],
+  "document_id": 192247,
+  "filed_date": "2022-11-30",
+  "read": "2026-12-11"
+}

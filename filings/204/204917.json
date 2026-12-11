@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86253,
+      "bytes": 211488,
+      "fetched": "2026-12-11T04:54:31+00:00",
+      "name": "44160 RCB Framework and RIS Compliance Filing - Order.docx",
+      "sha256": "ea852a1762f02973a1d0e85658a0b73b6be2017104fd18f949691053628fdcb0",
+      "text": "docx",
+      "text_file": "text/204/204917/86253.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204917/86253"
+    },
+    {
+      "attachment_id": 86254,
+      "bytes": 740424,
+      "fetched": "2026-12-11T04:54:32+00:00",
+      "name": "204917.pdf",
+      "sha256": "73cc5b1a96e8ea4c316bfb69e74750788097565f11c1d3b4bcffe2c637944668",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204917/86254"
+    }
+  ],
+  "dockets": [
+    44160
+  ],
+  "document_id": 204917,
+  "filed_date": "2023-06-26",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75027,
+      "bytes": 6710141,
+      "fetched": "2026-12-11T05:28:53+00:00",
+      "name": "public_-_cns_networks_llc_georgia_clec_application.pdf",
+      "sha256": "183bd398863d6b97200e597e59cfab9176efea24b7e161b5ac7d97a5c7f4bb37",
+      "text": "pdftotext",
+      "text_file": "text/193/193413/75027.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193413/75027"
+    }
+  ],
+  "dockets": [
+    45008
+  ],
+  "document_id": 193413,
+  "filed_date": "2023-02-23",
+  "read": "2026-12-11"
+}

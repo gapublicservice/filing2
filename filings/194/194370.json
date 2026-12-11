@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75788,
+      "bytes": 87810,
+      "fetched": "2026-12-11T05:07:36+00:00",
+      "name": "troup_county_cpcn.zip",
+      "sha256": "80e69ffb65661091ea3c9237d7d94aec206f09dfd7f03b6e4c6f4d345feacd94",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/194/194370/75788.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194370/75788"
+    }
+  ],
+  "dockets": [
+    28944,
+    29409
+  ],
+  "document_id": 194370,
+  "filed_date": "2023-05-05",
+  "read": "2026-12-11"
+}

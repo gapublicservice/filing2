@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73550,
+      "bytes": 1692210,
+      "fetched": "2026-12-11T06:03:26+00:00",
+      "name": "DN37932-191807 DL22-032 DL22-032 Oglethorpe NoViol Filed 10-17-2022.pdf",
+      "sha256": "a86666a9e4263db4997f7fa56e1054ae03c1c6349672a259e46afdbd9869c97b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191807/73550"
+    }
+  ],
+  "dockets": [
+    37932
+  ],
+  "document_id": 191807,
+  "filed_date": "2022-10-17",
+  "read": "2026-12-11"
+}

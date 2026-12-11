@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75886,
+      "bytes": 552122,
+      "fetched": "2026-12-11T05:05:23+00:00",
+      "name": "quarterly_damage_billing_report_05172023.zip",
+      "sha256": "5f75c74c5a98f53d9581db103a5474e0fbaac8fe07f617f7a964ef0c83e304b3",
+      "text": "zip (3 read)",
+      "text_file": "text/194/194471/75886.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194471/75886"
+    }
+  ],
+  "dockets": [
+    2
+  ],
+  "document_id": 194471,
+  "filed_date": "2023-05-17",
+  "read": "2026-12-11"
+}

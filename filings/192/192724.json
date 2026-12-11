@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74463,
+      "bytes": 317870,
+      "fetched": "2026-12-11T05:43:12+00:00",
+      "name": "GA Quincy Bundles Ltr 0123.pdf",
+      "sha256": "f08552b1a77543cfb11c5332bb18680abaab0be722672f93fa6993b5a902c9d3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192724/74463"
+    },
+    {
+      "attachment_id": 74464,
+      "bytes": 146507,
+      "fetched": "2026-12-11T05:43:14+00:00",
+      "name": "GA Quincy Bundles Tariff 0123.pdf",
+      "sha256": "5a655127710163982c1ee7dd90801249cd4f89d0b5f507b78d1ecc79ff9d7da6",
+      "text": "pdftotext",
+      "text_file": "text/192/192724/74464.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192724/74464"
+    }
+  ],
+  "dockets": [
+    44938
+  ],
+  "document_id": 192724,
+  "filed_date": "2023-01-12",
+  "read": "2026-12-11"
+}

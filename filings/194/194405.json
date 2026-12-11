@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75818,
+      "bytes": 362638,
+      "fetched": "2026-12-11T05:06:54+00:00",
+      "name": "cneg_q1_23_qtrly_as_efiled_public.pdf",
+      "sha256": "712cdbf7ea2b3497b616ea1286a7e3a2904c9ca50348c107291f0df92fdba201",
+      "text": "pdftotext",
+      "text_file": "text/194/194405/75818.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194405/75818"
+    }
+  ],
+  "dockets": [
+    25425
+  ],
+  "document_id": 194405,
+  "filed_date": "2023-05-10",
+  "read": "2026-12-11"
+}

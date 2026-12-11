@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73724,
+      "bytes": 8665175,
+      "fetched": "2026-12-11T05:59:43+00:00",
+      "name": "dkt_2663_operating_report_q3_2022.zip",
+      "sha256": "f72caa40054e3ed0a2c55600780b9baae9521876b45070e44acb25a96af1b372",
+      "text": "zip (30 read; 5 trade-secret-marked files skipped)",
+      "text_file": "text/191/191979/73724.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191979/73724"
+    }
+  ],
+  "dockets": [
+    2663
+  ],
+  "document_id": 191979,
+  "filed_date": "2022-11-03",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86533,
+      "bytes": 4295514,
+      "fetched": "2026-12-11T04:47:50+00:00",
+      "name": "frontier_communications_of_georgia_comcast_cover_letter_and_amend_5.pdf",
+      "sha256": "7900209be05d043db01e245d969fd564193ba689b3059933d1a059e70467a941",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/205/205156/86533.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205156/86533"
+    }
+  ],
+  "dockets": [
+    24049
+  ],
+  "document_id": 205156,
+  "filed_date": "2023-07-18",
+  "read": "2026-12-11"
+}

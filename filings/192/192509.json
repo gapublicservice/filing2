@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74280,
+      "bytes": 554455,
+      "fetched": "2026-12-11T05:48:11+00:00",
+      "name": "tpa_7350_old_valdosta_rd_hahira.pdf",
+      "sha256": "306cd5e3d07963f98d4fd747a669107049654cb4b62636f5400da9ecdc0f5b11",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/192/192509/74280.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192509/74280"
+    }
+  ],
+  "dockets": [
+    44905
+  ],
+  "document_id": 192509,
+  "filed_date": "2022-12-21",
+  "read": "2026-12-11"
+}

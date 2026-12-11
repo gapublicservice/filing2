@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75727,
+      "bytes": 81220,
+      "fetched": "2026-12-11T05:12:36+00:00",
+      "name": "STF-PIA-24.DR-42310 & 42311.docx",
+      "sha256": "26457f679277336645ca3fb7abb411c96e12deda4ef0364271d467f3f6ce97d8",
+      "text": "docx",
+      "text_file": "text/194/194116/75727.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194116/75727"
+    },
+    {
+      "attachment_id": 75728,
+      "bytes": 442261,
+      "fetched": "2026-12-11T05:12:37+00:00",
+      "name": "STF-PIA-24.DR-42310.Hydro-MOA.pdf",
+      "sha256": "4261dc0b67c6c513dd02c6db7410c5dfa1d93227ecc01292109aa07eb500784d",
+      "text": "pdftotext",
+      "text_file": "text/194/194116/75728.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194116/75728"
+    }
+  ],
+  "dockets": [
+    42310
+  ],
+  "document_id": 194116,
+  "filed_date": "2023-04-18",
+  "read": "2026-12-11"
+}

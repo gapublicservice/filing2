@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73840,
+      "bytes": 675651,
+      "fetched": "2026-12-11T05:58:18+00:00",
+      "name": "at_t_ga_and_windstream_norlight_llc-amendment.pdf",
+      "sha256": "08c2ac63a144e79e6f16acfde73b1dc2e514fa351240c345f08b5db15fb94496",
+      "text": "pdftotext",
+      "text_file": "text/192/192055/73840.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192055/73840"
+    }
+  ],
+  "dockets": [
+    43737
+  ],
+  "document_id": 192055,
+  "filed_date": "2022-11-09",
+  "read": "2026-12-11"
+}

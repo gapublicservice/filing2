@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75423,
+      "bytes": 999415,
+      "fetched": "2026-12-11T05:16:52+00:00",
+      "name": "walter_moore_rd_tpa.pdf",
+      "sha256": "def1ca3093cdc2abbb049e29038b7b821fb1693514bfdf846be558769a6439e3",
+      "text": "pdftotext",
+      "text_file": "text/193/193913/75423.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193913/75423"
+    }
+  ],
+  "dockets": [
+    45108
+  ],
+  "document_id": 193913,
+  "filed_date": "2023-04-03",
+  "read": "2026-12-11"
+}

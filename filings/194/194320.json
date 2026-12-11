@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75747,
+      "bytes": 213574,
+      "fetched": "2026-12-11T05:08:59+00:00",
+      "name": "verified_application_of_betsy_sanz_for_pro_hac_vice_admission_03318993xa0b3b.pdf",
+      "sha256": "8db19aaaa6a582811e17ce12c63f38e40a3db021c5eae4513898f814a4939d70",
+      "text": "pdftotext",
+      "text_file": "text/194/194320/75747.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194320/75747"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 194320,
+  "filed_date": "2023-05-02",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86557,
+      "bytes": 460583,
+      "fetched": "2026-12-11T04:46:53+00:00",
+      "name": "allen_r__haywood.pdf",
+      "sha256": "0a3f87e511fdff5e5782dc8cef2e6a0ec289bd4cd4bdadbe8757ff5ede82edfb",
+      "text": "pdftotext",
+      "text_file": "text/205/205197/86557.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205197/86557"
+    },
+    {
+      "attachment_id": 86576,
+      "bytes": 52984,
+      "fetched": "2026-12-11T04:46:55+00:00",
+      "name": "PRE-FILED DIRECT TESTIMONY OF ALLEN HAYWOOD (02604658-6xBE13C).DOCX",
+      "sha256": "7e98bb958f086a22327787b540dde9cd7a88334b9ce32d6995f6b43cb2da76ce",
+      "text": "docx",
+      "text_file": "text/205/205197/86576.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205197/86576"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205197,
+  "filed_date": "2023-07-21",
+  "read": "2026-12-11"
+}

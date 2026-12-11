@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86320,
+      "bytes": 41150,
+      "fetched": "2026-12-11T04:52:48+00:00",
+      "name": "level_3_telecom_filing_ga2023-05.pdf",
+      "sha256": "3723e17842e09fbb23ad5945a7d9f0346960e68017b5828ca1b6cedd356f0d2f",
+      "text": "pdftotext",
+      "text_file": "text/204/204989/86320.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204989/86320"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 204989,
+  "filed_date": "2023-06-30",
+  "read": "2026-12-11"
+}

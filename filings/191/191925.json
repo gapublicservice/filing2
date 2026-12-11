@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73740,
+      "bytes": 631272,
+      "fetched": "2026-12-11T06:01:15+00:00",
+      "name": "DN44683-191925 JJ22-047 Thomaston Housing ViolLt Filed 10-26-2022.pdf",
+      "sha256": "c185ee999c27239c0fed24af589501fb161d2c27d4490f18355b8283b5745b2a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191925/73740"
+    }
+  ],
+  "dockets": [
+    44683
+  ],
+  "document_id": 191925,
+  "filed_date": "2022-10-26",
+  "read": "2026-12-11"
+}

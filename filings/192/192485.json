@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74255,
+      "bytes": 293302,
+      "fetched": "2026-12-11T05:48:48+00:00",
+      "name": "GA Camden Ltr Max and Benchmarks 1222.pdf",
+      "sha256": "5da65714c1186731ee7faa320a7836b35d902917e9f93fa13ff6d4fec8239e25",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192485/74255"
+    },
+    {
+      "attachment_id": 74256,
+      "bytes": 5707657,
+      "fetched": "2026-12-11T05:48:50+00:00",
+      "name": "GA Camden Max and Benchmarks 1222.pdf",
+      "sha256": "f90086b8d05a01d0415102f8acacf6af12075cb239ad49b31f1ad80d465606ec",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192485/74256"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 192485,
+  "filed_date": "2022-12-14",
+  "read": "2026-12-11"
+}

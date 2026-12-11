@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73411,
+      "bytes": 346739,
+      "fetched": "2026-12-11T06:06:53+00:00",
+      "name": "ga_access_high_capacity_tariff_filed_9-29-2022.pdf",
+      "sha256": "ae641dac2e7ef51501226278f23614e662e2701164892bfbd0924ce7649cc1bd",
+      "text": "pdftotext",
+      "text_file": "text/191/191647/73411.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191647/73411"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 191647,
+  "filed_date": "2022-09-29",
+  "read": "2026-12-11"
+}

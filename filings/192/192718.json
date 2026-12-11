@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74451,
+      "bytes": 0,
+      "fetched": "2026-12-11T05:43:30+00:00",
+      "name": "DN 43510 Staff's 11th Set of DRs.docx",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text": "failed: BadZipFile",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192718/74451"
+    },
+    {
+      "attachment_id": 74452,
+      "bytes": 0,
+      "fetched": "2026-12-11T05:43:31+00:00",
+      "name": "DN 43510-Attachment-STF-11-1.xlsx",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text": "failed: BadZipFile",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192718/74452"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 192718,
+  "filed_date": "2023-01-12",
+  "read": "2026-12-11"
+}

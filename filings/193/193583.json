@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75212,
+      "bytes": 353585,
+      "fetched": "2026-12-11T05:23:50+00:00",
+      "name": "conterra_ultra_broadband_-_address_update.pdf",
+      "sha256": "1bf2c29823b7c6809c1fae59b1e9c16f3728910103a3740d161aaa3fb991da55",
+      "text": "pdftotext",
+      "text_file": "text/193/193583/75212.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193583/75212"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 193583,
+  "filed_date": "2023-03-14",
+  "read": "2026-12-11"
+}

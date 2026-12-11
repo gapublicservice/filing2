@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86691,
+      "bytes": 1643692,
+      "fetched": "2026-12-11T04:42:30+00:00",
+      "name": "georiga_public_psc_file_2023.zip",
+      "sha256": "38e58a17e2c711920059e743f42659c7e37048b79f6cd0c7dffe471ead170f4e",
+      "text": "zip (2 read)",
+      "text_file": "text/205/205372/86691.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205372/86691"
+    }
+  ],
+  "dockets": [
+    31536
+  ],
+  "document_id": 205372,
+  "filed_date": "2023-08-09",
+  "read": "2026-12-11"
+}

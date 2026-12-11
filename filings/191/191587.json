@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73265,
+      "bytes": 326950,
+      "fetched": "2026-12-11T06:08:08+00:00",
+      "name": "OPERATOR RESPONSE FORM.pdf",
+      "sha256": "de860ac7fd9a73043faf4b459a69b6cea0d01614b61cb94d039232a47b6f4708",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191587/73265"
+    }
+  ],
+  "dockets": [
+    37035
+  ],
+  "document_id": 191587,
+  "filed_date": "2022-09-20",
+  "read": "2026-12-11"
+}

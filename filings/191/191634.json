@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73395,
+      "bytes": 1288714,
+      "fetched": "2026-12-11T06:07:14+00:00",
+      "name": "ga_amendment.pdf",
+      "sha256": "1ca572e81550ea084b4c38ec5e873e24c8c963446ec6a33469d8a3abdc485bc1",
+      "text": "pdftotext",
+      "text_file": "text/191/191634/73395.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191634/73395"
+    }
+  ],
+  "dockets": [
+    37532
+  ],
+  "document_id": 191634,
+  "filed_date": "2022-09-27",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73753,
+      "bytes": 492012,
+      "fetched": "2026-12-11T06:01:35+00:00",
+      "name": "DN37071-191912 KR22-023 Monticello NoViolLt Filed 10-26-2022.pdf",
+      "sha256": "983314c29787a31691501fe5dbabfa0589900fec220940594846604abe13ebf2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191912/73753"
+    }
+  ],
+  "dockets": [
+    37071
+  ],
+  "document_id": 191912,
+  "filed_date": "2022-10-26",
+  "read": "2026-12-11"
+}

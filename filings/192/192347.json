@@ -1,0 +1,42 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74105,
+      "bytes": 95914,
+      "fetched": "2026-12-11T05:52:06+00:00",
+      "name": "29326_30703_Final_Order Granting Douglas CWSP and Cert Amendments_Dec 2022.docx",
+      "sha256": "f2aa4814bc8bb68dad159eed9d05816de30744ef37d1c075afd2fcff4dc7d22b",
+      "text": "docx",
+      "text_file": "text/192/192347/74105.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192347/74105"
+    },
+    {
+      "attachment_id": 74106,
+      "bytes": 2615619,
+      "fetched": "2026-12-11T05:52:08+00:00",
+      "name": "192347.pdf",
+      "sha256": "366ab4ffc74c1b0dab7e3beec30e90f253b14b9257288773824bd92d1db237b2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192347/74106"
+    },
+    {
+      "attachment_id": 74370,
+      "bytes": 4584003,
+      "fetched": "2026-12-11T05:52:09+00:00",
+      "name": "29326 Exhibit A Douglas CWSP Dec 2022.pdf",
+      "sha256": "988d453747c06d7b8c2d91bab9e80810aff9df3aee42992613e38d0f8d4483c9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192347/74370"
+    }
+  ],
+  "dockets": [
+    29326,
+    30703
+  ],
+  "document_id": 192347,
+  "filed_date": "2022-12-07",
+  "read": "2026-12-11"
+}

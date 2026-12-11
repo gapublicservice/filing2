@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86163,
+      "bytes": 1256708,
+      "fetched": "2026-12-11T04:56:41+00:00",
+      "name": "wilkes_caf-icc_trp_summary_for_usac_2023_docket_36946_public_disclosure.zip",
+      "sha256": "5cda035c836e170724ec15c8c71bd4a548a6f549667720dbae5271dbdee59dfa",
+      "text": "not read yet: zip (2 read; 5 not read: 5 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/204/204838/86163.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204838/86163"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 204838,
+  "filed_date": "2023-06-16",
+  "read": "2026-12-11"
+}

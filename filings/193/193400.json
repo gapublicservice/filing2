@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75016,
+      "bytes": 1586576,
+      "fetched": "2026-12-11T05:29:11+00:00",
+      "name": "Audit of the TRS Fund.pdf",
+      "sha256": "cbcd514c5d256400ee837339c4abb3bc3b9574b4529d82f28fd8f1add3ee7a52",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193400/75016"
+    }
+  ],
+  "dockets": [
+    44669
+  ],
+  "document_id": 193400,
+  "filed_date": "2023-02-22",
+  "read": "2026-12-11"
+}

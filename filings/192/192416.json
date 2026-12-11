@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74187,
+      "bytes": 715389,
+      "fetched": "2026-12-11T05:50:22+00:00",
+      "name": "alma_telephone_company_-_2022_uaf_application.zip",
+      "sha256": "53b4d1166186dcac127e987cc48d0dcadb698f0b9c9e65d2ed57adf0fe2e0aef",
+      "text": "zip (7 read; 1 not read: 1 .xls; 8 trade-secret-marked files skipped)",
+      "text_file": "text/192/192416/74187.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192416/74187"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 192416,
+  "filed_date": "2022-12-15",
+  "read": "2026-12-11"
+}

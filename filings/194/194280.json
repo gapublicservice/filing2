@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75739,
+      "bytes": 590592,
+      "fetched": "2026-12-11T05:09:29+00:00",
+      "name": "DN39190-194280 JB23-001 Waynesboro Observ Issue Filed 5-1-2023.pdf",
+      "sha256": "7f5b63714be451fef9cf7590756742e9171655ebb784cc38d6f4ae0e1e68bbcb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194280/75739"
+    }
+  ],
+  "dockets": [
+    39190
+  ],
+  "document_id": 194280,
+  "filed_date": "2023-05-01",
+  "read": "2026-12-11"
+}

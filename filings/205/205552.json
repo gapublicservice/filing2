@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86868,
+      "bytes": 224746,
+      "fetched": "2026-12-11T04:38:05+00:00",
+      "name": "ork_-_non-party_limited_appearance.pdf",
+      "sha256": "2e0db04b0053be16c23eb249ad601df3cbfc56fa5db11a1a7d23cb35a3ecface",
+      "text": "pdftotext",
+      "text_file": "text/205/205552/86868.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205552/86868"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205552,
+  "filed_date": "2023-08-25",
+  "read": "2026-12-11"
+}

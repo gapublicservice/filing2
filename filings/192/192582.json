@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74361,
+      "bytes": 212417,
+      "fetched": "2026-12-11T05:46:08+00:00",
+      "name": "44151 Maxsip 01-03-2023.docx",
+      "sha256": "65ae99113585c3ac6efc346d949801fb290c7ff92e3a51382b947f8dbcc79222",
+      "text": "docx",
+      "text_file": "text/192/192582/74361.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192582/74361"
+    },
+    {
+      "attachment_id": 74492,
+      "bytes": 683555,
+      "fetched": "2026-12-11T05:46:09+00:00",
+      "name": "192582.pdf",
+      "sha256": "67f4f25f8bbd97a37526fc0f1fed9624fe296ff7e0bbd14ecf505352dbf78829",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192582/74492"
+    }
+  ],
+  "dockets": [
+    44151
+  ],
+  "document_id": 192582,
+  "filed_date": "2023-01-04",
+  "read": "2026-12-11"
+}

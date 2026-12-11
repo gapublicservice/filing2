@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74874,
+      "bytes": 93008,
+      "fetched": "2026-12-11T05:32:13+00:00",
+      "name": "docket_43510_responses_to_11th_staffs_dr_02132023.zip",
+      "sha256": "0a1e0a156166077dfe6332b45d9e3a021836fe0d7f3d611bb20a062139bb9cd5",
+      "text": "zip (3 read)",
+      "text_file": "text/193/193289/74874.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193289/74874"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 193289,
+  "filed_date": "2023-02-13",
+  "read": "2026-12-11"
+}

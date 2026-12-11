@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87116,
+      "bytes": 105348,
+      "fetched": "2026-12-11T04:32:36+00:00",
+      "name": "gmec_dn_45199_-_post-hearing_brief_and_proposed_order.zip",
+      "sha256": "c96fbc88626c3160d313508eec03409a3d50a200d59d401c8862102e64bce020",
+      "text": "zip (3 read)",
+      "text_file": "text/205/205745/87116.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205745/87116"
+    }
+  ],
+  "dockets": [
+    45199
+  ],
+  "document_id": 205745,
+  "filed_date": "2023-09-20",
+  "read": "2026-12-11"
+}

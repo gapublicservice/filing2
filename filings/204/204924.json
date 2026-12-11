@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86261,
+      "bytes": 432835,
+      "fetched": "2026-12-11T04:54:22+00:00",
+      "name": "DN44512-204924 AT23-017 Six Flags ClearViol Filed 6-27-2023.pdf",
+      "sha256": "7e1467e3283448230beaa9da6fd734467a634b8a5523fae230084ce46e5e6e4a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204924/86261"
+    }
+  ],
+  "dockets": [
+    44512
+  ],
+  "document_id": 204924,
+  "filed_date": "2023-06-27",
+  "read": "2026-12-11"
+}

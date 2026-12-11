@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86206,
+      "bytes": 530096,
+      "fetched": "2026-12-11T04:55:40+00:00",
+      "name": "verizon_ga_gema_contacts_july_2023-1.pdf",
+      "sha256": "dfb606f114ece445e2280051672be02b3a1861bcb7420b892dfd6397597df0de",
+      "text": "pdftotext",
+      "text_file": "text/204/204887/86206.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204887/86206"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 204887,
+  "filed_date": "2023-06-22",
+  "read": "2026-12-11"
+}

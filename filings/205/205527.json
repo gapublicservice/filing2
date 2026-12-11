@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86831,
+      "bytes": 508199,
+      "fetched": "2026-12-11T04:38:36+00:00",
+      "name": "dn_42864_banks_county_usf_noc_08232023.zip",
+      "sha256": "4df641397d0114e9d685eaf00d6265efb6d4ff6406f52d227109bd3de6b9ccbf",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/205/205527/86831.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205527/86831"
+    }
+  ],
+  "dockets": [
+    42864
+  ],
+  "document_id": 205527,
+  "filed_date": "2023-08-23",
+  "read": "2026-12-11"
+}

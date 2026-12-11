@@ -1,0 +1,41 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75235,
+      "bytes": 211196,
+      "fetched": "2026-12-11T05:23:14+00:00",
+      "name": "4232 Greater Valdosta United Way Letter Order 03-07-2023.docx",
+      "sha256": "ed9da3c15e3f7cc578e5254828804d21c0adb6f204ff57ce99b807d92d9c6dab",
+      "text": "docx",
+      "text_file": "text/193/193605/75235.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193605/75235"
+    },
+    {
+      "attachment_id": 75236,
+      "bytes": 227124,
+      "fetched": "2026-12-11T05:23:15+00:00",
+      "name": "Greater Valdosta United Way Petition 2-6-23.pdf",
+      "sha256": "91dbf889ead8450bfb06da1db09c34aadaea68ea0e30d3728baa04b1d75d0cc2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193605/75236"
+    },
+    {
+      "attachment_id": 75237,
+      "bytes": 2103519,
+      "fetched": "2026-12-11T05:23:17+00:00",
+      "name": "193605.pdf",
+      "sha256": "fe0b55906bd216351da063e8b2aa4cd2fbb2ad11fee4ec8cba90968f718443d2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193605/75237"
+    }
+  ],
+  "dockets": [
+    4232
+  ],
+  "document_id": 193605,
+  "filed_date": "2023-03-15",
+  "read": "2026-12-11"
+}

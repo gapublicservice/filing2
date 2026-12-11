@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74234,
+      "bytes": 320003,
+      "fetched": "2026-12-11T05:49:13+00:00",
+      "name": "DN 42959 Staff's 16th Set of DRs-2023 GRAM.docx",
+      "sha256": "36e43d0c9376141a8ae8de5f067a2d2025f0787f4865c680245e665b67aabe1c",
+      "text": "docx",
+      "text_file": "text/192/192463/74234.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192463/74234"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 192463,
+  "filed_date": "2022-12-16",
+  "read": "2026-12-11"
+}

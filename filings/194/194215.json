@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75676,
+      "bytes": 227706,
+      "fetched": "2026-12-11T05:10:53+00:00",
+      "name": "gpsc_-_letter_with_final_return.pdf",
+      "sha256": "37e02a3dd0b54ba77319680422874c222f102f8b8c7c90330790f8d46734c110",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194215/75676"
+    }
+  ],
+  "dockets": [
+    4314
+  ],
+  "document_id": 194215,
+  "filed_date": "2023-04-27",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75427,
+      "bytes": 24271,
+      "fetched": "2026-12-11T05:16:46+00:00",
+      "name": "DN 43510 Staff's 12th Set of DRs.docx",
+      "sha256": "cb41f46f5214982bc42f6876698f979072a38f7352599db97737b6eee93d2e9f",
+      "text": "docx",
+      "text_file": "text/193/193917/75427.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193917/75427"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 193917,
+  "filed_date": "2023-04-03",
+  "read": "2026-12-11"
+}

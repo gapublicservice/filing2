@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74714,
+      "bytes": 1718392,
+      "fetched": "2026-12-11T05:36:52+00:00",
+      "name": "pineland_telephone_cooperative_fcc_form_555_2023.zip",
+      "sha256": "069fdc21bb5d4d6c902ca9ddacd94aaf2ca9890e7c8c9ec37bd1e8106ae70a98",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/193/193047/74714.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193047/74714"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 193047,
+  "filed_date": "2023-01-31",
+  "read": "2026-12-11"
+}

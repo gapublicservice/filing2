@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73599,
+      "bytes": 876145,
+      "fetched": "2026-12-11T06:02:15+00:00",
+      "name": "psc_annual_cam_2021_true_natural_gas.zip",
+      "sha256": "b4cff50210697d2a7f266f06ade6f5130559ce4b6d62b2d953a6d6881e227759",
+      "text": "not read yet: zip (1 read; 3 not read: 3 scanned PDF, OCR time used up)",
+      "text_file": "text/191/191876/73599.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191876/73599"
+    }
+  ],
+  "dockets": [
+    15969
+  ],
+  "document_id": 191876,
+  "filed_date": "2022-10-20",
+  "read": "2026-12-11"
+}

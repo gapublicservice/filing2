@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74784,
+      "bytes": 888591,
+      "fetched": "2026-12-11T05:35:42+00:00",
+      "name": "DN37018-193106 KR22-016 Adairsville Viol Rpt Civil Penalty Filed 2-1-2023.pdf",
+      "sha256": "a54aa4cf743ebed3192a0b7ddf721fa024a142c85a18f2d81bc122aac3c1f48b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193106/74784"
+    }
+  ],
+  "dockets": [
+    37018
+  ],
+  "document_id": 193106,
+  "filed_date": "2023-02-01",
+  "read": "2026-12-11"
+}

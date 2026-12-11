@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86616,
+      "bytes": 167819,
+      "fetched": "2026-12-11T04:44:49+00:00",
+      "name": "30_day_voip_submission_ga_jasper.pdf",
+      "sha256": "43e153d713e6ecc519ad640308e2248a9021fd55eff28b13018991222d4f43c7",
+      "text": "pdftotext",
+      "text_file": "text/205/205268/86616.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205268/86616"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 205268,
+  "filed_date": "2023-07-28",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86064,
+      "bytes": 932839,
+      "fetched": "2026-12-11T05:06:17+00:00",
+      "name": "public_version_-_dkt_32235_ga_uaf_staff_data_request_final.pdf",
+      "sha256": "4e3b335e12e0b6983eff755ce9467b5a898e4c110d1b00e522a93466b5b09fc7",
+      "text": "pdftotext",
+      "text_file": "text/194/194434/86064.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194434/86064"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 194434,
+  "filed_date": "2023-05-15",
+  "read": "2026-12-11"
+}

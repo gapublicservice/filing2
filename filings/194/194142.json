@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75647,
+      "bytes": 454271,
+      "fetched": "2026-12-11T05:11:59+00:00",
+      "name": "Comcast Warning Letter.pdf",
+      "sha256": "b2adbdc951375b0681b6e49ee2caf2315a715c035f6448cd89ffcdf75d71961f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194142/75647"
+    }
+  ],
+  "dockets": [
+    45140
+  ],
+  "document_id": 194142,
+  "filed_date": "2023-04-21",
+  "read": "2026-12-11"
+}

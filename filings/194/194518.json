@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75905,
+      "bytes": 209126,
+      "fetched": "2026-12-11T05:04:09+00:00",
+      "name": "4314 The Dodson Group Inc 05-16-23.docx",
+      "sha256": "88f1801c831618c05b2bd852009cff23d986772ff20b5d1814c774e257891d23",
+      "text": "docx",
+      "text_file": "text/194/194518/75905.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194518/75905"
+    },
+    {
+      "attachment_id": 75907,
+      "bytes": 330531,
+      "fetched": "2026-12-11T05:04:11+00:00",
+      "name": "194518.pdf",
+      "sha256": "f9797cc6d81fa10c48903f9292e6b739ed2d2758fd1046e29b4fc5fe0fa2d1e0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194518/75907"
+    }
+  ],
+  "dockets": [
+    4314
+  ],
+  "document_id": 194518,
+  "filed_date": "2023-05-16",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86830,
+      "bytes": 354516,
+      "fetched": "2026-12-11T04:38:38+00:00",
+      "name": "docket_15326_usf_capital_budget_fy2023.zip",
+      "sha256": "a409e4f97b430e9ab74b6a2824c445478b729d799a9b3d88a70b746dc9b08be0",
+      "text": "zip (1 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/205/205526/86830.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205526/86830"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 205526,
+  "filed_date": "2023-08-23",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75200,
+      "bytes": 203065,
+      "fetched": "2026-12-11T05:24:11+00:00",
+      "name": "ga_psc_ccf_annual_report_winback_2023.docx",
+      "sha256": "1288177c28ee9a95fe865a1b585f192e20afbb579e8dd5e7e06717b23a404a3d",
+      "text": "docx",
+      "text_file": "text/193/193569/75200.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193569/75200"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 193569,
+  "filed_date": "2023-03-13",
+  "read": "2026-12-11"
+}

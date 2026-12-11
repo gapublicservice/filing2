@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74425,
+      "bytes": 1925532,
+      "fetched": "2026-12-11T05:44:38+00:00",
+      "name": "psc_form_555_rtc_2022.pdf",
+      "sha256": "589bf266bbe9adc78acbdbbfdfff677abce24ba0c3b4fc0165d4b4eeb2305d1e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192649/74425"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 192649,
+  "filed_date": "2023-01-09",
+  "read": "2026-12-11"
+}

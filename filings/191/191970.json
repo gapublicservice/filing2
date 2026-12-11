@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73715,
+      "bytes": 177547,
+      "fetched": "2026-12-11T06:00:01+00:00",
+      "name": "att_comments_uaf_nopr_-_44703_2022.docx",
+      "sha256": "6fc5e83b7bb5d7530df0eb55301ce86a1e03b0596ba3a8b3f4527180924ab20f",
+      "text": "docx",
+      "text_file": "text/191/191970/73715.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191970/73715"
+    }
+  ],
+  "dockets": [
+    44703
+  ],
+  "document_id": 191970,
+  "filed_date": "2022-11-01",
+  "read": "2026-12-11"
+}

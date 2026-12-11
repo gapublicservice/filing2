@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74264,
+      "bytes": 105757,
+      "fetched": "2026-12-11T05:48:36+00:00",
+      "name": "xyz_notice_of_filing_accountant_report.zip",
+      "sha256": "25750b0dcc7f454ca1c4161efee31cad329b7ce095684c6dc69e5983e30b6f6f",
+      "text": "zip (2 read)",
+      "text_file": "text/192/192492/74264.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192492/74264"
+    }
+  ],
+  "dockets": [
+    44882
+  ],
+  "document_id": 192492,
+  "filed_date": "2022-12-20",
+  "read": "2026-12-11"
+}

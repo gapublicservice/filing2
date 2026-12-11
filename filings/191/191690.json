@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73517,
+      "bytes": 3517391,
+      "fetched": "2026-12-11T06:06:01+00:00",
+      "name": "DN44706-191690 JH22-011 GA Tech NOA Filed 10-4-2022.pdf",
+      "sha256": "c64c0771cf71acb661838147c112fa86522ba3f3492d959342751dbbc0811e2e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191690/73517"
+    }
+  ],
+  "dockets": [
+    44706
+  ],
+  "document_id": 191690,
+  "filed_date": "2022-10-04",
+  "read": "2026-12-11"
+}

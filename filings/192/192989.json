@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74680,
+      "bytes": 157253,
+      "fetched": "2026-12-11T05:37:36+00:00",
+      "name": "ga_psc_regulatory_contacts.pdf",
+      "sha256": "e19f464f63801615d28de9a8e342d41564c89abee9eb675af3e2404f60ad8ae9",
+      "text": "pdftotext",
+      "text_file": "text/192/192989/74680.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192989/74680"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 192989,
+  "filed_date": "2023-01-27",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75901,
+      "bytes": 425610,
+      "fetched": "2026-12-11T05:04:15+00:00",
+      "name": "alma.zip",
+      "sha256": "6f2092b0de60fc9ab152a8d4bc843c70d5128e045491775e8df5b4c356f71c80",
+      "text": "not read yet: zip (2 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/194/194515/75901.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194515/75901"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 194515,
+  "filed_date": "2023-05-18",
+  "read": "2026-12-11"
+}

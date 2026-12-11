@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86153,
+      "bytes": 850185,
+      "fetched": "2026-12-11T04:56:56+00:00",
+      "name": "ellijay_caf-icc_trp_summary_for_usac_2023_docket_36946_public_disclosure.zip",
+      "sha256": "f56c83d418a3c448c307b62dc5db72c17f14b5b838072608c80c4b3cb02764ef",
+      "text": "not read yet: zip (2 read; 5 not read: 5 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/204/204828/86153.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204828/86153"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 204828,
+  "filed_date": "2023-06-16",
+  "read": "2026-12-11"
+}

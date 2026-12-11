@@ -1,0 +1,57 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86813,
+      "bytes": 183003,
+      "fetched": "2026-12-11T04:39:18+00:00",
+      "name": "Attachment A.pdf",
+      "sha256": "8b773667017ebddd1abb6a2522b5d69f7d2fda64634253229bc4c39aa743e75c",
+      "text": "pdftotext",
+      "text_file": "text/205/205501/86813.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205501/86813"
+    },
+    {
+      "attachment_id": 86814,
+      "bytes": 129337,
+      "fetched": "2026-12-11T04:39:20+00:00",
+      "name": "Attachment B.pdf",
+      "sha256": "69bd7b5d1dfaec1580cc65f1abd4f21c458fc1b8659d5f7b56d57412af72a8c5",
+      "text": "pdftotext",
+      "text_file": "text/205/205501/86814.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205501/86814"
+    },
+    {
+      "attachment_id": 86815,
+      "bytes": 211555,
+      "fetched": "2026-12-11T04:39:21+00:00",
+      "name": "28320 34432 38703 41533 43404 Order Extending Memorandum of Understanding until September 2024.docx",
+      "sha256": "4f84d0f0e1d7458ceacce850fc3af2a9f0d9eb244df1b67d982fed8dcb2ad5f7",
+      "text": "docx",
+      "text_file": "text/205/205501/86815.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205501/86815"
+    },
+    {
+      "attachment_id": 86816,
+      "bytes": 1162429,
+      "fetched": "2026-12-11T04:39:23+00:00",
+      "name": "205501.pdf",
+      "sha256": "d57da09b6bde1d0da346b7dfd719a7a7ed094595e7cd9ee8f9166d008f6af23e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205501/86816"
+    }
+  ],
+  "dockets": [
+    28320,
+    34432,
+    38703,
+    41533,
+    43404
+  ],
+  "document_id": 205501,
+  "filed_date": "2023-08-21",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97307,
+      "bytes": 211068,
+      "fetched": "2026-12-11T04:07:12+00:00",
+      "name": "Docket 44669 GCDHH Contract Extension Order.docx",
+      "sha256": "d3e1ec80b38d53efcfb7d92d91bc18a55beb6026cfc0ceaa26994dc80d66a2a8",
+      "text": "docx",
+      "text_file": "text/216/216074/97307.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216074/97307"
+    },
+    {
+      "attachment_id": 97308,
+      "bytes": 27136,
+      "fetched": "2026-12-11T04:07:13+00:00",
+      "name": "GCDHH Renewal Contract 2023.doc",
+      "sha256": "e364567a145087026ae5849a485ab846e5ccb08e882e86f7266eecd842d40b7a",
+      "text": "doc (antiword)",
+      "text_file": "text/216/216074/97308.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216074/97308"
+    },
+    {
+      "attachment_id": 97309,
+      "bytes": 906035,
+      "fetched": "2026-12-11T04:07:20+00:00",
+      "name": "216074.pdf",
+      "sha256": "81b12e41b7a7ccf9cff9af6e3337ede6dd04f9875ba6380aabff7f0d98f9f03e",
+      "text": "ocr (tesseract; 3 pages)",
+      "text_file": "text/216/216074/97309.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216074/97309"
+    }
+  ],
+  "dockets": [
+    44669
+  ],
+  "document_id": 216074,
+  "filed_date": "2023-10-17",
+  "read": "2026-12-11"
+}

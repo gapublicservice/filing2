@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75564,
+      "bytes": 2858293,
+      "fetched": "2026-12-11T05:13:44+00:00",
+      "name": "2023_gpc_fcr_-_sierra_club_sace_direct_testimony.zip",
+      "sha256": "664b10212dd5548da6c77638188576faf637c4fa11fe24388601f00642d43fb9",
+      "text": "zip (5 read)",
+      "text_file": "text/194/194057/75564.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194057/75564"
+    }
+  ],
+  "dockets": [
+    44902
+  ],
+  "document_id": 194057,
+  "filed_date": "2023-04-14",
+  "read": "2026-12-11"
+}

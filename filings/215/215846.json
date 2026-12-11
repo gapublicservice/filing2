@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97190,
+      "bytes": 225119,
+      "fetched": "2026-12-11T04:30:41+00:00",
+      "name": "DN 15296 SQMs NOPR 515-7-8 FINAL.02.docx",
+      "sha256": "f29104d476b7875726727cf4c8963be89f1a3f05245f96da19d0ea9de6b6ba5a",
+      "text": "docx",
+      "text_file": "text/215/215846/97190.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215846/97190"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 215846,
+  "filed_date": "2023-10-04",
+  "read": "2026-12-11"
+}

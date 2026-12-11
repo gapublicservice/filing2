@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74243,
+      "bytes": 1011901,
+      "fetched": "2026-12-11T05:49:01+00:00",
+      "name": "greystone_power_corporation_notice_of_creation_of_broadband_affiliate.pdf",
+      "sha256": "2b1e922d20b6ebd8bdc0689c9e15f55db07862547a1e63dcd648c162b08f3e73",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192472/74243"
+    }
+  ],
+  "dockets": [
+    42744
+  ],
+  "document_id": 192472,
+  "filed_date": "2022-12-16",
+  "read": "2026-12-11"
+}

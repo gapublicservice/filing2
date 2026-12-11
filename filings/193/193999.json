@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75478,
+      "bytes": 1048614,
+      "fetched": "2026-12-11T05:14:57+00:00",
+      "name": "one_ring_networks_ii_inc__ga_transfer_of_control_binder_public_faf_a.pdf",
+      "sha256": "86c0e88810dc7f2d6fba95a051885cc9f51c71579c270ed20b1278bbcfc97b21",
+      "text": "pdftotext",
+      "text_file": "text/193/193999/75478.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193999/75478"
+    }
+  ],
+  "dockets": [
+    38872,
+    43920
+  ],
+  "document_id": 193999,
+  "filed_date": "2023-04-06",
+  "read": "2026-12-11"
+}

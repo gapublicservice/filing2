@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86271,
+      "bytes": 697491,
+      "fetched": "2026-12-11T04:54:04+00:00",
+      "name": "intrado_communications_pro_forma_notice_-_georgia_-_6_28_23 (1).pdf",
+      "sha256": "9f5d53100772292bc4c17b94193d3fd64b81f814e3623feeca6023220e1970dc",
+      "text": "pdftotext",
+      "text_file": "text/204/204936/86271.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204936/86271"
+    }
+  ],
+  "dockets": [
+    14733
+  ],
+  "document_id": 204936,
+  "filed_date": "2023-06-28",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75057,
+      "bytes": 213481,
+      "fetched": "2026-12-11T05:27:53+00:00",
+      "name": "proposed order 32235_021623_revenuethreshold.docx",
+      "sha256": "b6663e4d0eee89ac17ae451fac8031c9c9eba822e69f1af818f16f3af1356609",
+      "text": "docx",
+      "text_file": "text/193/193446/75057.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193446/75057"
+    },
+    {
+      "attachment_id": 75066,
+      "bytes": 699199,
+      "fetched": "2026-12-11T05:27:55+00:00",
+      "name": "193446.pdf",
+      "sha256": "f230f3b3d2b1419994ce3c928c933daa2de4111a3c2c6d43d962c06090f26902",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193446/75066"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 193446,
+  "filed_date": "2023-02-27",
+  "read": "2026-12-11"
+}

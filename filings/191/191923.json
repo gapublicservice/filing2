@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73742,
+      "bytes": 483505,
+      "fetched": "2026-12-11T06:01:18+00:00",
+      "name": "DN37023-191923 KR22-028 Ashburn NoViolLt Filed 10-26-2022.pdf",
+      "sha256": "0a70d7f1100e75e5ceacdcdfc55cb923e51eda0518b9b7aee798b4051d804713",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191923/73742"
+    }
+  ],
+  "dockets": [
+    37023
+  ],
+  "document_id": 191923,
+  "filed_date": "2022-10-26",
+  "read": "2026-12-11"
+}

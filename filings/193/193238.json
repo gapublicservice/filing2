@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74860,
+      "bytes": 330340,
+      "fetched": "2026-12-11T05:33:12+00:00",
+      "name": "public_-_nelson-ball_ground_2022_uaf_docketno_32235-staff_first_set_of_dr.zip",
+      "sha256": "a660f5b944854a011f543a169d863a5fef34237fe363575ba7990eebd1c7194e",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/193/193238/74860.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193238/74860"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 193238,
+  "filed_date": "2023-02-10",
+  "read": "2026-12-11"
+}

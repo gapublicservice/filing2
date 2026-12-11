@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73838,
+      "bytes": 675816,
+      "fetched": "2026-12-11T05:58:21+00:00",
+      "name": "at_t_ga_and_us_lec_of_georgia_llc_dba_paetec_business_services-amendment.pdf",
+      "sha256": "3f99f6e7ed9fc12b809aed3dee66c0d93f217abc884a5b5f98a6aa30f7298840",
+      "text": "pdftotext",
+      "text_file": "text/192/192053/73838.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192053/73838"
+    }
+  ],
+  "dockets": [
+    43734
+  ],
+  "document_id": 192053,
+  "filed_date": "2022-11-09",
+  "read": "2026-12-11"
+}

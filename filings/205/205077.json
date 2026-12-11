@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86468,
+      "bytes": 675874,
+      "fetched": "2026-12-11T04:50:04+00:00",
+      "name": "DN37619-205077 AT23-019 Dalton-Whitfield ClearEnfLt Filed 7-11-2023.pdf",
+      "sha256": "1e3c8db66b79799eade1a4165aad8a21bcb0a8dce31f5fe671657bb62aa5dabb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205077/86468"
+    }
+  ],
+  "dockets": [
+    37619
+  ],
+  "document_id": 205077,
+  "filed_date": "2023-07-11",
+  "read": "2026-12-11"
+}

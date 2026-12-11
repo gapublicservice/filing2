@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97330,
+      "bytes": 229027,
+      "fetched": "2026-12-11T04:04:38+00:00",
+      "name": "55383 Walton Order.docx",
+      "sha256": "4297e0779bdf16b63b06d1e95f0f115b4d47e6f6554ae1a91921b1943adefd25",
+      "text": "docx",
+      "text_file": "text/216/216090/97330.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216090/97330"
+    },
+    {
+      "attachment_id": 97331,
+      "bytes": 793037,
+      "fetched": "2026-12-11T04:04:44+00:00",
+      "name": "216090.pdf",
+      "sha256": "00237bbaece2ebf4a83cece5aa5c1189146714a341f210a919949dbf557a1dda",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "text/216/216090/97331.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216090/97331"
+    }
+  ],
+  "dockets": [
+    55383
+  ],
+  "document_id": 216090,
+  "filed_date": "2023-10-19",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73648,
+      "bytes": 628064,
+      "fetched": "2026-12-11T06:01:54+00:00",
+      "name": "at_t_ga_and_centurylink_communications-amendment.pdf",
+      "sha256": "cf0d08bbdc8aa6c1a79b878539e5276199aeb1ece15c5d0c2cc60c1cd14c03c8",
+      "text": "pdftotext",
+      "text_file": "text/191/191894/73648.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191894/73648"
+    }
+  ],
+  "dockets": [
+    33074
+  ],
+  "document_id": 191894,
+  "filed_date": "2022-10-24",
+  "read": "2026-12-11"
+}

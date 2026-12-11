@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74328,
+      "bytes": 253521,
+      "fetched": "2026-12-11T05:47:09+00:00",
+      "name": "eemc_usda_rus_cover_letter_to_sallie_tanner_jan_2023.pdf",
+      "sha256": "ffc07533be4d97c25d7d8dacb292240abd2d2de8f5be27b8335278876a960fc9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192554/74328"
+    }
+  ],
+  "dockets": [
+    44917
+  ],
+  "document_id": 192554,
+  "filed_date": "2023-01-03",
+  "read": "2026-12-11"
+}

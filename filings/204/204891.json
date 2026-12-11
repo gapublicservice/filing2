@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86212,
+      "bytes": 209088,
+      "fetched": "2026-12-11T04:55:29+00:00",
+      "name": "29849. Cover Ltr. 28VCM.docx",
+      "sha256": "a005da142f489223da3e2b6642bf6ce4030813d2eb654e8225173c71ba266a90",
+      "text": "docx",
+      "text_file": "text/204/204891/86212.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204891/86212"
+    },
+    {
+      "attachment_id": 86213,
+      "bytes": 366340,
+      "fetched": "2026-12-11T04:55:31+00:00",
+      "name": "29849. Hayet-Kollen-Newsome 28VCM.docx",
+      "sha256": "d7473b7495797ccb3260de244c8217210db85046591687db5ea7290150d2f21f",
+      "text": "docx",
+      "text_file": "text/204/204891/86213.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204891/86213"
+    },
+    {
+      "attachment_id": 86214,
+      "bytes": 863609,
+      "fetched": "2026-12-11T04:55:32+00:00",
+      "name": "29849. Hayet-Kollen-Newsome 28VCM.pdf",
+      "sha256": "879b90ae8b5db9dfaa97c8988fbed0827c3501e048885fdf998a0744ae17c57b",
+      "text": "pdftotext",
+      "text_file": "text/204/204891/86214.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204891/86214"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 204891,
+  "filed_date": "2023-06-22",
+  "read": "2026-12-11"
+}

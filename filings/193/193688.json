@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75287,
+      "bytes": 26398,
+      "fetched": "2026-12-11T05:21:39+00:00",
+      "name": "smart_communications_2022_financials.pdf",
+      "sha256": "0d95c009e4b50f3d7ec1bf0a83750f8ba2d5f00167e02781fab9f40ef077e6ec",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193688/75287"
+    }
+  ],
+  "dockets": [
+    42591
+  ],
+  "document_id": 193688,
+  "filed_date": "2023-03-20",
+  "read": "2026-12-11"
+}

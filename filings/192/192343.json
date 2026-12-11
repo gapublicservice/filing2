@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74102,
+      "bytes": 326352,
+      "fetched": "2026-12-11T05:52:17+00:00",
+      "name": "Georgia Public Services Commision Response Letter.pdf",
+      "sha256": "e911f8fd2f5c2f6093f31d09c1111d7d27baea24699bb664645bd00f15b3f1ec",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192343/74102"
+    }
+  ],
+  "dockets": [
+    37930
+  ],
+  "document_id": 192343,
+  "filed_date": "2022-12-07",
+  "read": "2026-12-11"
+}

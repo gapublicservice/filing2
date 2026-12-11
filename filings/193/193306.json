@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74905,
+      "bytes": 1333057,
+      "fetched": "2026-12-11T05:31:27+00:00",
+      "name": "liberty_psng_02_2023_pga_-_public.zip",
+      "sha256": "9c71836b404fe8a871bd030bddbb8569359c609988b7184ea118674f2ce22ed9",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/193/193306/74905.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193306/74905"
+    }
+  ],
+  "dockets": [
+    43811,
+    44392
+  ],
+  "document_id": 193306,
+  "filed_date": "2023-02-14",
+  "read": "2026-12-11"
+}

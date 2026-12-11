@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75117,
+      "bytes": 270197,
+      "fetched": "2026-12-11T05:25:55+00:00",
+      "name": "GA Blue Ridge Bus Bundles Ltr 0323.pdf",
+      "sha256": "ab401c90c1f8d4a08f09651827063e4c3205d5ad5133e78c546e19f6e44cc0e5",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193480/75117"
+    },
+    {
+      "attachment_id": 75118,
+      "bytes": 1724801,
+      "fetched": "2026-12-11T05:25:56+00:00",
+      "name": "GA Blue Ridge Bus Bundles Tariff 0323.pdf",
+      "sha256": "82838d656a159a1f5ff40acc43f91fe931ccde90b489e2caef873c2130a8c6cc",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193480/75118"
+    }
+  ],
+  "dockets": [
+    45029
+  ],
+  "document_id": 193480,
+  "filed_date": "2023-02-28",
+  "read": "2026-12-11"
+}

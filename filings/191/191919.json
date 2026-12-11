@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73746,
+      "bytes": 636880,
+      "fetched": "2026-12-11T06:01:24+00:00",
+      "name": "DN44682-191919 JS22-021 Southwood Apt's ViolLt Filed 10-26-2022.pdf",
+      "sha256": "cb91d7f2a08debf48fa50e5701853351f7b33665a1e11b8cb03bca0779e64fce",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191919/73746"
+    }
+  ],
+  "dockets": [
+    44682
+  ],
+  "document_id": 191919,
+  "filed_date": "2022-10-26",
+  "read": "2026-12-11"
+}

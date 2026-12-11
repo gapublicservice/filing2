@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87064,
+      "bytes": 6298882,
+      "fetched": "2026-12-11T04:34:17+00:00",
+      "name": "tpa_henry_hill_townhomes.pdf",
+      "sha256": "c8d38d40a0c8c964fdce2a35f69eb63588f1943280f2505413e4056bde4e4250",
+      "text": "pdftotext",
+      "text_file": "text/205/205698/87064.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205698/87064"
+    }
+  ],
+  "dockets": [
+    55380
+  ],
+  "document_id": 205698,
+  "filed_date": "2023-09-14",
+  "read": "2026-12-11"
+}

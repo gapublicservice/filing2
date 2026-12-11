@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86774,
+      "bytes": 197445,
+      "fetched": "2026-12-11T04:40:27+00:00",
+      "name": "2023_0816_tri_county_annual_etc_cert.pdf",
+      "sha256": "0ca9067187eea0f93325bf2de06b321aa816ce94d463ae3cd4b6f0026febf72e",
+      "text": "pdftotext",
+      "text_file": "text/205/205466/86774.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205466/86774"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 205466,
+  "filed_date": "2023-08-17",
+  "read": "2026-12-11"
+}

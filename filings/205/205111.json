@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86496,
+      "bytes": 239065,
+      "fetched": "2026-12-11T04:48:41+00:00",
+      "name": "petition_to_modify_its_peaking_service_rate_tariff.zip",
+      "sha256": "037a8dc3f04eaad3a1307102c75f87e353fe6d7e2fb690de5c7746f25cab6012",
+      "text": "zip (7 read)",
+      "text_file": "text/205/205111/86496.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205111/86496"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 205111,
+  "filed_date": "2023-07-14",
+  "read": "2026-12-11"
+}

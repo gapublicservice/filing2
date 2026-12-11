@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75707,
+      "bytes": 4800272,
+      "fetched": "2026-12-11T05:10:04+00:00",
+      "name": "liberty_psng_annual_filing_2022.zip",
+      "sha256": "871efa8e7f21b7f6231a6677ae8f23ed288fb30f07f2797cc5e31b68b102ebc0",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/194/194262/75707.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194262/75707"
+    }
+  ],
+  "dockets": [
+    2
+  ],
+  "document_id": 194262,
+  "filed_date": "2023-04-28",
+  "read": "2026-12-11"
+}

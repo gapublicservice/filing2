@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75630,
+      "bytes": 102979,
+      "fetched": "2026-12-11T05:12:23+00:00",
+      "name": "notice_-_georgia_-_change_of_address.pdf",
+      "sha256": "4329cdd2f449e807c887b2d90a7674370b2881cfa8e005c0e1010f214ffa4c43",
+      "text": "pdftotext",
+      "text_file": "text/194/194126/75630.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194126/75630"
+    }
+  ],
+  "dockets": [
+    35701
+  ],
+  "document_id": 194126,
+  "filed_date": "2023-04-20",
+  "read": "2026-12-11"
+}

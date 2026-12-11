@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74587,
+      "bytes": 2741798,
+      "fetched": "2026-12-11T05:40:37+00:00",
+      "name": "2023_1_23_42135_gngs_notice_of_compliance_-_public_disclosure.zip",
+      "sha256": "30aa2271d3c87fdd9b3607782b6f225282733f3ad56e5c7a6163e4ed6779b65e",
+      "text": "zip (5 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/192/192854/74587.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192854/74587"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 192854,
+  "filed_date": "2023-01-23",
+  "read": "2026-12-11"
+}

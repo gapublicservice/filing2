@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75924,
+      "bytes": 212195,
+      "fetched": "2026-12-11T05:03:41+00:00",
+      "name": "42518 ExteNet Telecom Solutions, Inc 05-16-23.docx",
+      "sha256": "464c7f6522d94d28d7389259aa7859647be6b1cc877ba2024df5576ccf0c90d7",
+      "text": "docx",
+      "text_file": "text/194/194531/75924.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194531/75924"
+    },
+    {
+      "attachment_id": 75926,
+      "bytes": 767718,
+      "fetched": "2026-12-11T05:03:42+00:00",
+      "name": "194531.pdf",
+      "sha256": "ee01d9745cb569939b4e23ac6abc76f9bbbcc96c4673e57cd1f0be71d43976c3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194531/75926"
+    }
+  ],
+  "dockets": [
+    42518
+  ],
+  "document_id": 194531,
+  "filed_date": "2023-05-16",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86101,
+      "bytes": 181499,
+      "fetched": "2026-12-11T04:58:11+00:00",
+      "name": "6-12-23_ga_psc_notice_of_printed_directory_discontinuation.pdf",
+      "sha256": "909d61a47b0d01c41de8683a7b0227d9ea50747e29f2328c3179ad264eeeed3b",
+      "text": "pdftotext",
+      "text_file": "text/204/204757/86101.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204757/86101"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 204757,
+  "filed_date": "2023-06-12",
+  "read": "2026-12-11"
+}

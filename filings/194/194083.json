@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75599,
+      "bytes": 527546,
+      "fetched": "2026-12-11T05:13:13+00:00",
+      "name": "tpa_800_whirlwind_alley_lenox.pdf",
+      "sha256": "7677bec2ebb12ec5bc59b6bdef66343a8a76eb2e205125a4c55b83f1ccf38fca",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/194/194083/75599.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194083/75599"
+    }
+  ],
+  "dockets": [
+    45131
+  ],
+  "document_id": 194083,
+  "filed_date": "2023-04-17",
+  "read": "2026-12-11"
+}

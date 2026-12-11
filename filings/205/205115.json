@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86500,
+      "bytes": 851323,
+      "fetched": "2026-12-11T04:48:35+00:00",
+      "name": "pbr_july_2023_public_disclosure.zip",
+      "sha256": "cc592c1f08fabe28cffe19d09856404e96b76158226ee8075b5f3bbde8319e42",
+      "text": "zip (5 read; 4 trade-secret-marked files skipped)",
+      "text_file": "text/205/205115/86500.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205115/86500"
+    }
+  ],
+  "dockets": [
+    44392,
+    45083
+  ],
+  "document_id": 205115,
+  "filed_date": "2023-07-14",
+  "read": "2026-12-11"
+}

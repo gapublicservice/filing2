@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73264,
+      "bytes": 146399,
+      "fetched": "2026-12-11T06:08:09+00:00",
+      "name": "Operator Response Form - JH22-015 - Royston - Section 114.pdf",
+      "sha256": "3e638c6a2215f7e14dbb5d3314e51f8bd0a94afb43af3d6c8846b500bc078f46",
+      "text": "pdftotext",
+      "text_file": "text/191/191585/73264.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191585/73264"
+    }
+  ],
+  "dockets": [
+    37079
+  ],
+  "document_id": 191585,
+  "filed_date": "2022-09-20",
+  "read": "2026-12-11"
+}

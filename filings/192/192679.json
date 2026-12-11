@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74444,
+      "bytes": 361349,
+      "fetched": "2026-12-11T05:44:09+00:00",
+      "name": "DN44734-192679 JJ22-044 The Woods Savannah Apt Resp Lt Filed 1-11-2023.pdf",
+      "sha256": "aa2bb7d5a8c35dfeb72f8fd86b4fc928e06caf2432d74e9a78cabf455d5c28c1",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192679/74444"
+    }
+  ],
+  "dockets": [
+    44734
+  ],
+  "document_id": 192679,
+  "filed_date": "2023-01-11",
+  "read": "2026-12-11"
+}

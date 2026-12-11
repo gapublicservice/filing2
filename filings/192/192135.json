@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73915,
+      "bytes": 1149157,
+      "fetched": "2026-12-11T05:56:30+00:00",
+      "name": "Cloisters Condos JS22-028 Response - Docket 44686.pdf",
+      "sha256": "5d56a350aaf81b755153f1a4d2901899f96f600a80539954838e7771a5ed5a03",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192135/73915"
+    }
+  ],
+  "dockets": [
+    44686
+  ],
+  "document_id": 192135,
+  "filed_date": "2022-11-16",
+  "read": "2026-12-11"
+}

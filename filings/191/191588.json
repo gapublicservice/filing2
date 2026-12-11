@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73266,
+      "bytes": 130839,
+      "fetched": "2026-12-11T06:08:06+00:00",
+      "name": "Company Contact Filing 2022.pdf",
+      "sha256": "e72c1db0ef93bacf893783626ebe3b70812eb724978c89a34c1b724172ae652e",
+      "text": "pdftotext",
+      "text_file": "text/191/191588/73266.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191588/73266"
+    }
+  ],
+  "dockets": [
+    3,
+    8259
+  ],
+  "document_id": 191588,
+  "filed_date": "2022-09-20",
+  "read": "2026-12-11"
+}

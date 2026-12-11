@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74670,
+      "bytes": 357290,
+      "fetched": "2026-12-11T05:38:59+00:00",
+      "name": "DN37064-192925 JH22-022 Liberty Utlities NoViolLt Filed 1-26-2023.pdf",
+      "sha256": "e2fe2322e3cb9511e36dc8343670c2a9c94a363b3ef3b8e17ac2a766ac85e017",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192925/74670"
+    }
+  ],
+  "dockets": [
+    37064
+  ],
+  "document_id": 192925,
+  "filed_date": "2023-01-26",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86262,
+      "bytes": 564088,
+      "fetched": "2026-12-11T04:54:20+00:00",
+      "name": "DN45195-204925 JB23-011 AGL ViolLt Filed June 27 2023.pdf",
+      "sha256": "b8eb33acce43e33478c7d182ece510eb1645f2e9372da8f1b66b568ff7b749ee",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204925/86262"
+    }
+  ],
+  "dockets": [
+    45195
+  ],
+  "document_id": 204925,
+  "filed_date": "2023-06-27",
+  "read": "2026-12-11"
+}

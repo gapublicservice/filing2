@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74092,
+      "bytes": 710666,
+      "fetched": "2026-12-11T05:53:44+00:00",
+      "name": "DN39190-192275 JS22-020 Waynesboro Housing NOA Filed 12-2-2022.pdf",
+      "sha256": "50f0d0a8d3174bd7548044b33590d00458771ea405dd0a73a041bc78f588f1bd",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192275/74092"
+    }
+  ],
+  "dockets": [
+    39190
+  ],
+  "document_id": 192275,
+  "filed_date": "2022-12-02",
+  "read": "2026-12-11"
+}

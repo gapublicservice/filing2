@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86952,
+      "bytes": 282687,
+      "fetched": "2026-12-11T04:36:46+00:00",
+      "name": "gtba_final_brief_uaf_contribution.pdf",
+      "sha256": "57777a320e377635168d190de6cde7d8d7d2554699d6dfffc562b4707ac369af",
+      "text": "pdftotext",
+      "text_file": "text/205/205605/86952.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205605/86952"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 205605,
+  "filed_date": "2023-09-05",
+  "read": "2026-12-11"
+}

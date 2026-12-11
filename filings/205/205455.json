@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86763,
+      "bytes": 168746,
+      "fetched": "2026-12-11T04:40:42+00:00",
+      "name": "dn9574_-_southstars_2nd_quarterly_slamming_rpt_for_2023_pdd.zip",
+      "sha256": "4850e1330992d84613ef2df1ea6797c28dbba622537099cbdedd93ff0216174b",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/205/205455/86763.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205455/86763"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 205455,
+  "filed_date": "2023-08-15",
+  "read": "2026-12-11"
+}

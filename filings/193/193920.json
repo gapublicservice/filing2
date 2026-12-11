@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75430,
+      "bytes": 2106018,
+      "fetched": "2026-12-11T05:16:42+00:00",
+      "name": "ga_lingo_bullseye_joint_application_as_filed.pdf",
+      "sha256": "1e9f4c5bf51df6f470750eade6698e51b05e628b92d2939ca8788bde58fb68d3",
+      "text": "pdftotext",
+      "text_file": "text/193/193920/75430.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193920/75430"
+    }
+  ],
+  "dockets": [
+    15693,
+    33697
+  ],
+  "document_id": 193920,
+  "filed_date": "2023-04-03",
+  "read": "2026-12-11"
+}

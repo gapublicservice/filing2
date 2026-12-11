@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75268,
+      "bytes": 27636,
+      "fetched": "2026-12-11T05:22:07+00:00",
+      "name": "affinity_network_2022_financials.pdf",
+      "sha256": "14dbecbf3a3fbfac7bc484bc24181aa04bdc8643bce2c3463b9b9137c6a9db97",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193669/75268"
+    }
+  ],
+  "dockets": [
+    11491,
+    24142
+  ],
+  "document_id": 193669,
+  "filed_date": "2023-03-20",
+  "read": "2026-12-11"
+}

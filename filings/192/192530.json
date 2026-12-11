@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74301,
+      "bytes": 307831,
+      "fetched": "2026-12-11T05:47:41+00:00",
+      "name": "signed-greystone_psc_cover_letter_december_2022.pdf",
+      "sha256": "11e40ff898c3e1ba92ab37b10541823f4013a84bc3e5e22809e0166467837af2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192530/74301"
+    }
+  ],
+  "dockets": [
+    44907
+  ],
+  "document_id": 192530,
+  "filed_date": "2022-12-28",
+  "read": "2026-12-11"
+}

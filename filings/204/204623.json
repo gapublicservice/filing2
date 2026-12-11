@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 85996,
+      "bytes": 265210,
+      "fetched": "2026-12-11T05:01:27+00:00",
+      "name": "GA NBG 8YY Ltr 0623.pdf",
+      "sha256": "a51abc9ea2e6bffb1b6d3b7054c9779bec98015030f762873b82b19dd9fb2b4e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204623/85996"
+    },
+    {
+      "attachment_id": 85997,
+      "bytes": 76754,
+      "fetched": "2026-12-11T05:01:29+00:00",
+      "name": "GA NBG 8YY Tariff 0623.pdf",
+      "sha256": "7db575ade687a7348718fdfd2a55abb57e4d99e68d7811e2c4e3773a35dc0e1c",
+      "text": "pdftotext",
+      "text_file": "text/204/204623/85997.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204623/85997"
+    }
+  ],
+  "dockets": [
+    55212
+  ],
+  "document_id": 204623,
+  "filed_date": "2023-05-31",
+  "read": "2026-12-11"
+}

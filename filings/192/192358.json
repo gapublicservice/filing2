@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74120,
+      "bytes": 1517020,
+      "fetched": "2026-12-11T05:51:57+00:00",
+      "name": "dkt_44847_clean_and_renewable_energy_subscription_program.zip",
+      "sha256": "b2bac19012177de77dcf17fa1fd0139afaa6e5b4636fcc7f6a36af2944381ea0",
+      "text": "zip (9 read)",
+      "text_file": "text/192/192358/74120.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192358/74120"
+    }
+  ],
+  "dockets": [
+    44847
+  ],
+  "document_id": 192358,
+  "filed_date": "2022-12-08",
+  "read": "2026-12-11"
+}

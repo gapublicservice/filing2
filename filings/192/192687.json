@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74447,
+      "bytes": 2192938,
+      "fetched": "2026-12-11T05:44:07+00:00",
+      "name": "Docket No. 32235 - Staff's First Set of Data Request.pdf",
+      "sha256": "4bc92a9b8eaaf22716ebd499efaf5846cd8ba9fe87b3962c20ca07e8260b226a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192687/74447"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 192687,
+  "filed_date": "2023-01-11",
+  "read": "2026-12-11"
+}

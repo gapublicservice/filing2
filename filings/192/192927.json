@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74665,
+      "bytes": 512179,
+      "fetched": "2026-12-11T05:38:56+00:00",
+      "name": "DN37022-192927 JH22-041 Andersonville ViolRpt Civil Penalty Filed 1-26-2023.pdf",
+      "sha256": "c1a0d96682c13601c5626cd24afe2c8279bbe2f08c3eef381e5402417ab5b722",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192927/74665"
+    }
+  ],
+  "dockets": [
+    37022
+  ],
+  "document_id": 192927,
+  "filed_date": "2023-01-26",
+  "read": "2026-12-11"
+}

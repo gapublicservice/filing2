@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75285,
+      "bytes": 22998,
+      "fetched": "2026-12-11T05:21:42+00:00",
+      "name": "nosva_limited_partnership_2022_financials.pdf",
+      "sha256": "7149a8209fcb32db7a7a3c111e7bb9bef3bc4dd04e65d426c3f0e7159839ea9a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193686/75285"
+    }
+  ],
+  "dockets": [
+    4864
+  ],
+  "document_id": 193686,
+  "filed_date": "2023-03-20",
+  "read": "2026-12-11"
+}

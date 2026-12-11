@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75455,
+      "bytes": 485871,
+      "fetched": "2026-12-11T05:16:04+00:00",
+      "name": "apr_2023_psc_documents.zip",
+      "sha256": "d2ca7052e4d28f033ffff003094c01c0026dbd7a7aa80ac4bd5471861d16d006",
+      "text": "zip (3 read)",
+      "text_file": "text/193/193957/75455.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193957/75455"
+    }
+  ],
+  "dockets": [
+    9574
+  ],
+  "document_id": 193957,
+  "filed_date": "2023-04-05",
+  "read": "2026-12-11"
+}

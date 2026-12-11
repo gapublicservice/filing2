@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97181,
+      "bytes": 206012,
+      "fetched": "2026-12-11T04:30:53+00:00",
+      "name": "45045 Order Amending PSO for Hearing date extension.docx",
+      "sha256": "8e7cf361831d31c4e225d189156436e3151386244a4537b7187b73471525a174",
+      "text": "docx",
+      "text_file": "text/215/215838/97181.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215838/97181"
+    },
+    {
+      "attachment_id": 97184,
+      "bytes": 408952,
+      "fetched": "2026-12-11T04:30:55+00:00",
+      "name": "45045 Amended PSO.pdf",
+      "sha256": "5bd1e99dd35d402fdc493a18d95f5dac0514d0e198203ef00d0b611b6d96c5ae",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215838/97184"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 215838,
+  "filed_date": "2023-10-03",
+  "read": "2026-12-11"
+}

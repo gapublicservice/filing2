@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74811,
+      "bytes": 227992,
+      "fetched": "2026-12-11T05:34:24+00:00",
+      "name": "tracfone_ga_2022-dec_semi-annual_customer_report_-_redacted.pdf",
+      "sha256": "11bd4c9ec778430159872bf709c0381ae5ad68381e991b8f79f6ab3f2b79bccc",
+      "text": "pdftotext",
+      "text_file": "text/193/193187/74811.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193187/74811"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 193187,
+  "filed_date": "2023-02-09",
+  "read": "2026-12-11"
+}

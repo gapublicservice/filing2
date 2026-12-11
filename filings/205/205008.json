@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86348,
+      "bytes": 37888,
+      "fetched": "2026-12-11T04:51:47+00:00",
+      "name": "SCANA - DN 43404 - P 18.1(3) - 23rd Request for Disbursement.doc",
+      "sha256": "a40f2dd2d17c90ee4ec63cb5989239072ae311eb89559a77f5fc502281ab8676",
+      "text": "doc (antiword)",
+      "text_file": "text/205/205008/86348.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205008/86348"
+    }
+  ],
+  "dockets": [
+    43404
+  ],
+  "document_id": 205008,
+  "filed_date": "2023-07-06",
+  "read": "2026-12-11"
+}

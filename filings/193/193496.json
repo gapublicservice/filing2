@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75138,
+      "bytes": 55663,
+      "fetched": "2026-12-11T05:25:24+00:00",
+      "name": "xoom_energy_georgia_llc_monthly_pricing_report_submission_-_march_2023.zip",
+      "sha256": "5f8b5cb0f209eaf39f0e18b56f08eb3e78bf2f81ea8733df2ab9eb5d2795f111",
+      "text": "zip (2 read)",
+      "text_file": "text/193/193496/75138.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193496/75138"
+    }
+  ],
+  "dockets": [
+    40797
+  ],
+  "document_id": 193496,
+  "filed_date": "2023-02-22",
+  "read": "2026-12-11"
+}

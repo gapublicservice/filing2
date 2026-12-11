@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74681,
+      "bytes": 531732,
+      "fetched": "2026-12-11T05:37:34+00:00",
+      "name": "cover_letter_and_form_555_ga_psc_-_tri_county_service_center_inc.pdf",
+      "sha256": "9fec5355b26aab153ebaf600a6f3e5e309e03b05ea3458e5cbb319528bd1ea45",
+      "text": "pdftotext",
+      "text_file": "text/192/192992/74681.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192992/74681"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 192992,
+  "filed_date": "2023-01-27",
+  "read": "2026-12-11"
+}

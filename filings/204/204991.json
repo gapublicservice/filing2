@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86322,
+      "bytes": 394442,
+      "fetched": "2026-12-11T04:52:45+00:00",
+      "name": "dn_42959_-_liberty_2023_gram_rtu_ltr_re_extension_of_time_to_file_notice.zip",
+      "sha256": "697dfd4f1b75a1c8f579d5285652cdae24934c305a516a9d371a25eb8b20c79e",
+      "text": "zip (2 read)",
+      "text_file": "text/204/204991/86322.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204991/86322"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 204991,
+  "filed_date": "2023-06-30",
+  "read": "2026-12-11"
+}

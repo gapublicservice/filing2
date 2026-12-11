@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73557,
+      "bytes": 1718158,
+      "fetched": "2026-12-11T06:03:30+00:00",
+      "name": "DN37036-191804 DL22-029 Cochran NoViol Filed 10-17-2022.pdf",
+      "sha256": "117f5d36e44f2259e0c7b749b6ad1f08fae6f5bbbbd2d7069d792dde1d8167f6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191804/73557"
+    }
+  ],
+  "dockets": [
+    37036
+  ],
+  "document_id": 191804,
+  "filed_date": "2022-10-17",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75056,
+      "bytes": 213718,
+      "fetched": "2026-12-11T05:27:56+00:00",
+      "name": "proposed order 32235_021623_factoradjustment.docx",
+      "sha256": "0e465b72292c2e40367c6241b94db5addac8c0b0b0de7480cae5b9621966102a",
+      "text": "docx",
+      "text_file": "text/193/193445/75056.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193445/75056"
+    },
+    {
+      "attachment_id": 75065,
+      "bytes": 712898,
+      "fetched": "2026-12-11T05:27:58+00:00",
+      "name": "193445.pdf",
+      "sha256": "6669206276fecfd748590e076dbbc56ee5f5f553568b85eae742eee706ae6448",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193445/75065"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 193445,
+  "filed_date": "2023-02-27",
+  "read": "2026-12-11"
+}

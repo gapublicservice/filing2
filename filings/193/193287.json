@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74872,
+      "bytes": 118480,
+      "fetched": "2026-12-11T05:32:16+00:00",
+      "name": "docket_41559_responses_to_staffs_12th_set_of_drs_02132023.zip",
+      "sha256": "6064197dee31abef21179d28c74ef2421a406fa4582cf169161d28da3d217754",
+      "text": "zip (3 read)",
+      "text_file": "text/193/193287/74872.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193287/74872"
+    }
+  ],
+  "dockets": [
+    41559
+  ],
+  "document_id": 193287,
+  "filed_date": "2023-02-13",
+  "read": "2026-12-11"
+}

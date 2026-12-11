@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97272,
+      "bytes": 2152440,
+      "fetched": "2026-12-11T04:24:04+00:00",
+      "name": "intent_to_extend_facilities_in_hall_county.zip",
+      "sha256": "1cb553e848e074f5e843d880c91fad73b766ec04ff4fa6f7ec9e0ca4e68bf517",
+      "text": "zip (4 read)",
+      "text_file": "text/216/216015/97272.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216015/97272"
+    }
+  ],
+  "dockets": [
+    29331,
+    30707
+  ],
+  "document_id": 216015,
+  "filed_date": "2023-10-13",
+  "read": "2026-12-11"
+}

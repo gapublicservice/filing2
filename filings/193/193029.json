@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74705,
+      "bytes": 748354,
+      "fetched": "2026-12-11T05:37:03+00:00",
+      "name": "ga_air_555_2022_e-filing_1_30_23.pdf",
+      "sha256": "95858709a9ba1fb2827fb30d12d29fda8a22f1499fbfb65f9ad1bcce3fedf438",
+      "text": "pdftotext",
+      "text_file": "text/193/193029/74705.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193029/74705"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 193029,
+  "filed_date": "2023-01-30",
+  "read": "2026-12-11"
+}

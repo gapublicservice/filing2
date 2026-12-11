@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75172,
+      "bytes": 2448262,
+      "fetched": "2026-12-11T05:24:41+00:00",
+      "name": "northwoods_iii_tpa_at_mirror_lake.pdf",
+      "sha256": "968aa2c69c25279897667bd4aff5cddc92cd9b2b96f391b0f5aef7464f21bd19",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193540/75172"
+    }
+  ],
+  "dockets": [
+    44978
+  ],
+  "document_id": 193540,
+  "filed_date": "2023-03-09",
+  "read": "2026-12-11"
+}

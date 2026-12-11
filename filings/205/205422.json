@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86725,
+      "bytes": 719585,
+      "fetched": "2026-12-11T04:41:37+00:00",
+      "name": "etc_certification_2024.pdf",
+      "sha256": "31751c6de567bfe19a7bb5abea66cb09d0674dc87acc6b6494cf18519223f2bf",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205422/86725"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 205422,
+  "filed_date": "2023-08-14",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74763,
+      "bytes": 0,
+      "fetched": "2026-12-11T05:35:10+00:00",
+      "name": "GA February 05 2023 Price Filing STREAM.doc",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text": "doc (catdoc)",
+      "text_file": "text/193/193142/74763.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193142/74763"
+    }
+  ],
+  "dockets": [
+    24849
+  ],
+  "document_id": 193142,
+  "filed_date": "2023-01-27",
+  "read": "2026-12-11"
+}

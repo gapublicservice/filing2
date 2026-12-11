@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75019,
+      "bytes": 33465,
+      "fetched": "2026-12-11T05:29:03+00:00",
+      "name": "fcr-26_legal_notice_of_first_publication.docx",
+      "sha256": "3b32d0420a3d2c2b17200bb5054b3634007e948d274fa3e1f6d73084cd6ffaaf",
+      "text": "docx",
+      "text_file": "text/193/193404/75019.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193404/75019"
+    }
+  ],
+  "dockets": [
+    44902
+  ],
+  "document_id": 193404,
+  "filed_date": "2023-02-23",
+  "read": "2026-12-11"
+}

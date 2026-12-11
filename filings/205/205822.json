@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87163,
+      "bytes": 169437,
+      "fetched": "2026-12-11T04:31:32+00:00",
+      "name": "pre-filed_rebuttal_testimony_of_arnie_pittman.zip",
+      "sha256": "bbaca2a6108d00136c0334c5a2fc80992e8e11e9f4a3553dee915ec50739a96d",
+      "text": "zip (2 read)",
+      "text_file": "text/205/205822/87163.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205822/87163"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205822,
+  "filed_date": "2023-09-28",
+  "read": "2026-12-11"
+}

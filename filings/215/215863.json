@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97206,
+      "bytes": 2661537,
+      "fetched": "2026-12-11T04:30:25+00:00",
+      "name": "tpa_mulberry_street_subdivision_flowery_branch.pdf",
+      "sha256": "054d1f507933c27047f650b3a407b6f9b16f33fef8cd9a26066b603f429272c4",
+      "text": "pdftotext",
+      "text_file": "text/215/215863/97206.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215863/97206"
+    }
+  ],
+  "dockets": [
+    55401
+  ],
+  "document_id": 215863,
+  "filed_date": "2023-10-06",
+  "read": "2026-12-11"
+}

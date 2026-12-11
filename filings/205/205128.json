@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86513,
+      "bytes": 1951101,
+      "fetched": "2026-12-11T04:48:16+00:00",
+      "name": "ga_sage_481_2023_e-filing_7_14_23.pdf",
+      "sha256": "c27cc39f0f865009cf18d7ab95ee1e7ac33383a39c74cf935adffae8d9aaf60c",
+      "text": "pdftotext",
+      "text_file": "text/205/205128/86513.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205128/86513"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 205128,
+  "filed_date": "2023-07-14",
+  "read": "2026-12-11"
+}

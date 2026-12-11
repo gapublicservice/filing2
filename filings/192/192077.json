@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73920,
+      "bytes": 1067878,
+      "fetched": "2026-12-11T05:57:45+00:00",
+      "name": "DN37093-192077 JB22-001 Tri-Cty ViolLt NOA LOC OI Filed 11-10-2022.pdf",
+      "sha256": "4d672ae7f745bd29327815af71434e9616a4c1780442ca662e6d42fb2b9af9a3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192077/73920"
+    }
+  ],
+  "dockets": [
+    37093
+  ],
+  "document_id": 192077,
+  "filed_date": "2022-11-10",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75958,
+      "bytes": 5478707,
+      "fetched": "2026-12-11T05:02:47+00:00",
+      "name": "jackson_county_cwsp.zip",
+      "sha256": "b09dc1504eb5a7f7cc8cf12414925212d233ef36b4e471b5e04246c5ac6551df",
+      "text": "zip (5 read)",
+      "text_file": "text/194/194576/75958.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194576/75958"
+    }
+  ],
+  "dockets": [
+    29334,
+    30709
+  ],
+  "document_id": 194576,
+  "filed_date": "2023-05-23",
+  "read": "2026-12-11"
+}

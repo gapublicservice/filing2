@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73974,
+      "bytes": 212692,
+      "fetched": "2026-12-11T05:55:32+00:00",
+      "name": "43107 - REDI CS II DG PPA - Group 5 Order.docx",
+      "sha256": "1e5094d1e8358fcc5cd5d8c608d1cc88cbb934b7209c1f528322bdcac874a7ad",
+      "text": "docx",
+      "text_file": "text/192/192187/73974.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192187/73974"
+    },
+    {
+      "attachment_id": 73975,
+      "bytes": 847467,
+      "fetched": "2026-12-11T05:55:34+00:00",
+      "name": "192187.pdf",
+      "sha256": "3f1636a1e3a6b12e8158058108df02dc3baec4176120263ce2ea005279ef47f8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192187/73975"
+    }
+  ],
+  "dockets": [
+    43107
+  ],
+  "document_id": 192187,
+  "filed_date": "2022-11-22",
+  "read": "2026-12-11"
+}

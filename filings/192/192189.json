@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73978,
+      "bytes": 213802,
+      "fetched": "2026-12-11T05:55:26+00:00",
+      "name": "42315 ADM Order.docx",
+      "sha256": "278e153166a64c06673545805d78813a78c160ade791ee5519595f4f56ad5265",
+      "text": "docx",
+      "text_file": "text/192/192189/73978.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192189/73978"
+    },
+    {
+      "attachment_id": 73979,
+      "bytes": 1205266,
+      "fetched": "2026-12-11T05:55:28+00:00",
+      "name": "192189.pdf",
+      "sha256": "89f9130367df7a9fb722c3933d0c2b7ccad4bbc980c85e014506ff8336a663f6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192189/73979"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 192189,
+  "filed_date": "2022-11-22",
+  "read": "2026-12-11"
+}

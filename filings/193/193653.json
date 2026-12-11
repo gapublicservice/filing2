@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75255,
+      "bytes": 699782,
+      "fetched": "2026-12-11T05:22:21+00:00",
+      "name": "uniti_ga_application.pdf",
+      "sha256": "16d289229f52d5fa4d3bb525d9c17a4f2876842ddd442d9fcd8f5bfbc261048c",
+      "text": "pdftotext",
+      "text_file": "text/193/193653/75255.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193653/75255"
+    }
+  ],
+  "dockets": [
+    45075
+  ],
+  "document_id": 193653,
+  "filed_date": "2023-03-17",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75628,
+      "bytes": 1007065,
+      "fetched": "2026-12-11T05:12:27+00:00",
+      "name": "pineland-vzw_amendment_final_to_file_4_19_2023.pdf",
+      "sha256": "dd6143e14543e2c18a18c90c1c460d17e11b6d1dfceec3067473d11bec06e1f9",
+      "text": "pdftotext",
+      "text_file": "text/194/194124/75628.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194124/75628"
+    }
+  ],
+  "dockets": [
+    20113
+  ],
+  "document_id": 194124,
+  "filed_date": "2023-04-19",
+  "read": "2026-12-11"
+}

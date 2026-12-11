@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86167,
+      "bytes": 207427,
+      "fetched": "2026-12-11T04:57:03+00:00",
+      "name": "transmittal_no__23-01_fcc_compliance_step_3.pdf",
+      "sha256": "494cecc715ba51cc7c9c68991b965e4b02446217c6c92ed49cc0480163c5f19c",
+      "text": "pdftotext",
+      "text_file": "text/204/204823/86167.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204823/86167"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 204823,
+  "filed_date": "2023-06-16",
+  "read": "2026-12-11"
+}

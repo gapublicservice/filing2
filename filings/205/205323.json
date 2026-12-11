@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86646,
+      "bytes": 83968,
+      "fetched": "2026-12-11T04:43:37+00:00",
+      "name": "crg_brief_vcm_28.doc",
+      "sha256": "e4a0d61057e7bf64b32d0f8375c9e3f53e93fddd8796099a9f4aeb0094abdf4c",
+      "text": "doc (antiword)",
+      "text_file": "text/205/205323/86646.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205323/86646"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 205323,
+  "filed_date": "2023-08-02",
+  "read": "2026-12-11"
+}

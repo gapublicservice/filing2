@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75267,
+      "bytes": 25670,
+      "fetched": "2026-12-11T05:22:09+00:00",
+      "name": "accessline_communications_2022_financials.pdf",
+      "sha256": "41f86a522c9104021979c9bb7a531ffd1284a87f5c7c90e985110350e55af46e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193668/75267"
+    }
+  ],
+  "dockets": [
+    19855
+  ],
+  "document_id": 193668,
+  "filed_date": "2023-03-20",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86270,
+      "bytes": 750334,
+      "fetched": "2026-12-11T04:54:05+00:00",
+      "name": "2023_june_ga_state_481_etc_filing.pdf",
+      "sha256": "7a520ae5e1fd3ee9ac9c3484a7dc8199a16509e60dfee1f75422a08d105f344a",
+      "text": "pdftotext",
+      "text_file": "text/204/204935/86270.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204935/86270"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 204935,
+  "filed_date": "2023-06-28",
+  "read": "2026-12-11"
+}

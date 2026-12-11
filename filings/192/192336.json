@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74089,
+      "bytes": 217242,
+      "fetched": "2026-12-11T05:52:23+00:00",
+      "name": "DN22528 Order Approving Consent Request 2022 12 06.docx",
+      "sha256": "de68b0be47862218959e2b854925e8f8ae5f75c17442aeb3310bdbd1f57aee81",
+      "text": "docx",
+      "text_file": "text/192/192336/74089.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192336/74089"
+    }
+  ],
+  "dockets": [
+    22528
+  ],
+  "document_id": 192336,
+  "filed_date": "2022-12-06",
+  "read": "2026-12-11"
+}

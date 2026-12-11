@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75043,
+      "bytes": 475013,
+      "fetched": "2026-12-11T05:28:34+00:00",
+      "name": "DN44671-193425 JB22-012 Univ of GA RespLt Filed 2-24-2023.pdf",
+      "sha256": "c1da78789ed0078c57f73724c77aae26f462c1dde3f22accb83239b1e1a9cbe0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193425/75043"
+    }
+  ],
+  "dockets": [
+    44671
+  ],
+  "document_id": 193425,
+  "filed_date": "2023-02-24",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86492,
+      "bytes": 111466,
+      "fetched": "2026-12-11T04:49:30+00:00",
+      "name": "pineland_telephone_cooperative_lifeline_semi-annual_subscribers_report_6-30-2023.zip",
+      "sha256": "00c72ffd5af89cbadffc0ba04ead24f1f3d2aff39843f3e51d04c013554d05bc",
+      "text": "zip (2 read)",
+      "text_file": "text/205/205107/86492.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205107/86492"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 205107,
+  "filed_date": "2023-07-14",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86558,
+      "bytes": 369312,
+      "fetched": "2026-12-11T04:46:50+00:00",
+      "name": "arnie_pittman.pdf",
+      "sha256": "868e00e1607c06be623570934b9ce707da695d629ead4722c29f9be28dc44580",
+      "text": "pdftotext",
+      "text_file": "text/205/205198/86558.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205198/86558"
+    },
+    {
+      "attachment_id": 86575,
+      "bytes": 47946,
+      "fetched": "2026-12-11T04:46:52+00:00",
+      "name": "PRE-FILED DIRECT TESTIMONY OF ARNIE PITTMAN (02606600-5xBE13C).DOCX",
+      "sha256": "ac0549deb5972a819c97c82f004a871f8d2f715b7353cbc00377550cbd5cdaf2",
+      "text": "docx",
+      "text_file": "text/205/205198/86575.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205198/86575"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205198,
+  "filed_date": "2023-07-21",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74259,
+      "bytes": 279573,
+      "fetched": "2026-12-11T05:48:42+00:00",
+      "name": "GA Quincy Max and Benchmarks 1222.pdf",
+      "sha256": "632b6c54848544196b4c0c2c209285cc052054805c23bcf9f614b61a1d68a8d3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192487/74259"
+    },
+    {
+      "attachment_id": 74260,
+      "bytes": 235038,
+      "fetched": "2026-12-11T05:48:43+00:00",
+      "name": "GA Quincy Ltr Max and Benchmarks 1222.pdf",
+      "sha256": "1317975dce4d90e6cce49f09439372f28c6591326c4049eac89962e2195ba28e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192487/74260"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 192487,
+  "filed_date": "2022-12-14",
+  "read": "2026-12-11"
+}

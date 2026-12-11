@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73747,
+      "bytes": 519064,
+      "fetched": "2026-12-11T06:01:26+00:00",
+      "name": "DN44681-191918 DJ22-043 LaFayette Housing NoViolLt Filed 10-26-2022.pdf",
+      "sha256": "b81daa5e502cb0a5adc307c7722b525fbb97cc9f41816cf6f9b52ed3be8b4f47",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191918/73747"
+    }
+  ],
+  "dockets": [
+    44681
+  ],
+  "document_id": 191918,
+  "filed_date": "2022-10-26",
+  "read": "2026-12-11"
+}

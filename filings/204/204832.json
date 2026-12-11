@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86157,
+      "bytes": 677898,
+      "fetched": "2026-12-11T04:56:50+00:00",
+      "name": "pembroke_2023_caf_icc_data_collection_usac_data_report_docket_36946_public_disclosure.zip",
+      "sha256": "2941af9f0a1d40fbce7e93ac3f5dc3a372254feebd432ab09fc6fd8761fd0f9a",
+      "text": "not read yet: zip (6 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/204/204832/86157.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204832/86157"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 204832,
+  "filed_date": "2023-06-16",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73744,
+      "bytes": 643467,
+      "fetched": "2026-12-11T06:01:21+00:00",
+      "name": "DN44685-191921 JJ22-043 Townhomes at Sandy Spgs ViolLt Filed 10-26-2022.pdf",
+      "sha256": "e4c9637f00c8fb2f785fe2487a79805c310934dcddc26b288eccb02408853323",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191921/73744"
+    }
+  ],
+  "dockets": [
+    44685
+  ],
+  "document_id": 191921,
+  "filed_date": "2022-10-26",
+  "read": "2026-12-11"
+}

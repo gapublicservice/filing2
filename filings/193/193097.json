@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74792,
+      "bytes": 495123,
+      "fetched": "2026-12-11T05:35:56+00:00",
+      "name": "DN37101-193097 RS22-027 Winder NoViol Filed 2-1-2023.pdf",
+      "sha256": "3d27479484a1b7cb5bf9fcc8a088f14b149f9b08d2d866c32322b0aa60eddefb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193097/74792"
+    }
+  ],
+  "dockets": [
+    37101
+  ],
+  "document_id": 193097,
+  "filed_date": "2023-02-01",
+  "read": "2026-12-11"
+}

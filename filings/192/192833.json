@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74576,
+      "bytes": 307533,
+      "fetched": "2026-12-11T05:40:59+00:00",
+      "name": "d_chastain_addition_kevin_curtin_docket_42744.pdf",
+      "sha256": "4fe52a0bb41d2ff745317b1d0ab4e02d710994ff321a107d4b91b616228e297d",
+      "text": "pdftotext",
+      "text_file": "text/192/192833/74576.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192833/74576"
+    }
+  ],
+  "dockets": [
+    42744
+  ],
+  "document_id": 192833,
+  "filed_date": "2023-01-20",
+  "read": "2026-12-11"
+}

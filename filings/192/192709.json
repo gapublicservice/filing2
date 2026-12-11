@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74558,
+      "bytes": 783736,
+      "fetched": "2026-12-11T05:43:35+00:00",
+      "name": "DN37094-192709 JJ22-051 Town of Trion ViolRpt Civil Penalty NOA LOC Filed 1-12-2023.pdf",
+      "sha256": "d60b5543aef610f5b1e5b45781d5ceb4e9fb065d2b59a09f965b2d14d32b910b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192709/74558"
+    }
+  ],
+  "dockets": [
+    37094
+  ],
+  "document_id": 192709,
+  "filed_date": "2023-01-12",
+  "read": "2026-12-11"
+}

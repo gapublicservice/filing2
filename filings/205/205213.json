@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86584,
+      "bytes": 628783,
+      "fetched": "2026-12-11T04:46:20+00:00",
+      "name": "extenet_-_georgia_application_for_asset_transfer.pdf",
+      "sha256": "fba00b8d5d91c2bc7209405cceba0558115f2cc7d50ecb86896163d7e2c076c2",
+      "text": "pdftotext",
+      "text_file": "text/205/205213/86584.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205213/86584"
+    }
+  ],
+  "dockets": [
+    30862,
+    44070
+  ],
+  "document_id": 205213,
+  "filed_date": "2023-07-25",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75055,
+      "bytes": 213847,
+      "fetched": "2026-12-11T05:28:00+00:00",
+      "name": "proposed order 32235_021623_vacate.docx",
+      "sha256": "d428929596eff91d817979da15e6f14758a145b351dddad185e9c0ff0d014100",
+      "text": "docx",
+      "text_file": "text/193/193444/75055.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193444/75055"
+    },
+    {
+      "attachment_id": 75064,
+      "bytes": 670168,
+      "fetched": "2026-12-11T05:28:01+00:00",
+      "name": "193444.pdf",
+      "sha256": "a423a207c877c6315968835780070f5f571f471b8560e3421af7053bc47890a0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193444/75064"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 193444,
+  "filed_date": "2023-02-27",
+  "read": "2026-12-11"
+}

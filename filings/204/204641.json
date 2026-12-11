@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86023,
+      "bytes": 70058,
+      "fetched": "2026-12-11T05:00:59+00:00",
+      "name": "ga2023-03_brw_ltr.pdf",
+      "sha256": "e879a373ac966af1374deb33bc1260fa7ff1a5f4bd4b27f8d624861a104f903f",
+      "text": "pdftotext",
+      "text_file": "text/204/204641/86023.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204641/86023"
+    }
+  ],
+  "dockets": [
+    55216
+  ],
+  "document_id": 204641,
+  "filed_date": "2023-06-02",
+  "read": "2026-12-11"
+}

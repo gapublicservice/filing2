@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74222,
+      "bytes": 18378,
+      "fetched": "2026-12-11T05:49:31+00:00",
+      "name": "dn_37369_staffs_13th_set_of_drs_-_3rd_q_2022_public_copy.xlsx",
+      "sha256": "d25d341f2043c35b44e8a793a43ffcd7f51ff676682f2f381826cd5e6a4a2040",
+      "text": "xlsx",
+      "text_file": "text/192/192451/74222.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192451/74222"
+    }
+  ],
+  "dockets": [
+    37369
+  ],
+  "document_id": 192451,
+  "filed_date": "2022-12-15",
+  "read": "2026-12-11"
+}

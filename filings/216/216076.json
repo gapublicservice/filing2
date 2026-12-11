@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97312,
+      "bytes": 211557,
+      "fetched": "2026-12-11T04:07:00+00:00",
+      "name": "26978 Network Innovations LLC 10-17-2023.docx",
+      "sha256": "b62307bbc0a9ddc6689981c14ef3b255ee9b83755263bd9260bedc8620788b98",
+      "text": "docx",
+      "text_file": "text/216/216076/97312.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216076/97312"
+    },
+    {
+      "attachment_id": 97313,
+      "bytes": 746704,
+      "fetched": "2026-12-11T04:07:06+00:00",
+      "name": "216076.pdf",
+      "sha256": "7a36e56e3d8698b2f64c9977312c5b396fdeb6efd537d009da06fc41d6ef0a22",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "text/216/216076/97313.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216076/97313"
+    }
+  ],
+  "dockets": [
+    26978
+  ],
+  "document_id": 216076,
+  "filed_date": "2023-10-17",
+  "read": "2026-12-11"
+}

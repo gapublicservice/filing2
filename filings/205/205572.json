@@ -1,0 +1,53 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86911,
+      "bytes": 23518,
+      "fetched": "2026-12-11T04:37:33+00:00",
+      "name": "Vogtle Unit 3 and 4 Prudence Application Letter PD.pdf",
+      "sha256": "57833f4da226c9194fb37c33b7c45f18c3756a7952cb51944a8f8939770acf60",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205572/86911"
+    },
+    {
+      "attachment_id": 86912,
+      "bytes": 799342,
+      "fetched": "2026-12-11T04:37:35+00:00",
+      "name": "Vogtle Unit 3 and 4 Prudence Application Filing - Final.pdf",
+      "sha256": "4834ed38f4cb8577c839531413a9c528da26bf3253b31c3cfaca92ae212dab04",
+      "text": "pdftotext",
+      "text_file": "text/205/205572/86912.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205572/86912"
+    },
+    {
+      "attachment_id": 86913,
+      "bytes": 2190398,
+      "fetched": "2026-12-11T04:37:40+00:00",
+      "name": "MFRs - PD.zip",
+      "sha256": "1238761f0eb51871c2e4e94dffe961643f4991d0dc6ecc73dae81b5529fcd5c7",
+      "text": "zip (17 read)",
+      "text_file": "text/205/205572/86913.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205572/86913"
+    },
+    {
+      "attachment_id": 86914,
+      "bytes": 316730,
+      "fetched": "2026-12-11T04:37:41+00:00",
+      "name": "Vogtle Unit 3 and 4 Prudence Application Filing - Final.docx",
+      "sha256": "ced54322aacb3bada05331a83a864a79bb9784c40a9e2cc1326f3aa876489500",
+      "text": "docx",
+      "text_file": "text/205/205572/86914.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205572/86914"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 205572,
+  "filed_date": "2023-08-30",
+  "read": "2026-12-11"
+}

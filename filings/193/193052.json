@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74719,
+      "bytes": 719049,
+      "fetched": "2026-12-11T05:36:44+00:00",
+      "name": "ga_sage_555_2022_e-filing_1_31_23.pdf",
+      "sha256": "a43b5d8c6abd811cbad42d2c004fdd489a0f84696460c65e90ef712bd00870ea",
+      "text": "pdftotext",
+      "text_file": "text/193/193052/74719.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193052/74719"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 193052,
+  "filed_date": "2023-01-31",
+  "read": "2026-12-11"
+}

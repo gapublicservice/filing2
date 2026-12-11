@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87107,
+      "bytes": 209242,
+      "fetched": "2026-12-11T04:32:48+00:00",
+      "name": "15647 Bullseye Telecom Inc 09-19-23.docx",
+      "sha256": "7f0e05d19e0d38463c9f03f8b3dab4912e278b0ddcd0f3abb71ec3a24e84551c",
+      "text": "docx",
+      "text_file": "text/205/205739/87107.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205739/87107"
+    },
+    {
+      "attachment_id": 87108,
+      "bytes": 336616,
+      "fetched": "2026-12-11T04:32:50+00:00",
+      "name": "205739.pdf",
+      "sha256": "f6ac92ba36077b2068de5abf4e53eb8c7a59eddf2e2d3489078111e6a639f184",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205739/87108"
+    }
+  ],
+  "dockets": [
+    15647
+  ],
+  "document_id": 205739,
+  "filed_date": "2023-09-20",
+  "read": "2026-12-11"
+}

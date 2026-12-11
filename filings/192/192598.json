@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74385,
+      "bytes": 196143,
+      "fetched": "2026-12-11T05:45:36+00:00",
+      "name": "docket_42315_rtu_tariff_revision_01052023.zip",
+      "sha256": "c3ab7a2430f2e603472e9d391b485c5c03a9e918f4a501b605f300dc27b5de27",
+      "text": "zip (3 read)",
+      "text_file": "text/192/192598/74385.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192598/74385"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 192598,
+  "filed_date": "2023-01-05",
+  "read": "2026-12-11"
+}

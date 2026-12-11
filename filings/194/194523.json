@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75912,
+      "bytes": 209151,
+      "fetched": "2026-12-11T05:03:59+00:00",
+      "name": "16963 BNLDI 05-16-23.docx",
+      "sha256": "43564f9ab5ca9f97602bc47284f51fe5acba480de3abedf0e485c58e6951a4d9",
+      "text": "docx",
+      "text_file": "text/194/194523/75912.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194523/75912"
+    },
+    {
+      "attachment_id": 75914,
+      "bytes": 336082,
+      "fetched": "2026-12-11T05:04:00+00:00",
+      "name": "194523.pdf",
+      "sha256": "423ce0e7be5ef51b5d0015c52178bc61c08acbdddbcb80f9fc9b491c1a9cdcad",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194523/75914"
+    }
+  ],
+  "dockets": [
+    16963
+  ],
+  "document_id": 194523,
+  "filed_date": "2023-05-16",
+  "read": "2026-12-11"
+}

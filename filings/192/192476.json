@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74271,
+      "bytes": 58288,
+      "fetched": "2026-12-11T05:48:56+00:00",
+      "name": "Scanned from a Xerox Multifunction Printer.pdf",
+      "sha256": "e7b59a73039c4f917cb7ec8e08dc10551947acbc8277385b9baf65cfae3decec",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192476/74271"
+    }
+  ],
+  "dockets": [
+    44900
+  ],
+  "document_id": 192476,
+  "filed_date": "2022-12-19",
+  "read": "2026-12-11"
+}

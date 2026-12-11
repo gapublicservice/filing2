@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86819,
+      "bytes": 89424,
+      "fetched": "2026-12-11T04:39:14+00:00",
+      "name": "agls_application_for_amended_cpcn_for_walton_county.zip",
+      "sha256": "22a0dea67d3b51466980f1e8256c6713de6d00f6fa56d13f90cad3f24612befb",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/205/205503/86819.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205503/86819"
+    }
+  ],
+  "dockets": [
+    29338,
+    30775
+  ],
+  "document_id": 205503,
+  "filed_date": "2023-08-21",
+  "read": "2026-12-11"
+}

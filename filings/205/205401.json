@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86704,
+      "bytes": 325999,
+      "fetched": "2026-12-11T04:42:01+00:00",
+      "name": "08_10_23_as_filed_objections_and_responses_to_subpoena_to_testify_and_duces_tecum_02627599xbe13c.pdf",
+      "sha256": "1c451c0bf66481da3cddea598866a8a3694bc94be2330a442db509c0a6defa48",
+      "text": "pdftotext",
+      "text_file": "text/205/205401/86704.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205401/86704"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205401,
+  "filed_date": "2023-08-10",
+  "read": "2026-12-11"
+}

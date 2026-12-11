@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74683,
+      "bytes": 727060,
+      "fetched": "2026-12-11T05:37:30+00:00",
+      "name": "ga_glc_555_2022_e-filing_1_27_23.pdf",
+      "sha256": "abc47fafb5cbc047a6a6cdf423c4b946a81f1b2dfaa0df539fd695b8091bc7d9",
+      "text": "pdftotext",
+      "text_file": "text/192/192994/74683.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192994/74683"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 192994,
+  "filed_date": "2023-01-27",
+  "read": "2026-12-11"
+}

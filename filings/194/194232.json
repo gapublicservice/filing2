@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75687,
+      "bytes": 143739,
+      "fetched": "2026-12-11T05:10:32+00:00",
+      "name": "mcleodusa_telecommunication_services_llc_-_public.pdf",
+      "sha256": "94295b0a689bd8b88ec776c2cd33470555e86a8bb95eafc71d93e2331dae12aa",
+      "text": "pdftotext",
+      "text_file": "text/194/194232/75687.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194232/75687"
+    }
+  ],
+  "dockets": [
+    13674
+  ],
+  "document_id": 194232,
+  "filed_date": "2023-04-27",
+  "read": "2026-12-11"
+}

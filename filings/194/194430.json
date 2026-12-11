@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75843,
+      "bytes": 119387,
+      "fetched": "2026-12-11T05:06:20+00:00",
+      "name": "ga_five9_30_day_state_notification_amended_growth_as_filed.pdf",
+      "sha256": "bcc0765be54864bb69b5d6ea5ac067dcc8cddfc50a80fee5cba2e2d640ccda2d",
+      "text": "pdftotext",
+      "text_file": "text/194/194430/75843.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194430/75843"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 194430,
+  "filed_date": "2023-05-15",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86823,
+      "bytes": 220488,
+      "fetched": "2026-12-11T04:38:47+00:00",
+      "name": "FINAL 44942 Order Approving 2023 DG RFP and PPA documents.docx",
+      "sha256": "7cab048334699e76c8ac8d715e52cce28df3df3dce1f19a8b89898265dfa59b8",
+      "text": "docx",
+      "text_file": "text/205/205520/86823.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205520/86823"
+    },
+    {
+      "attachment_id": 86824,
+      "bytes": 2813571,
+      "fetched": "2026-12-11T04:38:48+00:00",
+      "name": "205520.pdf",
+      "sha256": "589a233783ee5a0d6a9a07f5aa7613074d450a07135cc8ea12009ad877f01ada",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205520/86824"
+    }
+  ],
+  "dockets": [
+    44942
+  ],
+  "document_id": 205520,
+  "filed_date": "2023-08-22",
+  "read": "2026-12-11"
+}

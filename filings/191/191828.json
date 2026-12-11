@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73565,
+      "bytes": 134639,
+      "fetched": "2026-12-11T06:02:59+00:00",
+      "name": "intervention_petitiongeorgia_watch_vcm27.pdf",
+      "sha256": "790a3cb0cfb4f4092d381b1b577999c4a5bbecbbd7af89e5143d4da4deccbd6e",
+      "text": "pdftotext",
+      "text_file": "text/191/191828/73565.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191828/73565"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 191828,
+  "filed_date": "2022-10-18",
+  "read": "2026-12-11"
+}

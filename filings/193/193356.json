@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74971,
+      "bytes": 337261,
+      "fetched": "2026-12-11T05:30:25+00:00",
+      "name": "dkt_29849_tn-1-2-vcm28_pd.zip",
+      "sha256": "020a272543196bae42dc7f62e0351d84cdd4bb6a9a7e1ab52632950b2729083c",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up; 2 trade-secret-marked files skipped)",
+      "text_file": "text/193/193356/74971.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193356/74971"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 193356,
+  "filed_date": "2023-02-16",
+  "read": "2026-12-11"
+}

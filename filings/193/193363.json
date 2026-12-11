@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74976,
+      "bytes": 548436,
+      "fetched": "2026-12-11T05:30:19+00:00",
+      "name": "operator_response_form_-_at22-013_-_quitman_comp_-_update_02-17-2023.pdf",
+      "sha256": "11df81878aa9a50e39468b3a9e9422e490ba87b06a4dbf391a8f504cef0b2566",
+      "text": "pdftotext",
+      "text_file": "text/193/193363/74976.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193363/74976"
+    }
+  ],
+  "dockets": [
+    37077
+  ],
+  "document_id": 193363,
+  "filed_date": "2023-02-20",
+  "read": "2026-12-11"
+}

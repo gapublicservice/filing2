@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74727,
+      "bytes": 1964787,
+      "fetched": "2026-12-11T05:36:32+00:00",
+      "name": "tpa_chatham_place_section_2_phase_10_statesboro.pdf",
+      "sha256": "8c14e6a41bf7fb169a8a8a8004517b51fa7946a8adb9ce47c95ae31aae263961",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/193/193066/74727.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193066/74727"
+    }
+  ],
+  "dockets": [
+    44966
+  ],
+  "document_id": 193066,
+  "filed_date": "2023-01-31",
+  "read": "2026-12-11"
+}

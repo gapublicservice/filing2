@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75979,
+      "bytes": 3139825,
+      "fetched": "2026-12-11T05:01:56+00:00",
+      "name": "pro_hac_vice_application_-_renee_flaherty_03339098-2xa0b3b.pdf",
+      "sha256": "1ea5119e0baea30f14c81ead487ed29940d3ab3c599724b46f3faab0ececd3d1",
+      "text": "pdftotext",
+      "text_file": "text/194/194607/75979.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194607/75979"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 194607,
+  "filed_date": "2023-05-26",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75708,
+      "bytes": 729071,
+      "fetched": "2026-12-11T05:10:02+00:00",
+      "name": "liberty_psng_gram_rtu_2022.zip",
+      "sha256": "715d2772a72221c67f0530c14ff10056f3f5458be16acf37a562a6f0259c0872",
+      "text": "zip (2 read)",
+      "text_file": "text/194/194263/75708.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194263/75708"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 194263,
+  "filed_date": "2023-04-28",
+  "read": "2026-12-11"
+}

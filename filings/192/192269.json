@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74040,
+      "bytes": 109652,
+      "fetched": "2026-12-11T05:53:51+00:00",
+      "name": "wilkes_-_docket_32235_hb_168_local_rate_increase_compliance_filing_12-1-22.zip",
+      "sha256": "cb53ba99031634cea9ed2d9312086276b60942bb67b4715534acbbee5aa29fac",
+      "text": "zip (2 read)",
+      "text_file": "text/192/192269/74040.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192269/74040"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 192269,
+  "filed_date": "2022-12-01",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74723,
+      "bytes": 84945,
+      "fetched": "2026-12-11T05:36:38+00:00",
+      "name": "comcast_ga_psc_fvscp_affidavit_01_31_2023.pdf",
+      "sha256": "bee74b9b99e94d19bc135a2e532d775c306888a1d729331679dcd8c42df44bb8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193061/74723"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 193061,
+  "filed_date": "2023-01-31",
+  "read": "2026-12-11"
+}

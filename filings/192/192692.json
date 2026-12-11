@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74543,
+      "bytes": 521121,
+      "fetched": "2026-12-11T05:43:59+00:00",
+      "name": "DN37024-192692 DL22-051 NoViolRpt Filed 1-12-2023.pdf",
+      "sha256": "4bf2672f90de2bec8910bd237ab07c1bc97b03d69816a9bdb42b276ed4ab29f0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192692/74543"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 192692,
+  "filed_date": "2023-01-12",
+  "read": "2026-12-11"
+}

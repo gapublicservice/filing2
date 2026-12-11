@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97197,
+      "bytes": 27813,
+      "fetched": "2026-12-11T04:30:35+00:00",
+      "name": "ctc_revised_tariff_sheets.zip",
+      "sha256": "b82e3c4eac7267df8ce0016a291d3ce73c9d52e14a41ddbe9cccd7268c1c8678",
+      "text": "zip (2 read)",
+      "text_file": "text/215/215853/97197.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215853/97197"
+    }
+  ],
+  "dockets": [
+    55398
+  ],
+  "document_id": 215853,
+  "filed_date": "2023-10-04",
+  "read": "2026-12-11"
+}

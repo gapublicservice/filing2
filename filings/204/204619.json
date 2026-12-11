@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 85990,
+      "bytes": 1087709,
+      "fetched": "2026-12-11T05:01:38+00:00",
+      "name": "prtc-level_3_final_ica_to_file_5_31_2023.pdf",
+      "sha256": "e2c1e3e6c9616c0b4538828fe77d5bcbecaf86709a636f3d9254114774d814aa",
+      "text": "pdftotext",
+      "text_file": "text/204/204619/85990.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204619/85990"
+    }
+  ],
+  "dockets": [
+    55207
+  ],
+  "document_id": 204619,
+  "filed_date": "2023-05-31",
+  "read": "2026-12-11"
+}

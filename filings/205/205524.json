@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86828,
+      "bytes": 245091,
+      "fetched": "2026-12-11T04:38:41+00:00",
+      "name": "dn_41560_43510_gordon_usf_noc_08232023.zip",
+      "sha256": "b5ea9dbaa06c6ad9757da42a05e96e3c7d845b400030f6d21458dd2adfdb1036",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/205/205524/86828.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205524/86828"
+    }
+  ],
+  "dockets": [
+    41560,
+    43510
+  ],
+  "document_id": 205524,
+  "filed_date": "2023-08-23",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73748,
+      "bytes": 646246,
+      "fetched": "2026-12-11T06:01:27+00:00",
+      "name": "DN44680-191917 JH22-031 Glen Hollow Apt's ViolLt Filed 10-26-2022.pdf",
+      "sha256": "d4f3aa9c5dc67a247d92bfdc4ebaa3ae8b551351d13742bb6ffdbff7f7e445a3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191917/73748"
+    }
+  ],
+  "dockets": [
+    44680
+  ],
+  "document_id": 191917,
+  "filed_date": "2022-10-26",
+  "read": "2026-12-11"
+}

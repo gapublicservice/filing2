@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87096,
+      "bytes": 155234,
+      "fetched": "2026-12-11T04:33:05+00:00",
+      "name": "dkt_32235_-_att_georgia_reply_brief_excluding_affiliate_revenues_for_uaf_universal_access_fund_purposes_final.pdf",
+      "sha256": "c91da8d0521028bc99960bfd0228537e9fc4994613b88ffc7a1779f7037c89f4",
+      "text": "pdftotext",
+      "text_file": "text/205/205729/87096.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205729/87096"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 205729,
+  "filed_date": "2023-09-19",
+  "read": "2026-12-11"
+}

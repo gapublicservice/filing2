@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75960,
+      "bytes": 394669,
+      "fetched": "2026-12-11T05:02:38+00:00",
+      "name": "dj23-001_37101_winder_response.pdf",
+      "sha256": "973a39c8c1bdf0b692f836683bee97b36850fb331ac83c19c3eebdb60a4c8cb3",
+      "text": "pdftotext",
+      "text_file": "text/194/194579/75960.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194579/75960"
+    }
+  ],
+  "dockets": [
+    37101
+  ],
+  "document_id": 194579,
+  "filed_date": "2023-05-24",
+  "read": "2026-12-11"
+}

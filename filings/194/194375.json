@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75792,
+      "bytes": 42654,
+      "fetched": "2026-12-11T05:07:30+00:00",
+      "name": "stream_georgia_gas_spe_monthly_pricing_-_may_2023.zip",
+      "sha256": "4bdd42c2ca1af0f327c0235ae42ba9e2f2cf880480e9cce9b77997c92fcf8028",
+      "text": "zip (2 read)",
+      "text_file": "text/194/194375/75792.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194375/75792"
+    }
+  ],
+  "dockets": [
+    24849
+  ],
+  "document_id": 194375,
+  "filed_date": "2023-04-28",
+  "read": "2026-12-11"
+}

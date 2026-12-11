@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75231,
+      "bytes": 209994,
+      "fetched": "2026-12-11T05:23:21+00:00",
+      "name": "33694 Lingo Telecom LLC dba Bullseye 03-07-2023.docx",
+      "sha256": "b287f957bc17785c6dd2088077c24ce47cb16d6bcf59118ecb3be787d9a89a1a",
+      "text": "docx",
+      "text_file": "text/193/193603/75231.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193603/75231"
+    },
+    {
+      "attachment_id": 75232,
+      "bytes": 756132,
+      "fetched": "2026-12-11T05:23:23+00:00",
+      "name": "193603.pdf",
+      "sha256": "245663cc32ef3cfc86b1c5c8b50ea71131129508d03e809290c2d3ddc14ea4c9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193603/75232"
+    }
+  ],
+  "dockets": [
+    33694
+  ],
+  "document_id": 193603,
+  "filed_date": "2023-03-15",
+  "read": "2026-12-11"
+}

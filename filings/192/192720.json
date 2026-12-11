@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74455,
+      "bytes": 325100,
+      "fetched": "2026-12-11T05:43:24+00:00",
+      "name": "GA Blue Ridge Bundles Ltr 0123.pdf",
+      "sha256": "cce25b1c32075eea795c770ed481b9857ff0d825622b6a331cc626e6ca38e633",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192720/74455"
+    },
+    {
+      "attachment_id": 74456,
+      "bytes": 137345,
+      "fetched": "2026-12-11T05:43:26+00:00",
+      "name": "GA Blue Ridge Bundles Tariff 0123.pdf",
+      "sha256": "4797287e999a19f1416d951de0fc68b9b4c3862798058c705c834fde7b3f3f0e",
+      "text": "pdftotext",
+      "text_file": "text/192/192720/74456.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192720/74456"
+    }
+  ],
+  "dockets": [
+    44935
+  ],
+  "document_id": 192720,
+  "filed_date": "2023-01-12",
+  "read": "2026-12-11"
+}

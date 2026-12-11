@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86942,
+      "bytes": 47695,
+      "fetched": "2026-12-11T04:36:59+00:00",
+      "name": "29849 Prudence PSO.docx",
+      "sha256": "ea395347c4b28c2c9fd8f08c6328154738967aa163f454f4abe54b024bceff5a",
+      "text": "docx",
+      "text_file": "text/205/205595/86942.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205595/86942"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 205595,
+  "filed_date": "2023-09-01",
+  "read": "2026-12-11"
+}

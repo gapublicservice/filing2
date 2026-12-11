@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86826,
+      "bytes": 209468,
+      "fetched": "2026-12-11T04:38:42+00:00",
+      "name": "38042 GetGo Comm LLC 08-15-23.docx",
+      "sha256": "862c9e5ced00ffe897e5060784c880855b215adf0a87d17dc4277aec371bc9e9",
+      "text": "docx",
+      "text_file": "text/205/205523/86826.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205523/86826"
+    },
+    {
+      "attachment_id": 86827,
+      "bytes": 331646,
+      "fetched": "2026-12-11T04:38:44+00:00",
+      "name": "205523.pdf",
+      "sha256": "1b7cc363889d23a149b69458389ab352a0a68f726b839fac9f5ee6aa9bb525b6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205523/86827"
+    }
+  ],
+  "dockets": [
+    38042
+  ],
+  "document_id": 205523,
+  "filed_date": "2023-08-22",
+  "read": "2026-12-11"
+}

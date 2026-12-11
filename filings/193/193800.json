@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75365,
+      "bytes": 209116,
+      "fetched": "2026-12-11T05:19:01+00:00",
+      "name": "dkt_7892_-_ga_force_majeure_declaration_spring_storms.pdf",
+      "sha256": "7dde5e3b578608ace1e187f0bf4993a9042dc091b69889ab84f53c07d569b1c7",
+      "text": "pdftotext",
+      "text_file": "text/193/193800/75365.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193800/75365"
+    }
+  ],
+  "dockets": [
+    7892
+  ],
+  "document_id": 193800,
+  "filed_date": "2023-03-28",
+  "read": "2026-12-11"
+}

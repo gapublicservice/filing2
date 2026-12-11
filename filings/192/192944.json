@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74653,
+      "bytes": 90041,
+      "fetched": "2026-12-11T05:38:36+00:00",
+      "name": "cima_ga_family_violence_shelter_2022_notarized.pdf",
+      "sha256": "cd3be91a7f05101d9704ca91a27adb905a21f417b7e72d007ccfc168c64ac547",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192944/74653"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 192944,
+  "filed_date": "2023-01-26",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75224,
+      "bytes": 210029,
+      "fetched": "2026-12-11T05:23:30+00:00",
+      "name": "37868 City of Cordele 03-07-2023.docx",
+      "sha256": "b102b54872b2886dd999398ae680ad843a9f57253954d3ef3353089459048779",
+      "text": "docx",
+      "text_file": "text/193/193596/75224.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193596/75224"
+    },
+    {
+      "attachment_id": 75225,
+      "bytes": 325355,
+      "fetched": "2026-12-11T05:23:31+00:00",
+      "name": "193596.pdf",
+      "sha256": "597d1f3d9ce1eec3b988df932e894c0c0e196aa8a1c6b6f6e78005270c7f56fb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193596/75225"
+    }
+  ],
+  "dockets": [
+    37868
+  ],
+  "document_id": 193596,
+  "filed_date": "2023-03-15",
+  "read": "2026-12-11"
+}

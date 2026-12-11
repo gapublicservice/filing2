@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74285,
+      "bytes": 96004,
+      "fetched": "2026-12-11T05:48:03+00:00",
+      "name": "GPSC Notice of Service Cloud Sale to an Affiliate.pdf",
+      "sha256": "890e9481cc84cac374d4b762f6ac0fd8ccf177d9faa768acb5ca5918d19bb11f",
+      "text": "pdftotext",
+      "text_file": "text/192/192514/74285.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192514/74285"
+    }
+  ],
+  "dockets": [
+    9355
+  ],
+  "document_id": 192514,
+  "filed_date": "2022-12-21",
+  "read": "2026-12-11"
+}

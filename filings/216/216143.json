@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97381,
+      "bytes": 617824,
+      "fetched": "2026-12-11T04:02:52+00:00",
+      "name": "gpsc_jb23-014_agl_response_form.zip",
+      "sha256": "9a2aeaeafa7f441c15b5afa6d44d7b556736559d1a050c560ce2c6b5370c1e67",
+      "text": "zip (3 read)",
+      "text_file": "text/216/216143/97381.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216143/97381"
+    }
+  ],
+  "dockets": [
+    44940
+  ],
+  "document_id": 216143,
+  "filed_date": "2023-10-25",
+  "read": "2026-12-11"
+}

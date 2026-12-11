@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75540,
+      "bytes": 50711,
+      "fetched": "2026-12-11T05:14:06+00:00",
+      "name": "ga_esi_ga_psc_contact_information_and_escalation_update.docx",
+      "sha256": "16dc611983f2328a79232f34b8d28623543501dea2ee075695b68c8c9992e8b3",
+      "text": "docx",
+      "text_file": "text/194/194042/75540.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194042/75540"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 194042,
+  "filed_date": "2023-04-13",
+  "read": "2026-12-11"
+}

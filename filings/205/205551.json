@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86866,
+      "bytes": 30606,
+      "fetched": "2026-12-11T04:38:06+00:00",
+      "name": "DN 45199 Staff's 1st Set of DRs.docx",
+      "sha256": "d5e9000e431c18a151c1ca5ad14a7bfa986096fefed5bb585d3539d59f14834d",
+      "text": "docx",
+      "text_file": "text/205/205551/86866.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205551/86866"
+    }
+  ],
+  "dockets": [
+    45199
+  ],
+  "document_id": 205551,
+  "filed_date": "2023-08-24",
+  "read": "2026-12-11"
+}

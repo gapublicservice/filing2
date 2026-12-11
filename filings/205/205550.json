@@ -1,0 +1,28 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86865,
+      "bytes": 1033073,
+      "fetched": "2026-12-11T04:38:08+00:00",
+      "name": "pre-filed_responsive_expert_testimony_of_gary_hunter_03405112xa0b3b.pdf",
+      "sha256": "5a6f69916ebf58f1a46186f0f13f77c4cceda32e01fcf88d328359167c0de858",
+      "text": "pdftotext",
+      "text_file": "text/205/205550/86865.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205550/86865"
+    },
+    {
+      "attachment_id": 86867,
+      "name": "Files.zip",
+      "text": "not read: file too large",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205550/86867"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205550,
+  "filed_date": "2023-08-25",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74475,
+      "bytes": 156916,
+      "fetched": "2026-12-11T05:42:57+00:00",
+      "name": "ga_amx_q4_and_semi_annual_2022_efiling_1_13_23.pdf",
+      "sha256": "d7c39a71dbed83bda73b6a364c5f0e19e646639ce3d3e40c7e1043a5c2c10701",
+      "text": "pdftotext",
+      "text_file": "text/192/192735/74475.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192735/74475"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 192735,
+  "filed_date": "2023-01-13",
+  "read": "2026-12-11"
+}

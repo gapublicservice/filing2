@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75773,
+      "bytes": 213263,
+      "fetched": "2026-12-11T05:08:19+00:00",
+      "name": "45122 Diverse Power ORDER.docx",
+      "sha256": "b3a2dabc0f81f0785be431537b13a260bd7b5128688d9f984f487d06f5875612",
+      "text": "docx",
+      "text_file": "text/194/194347/75773.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194347/75773"
+    },
+    {
+      "attachment_id": 75774,
+      "bytes": 780722,
+      "fetched": "2026-12-11T05:08:20+00:00",
+      "name": "194347.pdf",
+      "sha256": "be548b422f4c4ce72e2c21ad411dc6e54fd03c3794f0f9c2e794f25d40c3324a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194347/75774"
+    }
+  ],
+  "dockets": [
+    45122
+  ],
+  "document_id": 194347,
+  "filed_date": "2023-05-05",
+  "read": "2026-12-11"
+}

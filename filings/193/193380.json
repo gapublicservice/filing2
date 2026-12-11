@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74991,
+      "bytes": 213591,
+      "fetched": "2026-12-11T05:29:54+00:00",
+      "name": "43814 - Order Approving Consent for CED Timberland Solar.docx",
+      "sha256": "62c611fd14f344ad232bf479bcfef35b165ec17da798d6eb02d87d4e70a604c0",
+      "text": "docx",
+      "text_file": "text/193/193380/74991.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193380/74991"
+    },
+    {
+      "attachment_id": 74992,
+      "bytes": 993008,
+      "fetched": "2026-12-11T05:29:56+00:00",
+      "name": "193380.pdf",
+      "sha256": "e4c511d1ee3176716f07027b2da1af94b901bdb1e663283cb58219c37824d033",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193380/74992"
+    }
+  ],
+  "dockets": [
+    43814
+  ],
+  "document_id": 193380,
+  "filed_date": "2023-02-21",
+  "read": "2026-12-11"
+}

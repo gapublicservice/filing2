@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74642,
+      "bytes": 91567,
+      "fetched": "2026-12-11T05:38:45+00:00",
+      "name": "peerless_network_ga_family_violence_shelter_affidavit_2022_notarized.pdf",
+      "sha256": "77b763caea24cce0876510b8f27dfdf08a99a967ecaa3841186dd7d37cf867c6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192933/74642"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 192933,
+  "filed_date": "2023-01-26",
+  "read": "2026-12-11"
+}

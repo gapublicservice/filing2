@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74842,
+      "bytes": 89621,
+      "fetched": "2026-12-11T05:33:39+00:00",
+      "name": "dynalink_ga_family_violence_shelter_affidavit_efiled_021023.pdf",
+      "sha256": "791c9c707496dddd563ddc3fa913c90e13730b20ed188740b882f4eef2184e8d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193220/74842"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 193220,
+  "filed_date": "2023-02-10",
+  "read": "2026-12-11"
+}

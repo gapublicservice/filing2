@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97232,
+      "bytes": 818634,
+      "fetched": "2026-12-11T04:29:46+00:00",
+      "name": "north_ga__emc_initial_brief.pdf",
+      "sha256": "d8ca655752d95e872245a42530abf196002f10e6868f22da3041ab7347e6edb4",
+      "text": "pdftotext",
+      "text_file": "text/215/215887/97232.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215887/97232"
+    }
+  ],
+  "dockets": [
+    55200
+  ],
+  "document_id": 215887,
+  "filed_date": "2023-10-06",
+  "read": "2026-12-11"
+}

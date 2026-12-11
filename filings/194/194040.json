@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75531,
+      "bytes": 1227452,
+      "fetched": "2026-12-11T05:14:09+00:00",
+      "name": "2023_04_tpa_2901_gaines_mill_rd_gainesville.pdf",
+      "sha256": "a32af7efab5687e501274d44bc0428aaefc37f7fb1bcf073a5bb55aef403ff97",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/194/194040/75531.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194040/75531"
+    }
+  ],
+  "dockets": [
+    45125
+  ],
+  "document_id": 194040,
+  "filed_date": "2023-04-12",
+  "read": "2026-12-11"
+}

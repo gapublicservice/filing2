@@ -1,0 +1,50 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75757,
+      "bytes": 2060235,
+      "fetched": "2026-12-11T05:08:40+00:00",
+      "name": "DN 15326 USF January 2023 Bank Statement.pdf",
+      "sha256": "563efae9ab48b6a38d5ef957e034c29e77351d283223a1d23a239601191da765",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194336/75757"
+    },
+    {
+      "attachment_id": 75758,
+      "bytes": 2080732,
+      "fetched": "2026-12-11T05:08:42+00:00",
+      "name": "DN 15326 USF March 2023 Bank Statement.pdf",
+      "sha256": "afddcd265cc52cb8d1973912cbd21c69fa7f27f7956ec4ac88edd4c017874ca3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194336/75758"
+    },
+    {
+      "attachment_id": 75759,
+      "bytes": 8093,
+      "fetched": "2026-12-11T05:08:43+00:00",
+      "name": "DN 15326 USF Bank Statements Filing - 2nd Q 2023.pdf",
+      "sha256": "7a34f70ccec142234959c3a38fbb127edcc68e6e2df4ea52f4a82eedaa49a5ac",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194336/75759"
+    },
+    {
+      "attachment_id": 75760,
+      "bytes": 2052984,
+      "fetched": "2026-12-11T05:08:45+00:00",
+      "name": "DN 15326 USF February 2023 Bank Statement.pdf",
+      "sha256": "b607bf2b104237ac714026f19ff47c66fde3c2e08d20356e4e9bf94e59e155fb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194336/75760"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 194336,
+  "filed_date": "2023-05-04",
+  "read": "2026-12-11"
+}

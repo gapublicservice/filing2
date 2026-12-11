@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73561,
+      "bytes": 367014,
+      "fetched": "2026-12-11T06:03:03+00:00",
+      "name": "pd_response_to_staffs_3rd_drs.zip",
+      "sha256": "77efa0083f1ca4b096a76b87aa8c2ced1e1b7aa153a1970ae8ece1d3f4fa6d31",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/191/191824/73561.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191824/73561"
+    }
+  ],
+  "dockets": [
+    44093
+  ],
+  "document_id": 191824,
+  "filed_date": "2022-10-17",
+  "read": "2026-12-11"
+}

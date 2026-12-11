@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87131,
+      "bytes": 4881714,
+      "fetched": "2026-12-11T04:32:17+00:00",
+      "name": "dkt_2663_oper_report_aug_2023_pd.zip",
+      "sha256": "4ae0d3db296cb1abb2764abafae9e0ab4b4b16a1a5478ad062de8bffc7ef0744",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/205/205766/87131.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205766/87131"
+    }
+  ],
+  "dockets": [
+    2663
+  ],
+  "document_id": 205766,
+  "filed_date": "2023-09-25",
+  "read": "2026-12-11"
+}

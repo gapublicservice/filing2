@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86661,
+      "bytes": 39106,
+      "fetched": "2026-12-11T04:43:08+00:00",
+      "name": "vcm_28_notice_of_no_rebuttal_testimony.pdf",
+      "sha256": "26d83b9d81116a0ce0cd3a55c580da46efb27b11099d35509f45db7e10b8c2a3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205340/86661"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 205340,
+  "filed_date": "2023-08-03",
+  "read": "2026-12-11"
+}

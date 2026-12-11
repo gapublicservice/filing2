@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86201,
+      "bytes": 1874569,
+      "fetched": "2026-12-11T04:55:48+00:00",
+      "name": "ga_amx_481_2023_efiling_6_21_23.pdf",
+      "sha256": "0e4a935ad1dfd4e5629446ddfb4f69ddcd03781bb7d6fce1cb9941297c559b2e",
+      "text": "pdftotext",
+      "text_file": "text/204/204881/86201.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204881/86201"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 204881,
+  "filed_date": "2023-06-21",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86013,
+      "bytes": 42674,
+      "fetched": "2026-12-11T05:01:09+00:00",
+      "name": "CARES 2023 RFP - Transmittal Letter of Initial Bid Team List Filing.docx",
+      "sha256": "babb3e7edea92f32987a398d9490c43a0664b79e42ed9db8e1592925fc60a666",
+      "text": "docx",
+      "text_file": "text/204/204634/86013.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204634/86013"
+    },
+    {
+      "attachment_id": 86014,
+      "bytes": 303938,
+      "fetched": "2026-12-11T05:01:11+00:00",
+      "name": "CARES 2023 RFP - Transmittal Letter of Initial Bid Team List Filing.pdf",
+      "sha256": "dd31733d4f37b38ccd35efebed8207a5b8671cfd97f85a00809281a8f00e58ff",
+      "text": "pdftotext",
+      "text_file": "text/204/204634/86014.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204634/86014"
+    }
+  ],
+  "dockets": [
+    45084
+  ],
+  "document_id": 204634,
+  "filed_date": "2023-06-01",
+  "read": "2026-12-11"
+}

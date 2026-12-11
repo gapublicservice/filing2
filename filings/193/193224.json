@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74846,
+      "bytes": 90672,
+      "fetched": "2026-12-11T05:33:33+00:00",
+      "name": "mettel_ga_family_violence_shelter_affidavit_efiled_021023.pdf",
+      "sha256": "4fc26f422f447e5f2ccbf298a6966b29b0240c28548391cafea80df04bf11773",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193224/74846"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 193224,
+  "filed_date": "2023-02-10",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86186,
+      "bytes": 1065455,
+      "fetched": "2026-12-11T04:56:09+00:00",
+      "name": "verified_application_for_leave_to_intervene_of_verne_kennedy_hollis_03357277xa0b3b.pdf",
+      "sha256": "ddc4143264716b56c0fef2015259bbc0295662f8cd868d448e20473dd105a1a6",
+      "text": "pdftotext",
+      "text_file": "text/204/204864/86186.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204864/86186"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 204864,
+  "filed_date": "2023-06-20",
+  "read": "2026-12-11"
+}

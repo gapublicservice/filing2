@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73761,
+      "bytes": 194695,
+      "fetched": "2026-12-11T05:59:25+00:00",
+      "name": "mobilitie_-_georgia_consummation_notice.pdf",
+      "sha256": "9801fe941aa173cc8d1eb659c02257989943fa0c8f846ba26aec67252b4589b3",
+      "text": "pdftotext",
+      "text_file": "text/192/192003/73761.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192003/73761"
+    }
+  ],
+  "dockets": [
+    32466
+  ],
+  "document_id": 192003,
+  "filed_date": "2022-11-04",
+  "read": "2026-12-11"
+}

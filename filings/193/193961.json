@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75459,
+      "bytes": 473121,
+      "fetched": "2026-12-11T05:16:00+00:00",
+      "name": "at_t_georgia_and_accelecom_ga_llc-agreement.pdf",
+      "sha256": "61e8490117fb0052573c3190825ff80b202a2550296f676e4a9c3c3350e4fc04",
+      "text": "pdftotext",
+      "text_file": "text/193/193961/75459.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193961/75459"
+    }
+  ],
+  "dockets": [
+    45109
+  ],
+  "document_id": 193961,
+  "filed_date": "2023-04-06",
+  "read": "2026-12-11"
+}

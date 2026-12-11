@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75469,
+      "bytes": 212731,
+      "fetched": "2026-12-11T05:15:10+00:00",
+      "name": "45050 Okefenoke EMC ORDER.docx",
+      "sha256": "1f2afaf28cfdaecb382416b373c0fc20a8ed81c6d4e9d28ac438a9b9144b0f76",
+      "text": "docx",
+      "text_file": "text/193/193994/75469.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193994/75469"
+    },
+    {
+      "attachment_id": 75470,
+      "bytes": 803989,
+      "fetched": "2026-12-11T05:15:12+00:00",
+      "name": "193994.pdf",
+      "sha256": "d0bd46461dfcb9abf346df239c1eaff32d2b6ebc0dca751b8b7a202f13384205",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193994/75470"
+    }
+  ],
+  "dockets": [
+    45050
+  ],
+  "document_id": 193994,
+  "filed_date": "2023-04-06",
+  "read": "2026-12-11"
+}

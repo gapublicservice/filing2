@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74579,
+      "bytes": 3864673,
+      "fetched": "2026-12-11T05:40:54+00:00",
+      "name": "dn_42959_liberty_2023_gram_stipulation_as_filed.zip",
+      "sha256": "d2eca90b4d8b6b426bb4ca26ad6dfac06ad651185d33642eb79d2841b96c4e9c",
+      "text": "zip (4 read)",
+      "text_file": "text/192/192837/74579.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192837/74579"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 192837,
+  "filed_date": "2023-01-20",
+  "read": "2026-12-11"
+}

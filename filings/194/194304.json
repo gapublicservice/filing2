@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75724,
+      "bytes": 1466093,
+      "fetched": "2026-12-11T05:09:19+00:00",
+      "name": "waverly_hall_annual_report_form_m_docket_3_2022_public_disclosure.zip",
+      "sha256": "161b49399f928d2a7c9025875461b110ccab59ee2676253e949d7977d2728aad",
+      "text": "not read yet: zip (1 read; 1 not read: 1 scanned PDF, OCR time used up; 2 trade-secret-marked files skipped)",
+      "text_file": "text/194/194304/75724.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194304/75724"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 194304,
+  "filed_date": "2023-05-01",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75957,
+      "bytes": 107065,
+      "fetched": "2026-12-11T05:02:47+00:00",
+      "name": "jackson_county_cpcn.zip",
+      "sha256": "4dbb76fa022434f5ca03d3725f37c8e21e402638e00537c57417d8bbc636aeed",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/194/194575/75957.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194575/75957"
+    }
+  ],
+  "dockets": [
+    29334,
+    30709
+  ],
+  "document_id": 194575,
+  "filed_date": "2023-05-23",
+  "read": "2026-12-11"
+}

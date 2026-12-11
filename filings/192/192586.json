@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74366,
+      "bytes": 207855,
+      "fetched": "2026-12-11T05:45:56+00:00",
+      "name": "19759 Windstream Norlight 01-03-2023.dotx",
+      "sha256": "2c3761d6d476b4b536720906549a310e139d5f501ed72ea94645e377bbf8b3c2",
+      "text": "not read: .dotx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192586/74366"
+    },
+    {
+      "attachment_id": 74367,
+      "bytes": 335258,
+      "fetched": "2026-12-11T05:45:57+00:00",
+      "name": "192586.pdf",
+      "sha256": "d4d837ca4b7e3db9bdd2022bca0a04a399de97aaea762b76e8be7b0d11fb3225",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192586/74367"
+    }
+  ],
+  "dockets": [
+    19759
+  ],
+  "document_id": 192586,
+  "filed_date": "2023-01-04",
+  "read": "2026-12-11"
+}

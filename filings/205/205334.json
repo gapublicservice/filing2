@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86657,
+      "bytes": 2615703,
+      "fetched": "2026-12-11T04:43:24+00:00",
+      "name": "docket_42315-responses_to_staffs_38th_set_of_drs_08032023.zip",
+      "sha256": "507f7ccec92c498eecb55e436148075b361d33d6c7b0b5d98456d33bbf658512",
+      "text": "zip (3 read)",
+      "text_file": "text/205/205334/86657.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205334/86657"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 205334,
+  "filed_date": "2023-08-03",
+  "read": "2026-12-11"
+}

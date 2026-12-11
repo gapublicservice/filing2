@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75462,
+      "bytes": 54784,
+      "fetched": "2026-12-11T05:15:55+00:00",
+      "name": "request_annual_report_extension_2023.doc",
+      "sha256": "5a4dfb4184f0784dced241069b932115bf95b82d35dccb7a9c5a1f5b60bbf6aa",
+      "text": "doc (antiword)",
+      "text_file": "text/193/193964/75462.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193964/75462"
+    }
+  ],
+  "dockets": [
+    11268
+  ],
+  "document_id": 193964,
+  "filed_date": "2023-04-06",
+  "read": "2026-12-11"
+}

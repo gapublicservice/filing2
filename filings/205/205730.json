@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87097,
+      "bytes": 224840,
+      "fetched": "2026-12-11T04:33:03+00:00",
+      "name": "DN 45199 Staff;s Proposed Order 9.19.2023.docx",
+      "sha256": "95bdc039f1cca2118671ac2f6b5753a772122620b3f84409b37902f625e643d9",
+      "text": "docx",
+      "text_file": "text/205/205730/87097.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205730/87097"
+    }
+  ],
+  "dockets": [
+    45199
+  ],
+  "document_id": 205730,
+  "filed_date": "2023-09-19",
+  "read": "2026-12-11"
+}

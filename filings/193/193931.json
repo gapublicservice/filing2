@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75435,
+      "bytes": 194025,
+      "fetched": "2026-12-11T05:16:35+00:00",
+      "name": "public_disclosure_-_dn_15296_southstars_remediation_report.zip",
+      "sha256": "28d87dafeb921d927ef09a83e40331f541668b1c8158a46771917c157ce7e43e",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/193/193931/75435.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193931/75435"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 193931,
+  "filed_date": "2023-04-04",
+  "read": "2026-12-11"
+}

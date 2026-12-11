@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74257,
+      "bytes": 246229,
+      "fetched": "2026-12-11T05:48:45+00:00",
+      "name": "GA NBG Ltr Max and Benchmarks 1222.pdf",
+      "sha256": "f11247d7e44ace6ae0512eba63c8780e170f897599eb6c9dd5df5061792d8909",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192486/74257"
+    },
+    {
+      "attachment_id": 74258,
+      "bytes": 1874893,
+      "fetched": "2026-12-11T05:48:46+00:00",
+      "name": "GA NBG Max and Benchmarks 1222.pdf",
+      "sha256": "d8a52f2a66578da5317d1139e204cc0d0d03e1a97bcf273c6d5054e8608457bd",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192486/74258"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 192486,
+  "filed_date": "2022-12-14",
+  "read": "2026-12-11"
+}

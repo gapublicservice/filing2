@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86541,
+      "bytes": 200962,
+      "fetched": "2026-12-11T04:47:38+00:00",
+      "name": "20230710_ga_stl_advice_letter_-_refund_language.pdf",
+      "sha256": "7c37bc0593c7ee07a41a6591afc3bac68953bff34a276431b7dcdded42376b65",
+      "text": "pdftotext",
+      "text_file": "text/205/205169/86541.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205169/86541"
+    }
+  ],
+  "dockets": [
+    55275
+  ],
+  "document_id": 205169,
+  "filed_date": "2023-07-20",
+  "read": "2026-12-11"
+}

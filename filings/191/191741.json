@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73501,
+      "bytes": 107387,
+      "fetched": "2026-12-11T06:04:36+00:00",
+      "name": "accelecom-gpw_-_georgia_consummation_notice.pdf",
+      "sha256": "f344a8c69eb3451fa727180c771cb7db3a7fcac4a37cf40edbcb80290e7de459",
+      "text": "pdftotext",
+      "text_file": "text/191/191741/73501.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191741/73501"
+    }
+  ],
+  "dockets": [
+    13145
+  ],
+  "document_id": 191741,
+  "filed_date": "2022-10-11",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97226,
+      "bytes": 16898,
+      "fetched": "2026-12-11T04:29:53+00:00",
+      "name": "RSM Prudence Intervention 29849.docx",
+      "sha256": "314e60de7eee6955fbdd25f63556cfacb9709fc7bc019e301aa63d3d702bb857",
+      "text": "docx",
+      "text_file": "text/215/215883/97226.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215883/97226"
+    },
+    {
+      "attachment_id": 97227,
+      "bytes": 56319,
+      "fetched": "2026-12-11T04:29:55+00:00",
+      "name": "Word Georgia Power Co v Georgia Public Service Comn .docx",
+      "sha256": "674a7c00bb6829597fcab9fa0798f647dfda60c18d7f9baa4734be43978454e5",
+      "text": "docx",
+      "text_file": "text/215/215883/97227.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215883/97227"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 215883,
+  "filed_date": "2023-10-06",
+  "read": "2026-12-11"
+}

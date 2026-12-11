@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86749,
+      "bytes": 210931,
+      "fetched": "2026-12-11T04:41:03+00:00",
+      "name": "atlanta_gas_light_company_2nd_quarter_2023_damage_billing_report_08052023.zip",
+      "sha256": "2bf733659cbfac366ac7c3307317a691650b9310c4f2e2cb0fd85f85473f7abb",
+      "text": "zip (3 read)",
+      "text_file": "text/205/205444/86749.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205444/86749"
+    }
+  ],
+  "dockets": [
+    2
+  ],
+  "document_id": 205444,
+  "filed_date": "2023-08-15",
+  "read": "2026-12-11"
+}

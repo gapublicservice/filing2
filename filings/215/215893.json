@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97238,
+      "bytes": 288755,
+      "fetched": "2026-12-11T04:29:37+00:00",
+      "name": "csii_ga_slamming_compliant_report_pucq323.pdf",
+      "sha256": "831efcb2dc683648fa601bbb37eab6dab3165a3491712cdbb4a0ce6f50e671b8",
+      "text": "pdftotext",
+      "text_file": "text/215/215893/97238.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215893/97238"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 215893,
+  "filed_date": "2023-10-10",
+  "read": "2026-12-11"
+}

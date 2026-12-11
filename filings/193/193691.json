@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75290,
+      "bytes": 27169,
+      "fetched": "2026-12-11T05:21:34+00:00",
+      "name": "telrite_corporation_2022_financials.pdf",
+      "sha256": "0ba5c8a42d7c2603883efc86fa551c69fb9cd3af4e40827e41f8e8758ace586e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193691/75290"
+    }
+  ],
+  "dockets": [
+    16613,
+    21955
+  ],
+  "document_id": 193691,
+  "filed_date": "2023-03-20",
+  "read": "2026-12-11"
+}

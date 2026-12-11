@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74776,
+      "bytes": 149868,
+      "fetched": "2026-12-11T05:34:51+00:00",
+      "name": "ga_dkt_7892_-_force_majeure_1-31-23.pdf",
+      "sha256": "736e813f656772ca71b80f0df97598b5b953453ee2fd4f0c919e6a5bcd15b624",
+      "text": "pdftotext",
+      "text_file": "text/193/193155/74776.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193155/74776"
+    }
+  ],
+  "dockets": [
+    7892
+  ],
+  "document_id": 193155,
+  "filed_date": "2023-02-07",
+  "read": "2026-12-11"
+}

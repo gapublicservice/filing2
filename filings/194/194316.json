@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75743,
+      "bytes": 154613,
+      "fetched": "2026-12-11T05:09:05+00:00",
+      "name": "garrett_answer_to_petition_03318979xa0b3b.pdf",
+      "sha256": "0025b1ca725f8594faea41b81d4eb7bc33b69e454362a5a2c018b4a68acab367",
+      "text": "pdftotext",
+      "text_file": "text/194/194316/75743.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194316/75743"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 194316,
+  "filed_date": "2023-05-02",
+  "read": "2026-12-11"
+}

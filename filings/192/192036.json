@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73815,
+      "bytes": 250974,
+      "fetched": "2026-12-11T05:58:49+00:00",
+      "name": "ga_sage_2019_lifeline_biennial_audit_report_efiling_11_7_22.pdf",
+      "sha256": "295978f72e1c38f284bf93fc525d23d5e7940e47e24d1b863213c37f000ee260",
+      "text": "pdftotext",
+      "text_file": "text/192/192036/73815.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192036/73815"
+    }
+  ],
+  "dockets": [
+    38390
+  ],
+  "document_id": 192036,
+  "filed_date": "2022-11-07",
+  "read": "2026-12-11"
+}

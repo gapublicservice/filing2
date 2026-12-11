@@ -1,0 +1,54 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75326,
+      "bytes": 316930,
+      "fetched": "2026-12-11T05:20:22+00:00",
+      "name": "DN 15326 USF Bank Statement Filing 4th Q 2022-2.pdf",
+      "sha256": "ffc7b1126981bf1677d052011b8eb53f8d545a2807ed2438e326762889ab3c42",
+      "text": "pdftotext",
+      "text_file": "text/193/193738/75326.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193738/75326"
+    },
+    {
+      "attachment_id": 75327,
+      "bytes": 408164,
+      "fetched": "2026-12-11T05:20:23+00:00",
+      "name": "10. October 2022 USF Escrow Account Bank Statement.pdf",
+      "sha256": "909a6e8753ad9ebe5f27677ae45a77cbd8f1280fc819f797d43d12acb61efbab",
+      "text": "pdftotext",
+      "text_file": "text/193/193738/75327.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193738/75327"
+    },
+    {
+      "attachment_id": 75328,
+      "bytes": 407265,
+      "fetched": "2026-12-11T05:20:24+00:00",
+      "name": "11. November 2022 USF Escrow Account Bank Statement.pdf",
+      "sha256": "84ebcd0b0593d5d4902d8a004849029e7edd3944b0f5430ac345cede038df45c",
+      "text": "pdftotext",
+      "text_file": "text/193/193738/75328.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193738/75328"
+    },
+    {
+      "attachment_id": 75329,
+      "bytes": 407114,
+      "fetched": "2026-12-11T05:20:26+00:00",
+      "name": "12. December 2022 USF Escrow Account Bank Statement.pdf",
+      "sha256": "37d18583b43780fbc496e2fb8ae810959c20078d6b48434b8e1020f826c8a927",
+      "text": "pdftotext",
+      "text_file": "text/193/193738/75329.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193738/75329"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 193738,
+  "filed_date": "2023-03-23",
+  "read": "2026-12-11"
+}

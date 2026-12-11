@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86096,
+      "bytes": 2172771,
+      "fetched": "2026-12-11T04:58:18+00:00",
+      "name": "ga_conexon_connect_llc_fcc_form_481_w_attachments_2023_sac_229038.pdf",
+      "sha256": "da6e236ad799256a9beccd8b83b355e0d97ee24faf62c73f4f846fdecf2a2563",
+      "text": "pdftotext",
+      "text_file": "text/204/204752/86096.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204752/86096"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 204752,
+  "filed_date": "2023-06-12",
+  "read": "2026-12-11"
+}

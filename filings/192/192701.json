@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74553,
+      "bytes": 719334,
+      "fetched": "2026-12-11T05:43:45+00:00",
+      "name": "DN37049-192701 JS22-041 Eatonton ContViolRpt Filed 1-12-2023.pdf",
+      "sha256": "f14ac365f31d3920505c885e2d94b26ad4149ec15aba0cb758e06e351016d8fb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192701/74553"
+    }
+  ],
+  "dockets": [
+    37049
+  ],
+  "document_id": 192701,
+  "filed_date": "2023-01-12",
+  "read": "2026-12-11"
+}

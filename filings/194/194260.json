@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75705,
+      "bytes": 3568321,
+      "fetched": "2026-12-11T05:10:08+00:00",
+      "name": "ga_powers_2023_rfp_and_ppa (1).zip",
+      "sha256": "53a4386da6b11d6b30157079a7be9f1602ca8073b171e76e17f2f9c37df9c1a9",
+      "text": "zip (7 read)",
+      "text_file": "text/194/194260/75705.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194260/75705"
+    }
+  ],
+  "dockets": [
+    44880
+  ],
+  "document_id": 194260,
+  "filed_date": "2023-04-28",
+  "read": "2026-12-11"
+}

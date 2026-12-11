@@ -1,0 +1,41 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73820,
+      "bytes": 213121,
+      "fetched": "2026-12-11T05:58:42+00:00",
+      "name": "DN 44392_Order Adopting Addendum to Stipulation.docx",
+      "sha256": "684183b1ed17cee3b47709afa8d987624278c4a29bb78b192468c8108e14eb88",
+      "text": "docx",
+      "text_file": "text/192/192040/73820.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192040/73820"
+    },
+    {
+      "attachment_id": 73821,
+      "bytes": 652745,
+      "fetched": "2026-12-11T05:58:43+00:00",
+      "name": "DN 44392 Attachment A.pdf",
+      "sha256": "e4052e138fb52722a643411991e401f74ea39babf7e2e4a20e514a33c05bf008",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192040/73821"
+    },
+    {
+      "attachment_id": 73822,
+      "bytes": 3652340,
+      "fetched": "2026-12-11T05:58:45+00:00",
+      "name": "192040.pdf",
+      "sha256": "91113e5651487029f2bcc356b7aa55ce78cfcb92ed69cf5c023a49fc0c6a770d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192040/73822"
+    }
+  ],
+  "dockets": [
+    44392
+  ],
+  "document_id": 192040,
+  "filed_date": "2022-11-08",
+  "read": "2026-12-11"
+}

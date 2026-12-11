@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86624,
+      "bytes": 446692,
+      "fetched": "2026-12-11T04:44:39+00:00",
+      "name": "dkt_4822_16573_2023_gpc_avoided_cost_projections.zip",
+      "sha256": "371e191f121eb36420ff1f07b6c64e44625ff37d61920d382fabb7c10b5d7f18",
+      "text": "zip (3 read)",
+      "text_file": "text/205/205280/86624.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205280/86624"
+    }
+  ],
+  "dockets": [
+    4822,
+    16573
+  ],
+  "document_id": 205280,
+  "filed_date": "2023-07-31",
+  "read": "2026-12-11"
+}

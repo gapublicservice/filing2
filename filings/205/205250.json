@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86599,
+      "bytes": 126008,
+      "fetched": "2026-12-11T04:45:22+00:00",
+      "name": "letter_-_ga_psc_-_transfer_of_service_-_brooks_rd_-_land_lot_247_248.pdf",
+      "sha256": "9d2f5c05c9566952f5b6fce4dd683f3a60a21b3066545794d6a08aaa155ee836",
+      "text": "pdftotext",
+      "text_file": "text/205/205250/86599.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205250/86599"
+    },
+    {
+      "attachment_id": 86656,
+      "bytes": 1077971,
+      "fetched": "2026-12-11T04:45:24+00:00",
+      "name": "docket_55280_request_for_transfer.pdf",
+      "sha256": "fd2ad4716db231a8fe18cc8ec88e2f401d89e53e797611eb49cff9e1b891133a",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/205/205250/86656.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205250/86656"
+    }
+  ],
+  "dockets": [
+    55280
+  ],
+  "document_id": 205250,
+  "filed_date": "2023-07-27",
+  "read": "2026-12-11"
+}

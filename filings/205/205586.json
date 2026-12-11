@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86933,
+      "bytes": 55174,
+      "fetched": "2026-12-11T04:37:11+00:00",
+      "name": "dn_42864_banks_usf_noc_corrected_08312023.zip",
+      "sha256": "654bba4f29d57e798992d19c521c147fc5f3cd63bd1542dfdca837d4820e9a80",
+      "text": "zip (1 read)",
+      "text_file": "text/205/205586/86933.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205586/86933"
+    }
+  ],
+  "dockets": [
+    42864
+  ],
+  "document_id": 205586,
+  "filed_date": "2023-08-31",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86095,
+      "bytes": 144929,
+      "fetched": "2026-12-11T04:58:19+00:00",
+      "name": "unit_3_pre-cod_update_letter_pd.pdf",
+      "sha256": "1ea4217753a8307bfb3f858b0c8597186cb50a19ecd408440a823f23097ca5ed",
+      "text": "pdftotext",
+      "text_file": "text/204/204751/86095.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204751/86095"
+    }
+  ],
+  "dockets": [
+    43838
+  ],
+  "document_id": 204751,
+  "filed_date": "2023-06-12",
+  "read": "2026-12-11"
+}

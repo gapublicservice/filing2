@@ -1,0 +1,765 @@
+===== DN 45083 Exhibit II (pg 1-7) Puplic Disclosure June 1 2023.xlsx =====
+----- sheet: 2022-2023 Georgia Peak Day -----
+2022- 2023 Georgia Peak Day
+Southern - Columbus, GA            Transco - Gainesville, GA
+DEC 2022            DEC 2022
+Peak Day Stats      Supply Utilized - DTH      Peak Day Stats      Supply Utilized - DTH
+HDD =  44    FT  18,797    HDD =  54    FT 9136963  9,332
+MCF =  46,502    Storage - CSS  24,825    MCF=  20,720    FT 9136655  0
+DTH =  48,012    End Users  4,390    DTH =  21,386    FT 9136657  0
+BTU Factor =  1.03    Incremental  0    BTU Factor=  1.03    FT 9136943  0
+DTH  48,012          WSS 9136651  4,846
+GSS 9137183  1,530
+LNG 9136653  0
+ESS 9136654  271
+End Users  5,407
+DTH  21,386
+0
+Allocation per Customer Class            Allocation per Customer Class
+Firm Sales:    42,523.38        Firm Sales:    16,959.16
+Interruptible Sales & Transport    5,488.62        Interruptible Sales & Transport    4,426.84
+DTH  48,012          DTH  21,386
+MCF  46,502          MCF  20,787.72
+Exhibit II, Page 1    GPSC Docket No. 45083
+----- sheet: Columbus Design Day Forecast -----
+Liberty Utilities (Peach State Natural Gas) Corp.                  GPSC Docket No. 45083
+2023-2024 Design Day Summary                "Design Day Forecast" for Columbus, GA
+Public Disclosure Document
+Design Day DTH Summary          Exhibit II, Page 2
+Load Study:    Columbus, GA              Notes
+Weather Station:    KCSG    Regression R²  0
+Design Day HDD Method:    Coldest Day Since 1984    Forecasted DTH  0  Date of Design Day:    JAN 1985  Forecasted DTH includes Woodland and Manchester
+Data Sample:    12/1/2020 to 3/31/2023    5% Error Margin  0  HDD    54.50
+3rd Party Obligations DTH  0  HDD(-1)    41.50
+Total Forecasted DTH  0
+Final Deliverable Capacity DTH  63,144
+Reserve Capacity DTH  63,144
+Reserve Margin Capacity (%)  #DIV/0!
+Summary of Final Delivery Capacity
+Pipeline  Contract # & Description      MDQ Dth  Notes
+SNG  451895-FTSNG      12,000  Year round daily transportation entitlement.
+SNG  451894-FTSNG      21,436  Year round daily transportation entitlement.
+SNG  451893-FNSNG      22,009  Year round daily transportation entitlement.
+SNG  469678-FTSNG  From Manchester system acquisition    686  686 Dth/d zone 3 seasonal entitlement (Nov.-Apr.) used to deliver to Columbus zone 2 delivery points during winter. Entitelment: November to March 686 Dth/d, April 67 Dth/d.
+SNG  463734-FTSNG  From Woodland system acquisition    39  Daily transport entitlement ratchets: Nov-Mar: 39 dth, Apr: 18 dth, May:0 dth, June: 3 dth, July: 1 dth, Aug: 5 dth, Sept: 0 dth, Oct: 9 dth.
+SNG  463736-FTSNG  From Woodland system acquisition    104  104 Dth/d zone 3 seasonal entitlement (Nov-Mar): 100 Dth/d used to deliver to Columbus zone 2 delivery points during winter.
+SNG  469663-FTSNG  From Manchester system acquisition    150  Year round daily transportation entitlement.
+SNG  469681-FNSNG  From Manchester system acquisition    520  Transport ratchets: Daily entitlement Nov-Apr: 520 dth/d, May: 297 dth/d, June: 255 dth/d, July: 244 dth/d, Aug: 265 dth/d, Sept: 246 dth/d, Oct: 490 dth/d.
+SNG  Delivered Peaking Service      6,200
+Total Capacity  63,144
+Summary of Upstream and Storage Capacity
+Pipeline  Contract # & Description      MDQ Dth  Notes
+SNG  451896-CSSNG      29,345  MSQ 1,453,265; MDIQ 11,179, MDWQ 29,345
+Ratchets: 29,345 (60-100%); 25,823 (50-59%); 22,889 (25-49%); 16,433 (0-24%)
+SNG  463737-CSSNG      104  From Woodland acquisition
+SNG  451939-CSSSNG      897  From Manchester acquisition, MSQ 44,409, MDIQ 341, MDWQ=896
+Total Upstream and Storage Capacity  30,346
+Exhibit II, Page 2    GPSC Docket No. 45083
+----- sheet: Columbus Stability Test -----
+Columbus, GA Initial Test for Model Stability
+Dependent Variable: COLUMBUS_FIRM            Quandt-Andrews unknown breakpoint test
+Method:            Null Hypothesis:
+Date: 05/11/23 Time: 15:44            Equation Sample:
+Sample:
+Included observations:
+HAC standard errors & covariance (Bartlett kernel, Newey-West fixed
+bandwidth =            Test Sample:
+Variable  Coefficient  Std. Error  t-Statistic  Prob.    Number of breaks compared:
+C            Statistic  Value    Prob.
+COLUMBUS_HDD
+COLUMBUS_HDD45
+COLUMBUS_HDD(-1)
+COLUMBUS_FIRM(-1)
+R-squared    Mean dependent var
+Adjusted R-squared    S.D. dependent var
+S.E. of regression    Akaike info criterion        Note:
+Sum squared resid    Schwarz criterion
+Log likelihood    Hannan-Quinn criter.
+F-statistic    Durbin-Watson stat
+Prob(F-statistic)    Wald F-statistic
+Prob(Wald F-statistic)
+Final Stability Test for Columbus, GA
+Dependent Variable: COLUMBUS_FIRM            Quandt-Andrews unknown breakpoint test
+Method: Least Squares            Null Hypothesis: No breakpoints within 10% trimmed data
+Date: 05/11/23 Time: 15:47            Equation Sample:
+Sample:
+Included observations:
+HAC standard errors & covariance (Bartlett kernel, Newey-West fixed
+bandwidth
+Test Sample:
+Number of breaks compared:
+Statistic  Value    Prob.
+Variable  Coefficient  Std. Error  t-Statistic  Prob.
+C
+COLUMBUS_HDD
+COLUMBUS_HDD45
+COLUMBUS_HDD(-1)
+COLUMBUS_FIRM(-1)
+Note:
+R-squared    Mean dependent var
+Adjusted R-squared    S.D. dependent var
+S.E. of regression    Akaike info criterion
+Sum squared resid    Schwarz criterion
+Log likelihood    Hannan-Quinn criter.        Liberty 2023 - 2024 Gas Supply Plan GPSC Docket No. 45083
+F-statistic    Durbin-Watson stat
+Prob(F-statistic)    Wald F-statistic        Exhibit II, Page 3
+Prob(Wald F-statistic)            This is a Public Disclosure Version of a Trade Secret Document
+Exhibit II, Page 3  GPSC Docket No. 45083
+----- sheet: Columbus Design Day Regressions -----
+Coldest Day on Record for:  Columbus, GA          Liberty 2023 - 2024 Gas Supply Plan GPSC Docket No. 45083
+DD Stats  DD(-1)  LRV Calcs
+Date:  JAN 1985  JAN 1985        Exhibit II, Page 4
+This is a Public Disclosure Version of a Trade Secret Document
+Forecasted Volume
+Regression Model for Design Day Calculation            Regression Model for DTH(-1) Derivation
+Dependent Variable: COLUMBUS_FIRM            Dependent Variable: COLUMBUS_FIRM
+Variable  Coefficient  Std. Error  t-Statistic  Prob.    Variable  Coefficient  Std. Error  t-Statistic  Prob.
+R-squared    Mean dependent var
+R-squared    Mean dependent var        Adjusted R-squared    S.D. dependent var
+Adjusted R-squared    S.D. dependent var        S.E. of regression    Akaike info criterion
+S.E. of regression    Akaike info criterion        Sum squared resid    Schwarz criterion
+Sum squared resid    Schwarz criterion        Log likelihood    Hannan-Quinn criter.
+Log likelihood    Hannan-Quinn criter.        Durbin-Watson stat
+Durbin-Watson stat
+Exhibit II, Page 4 GPSC Docket No. 45083
+----- sheet: Gainesville Design Day Forecast -----
+Liberty Utilities (Peach State Natural Gas) Corp.                  GPSC Docket No. 45083
+2023-2024 Design Day Summary                "Design Day Forecast" for Gainesville, GA
+Public Disclosure Document
+Design Day DTH Summary          Exhibit II, Page 5
+Load Study:    Gainesville, GA
+Weather Station:    KGVL    Regression R²  0
+Design Day HDD Method:    Coldest Day Since 1984    Forecasted DTH  0  Date of Design Day:    JAN 1985
+Data Sample:    1/1/2021 to 3/31/2023    5% Error Margin  0  HDD    56
+3rd Party Obligations  0  HDD(-1)    46
+Total Forecasted DTH  0  Notes:
+Final Deliverable Capacity DTH  20,364
+Reserve Capacity DTH  20,364
+Reserve Margin Capacity (%)  #DIV/0!
+Summary of Final Delivery Capacity
+Pipeline  Contract # & Description      MDQ Dth  Notes
+Transco  FT Momentum 9136655      2,000
+Transco  FT 9136657      3,933
+Transco  FT 9136963      8,384
+Transco  FT 9136943      207
+Transco  GSS 9137183      2,640  Storage has own transport; MSQ 126,006; MDIQ 700; MDWQ 2,640
+GSS Ratchets: 2,640 (35-100%); 2,614 (20-34%); 1,954 (7-19%); 1,452 (0-6%)
+Minimum GSS storage physical inventory thru Feb is 35% for RFP
+Transco  Delivered Peaking Service      3,200  December to February only
+Total Capacity  20,364
+Summary of Upstream and Storage Capacity
+Pipeline  Contract # & Description      MDQ Dth  Notes
+Transco  ESS 9136654      2,640  MSQ 22,273; MDIQ 220; MDWQ 2,640; No ratchets
+Transco  WSS 9136651      4,201  MSQ 399,069; MDIQ 2,217 MDWQ 4,201
+WSS Ratchets: 4,201 (81-100%); 3,765 (61-80%); 3,411 (41-60%); 2,850 (21-40%); 2,307 (0-20%)
+Total Upstream and Storage Capacity  6,841
+Exhibit II, Page 5    GPSC Docket No. 45083
+----- sheet: Gainesville Stability Test -----
+Gainesville, GA Initial Test for Model Stability
+Dependent Variable: GAINESVILLE_FIRM            Quandt-Andrews unknown breakpoint test
+Method: Least Squares            Null Hypothesis: No breakpoints within 10% trimmed data
+Date: 05/11/23 Time: 15:50
+Sample: 11/02/2020 3/31/2021 11/01/2021 3/31/2022 11/01/2022 3/31/2023            Equation Sample: 11/02/2020 3/31/2021 11/1/2021 3/31/2022 11/1/2022 3/31/2023
+Included observations: 452            Test Sample: 12/18/2020 2/14/2023
+HAC standard errors & covariance (Bartlett kernel, Newey-West fixed            Number of breaks compared: 361
+bandwidth = 6.0000)
+Statistic  Value    Prob.
+Variable  Coefficient  Std. Error  t-Statistic  Prob.
+Maximum LR F-statistic (3/20/2020)  3.77    0.05
+C  1,454.88  103.46  14.06  0.00
+GAINESVILLE_HDD  140.76  13.14  10.71  0.00    Exp LR F-statistic  0.88    0.20
+GAINESVILLE_HDD55  62.19  17.40  3.57  0.00
+GAINESVILLE_HDD(-1)  -47.11  9.37  -5.03  0.00    Ave LR F-statistic  1.56    0.09
+GAINESVILLE_FIRM(-1)  0.50  0.03  19.24  0.00
+Note: probabilities calculated using Hansen's (1997) method
+R-squared  0.91  Mean dependent var    6,682.84    WARNING: estimation sample is non-continuous (probabilities
+Adjusted R-squared  0.91  S.D. dependent var    2,562.45    calculated assuming a continuous sample)
+S.E. of regression  784.69  Akaike info criterion    16.18
+Sum squared resid  275,231,608.90  Schwarz criterion    16.22
+Log likelihood  -3,651.55  Hannan-Quinn criter.    16.20
+F-statistic  1,090.61  Durbin-Watson stat    1.68
+Prob(F-statistic)  0.00  Wald F-statistic    1,518.87
+Prob(Wald F-statistic)  0.00
+Final Stability Test for Gainesville, GA
+Dependent Variable: GAINESVILLE_FIRM            Quandt-Andrews unknown breakpoint test
+Method: Least Squares            Null Hypothesis: No breakpoints within 10% trimmed data
+Date: 05/11/23 Time: 15:54
+Sample:            Equation Sample:
+Included observations:            Test Sample:
+Number of breaks compared:
+Variable  Coefficient  Std. Error  t-Statistic  Prob.
+C
+GAINESVILLE_HDD
+GAINESVILLE_HDD55
+GAINESVILLE_HDD(-1)
+GAINESVILLE_FIRM(-1)
+R-squared    Mean dependent var
+Adjusted R-squared    S.D. dependent var
+S.E. of regression    Akaike info criterion        Liberty 2023 - 2024 Gas Supply Plan GPSC Docket No. 45083
+Sum squared resid    Schwarz criterion        Exhibit II, Page 6 of 7
+Log likelihood    Hannan-Quinn criter.        This is a Public Disclosure Version of a Trade Secret Document
+F-statistic    Durbin-Watson stat
+Prob(F-statistic)    Wald F-statistic
+Prob(Wald F-statistic)
+Exhibit II, Page 6  GPSC Docket No. 45083
+----- sheet: Gainesville Des Day Regressions -----
+Coldest Day on Record for:  Gainesville          Liberty 2023 - 2024 Gas Supply Plan GPSC Docket No. 45083
+DD Stats  DD(-1)  LRV Calcs
+Date:  JAN 1985  JAN 1985        Exhibit II, Page 7
+This is a Public Disclosure Version of a Trade Secret Document
+Forecasted Volume
+Regression Model for Design Day Calculation            Regression Model for DTH(-1) Derivation
+Dependent Variable: GAINESVILLE_FIRM            Dependent Variable: GAINESVILLE_FIRM
+Variable  Coefficient  Std. Error  t-Statistic  Prob.    Variable  Coefficient  Std. Error  t-Statistic  Prob.
+R-squared    Mean dependent var
+R-squared    Mean dependent var        Adjusted R-squared    S.D. dependent var
+Adjusted R-squared    S.D. dependent var        S.E. of regression    Akaike info criterion
+S.E. of regression    Akaike info criterion        Sum squared resid    Schwarz criterion
+Sum squared resid    Schwarz criterion        Log likelihood    Hannan-Quinn criter.
+Log likelihood    Hannan-Quinn criter.        Durbin-Watson stat
+Durbin-Watson stat  1.92
+Exhibit II, Page 7 GPSC Docket No. 45083
+
+===== DN 45083 PUBLIC DISCLOSURE Forecast (print version)_001.pdf =====
+                         MARK D. CAUDILL, LLC
+                             ATTORNEY AT LAV
+                                                                  Public Disclosure Version of
+                                                                  a TRADE SEGRET Document
+                                                 Jrull.e 1,2023
+
+
+Ms. Sallie Tanner
+Executive Secretary
+Georgia Public Service Commission
+244 Washinglon Street, S.W.
+Atlanta" GA 1033+9052
+
+RE: Docket No.450E3
+       Liberty Utilhies (Peach State Natural Gas) Corp. 2073 - 2024 Gas Supply Plan
+
+       Public Disclosure Filing of Design Day and Final Delivery Capacity Summaries for the
+       service areas in and around both Columbus and Gainesville
+
+       and
+
+       Trade Secret Filing of Lib€rty Utilities' Design Day and Final Delivery Capacity
+       Summaries
+
+
+           -I
+Dear Ms.        anner:
+
+        Attached is the Public Disclosure version of Liberty Utilities (Peach State Natural
+Gas) Corp.'s Design Day and Final Delivery Capacity Summaries for the service areas in
+and around Gainesville as well as for the service areas in and around Columbus in the
+above-referenced docket. Also enclosed is a Trade Secret Filing, by which Liberty Utilities
+is providing to StaffTrade Secret versions of the Design Day and Final Delivery Capacity
+Summaries as well as electronic copies of the Excel-based models and the data used to
+calculate the Design Day and Final Delivery Capacity Summaries.
+
+       Please call ifyou have any questions. Thank you.
+
+                                               Sincerely,
+                                               MARK D. CAUDILL, LLC
+                                               Attomey for Liberty Utilities
+                                               (Peach State Natura.l Gas) Corp.
+
+
+                                              ,ru//42
+                                               Mark D. Caudill
+
+
+                           ]290 C()MMONS GATII BEND
+                       Bt:RKEl.El' l.AKE,, Grt 10092-4946
+                   V()lCli: 404-394'4663   FA X: 404-585'3156
+                               MerL@MDCeudill.coo
+
+                             STATE OF GEORGIA
+               BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+
+IN RE:                                                                )
+LIBERTY UTILITIES (PEACH STATE NATURAL GAS) CORP.                     ) DOCKETNO.45083
+GAS SUPPLY PLAN 2023 - 2024                                           )
+
+                          TRADE SECRET FILING OF
+             LIBERTY UTILITIES (PEACH STATE NATURAL GAS) CORP.
+
+
+       Liberty Utilities (Peach State Natural Gas) Corp. ("Liberty Utilities" or the "Company")
+
+hereby files with the Georgia Public Service Commission ("Commission") this filing regarding
+
+Liberty Utilities' Excel-based models and the supporting information (collectively, the "Models")
+
+that Calculate Design Day and Final Delivery Capacity Summaries for the Company's service
+
+areas in and amund Columbus and Gainesville in the above-referenced docket. The Models and
+
+supporting information contain data, materials, information, and processes that are of a proprietary
+
+and trade secret natu€. Liberty Utilities is therefore filing the proprietary and trade secrEt Models
+
+and related information pursuant to Commission Rule 5l 5-3- l -.1 I goveming trade secrets.
+
+
+       The output summaries of the Models are rcfened to as "Design Day and Final Delivery
+
+Capacity Summaries." Simultaneously with this Trade Secret filing, the Company filed copies of
+
+the Design Day and Final Delivery Capacity Summaries for the service areas in and around both
+
+Gainesville and Columbus produced by the Models as public disclosure documents in this docket.
+
+Although the output summaries are being publicly disclosed, the Models themselves as well as the
+
+related information contain data, materials, information, and processes that the Company deems
+
+to be proprietary, confidential, and trade secrct. The company is providing the trade secret Models
+
+and related information as part of is 2023 - 2024 Gas Supply plan. The Models. as well as the
+
+data, materials, informatiorl and processes reflected therein. derive economic value to the
+
+Company and to the Company's customers fiom not being generally known to others. Additionally,
+
+the data and information ar€ exempl from public disclosure under O.C.G.A. $ 5Gl8-72(aX3a). Liben)-
+
+Utilities submits the Models, as well as the data materials, information, and processes reflected
+
+and contained therein, are highly confidential and competitively sensitive. Accordingly, consistent
+
+with the Company's own interests, and the interests of its customers, the Company protects against
+
+disclosure of Models, as well as the data materials, information, and processes contained and
+
+reflected therein.
+
+
+        Punuant to the terms of Commission Rule 515-3-l-.1I and the Commission's altemative
+
+electonic filing procedures, Liberty Utilities is providing the Models and related information
+
+regarding the Design Day and Final Delivery Capacity Summaries under protective seal (each page
+
+is marked "Trade Secret") to the Commission Staff. The trade secret documents have been
+
+numbered and the Company is maintaining a master list of these documents. Additionally, the
+
+aflidavit ofBouxsein is attached hereto.
+
+
+        Respectfully submitted this ls day of June 2023.
+
+
+                                        MARK D. Ceuorlr-. LLC, Anomey for
+                                        Liberty Utilities (Peach State Natural Gas) Corp.
+
+
+3290 Commons Gate Bend
+                                           4*1M;Z
+                                        Mark D. Caudill
+
+Berkeley Lake, GA 300924946
+Voice: 404-3944663
+Fax: 404-585-3156
+Mark@MDCaudill.com
+
+                                     STATE OT GEORGH
+                  BEF'ORE TEE GEORGIA PI]BLIC SERYTCE COMMISSION
+
+IN RE:                                                             )
+LIBERry UTILTNES EEACH STATE NATURAL GAS) CORP.                    ) DOCKET NO. 45083
+cAs SUPPLY PL AN 2023 -2024                                        )
+
+
+                        AFFIDAVIT FORTRADE SECRET FILING
+
+
+STATE OF GEORGIA              )
+COT'NTY OF HALL               )
+
+Adam Bigknife, first being duly swom, deposes and says that he is familiar with the codents ot
+the accompanying Trade Secret records, reports, and Trade Secret Filing, and that to the best of
+his knowledge and belief, the information in the records and reports constitutc trade secrcts
+pusuatrt to Article 27 of Chapter I of Title l0 as set forth in the accompanying Trade Secret
+Filing.
+
+
+Senior Manager, Rates and Regulatory Alfain
+Liberty Utilities (Peach Stale Natural Gas) Corp.
+
+
+SIJBSCRIBED AND SWORN TO bcfore me, the undersigned authority, thi          , b\uy ot
+Mry2023.
+
+
+My commission E*pir"r'    [}iZ}2,kr
+                                              N           tc
+
+
+                                                                                           h
+                                                                                   AuBuro .vo.j
+                                                                                                   t;
+                                                                                           .lo.'
+
+                    BEFORE THE GEORGIA PUBLIC SERYICE COMMISSION
+TN RE:                                                                      )
+LIBERry UTILITIES (PEACH STATE NATURAL GAS) CORP                            ) DOCKETNO.45083
+GAS SUPPLY PLAN 2023 _ 2024                                                 )
+
+
+                                       CERTIT'ICATE OF SERVICE
+         I, Mark D. Caudill, on behalfof Liberty Utilities (Peach State Natural Gas) Corp, hereby certi!
+this date fumished a copy of the Company's public disclosurc documents rcgarding the 2022-2023 Gzs
+Supply PIan Forecasts (Pages I - l0) in the above-referenced docket, as well as a copy ofthe Trade Secret
+Filing relating thereto, by email, by depositing a copy of same in United States mail with adequate postage
+aflixed thereto, or by a prepaid ovemight delivery service addressed to the following:
+
+  Sallie Tanner *                                         Nancy Tyer    '
+  Executive Secretary                                     Georgia Public Service Commission
+  Georgia Public Service Commission                       244 Washington Stse€t, SW
+  2114 Washington Street, SW                              Atlantq Georgia 30334-570 I
+  Atlanta, Georgia 3033+570 I                             NANCYT@psc.ga.gov
+  stanner@psc.ga.gov
+
+  Samuel Johnson    '                                     Cinny Davis, Anomey I
+  Georgia Public Service Commission                       Georgia Public Service Commission
+  244 Washinglon Street, SW                               244 Washington SE€eL SW
+  Atlanta, Georgia 30134-5701                             Atlanta" Ceorgia 3033+570 I
+  sjohnson@psc.ga.gov                                     gdavis@psc.ga.gov
+
+  Adam Bigknife, Senior Manager    '                       Taliana Eafiarr, Manager      '
+  Rates and Regulatory Affairs                             Gas Supply, Operations
+  Liberty Utilities (Peach State Natural Gas) Corp.        Liberty Utilities
+  I 7766 Cleveland Highway                                 602 S Joplin Avenue
+  Gainesville, GA 30501                                    Joplin. Missouri 64El E
+  Adam.B i gknife@l ibertyutilities.com                    Tatiana.Earhart@libertyuti I ities.com
+
+
+This lr day ofJune, 2022.
+                                                 MARX D. CAUDTLL, LLC, Attom€y for
+                                                 Liberty Utilities (Peach State Natural Gas) Corp
+
+
+                                                 By
+3290 Commons Cate Bend                                       Mark D.        i
+Berliefey Lake, GA 300924946
+Voice: 4M-394{663
+Fax: 404-5t5-3156
+Mark@MDCaudill.com                                                . By Hrd &livcry
+                                                                  " By    El'dl
+                                                                  "'   By Us M.il
+                                                                  ....8y OYcmighr Dclivcry   Scwic.
+
+                                                                        20?'2- 2023 GeoBia Peak Day
+
+
+                              Southem - Columbus, GA                                                              Transco - Geinesville. GA
+                             Friday, D€cember 23, 2022                                                           Fnday , Decefibet 23, 2022
+
+
+     Peak       Stats                                                Utilized - DTH          Peak Day Slats                                       Supply Ulilrzed - DTH
+         HDO   =     41                                     FT               18,797            HDD= U                                            FT 9136963        9,332
+        MCF    = 46,502                                     Storage - CSS    24,825             MCF= 2O,72O                                      FT 9136655               0
+         DTH = 48,012                                       End lJsers         4,390            OTH = 21,386                                     FT 9136657               0
+ BTU Faclor    = 1.032                                      lncremenlal               0    BTU Faclor= 1.029                                     FT 9136943               0
+                                                                      DTH 48,0'12                                                                wss 9136651       4,846
+                                                                                                                                                 GSS 9137183       1,530
+                                                                                                                                                 LNG 9136653              0
+                                                                                                                                                 ESS 9136654        271
+                                                                                                                                                 End Use6          5,407
+                                                                                                                                                            DTH 21,386
+                                                                                                                                                                          0
+
+
+                                                       Cuslomer Class                                                        Allocation per Cuslomer Class
+                          Firm Sales:                                        42,523                            Firm Sales:                                        16.959
+                          lnterruplible Sales & Transport                      5,489                           lnterruptible Sales & Transport                     4,427
+                                                                      OTH    48,012                                                                         DTH   21,386
+                                                                     MCF     46,502                                                                         MCF   20,788
+
+
+Erhibit ll, PaBe 1               GPSC Docket No. 45083
+
+                                                                Lib€rty utilities lPeach State NaturalGasl Corp.                                                                                                   GPSC   D*k t No.45043
+                                                                       2023-2024 Deslgn Day Summary                                                                                                "O.rl n D.y Foe.lt" 1o. Columbue, 6A
+                                                                                                                                                                                                               Publk 0kl6!o    oftun.nl
+
+                                                                                                                              Desicn Dav DTH Summarv
+
+                                                                                                                                                                                                Fomrt.d DrH rnc udrwoodhnd.nd
+                D.*n D.y HDD Manodr                                                                                                                            Oac a Oargr Orr:l    1,/2th985
+                                                                                                                                                                            Hool       54,5
+                                                                                                rrd t.rty Ouhd.fl olx                                                    HDDGlII       41.5
+
+
+                                                                                                lh.l o.llv.6u. CaDrclty DIH
+                                                                                                r.oMM.nln.rnltur(l
+
+
+                                      coilncr r l o...riolior
+                                                                                                                              r2 ooo   Y[r 6und d.it r.n.tdLlih o0!.riit
+SNG                                                                                                                           2t 436 Ydr 6@d d.i, hn Co.t lio..nti.r n
+SNG                                                                                                                           22,tfr' Yor @nd d.il, t6.p.rLlio. mt'd.@rn
+                                                                                                                                       €€6 DWd zm 3    ,..dl     .nlttLmd (Nov -r9r.) u..d to (hllw io columDu. &.. 2 ddiv.ry pol.L
+                                                            Fom M.nch..t r.y.i.m &quiatlon                                             dln.cqht r. Entl.ln nl Norhb.rto M.rcn 88! O$/d, aldl67 oh/d.
+                                                            Fen Wo.d.nd .y.Lm .cqui.hiff                                               O.lt tr n.poir .d m.nr dhh.il: N.v-M.. 39 dn, Apr: la dn, M.r:o dol, Jui.: 3 din, Juy I dh, ,oe: 5
+sNc                                                                                                                                    dt, S.pt 0 dth, d: 0 dn.
+                                                                                                                                       1oaoth/dz@3s.o l.ntLr.r (Nd-M.4 100 Oln/d u..d to &li{rlo 6[-r6s. zm 2 dliv.ry
+snc                                                         Flm Wood.nd .FL6 r.{ui.'to
+6NG                                                         Fm M.n<rx.i.r .y.Lm ..quhiiff                                              Y..r dund daily E ..co.Llih ddtld ilt
+SNG
+                                                                                                                                       tr..pon.rdd. o.lv.^d{.ftnr t{ov-AF.52o (,vd lli.297 rlrlrd, JlN 255 drrd Jut 2l,t (ld,d.
+                                                            FM M.ndr.i.r .y.hm .cquiriid                                               ADr 245 dh/d S.pt 2tG dh/d, Oct alo dwd
+
+
+                                                                                                                              29 3r5 LSO l.r63r!5i    ColO I l,l7r, MO1mI 21,34t
+                                                                                                                                       R.id.t 2!.35 (6OlOOaa): 25,82a (5G5$a): ?2.610 {25-at*); 16,,8:r (G2aX)
+                                                                                                                                       FDm Wdtfl..d..qul.it     n
+
+SNG   45103&CSSSNG                                                                                                                     FM rr.n<r..i.r ..qur.ldon. MsO 4,r,,rc9, MorQ L1 , MOWO.oao
+
+                                                                                                                 o
+                                                                                                                 E
+                                                                                                                 !
+                                                                                                                 F
+                                                                                                                 G
+                                                                                                        I        o
+                                                                                                                 c
+                                                                                                                 .9
+                                                                                                        x
+                                                                                                                 PZ
+                                                                                                                 9E
+                                                E                                                       i5       e=..,
+                                                                                                                 =
+                                                                                                         q-E     s3
+                                                                                                                 EE
+                                           It                                                                    i5E
+                                                                                                                 .l! o
+                                           !:                         t
+                  E                        E:                                                                    5
+                                                                          5                                      o-
+                                           I;                  -!t                                      3        o
+                  !                                                                                              ,9
+                -qB
+                t3                                                   EE                                          ,9
+                                                                                                                 E
+                T;                                                   Ii                                          F
+
+
+                  e
+
+
+                                                                                            i;i,*i
+            i                                           i                                   E!!is!t
+            3
+                  P
+
+                             ii!:sir                    i
+                                                        I
+                                                                                            :si
+                                                                                            i"'ifiEt
+                                                                                                    Ii      i;
+                                                        -1i.
+            E
+'I
+:
+            9                                                                                                         3
+            I                                           !                     T
+
+i           I
+            I                                           B
+
+     a    5E
+                      "36i                          a
+                                                        h
+                                                        5-                        " 3 rrt
+                                                                                                t   T
+          tPt                                           P6
+E         t!i         >>t>
+                                                        IT                                          !
+!                     ff3f             E                                          E::>
+     :;                                                                                                                   :
+
+                             'itE*ri
+
+                                                                                                                                                                   TRADE SECRET
+
+
+       Coldest Oayon Record for:         Columbus, 6A
+                                                                                                     Liberty 2023 - 2024 Gas Supply Plan GPSC Docket No. 45083
+                                            DD St.ts      Do(-1)       l"RV Cal.s
+       Dat!:                               rl2tl19as    rl20lr98s                                                        Exhibit ll, PaSe 4
+
+
+                                                                                              This is a Public Disclosure Version of a
+                                                                                                      Trade Secret Document
+
+
+       Forecasted volume
+
+
+                              Regression Model for Design Day Calculation                               Re8ression Model for DTH(-l) Derivation
+                                                                                                     Variable: COI,UMBUS FIRM
+       Variable                          Coefficlent Std, Error       t'Statistic Prob.   Variable                Coef{icient Std. Error             t-Statisti. Prob.
+
+
+                                                                                                                                     Mean dependent var
+                                                        Mean dependent var                                                           s.D. dependent var
+                  R-squared                             S,D. depeodent var                                                           Ataike lnfo criterion
+             of regression                              Akaike info criterion                                                        Schwar! c terion
+              squared resid                             Schwarz criterion                                                            Hannan-Quinn criter.
+             likelihood                                 Hannan-Quinn criter.
+                          stat
+
+
+Exhibit ll
+Page 4 of 10                                                                                                                                                       TRADE SECRET
+
+                                                               tlberty Utllltles (Pea.h Stat€ Natu,al Gas) Corp.                                                                                       GPsC Docket iro. t15083
+
+                                                                       2023-2024 Deiitn Day Summrry                                                                                 "De3lt. O.y for!.ast" tor Gain€rville, GA
+                                                                                                                                                                                                 Publlc Dhdo!u.e Document
+                                                                                                                                                                                                            Exhtbtt , Pare 5
+                                                                                                                   Oeikn Dav OTH Summarv
+                Wlrther Stadonr              KGVL                                                                                           0 0000
+             DesiSn Day liOD Method:         Cold.n Day Since 1984                           DIH                                                 0                      r/271198s
+                  Oata                       !712o2tto 3l1r/7073                                                                                 0              HODI       56
+                                                                                      P.rty oblltrilon3                                          0           HoD{-r)l      tt6
+                                                                                                                                                 0
+
+                                                                                        o.llv.r.ble Crprclty DIH                        20,364
+                                                                                                                                        10,364
+                                                                                                                                  rorv/01
+
+
+                                                                                                   MDO Orh
+                   Momanlum 9136655                                                                                  2,000
+                FT9136557                                                                                            3,933
+                FT 9136063                                                                                          8,384
+                FT 91 36943                                                                                           207
+                GSS 9137183                                                                                          2,UO Slorago h.!om transpo.l:MSO 126,0O6iMDiO ToOiMOWO 2,640
+                                                                                                                           GSS Rarch6t3: 2,640 {3t100%)i 2,614 (2G3,1%)i 1,954 (7,19%); 1,452 (0-6%)
+                                                                                                                           Minamum GSS slomge physksl lnvontory tlru F6b is 35% for RFP
+                                                                                                                     3.200 Oe€mb6r to F€bruary only
+
+
+                                                                                                                    20 35t
+
+
+                                       Coni ct, a Oolcrlplon                                       MDQ OTh
+                    913665:l                                                                                        2,640 MSO 22,273iMD|O 220: MOWO 2,64oi No Etchols
+                wss 9135651                                                                                         4,201 MSO 399,069iMD|O 2,217 MDWQ4,201
+                                                                                                                          WSS Ralchotsr4,201 (81'r0O%)i3,765 (61-80%)i3,411 (41{0%)i2,E5o (21-a096):2,3o? (G20%)
+
+
+                                                                                                                    6,84r
+
+
+Exhibit ll
+Pag€ 5of10
+
+                                                                                                   o
+                                                                                                   EG
+                                                                                                   F
+                                                                                            B
+                                                                                                   o
+                                                                                                   o
+                                                                                                   .9
+                                  :E
+                                  :t                  5                                            2E6
+                                                                                                   -q,
+                                  EI                  I                                            Oj
+                                                      I
+                                  :i3
+                                  !!F            rt                                                =o
+                                                                                                   8t
+                     a                           BT
+                                                                                                   ?E
+    ;-x6                                                                                           i58
+    RN I                          iiE                                  !                           .oo
+                     I
+                                  i rI
+                                  r!;
+                                                 rl
+                                                 !t                                         €
+                                                                                                   -o
+                                                                                                   c,
+    =d! !
+                                  Es.i           :i                    .l
+                                                                       I
+                                                                                            I      o
+    {E.i             5ET                         t!       E
+      !r                                                                                           ,2
+                ?!<g              -tr            ;E                ET                              .9
+    E!i
+                ta;!
+                tr.!i             ii             at                9i                              F
+
+!
+3
+:
+                         EEgEE
+E
+s
+
+
+                                                                                                    !r
+                                       iitr!ti                                          ii+€
+                                                                                        tiEi        ttIi*
+                                                                                                        E
+
+                         3::id
+                                       i;i;ii:                                          i;i;            t!!
+                                                                                                                   E
+
+
+    xi           E                                                                                                 3
+
+
+    a!
+    -{e
+    E}
+    >:iE
+    RE.q                  -BxE                                                                                !
+                                                                                6iid>     t!i 5:
+                                                                   E
+                                                                                                    x !i
+                                                              .x                        x;-i E!
+                                                                                              E!
+    "-!Ell
+    .i:+                  ,alaa                               E!            ,           !e;s iEx;
+            I
+                                                              ,!                <tai                tri       -e
+
+                                                                                                                                                              TRADE SECRET
+
+
+       Cold6t Day on Record tor:   Galne5vllla
+                                                                                                   Liberty 2023 - 2024 Gas Supply Plan GPsc Docket No.45083
+                                        DO Stats           DD(,1)    tRV Cal.i
+       oata:                           tl2,.l,9AS      Ll20/1985                                                        Exhibit ll, Page 7
+
+
+                                                                                                        a     u       osure                                   a
+                                                                                                         Trade Secret Document
+
+
+       Forecasted Volume
+
+
+                                   --r
+                       Regression Model for DesiSn Day Calculation
+      OependentVariable: GAINESVtLI-E FtRM
+                                   Coefficient      Std.   Eror     t'Statistic Prob.   Variable
+                                                                                                      Regresslon Model for DTHCIl Derivation
+
+                                                                                                                  Coefficient Std. Error t-Statistic Prob.
+
+
+                                                                                                                                   Mean dependent
+                                                                                                                                   s.D.
+
+
+Exhibit ll
+Page 7 of 10                                                                                                                                                  TRADE SECRET

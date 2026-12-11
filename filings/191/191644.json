@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73408,
+      "bytes": 242829,
+      "fetched": "2026-12-11T06:06:58+00:00",
+      "name": "STF-Vogtle-236.DR-29849.docx",
+      "sha256": "3e43c531d45f5664dd1622c206ccf4334209a113b1911fdf3204b29eaa063283",
+      "text": "docx",
+      "text_file": "text/191/191644/73408.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191644/73408"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 191644,
+  "filed_date": "2022-09-28",
+  "read": "2026-12-11"
+}

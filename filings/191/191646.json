@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73410,
+      "bytes": 494546,
+      "fetched": "2026-12-11T06:06:55+00:00",
+      "name": "comsouth_telenet_ga_adoption_ns.pdf",
+      "sha256": "67257a8d2f93875cb6a5cdd22054ad7a1b910006b35aa7672e5fb2086a0c223e",
+      "text": "pdftotext",
+      "text_file": "text/191/191646/73410.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191646/73410"
+    }
+  ],
+  "dockets": [
+    39446
+  ],
+  "document_id": 191646,
+  "filed_date": "2022-09-29",
+  "read": "2026-12-11"
+}

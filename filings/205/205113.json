@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86498,
+      "bytes": 1216798,
+      "fetched": "2026-12-11T04:48:38+00:00",
+      "name": "ferc_form_1_2022_-_errata_filing.zip",
+      "sha256": "8e52f5a1b7ede4bb7fa12ffc6b94c50647ec845cda5948fac1d6f7a431c56e97",
+      "text": "zip (3 read)",
+      "text_file": "text/205/205113/86498.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205113/86498"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 205113,
+  "filed_date": "2023-07-14",
+  "read": "2026-12-11"
+}

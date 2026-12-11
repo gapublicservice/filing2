@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97221,
+      "bytes": 38090,
+      "fetched": "2026-12-11T04:30:02+00:00",
+      "name": "14675 Gas South 105th Set.docx",
+      "sha256": "e6cbeabc6e8129a3ca8eefa385257c7557c1ee00e0fe103d8052ef197ef30460",
+      "text": "docx",
+      "text_file": "text/215/215878/97221.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215878/97221"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 215878,
+  "filed_date": "2023-10-06",
+  "read": "2026-12-11"
+}

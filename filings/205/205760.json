@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87125,
+      "bytes": 2825736,
+      "fetched": "2026-12-11T04:32:26+00:00",
+      "name": "ScanFromELP01_20230921.pdf",
+      "sha256": "7a2b4e032e908e6e60c276edc2f246e6184a39cf2e9c1bcc6a9d53eb3c8a0b2b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205760/87125"
+    }
+  ],
+  "dockets": [
+    55200
+  ],
+  "document_id": 205760,
+  "filed_date": "2023-09-21",
+  "read": "2026-12-11"
+}

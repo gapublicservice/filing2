@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73294,
+      "bytes": 214303,
+      "fetched": "2026-12-11T06:07:33+00:00",
+      "name": "DN 43404 Order Approving 12th USF Disbursement for Regulated Provider.docx",
+      "sha256": "9dc0e9bf7c3ff136bd28815d4e4d2b55703ee0dd946ef56b3f180d5328d7c9cc",
+      "text": "docx",
+      "text_file": "text/191/191616/73294.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191616/73294"
+    },
+    {
+      "attachment_id": 73295,
+      "bytes": 796729,
+      "fetched": "2026-12-11T06:07:35+00:00",
+      "name": "191616.pdf",
+      "sha256": "94f3380fec7e7bb49f2a1acdb8a143bff02b18c6fb713b064427ae14186f9daa",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191616/73295"
+    }
+  ],
+  "dockets": [
+    43404
+  ],
+  "document_id": 191616,
+  "filed_date": "2022-09-20",
+  "read": "2026-12-11"
+}

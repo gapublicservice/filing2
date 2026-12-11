@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75108,
+      "bytes": 178738,
+      "fetched": "2026-12-11T05:26:11+00:00",
+      "name": "ga_dct_family_violence_affidavit_new_form_signed_notarized.pdf",
+      "sha256": "bdf7e5b1d8f72e710f8243c7d9f217b7d3420504b28b63c0d4c490f65d0c59b2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193471/75108"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 193471,
+  "filed_date": "2023-03-02",
+  "read": "2026-12-11"
+}

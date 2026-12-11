@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86102,
+      "bytes": 4318470,
+      "fetched": "2026-12-11T04:58:11+00:00",
+      "name": "attsafetyvalve-wellstar.pdf",
+      "sha256": "59bdc84da0c8afb09738aa633bc72ac93c97ee9ba8dd82b4230305a34e21ebc1",
+      "text": "pdftotext",
+      "text_file": "text/204/204758/86102.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204758/86102"
+    }
+  ],
+  "dockets": [
+    55233
+  ],
+  "document_id": 204758,
+  "filed_date": "2023-06-12",
+  "read": "2026-12-11"
+}

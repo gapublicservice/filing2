@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86203,
+      "bytes": 194657,
+      "fetched": "2026-12-11T04:55:44+00:00",
+      "name": "2023_ga_trs_filing_letter.pdf",
+      "sha256": "715119d78706b947decbb34e2aecc5b16c8123a54c8e55b8419e2dc159bd91ca",
+      "text": "pdftotext",
+      "text_file": "text/204/204883/86203.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204883/86203"
+    }
+  ],
+  "dockets": [
+    44669
+  ],
+  "document_id": 204883,
+  "filed_date": "2023-06-21",
+  "read": "2026-12-11"
+}

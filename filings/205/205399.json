@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86703,
+      "bytes": 226908,
+      "fetched": "2026-12-11T04:42:04+00:00",
+      "name": "answer_to_amended_petition_final_to_gm_08_10_23_03394279xa0b3b.pdf",
+      "sha256": "889f6a8bd5e13bd4185fb94e0fee26c736905560bb6296bb06a4dddfaf022b68",
+      "text": "pdftotext",
+      "text_file": "text/205/205399/86703.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205399/86703"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205399,
+  "filed_date": "2023-08-10",
+  "read": "2026-12-11"
+}

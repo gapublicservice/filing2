@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74781,
+      "bytes": 10147291,
+      "fetched": "2026-12-11T05:34:45+00:00",
+      "name": "hall_county_cwsp.zip",
+      "sha256": "daa5206c6f2df2dfbc7229d57a757a74ffb1a096537af63a5a030d0b632929dd",
+      "text": "zip (10 read)",
+      "text_file": "text/193/193160/74781.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193160/74781"
+    }
+  ],
+  "dockets": [
+    29331,
+    30707
+  ],
+  "document_id": 193160,
+  "filed_date": "2023-02-07",
+  "read": "2026-12-11"
+}

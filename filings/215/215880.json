@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97223,
+      "bytes": 30846,
+      "fetched": "2026-12-11T04:29:59+00:00",
+      "name": "remediation_report_-_public_disclosure.docx",
+      "sha256": "01421be611e359c8f301040ba84eddd711f1156b28d8abe3b2d614d0069ceeee",
+      "text": "docx",
+      "text_file": "text/215/215880/97223.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215880/97223"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 215880,
+  "filed_date": "2023-10-06",
+  "read": "2026-12-11"
+}

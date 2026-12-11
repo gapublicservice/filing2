@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86466,
+      "bytes": 1795491,
+      "fetched": "2026-12-11T04:49:52+00:00",
+      "name": "tpa_1700_north_river_rd_douglasville.pdf",
+      "sha256": "d97bad00b4ea01c58eba83dc8a59a75f684b2485844883b828be9506968ef661",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/205/205088/86466.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205088/86466"
+    }
+  ],
+  "dockets": [
+    55265
+  ],
+  "document_id": 205088,
+  "filed_date": "2023-07-12",
+  "read": "2026-12-11"
+}

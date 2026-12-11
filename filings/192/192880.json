@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74630,
+      "bytes": 527961,
+      "fetched": "2026-12-11T05:40:05+00:00",
+      "name": "DN37024-192880 DJ22-050 AGL NOViol Filed 1-24-2023.pdf",
+      "sha256": "2d5e43bc86e6e96a75b81d1508d425dca59a5b77923922da2bdbec65754e7b42",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192880/74630"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 192880,
+  "filed_date": "2023-01-24",
+  "read": "2026-12-11"
+}

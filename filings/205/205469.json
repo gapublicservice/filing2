@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86777,
+      "bytes": 6910766,
+      "fetched": "2026-12-11T04:40:23+00:00",
+      "name": "mgag_royston_amend_elbert_certificatate.zip",
+      "sha256": "1a43065117831e392f43aa6685ee8e8c74b80941505cf5bb97f5d0a90dcba27e",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/205/205469/86777.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205469/86777"
+    }
+  ],
+  "dockets": [
+    29301,
+    30331
+  ],
+  "document_id": 205469,
+  "filed_date": "2023-08-17",
+  "read": "2026-12-11"
+}

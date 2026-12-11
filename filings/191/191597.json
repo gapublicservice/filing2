@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73276,
+      "bytes": 2180331,
+      "fetched": "2026-12-11T06:07:54+00:00",
+      "name": "sace_applicationintervene_27vcm_29849.zip",
+      "sha256": "b88efcb3cb06fd896718ef99c1288ea806241a53ff2e1f05428381e4547c2e72",
+      "text": "not read yet: zip (1 read; 2 not read: 1 scanned PDF, OCR time used up, 1 BadZipFile)",
+      "text_file": "text/191/191597/73276.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191597/73276"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 191597,
+  "filed_date": "2022-09-21",
+  "read": "2026-12-11"
+}

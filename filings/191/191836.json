@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73573,
+      "bytes": 214427,
+      "fetched": "2026-12-11T06:02:47+00:00",
+      "name": "24850 Bandwidth.com CLEC LLC 10-04-2022.dotx",
+      "sha256": "ba9ebeab3d2d515dc6676e315f9aeeb3a8e15bc2173db01860a8e6dac4c7ced4",
+      "text": "not read: .dotx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191836/73573"
+    },
+    {
+      "attachment_id": 73576,
+      "bytes": 1106541,
+      "fetched": "2026-12-11T06:02:48+00:00",
+      "name": "191836.pdf",
+      "sha256": "6ffede6b93c372dc6590d2f6cfa1872bb386089408b8ead34bd969f6611dff4c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191836/73576"
+    }
+  ],
+  "dockets": [
+    24850
+  ],
+  "document_id": 191836,
+  "filed_date": "2022-10-18",
+  "read": "2026-12-11"
+}

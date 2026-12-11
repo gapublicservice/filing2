@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73572,
+      "bytes": 53014,
+      "fetched": "2026-12-11T06:02:50+00:00",
+      "name": "docket_11636_comsouth_supplement_10-19-22.pdf",
+      "sha256": "941a5ee4a2dba1b51adf3b5260085b42fe73d2e23e2f3aa54e318234056c54b0",
+      "text": "pdftotext",
+      "text_file": "text/191/191835/73572.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191835/73572"
+    }
+  ],
+  "dockets": [
+    11636
+  ],
+  "document_id": 191835,
+  "filed_date": "2022-10-19",
+  "read": "2026-12-11"
+}

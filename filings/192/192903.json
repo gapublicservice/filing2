@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74607,
+      "bytes": 105295,
+      "fetched": "2026-12-11T05:39:36+00:00",
+      "name": "bulloch_-_docket_32235_hb_168_local_rate_increase_compliance_filing_1-25-2023.zip",
+      "sha256": "b285b86cafad93651f3e1758ca3e813fdc4b27c3c59e2328f1acd8a13b7392f8",
+      "text": "zip (2 read)",
+      "text_file": "text/192/192903/74607.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192903/74607"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 192903,
+  "filed_date": "2023-01-25",
+  "read": "2026-12-11"
+}

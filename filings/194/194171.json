@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75658,
+      "bytes": 453500,
+      "fetched": "2026-12-11T05:11:28+00:00",
+      "name": "Windstream Warning Letter.pdf",
+      "sha256": "589c1110c94a6ed0262276b3ecbfa4263eaf2c9b1d88fce16b50906834518a3b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194171/75658"
+    }
+  ],
+  "dockets": [
+    45146
+  ],
+  "document_id": 194171,
+  "filed_date": "2023-04-24",
+  "read": "2026-12-11"
+}

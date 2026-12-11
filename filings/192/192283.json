@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74100,
+      "bytes": 687943,
+      "fetched": "2026-12-11T05:53:32+00:00",
+      "name": "DN44689-192283 DL22-043 GA Southern Univ-Armstrong NOA Filed 12-2-2022.pdf",
+      "sha256": "57fb29c8c6aa3e8c4f9dc5371ee1b28ad2d5e36556ef078aa4fd578c5340563c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192283/74100"
+    }
+  ],
+  "dockets": [
+    44689
+  ],
+  "document_id": 192283,
+  "filed_date": "2022-12-02",
+  "read": "2026-12-11"
+}

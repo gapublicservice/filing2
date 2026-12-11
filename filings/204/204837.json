@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86162,
+      "bytes": 858027,
+      "fetched": "2026-12-11T04:56:42+00:00",
+      "name": "waverly_hall_2023_caf_icc_data_collection_usac_data_report_docket_36946_public_disclosure.zip",
+      "sha256": "dcf7bc9ce165576bc8b0ed90f41708786640e0e9d1df656f5a2b3e0ec4a2a80d",
+      "text": "not read yet: zip (6 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/204/204837/86162.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204837/86162"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 204837,
+  "filed_date": "2023-06-16",
+  "read": "2026-12-11"
+}

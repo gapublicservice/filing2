@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86351,
+      "bytes": 55623,
+      "fetched": "2026-12-11T04:51:42+00:00",
+      "name": "xoom_energy_georgia_llc_july_2023_price_filing.zip",
+      "sha256": "d91c5bc380b6db0e96d6e25965f229e2988465aa6728a40b8b291763f9edb03b",
+      "text": "zip (2 read)",
+      "text_file": "text/205/205011/86351.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205011/86351"
+    }
+  ],
+  "dockets": [
+    40797
+  ],
+  "document_id": 205011,
+  "filed_date": "2023-06-26",
+  "read": "2026-12-11"
+}

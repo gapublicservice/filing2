@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97243,
+      "bytes": 155327,
+      "fetched": "2026-12-11T04:29:29+00:00",
+      "name": "dkt_43083_stf-ccr-8_supp.zip",
+      "sha256": "02f4d4ff37798f296fe7ea9aaa1ba47bc8a98cae2ad76115920bf01e67dc91ea",
+      "text": "zip (6 read)",
+      "text_file": "text/215/215908/97243.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215908/97243"
+    }
+  ],
+  "dockets": [
+    43083
+  ],
+  "document_id": 215908,
+  "filed_date": "2023-10-11",
+  "read": "2026-12-11"
+}

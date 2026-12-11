@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73844,
+      "bytes": 40653,
+      "fetched": "2026-12-11T05:58:08+00:00",
+      "name": "flint_emc_redl_authorization_letter.pdf",
+      "sha256": "63a14c313cc0197a8e0cca945c276c144fce09be81df2981603a9c49f7818a78",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192061/73844"
+    }
+  ],
+  "dockets": [
+    44796
+  ],
+  "document_id": 192061,
+  "filed_date": "2022-11-10",
+  "read": "2026-12-11"
+}

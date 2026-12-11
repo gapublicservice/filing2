@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75436,
+      "bytes": 103536,
+      "fetched": "2026-12-11T05:16:33+00:00",
+      "name": "mmi_-_ga_annual_accounting_report_for_cy_2022_-_apr2023_submitted.pdf",
+      "sha256": "718119580e4a118f03bc6c896bdbbe3ad36abf70127f90bb47dd2e002e860351",
+      "text": "pdftotext",
+      "text_file": "text/193/193932/75436.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193932/75436"
+    }
+  ],
+  "dockets": [
+    43066
+  ],
+  "document_id": 193932,
+  "filed_date": "2023-04-04",
+  "read": "2026-12-11"
+}

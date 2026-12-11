@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73262,
+      "bytes": 289234,
+      "fetched": "2026-12-11T06:08:12+00:00",
+      "name": "knology_of_ga_state_access_tariff_-_7-1-2022_filing_package.pdf",
+      "sha256": "4a822c873b7c5e7398e35e0c8b4f3cf12702e41649cead7ee9d4eb2f04888c2e",
+      "text": "pdftotext",
+      "text_file": "text/191/191583/73262.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191583/73262"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 191583,
+  "filed_date": "2022-09-20",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86833,
+      "bytes": 596590,
+      "fetched": "2026-12-11T04:38:33+00:00",
+      "name": "annual_usf_cert__filing_docket_no_36946_8_23_23.pdf",
+      "sha256": "f6dc765335bd1f0a38ef540e1216bddac2e16fb73c18f28db0234f80ef48469c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205529/86833"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 205529,
+  "filed_date": "2023-08-23",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86260,
+      "bytes": 430557,
+      "fetched": "2026-12-11T04:54:19+00:00",
+      "name": "georgia_-_bif_iv_intrepid_opco_llc_notification_of_address_and_contact_change.pdf",
+      "sha256": "098a413bbe164f23b0d3898a74abfc7d7818c7615a10481dd6c514090f8b1851",
+      "text": "pdftotext",
+      "text_file": "text/204/204926/86260.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204926/86260"
+    }
+  ],
+  "dockets": [
+    44555,
+    44556
+  ],
+  "document_id": 204926,
+  "filed_date": "2023-06-27",
+  "read": "2026-12-11"
+}

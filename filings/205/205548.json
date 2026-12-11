@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86863,
+      "bytes": 1106988,
+      "fetched": "2026-12-11T04:38:12+00:00",
+      "name": "pre-filed_responsive_expert_testimony_of_donald_j__kochan_03405092xa0b3b.pdf",
+      "sha256": "e552ca0e57fa5ed287cafb2797aee9b68e1c918e449b0f7c70f9430a537d6efc",
+      "text": "pdftotext",
+      "text_file": "text/205/205548/86863.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205548/86863"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205548,
+  "filed_date": "2023-08-25",
+  "read": "2026-12-11"
+}

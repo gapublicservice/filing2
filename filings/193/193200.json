@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74822,
+      "bytes": 564754,
+      "fetched": "2026-12-11T05:34:09+00:00",
+      "name": "hart_telephone_company_response_-_staffs_first_set_of_data_requests_docket_32235_-_2022_-_year_28.zip",
+      "sha256": "37ba86261290a83919d461c73899e47fbfd167d722b8eb44fe2f51eac5870b3c",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/193/193200/74822.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193200/74822"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 193200,
+  "filed_date": "2023-02-10",
+  "read": "2026-12-11"
+}

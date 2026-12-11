@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73839,
+      "bytes": 675628,
+      "fetched": "2026-12-11T05:58:19+00:00",
+      "name": "at_t_ga_and_windstream_kdl_llc-amendment.pdf",
+      "sha256": "7b393b3451d987cc5756b201391e58b8868301db2f3d61676d1dcf77df2ff0d8",
+      "text": "pdftotext",
+      "text_file": "text/192/192054/73839.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192054/73839"
+    }
+  ],
+  "dockets": [
+    43735
+  ],
+  "document_id": 192054,
+  "filed_date": "2022-11-09",
+  "read": "2026-12-11"
+}

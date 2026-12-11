@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74724,
+      "bytes": 628355,
+      "fetched": "2026-12-11T05:36:36+00:00",
+      "name": "chickamauga_form_555.pdf",
+      "sha256": "4adc85e1b094621eed0df61a22fd6b3d70312afd97c1fbc10f702b4bfee14c95",
+      "text": "pdftotext",
+      "text_file": "text/193/193062/74724.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193062/74724"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 193062,
+  "filed_date": "2023-01-31",
+  "read": "2026-12-11"
+}

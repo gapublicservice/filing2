@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86718,
+      "bytes": 23156,
+      "fetched": "2026-12-11T04:41:45+00:00",
+      "name": "45045 Order Directing Parties to Meet and Confer in Good Faith (003).docx",
+      "sha256": "c543796c41082f9a01e6d204ce01f99d5b95fa9fafb28da48a41aea4fa12881e",
+      "text": "docx",
+      "text_file": "text/205/205416/86718.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205416/86718"
+    },
+    {
+      "attachment_id": 86719,
+      "bytes": 712246,
+      "fetched": "2026-12-11T04:41:46+00:00",
+      "name": "205416.pdf",
+      "sha256": "f34258753ca45a62ce167690adaf3ac2e9c72fd0ab5a1356ae2c442a8cfbf66a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205416/86719"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205416,
+  "filed_date": "2023-08-14",
+  "read": "2026-12-11"
+}

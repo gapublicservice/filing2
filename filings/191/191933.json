@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73668,
+      "bytes": 212075,
+      "fetched": "2026-12-11T06:01:05+00:00",
+      "name": "44676 Cobb EMC Corrected Order .docx",
+      "sha256": "9bb137f798297c98caa679afbff3bd38603b39f064afff370466a1ec1a27ecdb",
+      "text": "docx",
+      "text_file": "text/191/191933/73668.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191933/73668"
+    },
+    {
+      "attachment_id": 73669,
+      "bytes": 1154099,
+      "fetched": "2026-12-11T06:01:06+00:00",
+      "name": "191933final.pdf",
+      "sha256": "2fac0295019b42bf95d40c0119bfa9f01200005dde972159a78ca5c4a164f7d6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191933/73669"
+    }
+  ],
+  "dockets": [
+    44676
+  ],
+  "document_id": 191933,
+  "filed_date": "2022-10-27",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75402,
+      "bytes": 345446,
+      "fetched": "2026-12-11T05:17:40+00:00",
+      "name": "deltacom_2023_dkt_u-14232_annual_customer_service_escalation_contact_update.pdf",
+      "sha256": "bda92f8574516931a297634e4d0e881e3f4ab9c233026b09c28b3200b9ef4ca3",
+      "text": "pdftotext",
+      "text_file": "text/193/193878/75402.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193878/75402"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 193878,
+  "filed_date": "2023-03-31",
+  "read": "2026-12-11"
+}

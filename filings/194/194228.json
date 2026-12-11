@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75683,
+      "bytes": 146415,
+      "fetched": "2026-12-11T05:10:38+00:00",
+      "name": "broadview_networks_inc_financials_-_public.pdf",
+      "sha256": "5d0c8f037dca464a159ad763ae27f1bc47cb26a0e23271980494c56816840def",
+      "text": "pdftotext",
+      "text_file": "text/194/194228/75683.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194228/75683"
+    }
+  ],
+  "dockets": [
+    15125
+  ],
+  "document_id": 194228,
+  "filed_date": "2023-04-27",
+  "read": "2026-12-11"
+}

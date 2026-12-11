@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73878,
+      "bytes": 102400,
+      "fetched": "2026-12-11T05:57:20+00:00",
+      "name": "DN 37735 Staff's 14th Set of DRs - 9-Months Ending Sep 2022.doc",
+      "sha256": "c944150b4e784317c158add0e97609a63fcb519da7f6a52e69c38efc4213db2a",
+      "text": "doc (antiword)",
+      "text_file": "text/192/192097/73878.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192097/73878"
+    }
+  ],
+  "dockets": [
+    37735
+  ],
+  "document_id": 192097,
+  "filed_date": "2022-11-14",
+  "read": "2026-12-11"
+}

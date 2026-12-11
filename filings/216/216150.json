@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97389,
+      "bytes": 216553,
+      "fetched": "2026-12-11T04:02:27+00:00",
+      "name": "45045 Order on Matters piror to Hearing.docx",
+      "sha256": "93e6e254c8482abeb85132447de830ddc25865b46b4e71e1d88e180a17e23c0f",
+      "text": "docx",
+      "text_file": "text/216/216150/97389.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216150/97389"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 216150,
+  "filed_date": "2023-10-26",
+  "read": "2026-12-11"
+}

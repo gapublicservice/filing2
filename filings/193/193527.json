@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75164,
+      "bytes": 4091629,
+      "fetched": "2026-12-11T05:24:50+00:00",
+      "name": "petition_for_approval_to_acquire_real_estate_by_condemnation.pdf",
+      "sha256": "c872c76799bbbfc793f3e45b23d6343f42b5d90776bb8174504084a12e7378c1",
+      "text": "pdftotext",
+      "text_file": "text/193/193527/75164.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193527/75164"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 193527,
+  "filed_date": "2023-03-08",
+  "read": "2026-12-11"
+}

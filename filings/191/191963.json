@@ -1,0 +1,50 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73706,
+      "bytes": 1446606,
+      "fetched": "2026-12-11T06:00:11+00:00",
+      "name": "8. DN 15326 USF August 2022 Bank Statement.pdf",
+      "sha256": "2e6ad21b335284769872b9e5f98d6d1e8a4c3be9bd4ae5f8ceaf1eb1b73f611b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191963/73706"
+    },
+    {
+      "attachment_id": 73707,
+      "bytes": 1420113,
+      "fetched": "2026-12-11T06:00:12+00:00",
+      "name": "9. DN 15326 USF September 2022 Bank Statement.pdf",
+      "sha256": "a0047df451c8efc8b2d6d3ba17bfd671b0ce1e26ec192d7818953dffb15fe622",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191963/73707"
+    },
+    {
+      "attachment_id": 73708,
+      "bytes": 14338,
+      "fetched": "2026-12-11T06:00:13+00:00",
+      "name": "DN 15326 USF 3rd Q 2022 Bank Statement Filing Cover Letter.pdf",
+      "sha256": "e7db84106fcdba1aa6d7f113b1015ffe80f1072b8e82e6dfa460da40f8673828",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191963/73708"
+    },
+    {
+      "attachment_id": 73709,
+      "bytes": 1420555,
+      "fetched": "2026-12-11T06:00:15+00:00",
+      "name": "7. DN 15326 USF July 2022 Bank Statement.pdf",
+      "sha256": "3bef65b7e77aaa1575317f6a412711467458cf8ab9440cdf51568ed194e9ca60",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191963/73709"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 191963,
+  "filed_date": "2022-11-01",
+  "read": "2026-12-11"
+}

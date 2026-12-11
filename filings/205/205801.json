@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87148,
+      "bytes": 350929,
+      "fetched": "2026-12-11T04:32:02+00:00",
+      "name": "2023_09_28_44160-43895_selc_mot__for_delay_of_rec_petition.zip",
+      "sha256": "9e930858076335c9a6b6b194fa761e16564561501f5e8b4418f782e3b6a837ce",
+      "text": "zip (2 read)",
+      "text_file": "text/205/205801/87148.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205801/87148"
+    }
+  ],
+  "dockets": [
+    43895,
+    44160
+  ],
+  "document_id": 205801,
+  "filed_date": "2023-09-28",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87034,
+      "bytes": 828879,
+      "fetched": "2026-12-11T04:34:59+00:00",
+      "name": "cneg_q2_23_quarterly_financials_public_disclosure.zip",
+      "sha256": "813471bfa0872538278af39f7c3320b5421a3c9c9bb5b2585256bbac1e188a90",
+      "text": "zip (2 read)",
+      "text_file": "text/205/205667/87034.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205667/87034"
+    }
+  ],
+  "dockets": [
+    25425
+  ],
+  "document_id": 205667,
+  "filed_date": "2023-09-11",
+  "read": "2026-12-11"
+}

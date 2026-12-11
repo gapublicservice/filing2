@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75846,
+      "bytes": 305820,
+      "fetched": "2026-12-11T05:06:15+00:00",
+      "name": "ga-bst_access_metro_ethernet_051523.pdf",
+      "sha256": "e57fca79e88093262688b3f3b9553f88972e93b98d5393f783f1bf903f3c184c",
+      "text": "pdftotext",
+      "text_file": "text/194/194436/75846.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194436/75846"
+    }
+  ],
+  "dockets": [
+    45196
+  ],
+  "document_id": 194436,
+  "filed_date": "2023-05-15",
+  "read": "2026-12-11"
+}

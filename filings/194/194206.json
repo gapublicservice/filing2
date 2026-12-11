@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75673,
+      "bytes": 3652200,
+      "fetched": "2026-12-11T05:10:59+00:00",
+      "name": "joint_petition_for_approval_to_amend_troup_cwsp.zip",
+      "sha256": "446bd41820a840b26d60337bd39d74fff0968f8f09d34f1f47cb7251f1886742",
+      "text": "zip (4 read)",
+      "text_file": "text/194/194206/75673.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194206/75673"
+    }
+  ],
+  "dockets": [
+    28944,
+    29409
+  ],
+  "document_id": 194206,
+  "filed_date": "2023-04-26",
+  "read": "2026-12-11"
+}

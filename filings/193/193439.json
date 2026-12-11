@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75051,
+      "bytes": 343273,
+      "fetched": "2026-12-11T05:28:13+00:00",
+      "name": "psc_cover_letter_-_tcemc_-_feb_2023_1.pdf",
+      "sha256": "f830b59a8d4e8f7d63516dcefe459f106f007f3c3c57d580868fa5dfd73d3ab8",
+      "text": "pdftotext",
+      "text_file": "text/193/193439/75051.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193439/75051"
+    }
+  ],
+  "dockets": [
+    45009
+  ],
+  "document_id": 193439,
+  "filed_date": "2023-02-28",
+  "read": "2026-12-11"
+}

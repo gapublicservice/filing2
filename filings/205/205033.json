@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86373,
+      "bytes": 336496,
+      "fetched": "2026-12-11T04:51:09+00:00",
+      "name": "pages_from_ga_trf_local_tariff_19_99_rate_increase_existing_customers_effective_08_09_23_-_final.pdf",
+      "sha256": "8ebf0c95604dd876ca17530ba6965004ebacce881b77c62643607e0c1cea4ee2",
+      "text": "pdftotext",
+      "text_file": "text/205/205033/86373.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205033/86373"
+    }
+  ],
+  "dockets": [
+    55261
+  ],
+  "document_id": 205033,
+  "filed_date": "2023-07-07",
+  "read": "2026-12-11"
+}

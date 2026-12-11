@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86784,
+      "bytes": 4514524,
+      "fetched": "2026-12-11T04:40:12+00:00",
+      "name": "open_fiber_usa_public_ver.docx",
+      "sha256": "6de3241f3b1bd8a031bcc02fb9d4f673dcaec4f202ade878f0924e6bf0b81421",
+      "text": "docx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205478/86784"
+    }
+  ],
+  "dockets": [
+    55341
+  ],
+  "document_id": 205478,
+  "filed_date": "2023-08-18",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74794,
+      "bytes": 291681,
+      "fetched": "2026-12-11T05:36:12+00:00",
+      "name": "DN37089-193086 JB22-027 Thomasville NoViolLt Filed 2-1-2023.pdf",
+      "sha256": "98f72f5653541c40a5745e7391f8e32b6b7072516803e29db5a6563c2ce78395",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193086/74794"
+    }
+  ],
+  "dockets": [
+    37089
+  ],
+  "document_id": 193086,
+  "filed_date": "2023-02-01",
+  "read": "2026-12-11"
+}

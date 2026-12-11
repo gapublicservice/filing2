@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74033,
+      "bytes": 107985,
+      "fetched": "2026-12-11T05:54:02+00:00",
+      "name": "pineland_-_docket_32235_hb_168_local_rate_increase_compliance_filing_12-1-22.zip",
+      "sha256": "dcd781252029cde4d5c2f634afcff26b5a92c3596079137976bd53092709cbd2",
+      "text": "zip (2 read)",
+      "text_file": "text/192/192262/74033.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192262/74033"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 192262,
+  "filed_date": "2022-12-01",
+  "read": "2026-12-11"
+}

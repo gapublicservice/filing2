@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86585,
+      "bytes": 207103,
+      "fetched": "2026-12-11T04:46:17+00:00",
+      "name": "Assignmentorder.docx",
+      "sha256": "82891cd196233d13645122e7698889e027ff776d124cd62a990314fa38bb0b5e",
+      "text": "docx",
+      "text_file": "text/205/205214/86585.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205214/86585"
+    },
+    {
+      "attachment_id": 86588,
+      "bytes": 256853,
+      "fetched": "2026-12-11T04:46:18+00:00",
+      "name": "1,2,3 Appointment of VC & Assignments to Committees.pdf",
+      "sha256": "7fa17586fcf4211aab664342f2a7fac03ef6bbe06f8a41b935099ea83eae3f80",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205214/86588"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 205214,
+  "filed_date": "2023-07-25",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75174,
+      "bytes": 221211,
+      "fetched": "2026-12-11T05:24:37+00:00",
+      "name": "comsouth_telenet_customer-service-contact-information-company-contact-escalation-list_021722.pdf",
+      "sha256": "a6e9528c89b96d86bfd63a4ea486ba6fdbae1a933e0b117c8be8bc310009c4dc",
+      "text": "pdftotext",
+      "text_file": "text/193/193542/75174.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193542/75174"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 193542,
+  "filed_date": "2023-03-10",
+  "read": "2026-12-11"
+}

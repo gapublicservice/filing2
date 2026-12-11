@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74150,
+      "bytes": 640578,
+      "fetched": "2026-12-11T05:51:40+00:00",
+      "name": "2020_dg_rfp_-13th_request_attachment_1.zip",
+      "sha256": "01c6f70c27a5e1289e5dc980b741482497fcd175d7b1a270566dc6e0408b0679",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/192/192386/74150.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192386/74150"
+    }
+  ],
+  "dockets": [
+    43085
+  ],
+  "document_id": 192386,
+  "filed_date": "2022-12-09",
+  "read": "2026-12-11"
+}

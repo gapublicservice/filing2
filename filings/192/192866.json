@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74638,
+      "bytes": 764217,
+      "fetched": "2026-12-11T05:40:25+00:00",
+      "name": "DN37619-192866 AT22-035 Dalton-Whitfield ViolRpt NOA Filed 1-24-2023.pdf",
+      "sha256": "c3616fe0bf35f05a41e1637b3ea154f2e1e4d84f78652ea6a357e69ce492576a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192866/74638"
+    }
+  ],
+  "dockets": [
+    37619
+  ],
+  "document_id": 192866,
+  "filed_date": "2023-01-24",
+  "read": "2026-12-11"
+}

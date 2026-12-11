@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73523,
+      "bytes": 144992,
+      "fetched": "2026-12-11T06:04:15+00:00",
+      "name": "ga_amx_q3_2022_efiling_10_13_22.pdf",
+      "sha256": "40ab0ed0956e686de1f28345ff9fc2dbe65a23ddff6c125563cb7e4a46d1734d",
+      "text": "pdftotext",
+      "text_file": "text/191/191765/73523.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191765/73523"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 191765,
+  "filed_date": "2022-10-13",
+  "read": "2026-12-11"
+}

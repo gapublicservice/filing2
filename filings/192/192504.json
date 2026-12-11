@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74276,
+      "bytes": 9526,
+      "fetched": "2026-12-11T05:48:17+00:00",
+      "name": "xyz_notice_of_consummation_of_filing.pdf",
+      "sha256": "2b33b71629621991985f188a6d9288b967ff35632f91c02674fd9e438fe29953",
+      "text": "pdftotext",
+      "text_file": "text/192/192504/74276.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192504/74276"
+    }
+  ],
+  "dockets": [
+    44882
+  ],
+  "document_id": 192504,
+  "filed_date": "2022-12-20",
+  "read": "2026-12-11"
+}

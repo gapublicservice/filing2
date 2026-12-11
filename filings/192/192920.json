@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74654,
+      "bytes": 776458,
+      "fetched": "2026-12-11T05:39:07+00:00",
+      "name": "DN37024-192920 JH22-001 AGL ViolLt Civil Penalty LOC filed 1-26-2023.pdf",
+      "sha256": "415626e63833c304bd735ae4bf266cde2ce2617a79cc2918ffa99c917940d8b2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192920/74654"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 192920,
+  "filed_date": "2023-01-26",
+  "read": "2026-12-11"
+}

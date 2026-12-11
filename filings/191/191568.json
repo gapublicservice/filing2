@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73246,
+      "bytes": 144845,
+      "fetched": "2026-12-11T06:08:27+00:00",
+      "name": "DN 42315 Staff's 36th Set of DRs-2023 GRAM.docx",
+      "sha256": "58484827a81eb5cce6f1bb7774cd95367bb469332eb8e77b8d0343e8421fcd32",
+      "text": "docx",
+      "text_file": "text/191/191568/73246.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191568/73246"
+    },
+    {
+      "attachment_id": 73247,
+      "bytes": 21261,
+      "fetched": "2026-12-11T06:08:29+00:00",
+      "name": "Attachment-STF-36-11c.xlsx",
+      "sha256": "28d8f7f5018991c62822a1f3dd161903a4952e86974af2844295bf191c9c17bc",
+      "text": "xlsx",
+      "text_file": "text/191/191568/73247.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191568/73247"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 191568,
+  "filed_date": "2022-09-16",
+  "read": "2026-12-11"
+}

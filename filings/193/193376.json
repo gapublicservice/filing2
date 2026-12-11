@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74988,
+      "bytes": 716478,
+      "fetched": "2026-12-11T05:30:00+00:00",
+      "name": "311_letter.pdf",
+      "sha256": "abe92f45918199ca1b24cf6ff866b28579e069839007f17cf1826fa71a54c238",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193376/74988"
+    }
+  ],
+  "dockets": [
+    37868
+  ],
+  "document_id": 193376,
+  "filed_date": "2023-02-21",
+  "read": "2026-12-11"
+}

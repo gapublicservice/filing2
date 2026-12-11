@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86280,
+      "bytes": 2043656,
+      "fetched": "2026-12-11T04:53:52+00:00",
+      "name": "as_filed_georgia_fcc_form_481_2023_4886-1015-0765_v_1.pdf",
+      "sha256": "1c713f3abb2030e1a63448cee9e1afcecb3df6ae4a21b8f3977fe8ff28aa7fd7",
+      "text": "pdftotext",
+      "text_file": "text/204/204946/86280.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204946/86280"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 204946,
+  "filed_date": "2023-06-29",
+  "read": "2026-12-11"
+}

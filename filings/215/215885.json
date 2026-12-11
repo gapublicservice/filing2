@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97228,
+      "bytes": 215428,
+      "fetched": "2026-12-11T04:29:50+00:00",
+      "name": "44160 43895 Order Approving MW Transfer and CRSP Tariffs.docx",
+      "sha256": "b028c16f0250574f1e8e2b7dde75c6e7c118bffe96eb91e0cbcf89f6c416f745",
+      "text": "docx",
+      "text_file": "text/215/215885/97228.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215885/97228"
+    },
+    {
+      "attachment_id": 97229,
+      "bytes": 1701777,
+      "fetched": "2026-12-11T04:29:52+00:00",
+      "name": "215885.pdf",
+      "sha256": "5e973a1a825569eadf2d97c18bf1839e61d1599d581948af61240d14c56c6a4d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215885/97229"
+    }
+  ],
+  "dockets": [
+    43895,
+    44160
+  ],
+  "document_id": 215885,
+  "filed_date": "2023-10-06",
+  "read": "2026-12-11"
+}

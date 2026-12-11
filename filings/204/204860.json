@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86182,
+      "bytes": 1011513,
+      "fetched": "2026-12-11T04:56:15+00:00",
+      "name": "verified_application_for_leave_to_intervene_of_joel_bradford_reed_and_kathy_lynn_reed_03357259xa0b3b.pdf",
+      "sha256": "2a12ca4544546fe13acbd3729803b8e5d4eac1895887f062a406e1092d2a963f",
+      "text": "pdftotext",
+      "text_file": "text/204/204860/86182.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204860/86182"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 204860,
+  "filed_date": "2023-06-20",
+  "read": "2026-12-11"
+}

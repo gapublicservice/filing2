@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74351,
+      "bytes": 208000,
+      "fetched": "2026-12-11T05:46:26+00:00",
+      "name": "12333 Fusion Communications Services LLC 12-20-2022.dotx",
+      "sha256": "00cd7988c5c0fc23dddbca8590e0febf8a2942e9ad2d585596ce9c1205acdbce",
+      "text": "not read: .dotx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192568/74351"
+    },
+    {
+      "attachment_id": 74352,
+      "bytes": 341677,
+      "fetched": "2026-12-11T05:46:27+00:00",
+      "name": "192568.pdf",
+      "sha256": "52baf8e0c1708f1054b6ffa392526ca273d50e60a48d7cc2011374ab6e9df045",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192568/74352"
+    }
+  ],
+  "dockets": [
+    12333
+  ],
+  "document_id": 192568,
+  "filed_date": "2022-12-30",
+  "read": "2026-12-11"
+}

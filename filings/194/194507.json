@@ -1,0 +1,33 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75891,
+      "bytes": 209573,
+      "fetched": "2026-12-11T05:04:30+00:00",
+      "name": "June 2023 NOTICE OF RESCHEDULING OF ADMINISTRATIVE SESSION.docx",
+      "sha256": "11ae5fae5220fd4cc22c3512aebf3a490ee39ab7f4a66cd4ef80bc1b53b760b4",
+      "text": "docx",
+      "text_file": "text/194/194507/75891.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194507/75891"
+    },
+    {
+      "attachment_id": 75892,
+      "bytes": 270423,
+      "fetched": "2026-12-11T05:04:32+00:00",
+      "name": "194507.pdf",
+      "sha256": "3f30df692089cf43ef227e2dcad189e2720a02075acf429ae30aa0eaf6144649",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194507/75892"
+    }
+  ],
+  "dockets": [
+    1,
+    2,
+    3
+  ],
+  "document_id": 194507,
+  "filed_date": "2023-05-17",
+  "read": "2026-12-11"
+}

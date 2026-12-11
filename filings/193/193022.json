@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74700,
+      "bytes": 68068,
+      "fetched": "2026-12-11T05:37:08+00:00",
+      "name": "southern_linc_4th_quarter_2022_etc_filing.pdf",
+      "sha256": "5bbf9dd68d859664fa9ea3165560bfd8848a723dfd60da6ef183b18cafcf8018",
+      "text": "pdftotext",
+      "text_file": "text/193/193022/74700.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193022/74700"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 193022,
+  "filed_date": "2023-01-30",
+  "read": "2026-12-11"
+}

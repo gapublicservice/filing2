@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 85998,
+      "bytes": 263959,
+      "fetched": "2026-12-11T05:01:24+00:00",
+      "name": "GA Quincy 8YY Ltr 0623.pdf",
+      "sha256": "73310f87ddc5b42f40d53ed63830f325ae78b68ac245f1e1cca630666ac0f082",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204624/85998"
+    },
+    {
+      "attachment_id": 85999,
+      "bytes": 76617,
+      "fetched": "2026-12-11T05:01:26+00:00",
+      "name": "GA Quincy 8YY Tariff 0623.pdf",
+      "sha256": "4cbc552317d9da44742d426efc75c9cf919903d801b26712792141bbe29eeb05",
+      "text": "pdftotext",
+      "text_file": "text/204/204624/85999.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204624/85999"
+    }
+  ],
+  "dockets": [
+    55213
+  ],
+  "document_id": 204624,
+  "filed_date": "2023-05-31",
+  "read": "2026-12-11"
+}

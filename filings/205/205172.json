@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86544,
+      "bytes": 536017,
+      "fetched": "2026-12-11T04:47:32+00:00",
+      "name": "45045 - Appearance of Counsel (July 20, 2023).pdf",
+      "sha256": "95417a852ee0ec5e4a384eaf7a06ba8388b7bc329f6e55c99b722e4ebb2147c8",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205172/86544"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205172,
+  "filed_date": "2023-07-20",
+  "read": "2026-12-11"
+}

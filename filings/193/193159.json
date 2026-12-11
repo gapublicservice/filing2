@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74780,
+      "bytes": 89239,
+      "fetched": "2026-12-11T05:34:45+00:00",
+      "name": "hall_county_cpcn.zip",
+      "sha256": "b8dbbd8544ff399f06c1731e93840d6710d2955726a803288aaedbbd7948deed",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/193/193159/74780.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193159/74780"
+    }
+  ],
+  "dockets": [
+    29331,
+    30707
+  ],
+  "document_id": 193159,
+  "filed_date": "2023-02-07",
+  "read": "2026-12-11"
+}

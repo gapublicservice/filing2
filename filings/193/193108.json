@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74742,
+      "bytes": 331315,
+      "fetched": "2026-12-11T05:35:39+00:00",
+      "name": "pd_notification_filing_and_remediation_plan.zip",
+      "sha256": "52f18da033d585af95ec1eb442336be92ecc238840fc35f8f9a7b25516cdbbbb",
+      "text": "not read yet: zip (4 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/193/193108/74742.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193108/74742"
+    }
+  ],
+  "dockets": [
+    41840
+  ],
+  "document_id": 193108,
+  "filed_date": "2023-02-02",
+  "read": "2026-12-11"
+}

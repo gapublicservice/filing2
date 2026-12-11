@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87071,
+      "bytes": 361108,
+      "fetched": "2026-12-11T04:33:42+00:00",
+      "name": "dkt_44160_beneficial_use_report_-_pd.zip",
+      "sha256": "8309111f83149a04327a77967d41800cc13edb6e8e8c6163bc985665a54ee27a",
+      "text": "zip (3 read; 3 trade-secret-marked files skipped)",
+      "text_file": "text/205/205705/87071.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205705/87071"
+    }
+  ],
+  "dockets": [
+    44160
+  ],
+  "document_id": 205705,
+  "filed_date": "2023-09-15",
+  "read": "2026-12-11"
+}

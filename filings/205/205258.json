@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86607,
+      "bytes": 210057,
+      "fetched": "2026-12-11T04:45:09+00:00",
+      "name": "7060 RingSquared LLC 7-20-23.docx",
+      "sha256": "b9332849a73cc77d392e01410dc66a8c56b11650aa12aa4183044b358b9b9855",
+      "text": "docx",
+      "text_file": "text/205/205258/86607.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205258/86607"
+    },
+    {
+      "attachment_id": 86608,
+      "bytes": 743040,
+      "fetched": "2026-12-11T04:45:10+00:00",
+      "name": "205258.pdf",
+      "sha256": "4bce0e639184614ca6528aea48525600639572e4922dad7c560ca4f6051bcb96",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205258/86608"
+    }
+  ],
+  "dockets": [
+    7060
+  ],
+  "document_id": 205258,
+  "filed_date": "2023-07-27",
+  "read": "2026-12-11"
+}

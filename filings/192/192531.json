@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74302,
+      "bytes": 5145440,
+      "fetched": "2026-12-11T05:47:39+00:00",
+      "name": "uaf_electronic_filing_27th_year_2nd_qtr.pdf",
+      "sha256": "5dc8c7e32e996c5381ef558bf62e5439c99e1d07599e6d025d731a8ecdc9d115",
+      "text": "pdftotext",
+      "text_file": "text/192/192531/74302.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192531/74302"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 192531,
+  "filed_date": "2022-12-28",
+  "read": "2026-12-11"
+}

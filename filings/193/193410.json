@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75024,
+      "bytes": 822627,
+      "fetched": "2026-12-11T05:28:57+00:00",
+      "name": "dn37024_inspection_report_192921_jh22-007_02232023.zip",
+      "sha256": "c06bc73fc78b1bb3c0e01525572000df4d4b129f9730e53cb3093d1b67f4e782",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/193/193410/75024.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193410/75024"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 193410,
+  "filed_date": "2023-02-23",
+  "read": "2026-12-11"
+}

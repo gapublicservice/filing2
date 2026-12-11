@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75353,
+      "bytes": 290340,
+      "fetched": "2026-12-11T05:19:18+00:00",
+      "name": "dkt_22403_hedging_feb_2023_pd.zip",
+      "sha256": "074e4bde14b33942dc5ae83e737fbe83441cdb2e55ca6ec32ad967c5bb84afa2",
+      "text": "zip (4 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/193/193786/75353.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193786/75353"
+    },
+    {
+      "attachment_id": 75354,
+      "bytes": 47927,
+      "fetched": "2026-12-11T05:19:20+00:00",
+      "name": "basis with affidavit for hedging report_Feb 23.pdf",
+      "sha256": "5b6f4808e66a38a315a44c580c6a88eca0726544e3e9dc74036e72487d39d1e0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193786/75354"
+    }
+  ],
+  "dockets": [
+    22403
+  ],
+  "document_id": 193786,
+  "filed_date": "2023-03-27",
+  "read": "2026-12-11"
+}

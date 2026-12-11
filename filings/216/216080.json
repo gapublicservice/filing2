@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97321,
+      "bytes": 209077,
+      "fetched": "2026-12-11T04:05:51+00:00",
+      "name": "43082 White Label Comm LLC 10-17-2023.docx",
+      "sha256": "34028293aacb2afa2e6d36ba1c9dd0a686f510e1d22c3c33db0c9d30e885d365",
+      "text": "docx",
+      "text_file": "text/216/216080/97321.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216080/97321"
+    },
+    {
+      "attachment_id": 97322,
+      "bytes": 331933,
+      "fetched": "2026-12-11T04:05:55+00:00",
+      "name": "216080.pdf",
+      "sha256": "730a60528691ccdaf9abcc9ed914996893d133cbe62dca5a640e6ae0d74ef9c0",
+      "text": "ocr (tesseract; 1 pages)",
+      "text_file": "text/216/216080/97322.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216080/97322"
+    }
+  ],
+  "dockets": [
+    43082
+  ],
+  "document_id": 216080,
+  "filed_date": "2023-10-17",
+  "read": "2026-12-11"
+}

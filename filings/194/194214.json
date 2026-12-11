@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75675,
+      "bytes": 130546,
+      "fetched": "2026-12-11T05:10:55+00:00",
+      "name": "transmittal-filing_letter_-_response_to_inspection_jb22-003.zip",
+      "sha256": "2abc3276161ac060d3f892575588ad3ce5ee07c9c2ec4df3cd370c036fdbdc14",
+      "text": "zip (2 read)",
+      "text_file": "text/194/194214/75675.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194214/75675"
+    }
+  ],
+  "dockets": [
+    37063
+  ],
+  "document_id": 194214,
+  "filed_date": "2023-04-27",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74278,
+      "bytes": 210302,
+      "fetched": "2026-12-11T05:48:14+00:00",
+      "name": "xyz_public_disclosure_notice_of_consummation_of_financing (3).zip",
+      "sha256": "edc6d25afc1763d2bacfbcd12c5d23d15a1da582ac08025a28133594663e0be3",
+      "text": "zip (4 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/192/192506/74278.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192506/74278"
+    }
+  ],
+  "dockets": [
+    44882
+  ],
+  "document_id": 192506,
+  "filed_date": "2022-12-20",
+  "read": "2026-12-11"
+}

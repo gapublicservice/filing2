@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74216,
+      "bytes": 125574,
+      "fetched": "2026-12-11T05:49:40+00:00",
+      "name": "southstars_annual_unclaimed_customer_deposit_report.zip",
+      "sha256": "0e317e790e823cf382be943c6800a1b950082f333a5aa0fe9e24c576b51e2650",
+      "text": "zip (2 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/192/192445/74216.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192445/74216"
+    }
+  ],
+  "dockets": [
+    15326
+  ],
+  "document_id": 192445,
+  "filed_date": "2022-12-15",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74729,
+      "bytes": 242034,
+      "fetched": "2026-12-11T05:36:27+00:00",
+      "name": "STF-1.DR-44902.docx",
+      "sha256": "e1014f0a507adb771e55b58bcee8be845b19c5c58e2b4d060f9cd1b3ae9ae996",
+      "text": "docx",
+      "text_file": "text/193/193068/74729.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193068/74729"
+    },
+    {
+      "attachment_id": 74730,
+      "bytes": 18892,
+      "fetched": "2026-12-11T05:36:29+00:00",
+      "name": "STF-1.GP Retail Energy Balances.xlsx",
+      "sha256": "b8ad66142a7998b0e5bbfa160daf9249d0ef62f8ec42df3aeacb5c531bf3cd3f",
+      "text": "xlsx",
+      "text_file": "text/193/193068/74730.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193068/74730"
+    }
+  ],
+  "dockets": [
+    44902
+  ],
+  "document_id": 193068,
+  "filed_date": "2023-02-01",
+  "read": "2026-12-11"
+}

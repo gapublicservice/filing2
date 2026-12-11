@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74610,
+      "bytes": 394834,
+      "fetched": "2026-12-11T05:39:32+00:00",
+      "name": "southern_telecom_family_violence_shelter_filing_2023.pdf",
+      "sha256": "cfec665f6b2985a13a38cd48ff7ba00d94f6fb23add253d15e290d60b317f7fb",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/192/192906/74610.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192906/74610"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 192906,
+  "filed_date": "2023-01-25",
+  "read": "2026-12-11"
+}

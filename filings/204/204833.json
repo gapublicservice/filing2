@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86158,
+      "bytes": 1371238,
+      "fetched": "2026-12-11T04:56:48+00:00",
+      "name": "pineland_caf-icc_trp_summary_for_usac_2023_docket_36946_public_disclosure.zip",
+      "sha256": "5c0f4e42159690c81a0ef77cd86cbab195d31daa05da81f90c9f5f15aef57496",
+      "text": "not read yet: zip (2 read; 5 not read: 5 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/204/204833/86158.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204833/86158"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 204833,
+  "filed_date": "2023-06-16",
+  "read": "2026-12-11"
+}

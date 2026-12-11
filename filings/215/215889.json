@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97234,
+      "bytes": 37024,
+      "fetched": "2026-12-11T04:29:42+00:00",
+      "name": "vogtle_3_4_prudence_legal_notice.docx",
+      "sha256": "ad18e7d73f48fb20fe52d9a4703fa3c6e40dadbf4dbbb5edb06b704a3ac66413",
+      "text": "docx",
+      "text_file": "text/215/215889/97234.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215889/97234"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 215889,
+  "filed_date": "2023-10-10",
+  "read": "2026-12-11"
+}

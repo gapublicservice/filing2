@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86622,
+      "bytes": 885475,
+      "fetched": "2026-12-11T04:44:42+00:00",
+      "name": "dn_45083_staffs_2nd_set_of_drs_response_-_public_disclosure.zip",
+      "sha256": "79d151bfbd68b96b826a135b4898389aacc8249bd8efa6bcc18bfeff10a7f15b",
+      "text": "zip (16 read; 4 trade-secret-marked files skipped)",
+      "text_file": "text/205/205278/86622.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205278/86622"
+    }
+  ],
+  "dockets": [
+    45083
+  ],
+  "document_id": 205278,
+  "filed_date": "2023-07-31",
+  "read": "2026-12-11"
+}

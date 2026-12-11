@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86987,
+      "bytes": 102660,
+      "fetched": "2026-12-11T04:36:12+00:00",
+      "name": "agl_september_2023_filing (1).zip",
+      "sha256": "8ea12d07622a252dbca8a06b396eb9e4108e1cc1fd3f425aa99962d29e0493de",
+      "text": "zip (2 read)",
+      "text_file": "text/205/205628/86987.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205628/86987"
+    }
+  ],
+  "dockets": [
+    25425
+  ],
+  "document_id": 205628,
+  "filed_date": "2023-09-05",
+  "read": "2026-12-11"
+}

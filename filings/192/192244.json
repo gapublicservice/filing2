@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74013,
+      "bytes": 91109,
+      "fetched": "2026-12-11T05:54:28+00:00",
+      "name": "docket_42315_social_responsibility_report_113022.zip",
+      "sha256": "58c87d592c6f09cb156daf7802f4f8c9d1c0f700535afd320d084438e512f7ea",
+      "text": "zip (3 read)",
+      "text_file": "text/192/192244/74013.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192244/74013"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 192244,
+  "filed_date": "2022-11-30",
+  "read": "2026-12-11"
+}

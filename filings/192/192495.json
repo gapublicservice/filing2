@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74267,
+      "bytes": 1235428,
+      "fetched": "2026-12-11T05:48:31+00:00",
+      "name": "operator_response_form_-_at22-013_-_quitman.pdf",
+      "sha256": "690c6b5a2594b67e497105f3d71334aa7f31b0518f0d20bf5ec92af2543d7e1c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192495/74267"
+    }
+  ],
+  "dockets": [
+    37077
+  ],
+  "document_id": 192495,
+  "filed_date": "2022-12-20",
+  "read": "2026-12-11"
+}

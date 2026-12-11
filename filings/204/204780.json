@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86124,
+      "bytes": 1740000,
+      "fetched": "2026-12-11T04:57:44+00:00",
+      "name": "liberty_psng_quarterly_gram_report_-_q1_2023.zip",
+      "sha256": "2d5c5f0286b36d20e09421ad9b17a59c9675f35d6e1df5de8e64ce1357f41462",
+      "text": "zip (3 read)",
+      "text_file": "text/204/204780/86124.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204780/86124"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 204780,
+  "filed_date": "2023-06-14",
+  "read": "2026-12-11"
+}

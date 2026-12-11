@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97173,
+      "bytes": 201132,
+      "fetched": "2026-12-11T04:31:10+00:00",
+      "name": "agls_2023_universal_service_fund_facilities_expansion_plan.pdf",
+      "sha256": "83562f43ce0808269ed32955517055f309f14f790c36a46fb10570e566c8c8a2",
+      "text": "pdftotext",
+      "text_file": "text/215/215832/97173.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215832/97173"
+    }
+  ],
+  "dockets": [
+    41559,
+    43510
+  ],
+  "document_id": 215832,
+  "filed_date": "2023-10-02",
+  "read": "2026-12-11"
+}

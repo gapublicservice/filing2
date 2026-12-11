@@ -1,0 +1,338 @@
+===== DN 45083 Attachment STF-2-5 - PUBLIC DISCLOSURE.xlsx =====
+----- sheet: Sonat -----
+2,021                      PUBLIC DISCLOUSRE
+October - No OFO called                      OF A TRADE SECRET DOCUMENT
+Day  Nom  Fuel  Net Nom  Usage  Cashout  Tolerance  Unauthorized overrun  Gas Daily Index  COST  PENALTY  Imbalance
+November OFO - No penalties assessed
+December OFO - 1/30 Long
+2,022
+January OFO - 1/2 - 1/7; 1/10 - 1/12; 1/16 - 1/31 Short
+February OFO - 2/5 - 2/8; 2/13 - 2/14; 2/18 - 2/19 Short
+March OFO - No penalties assessed
+April OFO - No penalties assessed
+May No OFO called
+June OFO - 6/21 - 6/23 Short
+July OFO 7/5 - 7/15; 7/23 - 7/29 Short
+August No OFO called
+September No OFO called
+October No OFO called
+November OFO - 11/16 - 11/20 Short
+December OFO - 12/16 - 12/28 Short
+2,023
+January OFO - 1/13 - 1/15; 1/26 - 1/27 Short
+February OFO - 2/3 - 2/4 Short; 2/25 - 2/26 Long
+March OFO - 3/19 - 3/20 Short
+April No OFO called
+May OFO - 5/26 - 5/29 Long
+June No OFO called
+----- sheet: Transco -----
+2,021                      PUBLIC DISCLOUSRE
+October No OFO called                      OF A TRADE SECRET DOCUMENT
+Gas Day  Nom  Fuel  Net Nom  Usage dths  Cashout  Tolerance  Unauthorized overrun  Gas Daily Index  COST  PENALTY  Imbalance
+November OFO - 11/4 & 11/22-23 Short
+December OFO - No penalties assessed
+2,022
+January OFO - 1/3 - 1/31 Short
+February OFO - 2/4 - 2/8; 2/13 - 2/15; 2/19 - 2/21 Short
+March OFO - 3/12 - 3/13 Short
+April No OFO called
+May No OFO called
+June No OFO called
+July OFO - 7/19 - 7/29 Short
+August No OFO called
+September No OFO called
+October No OFO called
+November No OFO called
+December OFO 12/19 - 12/27 Short
+OFO charges were credited back in January
+2,023
+January OFO - 1/14 - 1/17; 1/26 - 1/27 Short
+February OFO - 2/3 - 2/5 Short
+March OFO - 3/18 - 3/20 Short; 3/25 - 3/31 Long
+April OFO 4/1 - 4/30 Long
+May OFO - 5/1 - 5/31 Long
+June OFO - 6/1 - 6/30 Long
+
+===== DN 45083 Response to STF-2-1.docx =====
+
+STF-2-1 Please provide a description of any changes made by the Company concerning its procurement strategy, gas price hedging program, and its utilization of capacity for secondary market transactions (e.g., capacity releases, off-system sales, or storage arbitrage transactions).
+
+Response:The Company has not made any changes to its procurement strategy, hedging programs, or capacity optimization in secondary markets in the last year. Utilization of capacity for secondary market transactions (e.g. capacity releases, off-system sales, or storage arbitrage transactions) is handled by the contracted asset managers
+
+Submitted by:  Tatiana Earhart
+
+
+===== DN 45083 Response to STF-2-10.docx =====
+
+STF-2-10 In Attachment 1-1.1 and Attachment 1-1.2, there are data points highlighted in red. What is the purpose of this? Are these outliers that have been excluded from the model?
+
+Response:Attachment 1-1.1 and Attachment 1-1.2 had conditional formatting criteria in last year’s filing prepared by Jim Riordan which carried over into this year’s filing. The conditional formatting identifies the top 10 and top 6 gas usage days. Data highlighted in red is not excluded from the model.
+
+Submitted by:  Tatiana Earhart
+
+
+===== DN 45083 Response to STF-2-11.docx =====
+
+STF-2-11 In Exhibit II, the step was based on HDDs (i.e. HDD45 or HD55), but in Attachment 1-1.1 and Attachment 1-1.2, the step was based on EDDs (i.e. EDD45 or EDD55). Was the regression analysis developed using HDDs or EDDs? If EDDs were used, why? What is the difference between HDDs and EDDs?
+
+Response:The regression analysis was developed using EDD’s.  HDD uses the average temperature for the gas day and calculates the difference from a base temperature of 65 degrees. EDD uses the same HDD calculation and adds in a factor for wind adjustment. EDD’s were used in the model due to increased stability and improved P Values.
+
+
+Submitted by:  Tatiana Earhart
+
+
+===== DN 45083 Response to STF-2-12.docx =====
+
+STF-2-12 In Exhibit II, in cell B25 of the regression model for Columbus, there is a variable named Columbus_Woodland_Firm (-1). In previous filings, the variable was named Columbus_Firm (-1). Is this simply a change in the naming or are these two different variables? If they are different, what is the purpose of the new variable and why did the previous variable need to be replaced?
+Response:In last year’s filing, with approval from Staff, we combined the Design Day calculation for Columbus and Woodland. The variable’s name in last year’s filing should have been updated to say Columbus_Woodland_Firm. The variable is the same for both years.
+
+Submitted by:  Tatiana Earhart
+
+
+===== DN 45083 Response to STF-2-13.docx =====
+
+STF-2-13 In Exhibit V pg 7 – 9, the sheet named Commodity Calc contains months February and through April of 2023. Should this be for the year 2024?
+Response:Yes. The Trade Secret Exhibit V pg 7-9 Commodity Calc sheet cells D6, E6 and F6 have been updated to reflect the year 2024. These updates can be seen in attachment SFT-2-13a. The Public Disclosure Exhibit V pg 7-9 Commodity Calc sheet was initially filed as 2024 and does not require updating. 
+
+Submitted by:  Tatiana Earhart
+
+
+===== DN 45083 Response to STF-2-14.docx =====
+
+STF-2-14 What measures are in place to deal with crises or unforeseen events that may disrupt the gas supply or delivery on the interstate, intrastate and distribution systems?
+Response:The Company contracts their supply in advance of the upcoming winter and is dependent on the interstate pipeline to deliver the contracted gas. The Company does not have any on system storage to rely on in the occurrence of the interstate pipeline experiencing unplanned interruptions. The Company monitors pipeline postings to stay informed of pipeline operating conditions. In the event the pipeline experiences unplanned events, the Company stays in close contact with the Asset Manager of each property to determine if gas supply will be rerouted or if gas supply will be impacted for the Company’s distribution system. If unforeseen events do occur, the Company will interrupt Interruptible customers first and if further reduction in gas demand is required, the Company will give priority of service to protect service for essential human needs such as residences, hospitals, schools, institutions, and essential businesses. The Company’s Business and Community Development team maintains a list of key contacts in the event the Company needs to identify which businesses to impact.
+
+Submitted by:  Tatiana Earhart
+
+
+===== DN 45083 Response to STF-2-2.docx =====
+
+STF-2-2 Please provide the Company’s current assessment of the gas price and capacity market trends during the next 12-18 months. Also, based on such trends, please provide the procurement and capacity utilization actions that may be initiated to capitalize on the anticipated trends. Would a forecasted decrease in natural gas prices directly translate into decreased rates for consumers in the projected Purchased Gas Adjustment model during the winter months?
+
+Response:Historically, the Company’s does not produce an internal pricing forecast or assessments of capacity trends. The Company does monitor the forward-looking NYMEX contracts each day as well as the basis differential for each of the pipelines. 
+
+Although we do not produce internal pricing forecasts, we do monitor the market for trends. Prices this year are trading lower than summer of 2022. Production levels continue to increase and surpass pre-COVID levels. With that in mind, we are still seeing an increase in LNG exports and exports to Mexico as well. With power companies retiring coal generation, power generation has also seen an increase in demand for their natural gas-powered generation.
+
+Both gas supply and capacity market utilization are handled by the Asset Manager for each of the properties. Asset Managers monitor the forward-looking capacity trends when making determination of their bids to use Liberty’s capacity. Any benefit of capacity utilization is returned to customers through the fixed price credit the Company receives each month on their gas supply invoice from the asset manager.
+
+These historically applied approaches do not foreshadow changes in the next 18 months to our energy procurement strategy.
+
+Although lower gas prices in the upcoming winter months will favorably affect gas customers’ gas costs, that may not necessarily immediately translate into lower PGA rates. The near-term PGA rates reflect a number of other components, which include over-under recoveries, hedging, and the cost of gas in storage, all of which impact the total PGA rate.
+
+
+Submitted by:  Tatiana Earhart
+
+
+===== DN 45083 Response to STF-2-3.docx =====
+
+STF-2-3 Please provide a schedule and a narrative discussion of any pipeline penalties incurred during the last two years. Were there any compliance related issues with Liberty which would cause such charges to be applied?
+
+Response:Although both Sonat and Transco have issued Operational Flow Orders (“OFOs”) at various times during the 2021-2022 & 2022–2023 Plan Year, the Company has not incurred any pipeline penalties during this period. 
+
+Submitted by:  Tatiana Earhart
+
+
+===== DN 45083 Response to STF-2-5.docx =====
+
+STF-2-5 Please provide a description of any instances when transportation customers or poolers have failed to deliver their required volumes to the system and detail any associated penalties assessed.
+
+Response:The Company notifies its transportation customers when the interstate pipelines issue OFOs, but does not necessarily issue OFOs to such customers concurrent with the pipeline OFOs. In the event the Company has limited flexibility with the storage used to balance the system, the Company will issue an OFO on Transportation customers. The Company settles imbalances for daily usage volumes in excess of or below daily nominated delivery volumes in accordance with the balancing provisions of its tariff, including the imposition of penalties when imbalances exceed daily tolerances during a period when the Company has issued an OFO to its customers. See attached spreadsheet labeled “DN 45083 Attachment STF-2-5” regarding the amounts of such charges assessed to transportation customers
+
+Submitted by:  Tatiana Earhart
+
+
+===== DN 45083 Response to STF-2-6.docx =====
+
+STF-2-6 Please provide a narrative description of current strategies used by the Company to determine customer growth for firm customers. Please describe any current initiatives or incentives in place to encourage customer growth.
+
+Response:Liberty has utilized historical trends based on our two (2) service territories in Columbus and Gainesville along with surveying our internal business development team to determine if there are any positive or negative (known or measurable) changes (e.g., new customers entering the system, customers relocating business operations, etc.) that would impact our customer growth during the gas supply year.  
+
+To encourage customer growth, Liberty is utilizing the marketing incentive funding approved in the 2020 Rate Case to offer rebates for gas appliances such as hot water tanks and cooktops. 
+ 
+
+Submitted by:  Tatiana Earhart
+
+
+===== DN 45083 Response to STF-2-7.docx =====
+
+STF-2-7 Does Liberty have interest in acquiring any more systems in the near future? If yes, please explain.
+
+Response:Liberty does not currently foresee any additional acquisitions in Georgia for the next 12 months.
+
+Submitted by:  Adam Bigknife
+
+
+===== DN 45083 Response to STF-2-8.docx =====
+
+STF-2-8 On page 27 of Ms. Earhart’s pre-filed testimony, line 13, there seems to be a typo in the response to the question above it. As clarification and for the record, does the company agree that the answer should read “Yes. The company used the agreed-to forecasting methodology for this filing”?.
+
+Response:Yes, the Company unintentionally omitted the word “used” in line 13.
+
+Submitted by:  Tatiana Earhart
+
+
+===== DN 45083 Response to STF-2-9.docx =====
+
+STF-2-9 Overall, how has the expanded hedging timeline benefitted the average Liberty residential customer and the Company? 
+
+Response:The Company uses the hedging guidance of Gelber & Associates. The consultant monitors forward looking markets and recommends target pricing which is used to execute 10% if pricing is favorable to the target. The Company did not execute any third-year hedges because the market did not drop below the price target. The Company instead used the ratable approach to reach the full 30% last year. By allowing third year hedging, opportunities can be captured if the opportunity exists. Customers still benefit from price stability as the program hedges 30% of normal expected purchases each year. 
+
+
+Submitted by:  Tatiana Earhart
+
+
+===== Transmittal Letter & Cert of Serv - PUBLIC DISCLOSURE - e-signed.docx =====
+
+Public Disclosure
+
+July 31, 2023
+
+Ms. Sallie Tanner
+Executive Secretary
+Georgia Public Service Commission
+244 Washington Street, SW
+Atlanta, GA  30334
+
+Re:  Docket No. 45083
+Liberty Utilities (Peach State Natural Gas) Corp. 2023 – 2024 Gas Supply Plan
+Response to Staff’s Second Set of Data Requests
+
+Dear Ms. Tanner:
+Liberty Utilities (Peach State Natural Gas) Corp. is submitting its responses to Staff’s Second set of data requests in the above referenced Docket.
+
+Also enclosed is a Trade Secret Filing stating that certain information associated with the data request responses is proprietary and trade secret, and is thus being submitted pursuant to Commission Rule 515-3-1-.11 governing trade secrets.  An affidavit regarding the trade secret information is also being submitted.  
+
+If you have any questions, please contact me at 678-707-5226.
+
+Sincerely,
+
+/S/Adam Bigknife
+
+Adam Bigknife
+Sr. Manager, Rates and Regulatory Affairs
+
+Enclosures
+
+
+BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+STATE OF GEORGIA
+
+
+IN RE:)
+LIBERTY UTILITIES (PEACH STATE NATURAL GAS) CORP.)DOCKET NO. 45083
+GAS SUPPLY PLAN 2023 – 2024)
+
+
+CERTIFICATE OF SERVICE
+
+I, Adam Bigknife, on behalf of Liberty Utilities (Peach State Natural Gas) Corp., hereby certify this date furnished a copy of the Company’s public disclosure documents regarding the Responses to Staff’s Second Set of Data Requests in the above-referenced docket, as well as a copy of the Trade Secret Filing relating thereto, by email, by depositing a copy of same in United States mail with adequate postage affixed thereto, or by a prepaid overnight delivery service addressed to the following:
+
+Sallie Tanner *
+Executive Secretary
+Georgia Public Service Commission
+244 Washington Street, SW
+Atlanta, Georgia 30334-9052
+Nancy Tyer *
+Georgia Public Service Commission
+244 Washington Street, SW
+Atlanta, Georgia 30334-9052
+ntyer@psc.ga.gov
+
+
+Samuel Johnson*
+Utilities Analyst, Natural Gas Unit
+Georgia Public Service Commission
+244 Washington Street, SW
+Atlanta, Georgia 30334-9052
+sjohnson@psc.ga.gov
+
+
+This 31th day of July, 2023.
+/S/Adam Bigknife
+By: 
+1766 Cleveland Highway Adam Bigknife
+Gainesville, GA  30501Sr. Manager, Rates and Regulatory Affairs      
+Voice:  678-707-5226Liberty Utilities (Peach State Natural Gas) Corp.    
+adam.bigknife@libertyutilities.com
+*     By Email  
+**   By US Mail
+*** By Overnight Delivery Service
+
+
+===== Transmittal Letter & Cert of Serv - PUBLIC DISCLOSURE -signed.pdf =====
+                                                                   Public Disclosure
+
+July 31, 2023
+
+Ms. Sallie Tanner
+Executive Secretary
+Georgia Public Service Commission
+244 Washington Street, SW
+Atlanta, GA 30334
+
+Re:     Docket No. 45083
+        Liberty Utilities (Peach State Natural Gas) Corp. 2023 – 2024 Gas Supply Plan
+        Response to Staff’s Second Set of Data Requests
+
+Dear Ms. Tanner:
+Liberty Utilities (Peach State Natural Gas) Corp. is submitting its responses to Staff’s Second set
+of data requests in the above referenced Docket.
+
+Also enclosed is a Trade Secret Filing stating that certain information associated with the data
+request responses is proprietary and trade secret, and is thus being submitted pursuant to
+Commission Rule 515-3-1-.11 governing trade secrets. An affidavit regarding the trade secret
+information is also being submitted.
+
+If you have any questions, please contact me at 678-707-5226.
+
+Sincerely,
+
+
+Adam Bigknife
+Sr. Manager, Rates and Regulatory Affairs
+
+Enclosures
+
+                 BEFORE THE GEORGIA PUBLIC SERVICE COMMISSION
+                               STATE OF GEORGIA
+
+
+IN RE:                                                    )
+LIBERTY UTILITIES (PEACH STATE NATURAL GAS) CORP.         )       DOCKET NO. 45083
+GAS SUPPLY PLAN 2023 – 2024                               )
+
+
+                               CERTIFICATE OF SERVICE
+
+     I, Adam Bigknife, on behalf of Liberty Utilities (Peach State Natural Gas) Corp.,
+hereby certify this date furnished a copy of the Company’s public disclosure documents
+regarding the Responses to Staff’s Second Set of Data Requests in the above-referenced
+docket, as well as a copy of the Trade Secret Filing relating thereto, by email, by
+depositing a copy of same in United States mail with adequate postage affixed thereto,
+or by a prepaid overnight delivery service addressed to the following:
+
+ Sallie Tanner *                                   Nancy Tyer *
+ Executive Secretary                               Georgia Public Service Commission
+ Georgia Public Service Commission                 244 Washington Street, SW
+ 244 Washington Street, SW                         Atlanta, Georgia 30334-9052
+ Atlanta, Georgia 30334-9052                       ntyer@psc.ga.gov
+
+                                                   Samuel Johnson*
+                                                   Utilities Analyst, Natural Gas Unit
+                                                   Georgia Public Service Commission
+                                                   244 Washington Street, SW
+                                                   Atlanta, Georgia 30334-9052
+                                                   sjohnson@psc.ga.gov
+
+
+This 31th day of July, 2023.
+
+
+                                   By:
+1766 Cleveland Highway             Adam Bigknife
+Gainesville, GA 30501              Sr. Manager, Rates and Regulatory Affairs
+Voice: 678-707-5226                Liberty Utilities (Peach State Natural Gas) Corp.
+adam.bigknife@libertyutilities.com
+                                                    * By Email
+                                                    ** By US Mail
+                                                    *** By Overnight Delivery Service

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73722,
+      "bytes": 55143,
+      "fetched": "2026-12-11T05:59:45+00:00",
+      "name": "xoom_energy_georgia_llcs_sqm_report_public_disclosure_-_october_2022.zip",
+      "sha256": "0ad91d8ad1dc3fc44150b01a2222bc0ef8a5b1ce513c1f3d6aca4b2515b6d865",
+      "text": "zip (2 read)",
+      "text_file": "text/191/191977/73722.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191977/73722"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 191977,
+  "filed_date": "2022-11-02",
+  "read": "2026-12-11"
+}

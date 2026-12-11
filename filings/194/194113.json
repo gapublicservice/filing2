@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75616,
+      "bytes": 209460,
+      "fetched": "2026-12-11T05:12:45+00:00",
+      "name": "33895 Mosaic Networx LLC 4-18-23.dotx",
+      "sha256": "b087927d5f42156cd14e07bad25c92039d0f0fdee10d63f7915d838cd73afa66",
+      "text": "not read: .dotx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194113/75616"
+    },
+    {
+      "attachment_id": 75617,
+      "bytes": 339991,
+      "fetched": "2026-12-11T05:12:46+00:00",
+      "name": "194113.pdf",
+      "sha256": "baef1aff5d7c3913ddf392386a03b613a0dfe1252330a65b80c42fb94306e889",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194113/75617"
+    }
+  ],
+  "dockets": [
+    33895
+  ],
+  "document_id": 194113,
+  "filed_date": "2023-04-18",
+  "read": "2026-12-11"
+}

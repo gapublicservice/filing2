@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74604,
+      "bytes": 1215137,
+      "fetched": "2026-12-11T05:39:41+00:00",
+      "name": "comsouth_telecommunications_220369_form_555_1_25_2023.pdf",
+      "sha256": "b9cf583c61f22496a700c3ae569c1c40f4fdb0a0fcdc00cca95696582a16b524",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192900/74604"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 192900,
+  "filed_date": "2023-01-25",
+  "read": "2026-12-11"
+}

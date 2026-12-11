@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75695,
+      "bytes": 143897,
+      "fetched": "2026-12-11T05:10:20+00:00",
+      "name": "windstream_new_edge_llc_financials_-_public.pdf",
+      "sha256": "8eacbac74e00845e7ae4ea582a87863bfbbe15b6670943af8ca570dbcb94adbb",
+      "text": "pdftotext",
+      "text_file": "text/194/194240/75695.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194240/75695"
+    }
+  ],
+  "dockets": [
+    11472
+  ],
+  "document_id": 194240,
+  "filed_date": "2023-04-28",
+  "read": "2026-12-11"
+}

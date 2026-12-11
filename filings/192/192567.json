@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74350,
+      "bytes": 208103,
+      "fetched": "2026-12-11T05:46:29+00:00",
+      "name": "44863 Verizon Part 4 Extension 12-20-2022.dotx",
+      "sha256": "a08153c94d4133b7bb6f9a7546165ef3364794e861c4d5a0dfa0ec7b48d03bba",
+      "text": "not read: .dotx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192567/74350"
+    },
+    {
+      "attachment_id": 74494,
+      "bytes": 379689,
+      "fetched": "2026-12-11T05:46:30+00:00",
+      "name": "192567.pdf",
+      "sha256": "cad723a068714e5e5f5245f32b95d951fe093892b985004d09ccf4ac356841fc",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192567/74494"
+    }
+  ],
+  "dockets": [
+    44863
+  ],
+  "document_id": 192567,
+  "filed_date": "2022-12-30",
+  "read": "2026-12-11"
+}

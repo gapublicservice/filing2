@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73928,
+      "bytes": 2089691,
+      "fetched": "2026-12-11T05:58:04+00:00",
+      "name": "DN44735-192064 JS22-030 Northgate Village Apts ViolLt Filed 11-10-2022.pdf",
+      "sha256": "b926f2335ffb00e2bc0c9f439ec324470f4522cbc332f9e45a746c1b57e6f05a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192064/73928"
+    }
+  ],
+  "dockets": [
+    44735
+  ],
+  "document_id": 192064,
+  "filed_date": "2022-11-10",
+  "read": "2026-12-11"
+}

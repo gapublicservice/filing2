@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74051,
+      "bytes": 331782,
+      "fetched": "2026-12-11T05:53:18+00:00",
+      "name": "ga_access_fr-atm_tariff_filing_120222.pdf",
+      "sha256": "c2c8e3bfc721c01c55dde4b3f95cd98bbe8b6b18ceded880be154970f871f5f6",
+      "text": "pdftotext",
+      "text_file": "text/192/192295/74051.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192295/74051"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 192295,
+  "filed_date": "2022-12-02",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86540,
+      "bytes": 64589,
+      "fetched": "2026-12-11T04:47:39+00:00",
+      "name": "boomerang_-_georgia_-_notice_lifeline_legacy_plan_expiration.pdf",
+      "sha256": "0bc919fd574e2273d7717889ded71c622d10a25eb2930a6683c1fb1cb6f44a20",
+      "text": "pdftotext",
+      "text_file": "text/205/205168/86540.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205168/86540"
+    }
+  ],
+  "dockets": [
+    35701
+  ],
+  "document_id": 205168,
+  "filed_date": "2023-07-20",
+  "read": "2026-12-11"
+}

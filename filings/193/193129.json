@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74753,
+      "bytes": 10897927,
+      "fetched": "2026-12-11T05:35:23+00:00",
+      "name": "tpa_union_station_subdivision_hwy_138_fairburn.pdf",
+      "sha256": "0ebc9a3b21f1ef77967e7c8a4a68c2b2e7fda0adf2c0babb6e04be38bde6fbf8",
+      "text": "pdftotext",
+      "text_file": "text/193/193129/74753.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193129/74753"
+    }
+  ],
+  "dockets": [
+    44977
+  ],
+  "document_id": 193129,
+  "filed_date": "2023-02-06",
+  "read": "2026-12-11"
+}

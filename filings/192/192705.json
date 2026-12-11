@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74557,
+      "bytes": 651253,
+      "fetched": "2026-12-11T05:43:39+00:00",
+      "name": "DN37074-192705 JJ22-015 Ocilla ViolRpt Filed 1-12-2023.pdf",
+      "sha256": "916e58d8359d56340e5d0f03e46e0052f79393555154021de33837b4ecfa41f2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192705/74557"
+    }
+  ],
+  "dockets": [
+    37074
+  ],
+  "document_id": 192705,
+  "filed_date": "2023-01-12",
+  "read": "2026-12-11"
+}

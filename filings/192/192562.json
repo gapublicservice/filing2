@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74341,
+      "bytes": 216104,
+      "fetched": "2026-12-11T05:46:42+00:00",
+      "name": "44739 EarthGrid PBC 12-20-2022.docx",
+      "sha256": "5eb25b45dabe74fbc0b242ff92c2a947228a85507e1dc260d8e924302513fbff",
+      "text": "docx",
+      "text_file": "text/192/192562/74341.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192562/74341"
+    },
+    {
+      "attachment_id": 74342,
+      "bytes": 2192842,
+      "fetched": "2026-12-11T05:46:44+00:00",
+      "name": "192562.pdf",
+      "sha256": "934226b9f2dff5d3ba8e2b2e246467188635387fe4b800a829d61b81ad4f31bb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192562/74342"
+    }
+  ],
+  "dockets": [
+    44739
+  ],
+  "document_id": 192562,
+  "filed_date": "2022-12-30",
+  "read": "2026-12-11"
+}

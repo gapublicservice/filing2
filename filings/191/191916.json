@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73749,
+      "bytes": 482024,
+      "fetched": "2026-12-11T06:01:29+00:00",
+      "name": "DN37026-191916 KR22-025 Bainbridge NoViolLt Filed 10-26-2022.pdf",
+      "sha256": "b9afcddf41289d4bb11e8061e47fee22060ba79550f76ce2fb88c5f2bab2ea91",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191916/73749"
+    }
+  ],
+  "dockets": [
+    37026
+  ],
+  "document_id": 191916,
+  "filed_date": "2022-10-26",
+  "read": "2026-12-11"
+}

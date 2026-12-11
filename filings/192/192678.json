@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74445,
+      "bytes": 1278454,
+      "fetched": "2026-12-11T05:44:11+00:00",
+      "name": "DN39190-192678 JS22-020 Waynesboro Housing Auth Resp Lt Filed 12-28-2022.pdf",
+      "sha256": "2bcd5f3de5ca7959883ae9b974546d1d39951ed14cfb0eb78ff0f9b857572e7b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192678/74445"
+    }
+  ],
+  "dockets": [
+    39190
+  ],
+  "document_id": 192678,
+  "filed_date": "2022-12-28",
+  "read": "2026-12-11"
+}

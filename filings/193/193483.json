@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75123,
+      "bytes": 266803,
+      "fetched": "2026-12-11T05:25:45+00:00",
+      "name": "GA Quincy Bus Bundles Ltr 0323.pdf",
+      "sha256": "4f7edb8ce4f453b94056886d7828fedca45fa39f6383f56e6e4450d8be68029d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193483/75123"
+    },
+    {
+      "attachment_id": 75124,
+      "bytes": 1661308,
+      "fetched": "2026-12-11T05:25:47+00:00",
+      "name": "GA Quincy Bus Bundles Tariff 0323.pdf",
+      "sha256": "fe3c50d9e3c3cfc62a493d183f323de1a4e776ba7576ed27ca4ee9e7a1115d49",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193483/75124"
+    }
+  ],
+  "dockets": [
+    45032
+  ],
+  "document_id": 193483,
+  "filed_date": "2023-02-28",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86019,
+      "bytes": 162306,
+      "fetched": "2026-12-11T05:01:02+00:00",
+      "name": "06_01_23_letter_to_sallie_tanner_with_psc_w-legal_notice_of_hearing_02583216xbe13c.pdf",
+      "sha256": "727b28975655372be9270c46593b0cbc499bb68622abbc2bb8e2fc755681738c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204637/86019"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 204637,
+  "filed_date": "2023-06-01",
+  "read": "2026-12-11"
+}

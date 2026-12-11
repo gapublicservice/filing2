@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86699,
+      "bytes": 218455,
+      "fetched": "2026-12-11T04:42:10+00:00",
+      "name": "gaseia_8_10_23_pbc_signed.pdf",
+      "sha256": "9396bd5c79e9a6ae45bd2442b0d9c415ef2a4ac9beeb3fae17b62d56a4e7dfe3",
+      "text": "pdftotext",
+      "text_file": "text/205/205395/86699.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205395/86699"
+    }
+  ],
+  "dockets": [
+    44942
+  ],
+  "document_id": 205395,
+  "filed_date": "2023-08-10",
+  "read": "2026-12-11"
+}

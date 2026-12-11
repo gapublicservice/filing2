@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86346,
+      "bytes": 301238,
+      "fetched": "2026-12-11T04:52:26+00:00",
+      "name": "letter_to_ho_gibson_cos_07_05_2023_-_signed_03366966xa0b3b.pdf",
+      "sha256": "6313d6539bcd857c6dddcd126ea808634188537837f051d70b9147c90698c3bb",
+      "text": "pdftotext",
+      "text_file": "text/205/205006/86346.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205006/86346"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205006,
+  "filed_date": "2023-07-06",
+  "read": "2026-12-11"
+}

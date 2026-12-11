@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73930,
+      "bytes": 2024904,
+      "fetched": "2026-12-11T05:58:01+00:00",
+      "name": "DN44736-192066 JH22-033 Greensboro ViolLt Filed 11-10-2022.pdf",
+      "sha256": "fd3fd1953a144f3b5e5c22ed456e88ac6eb8a336a962bb4ee0f958cc364cdc0c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192066/73930"
+    }
+  ],
+  "dockets": [
+    44736
+  ],
+  "document_id": 192066,
+  "filed_date": "2022-11-10",
+  "read": "2026-12-11"
+}

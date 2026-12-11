@@ -1,0 +1,23 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75714,
+      "bytes": 428179,
+      "fetched": "2026-12-11T05:09:45+00:00",
+      "name": "2023_04_28_44160-44161-44880_gipl_pse_sierra_club_motion_for_reconsideration (1).zip",
+      "sha256": "295997f956ea0a6e95dff4a18ccd538e3aa78ce265af319195eb8b33088a63e9",
+      "text": "zip (2 read)",
+      "text_file": "text/194/194269/75714.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194269/75714"
+    }
+  ],
+  "dockets": [
+    44160,
+    44161,
+    44880
+  ],
+  "document_id": 194269,
+  "filed_date": "2023-04-28",
+  "read": "2026-12-11"
+}

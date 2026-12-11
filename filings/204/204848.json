@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86170,
+      "bytes": 3032330,
+      "fetched": "2026-12-11T04:56:32+00:00",
+      "name": "ga_powers_2023_final_approved_rfp_and_ppa.zip",
+      "sha256": "32d49b6cade5cf59e9cad3a48e4cfcfca6d737b19f3beef3be1fe8ffd8416aaf",
+      "text": "not read yet: zip (7 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/204/204848/86170.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204848/86170"
+    }
+  ],
+  "dockets": [
+    44880
+  ],
+  "document_id": 204848,
+  "filed_date": "2023-06-16",
+  "read": "2026-12-11"
+}

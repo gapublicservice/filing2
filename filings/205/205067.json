@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86461,
+      "bytes": 34185,
+      "fetched": "2026-12-11T04:50:18+00:00",
+      "name": "DN 41559 Staff's 14th Set of DRs.docx",
+      "sha256": "36b0cf2f67f71b44cfbe0021a7ca90d449d5f6d1fbf8e91d663a752af46cc480",
+      "text": "docx",
+      "text_file": "text/205/205067/86461.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205067/86461"
+    }
+  ],
+  "dockets": [
+    41559
+  ],
+  "document_id": 205067,
+  "filed_date": "2023-07-11",
+  "read": "2026-12-11"
+}

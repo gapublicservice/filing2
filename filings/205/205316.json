@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86638,
+      "bytes": 343301,
+      "fetched": "2026-12-11T04:43:48+00:00",
+      "name": "satilla_remc_psc_cover_letter.pdf",
+      "sha256": "fdc0e2f5ffc8be96c740923f227c84845c4174184992cb53e0b79be7263cda9e",
+      "text": "pdftotext",
+      "text_file": "text/205/205316/86638.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205316/86638"
+    }
+  ],
+  "dockets": [
+    55286
+  ],
+  "document_id": 205316,
+  "filed_date": "2023-08-01",
+  "read": "2026-12-11"
+}

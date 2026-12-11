@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74829,
+      "bytes": 579187,
+      "fetched": "2026-12-11T05:33:58+00:00",
+      "name": "waverly_hall_telehone_comapny_response_-_staffs_first_set_of_data_requests_docket_32235_-_2022_-_year_28.zip",
+      "sha256": "83410494f9802c3418c30ae383970b857ca5463eddbf28d0fe9c24a1b6b237d7",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/193/193207/74829.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193207/74829"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 193207,
+  "filed_date": "2023-02-10",
+  "read": "2026-12-11"
+}

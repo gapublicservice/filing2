@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75006,
+      "bytes": 57344,
+      "fetched": "2026-12-11T05:29:20+00:00",
+      "name": "44902 Intervention Fuel.doc",
+      "sha256": "1b20358a0c371e3add4b1ff615515150c40d41f3e1ddc04b0bb1b64f687661f7",
+      "text": "doc (antiword)",
+      "text_file": "text/193/193393/75006.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193393/75006"
+    },
+    {
+      "attachment_id": 75007,
+      "bytes": 870511,
+      "fetched": "2026-12-11T05:29:22+00:00",
+      "name": "verification 44902.jpeg",
+      "sha256": "098bf78d609298332d3a736f8f099f0164e04b9ec9503356b5bf0a0028027f9f",
+      "text": "not read: .jpeg",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193393/75007"
+    }
+  ],
+  "dockets": [
+    44902
+  ],
+  "document_id": 193393,
+  "filed_date": "2023-02-22",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73848,
+      "bytes": 697508,
+      "fetched": "2026-12-11T05:57:42+00:00",
+      "name": "tpa_woodlands_at_town_square_jonesboro_road_mcdonough.pdf",
+      "sha256": "559f4a84df81b1ac1ab2b888aa4ea0ab070f32255acd93031f6ef23e0b59855f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192081/73848"
+    }
+  ],
+  "dockets": [
+    44797
+  ],
+  "document_id": 192081,
+  "filed_date": "2022-11-14",
+  "read": "2026-12-11"
+}

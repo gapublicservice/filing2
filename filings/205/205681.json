@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87051,
+      "bytes": 194597,
+      "fetched": "2026-12-11T04:34:39+00:00",
+      "name": "2023_09_12_43838_gipl-pse_notice_of_withdrawal_and_substitution.pdf",
+      "sha256": "e86362bed5aa3b49dcd14ba9982c43ca387ede55c00dfbe7245648d614900387",
+      "text": "pdftotext",
+      "text_file": "text/205/205681/87051.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205681/87051"
+    }
+  ],
+  "dockets": [
+    43838
+  ],
+  "document_id": 205681,
+  "filed_date": "2023-09-13",
+  "read": "2026-12-11"
+}

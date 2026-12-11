@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75146,
+      "bytes": 94351,
+      "fetched": "2026-12-11T05:25:12+00:00",
+      "name": "town_square_energy_price_report_-_mar_2023_-_with_cover_letter.pdf",
+      "sha256": "773ae1aa22fd7d1d99bce3790660ec2aa0994ab33d9db613efd9e3a59ffa5168",
+      "text": "pdftotext",
+      "text_file": "text/193/193504/75146.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193504/75146"
+    }
+  ],
+  "dockets": [
+    41840
+  ],
+  "document_id": 193504,
+  "filed_date": "2023-03-06",
+  "read": "2026-12-11"
+}

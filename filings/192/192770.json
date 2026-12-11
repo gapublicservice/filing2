@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74516,
+      "bytes": 117491,
+      "fetched": "2026-12-11T05:42:05+00:00",
+      "name": "230112-Georgia_Force_Majeure_Declaration_Wire_Centers_Jan12_Storm.pdf",
+      "sha256": "86eafcee976d0a21a462a6dd5e44074bc1df096fff9138760f5ed605173015d5",
+      "text": "pdftotext",
+      "text_file": "text/192/192770/74516.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192770/74516"
+    },
+    {
+      "attachment_id": 74517,
+      "bytes": 112412,
+      "fetched": "2026-12-11T05:42:06+00:00",
+      "name": "230112-Georgia_Force_Majeure_Declaration_Jan12_Storm.pdf",
+      "sha256": "5381e945cb3808f14a151d62e1585c036ebb15b9d25ac3da42e713409aeb4c6e",
+      "text": "pdftotext",
+      "text_file": "text/192/192770/74517.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192770/74517"
+    }
+  ],
+  "dockets": [
+    7892
+  ],
+  "document_id": 192770,
+  "filed_date": "2023-01-17",
+  "read": "2026-12-11"
+}

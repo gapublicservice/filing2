@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86600,
+      "bytes": 336266,
+      "fetched": "2026-12-11T04:45:21+00:00",
+      "name": "calltower-bv_-_application_to_georgia_public_service_commission_07_26_23 (1).pdf",
+      "sha256": "3af50f4f232c329e8fb9a64db56631db36df68bad337526009bfb037c85ee9ed",
+      "text": "pdftotext",
+      "text_file": "text/205/205251/86600.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205251/86600"
+    }
+  ],
+  "dockets": [
+    11926
+  ],
+  "document_id": 205251,
+  "filed_date": "2023-07-27",
+  "read": "2026-12-11"
+}

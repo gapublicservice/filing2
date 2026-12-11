@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86321,
+      "bytes": 29970,
+      "fetched": "2026-12-11T04:52:46+00:00",
+      "name": "ga2023-05tc_ltr_-_concurrence.pdf",
+      "sha256": "c0034b0695a77fa85348dcc702a006fc8d230f106da893b6f9f1b006085cffc6",
+      "text": "pdftotext",
+      "text_file": "text/204/204990/86321.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204990/86321"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 204990,
+  "filed_date": "2023-06-30",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74179,
+      "bytes": 211098,
+      "fetched": "2026-12-11T05:50:31+00:00",
+      "name": "44756 Grady EMC Order.docx",
+      "sha256": "c21eba84663d62c2fc8140588bd4b7f53badf1e40b0c344201c1a5459b81dc17",
+      "text": "docx",
+      "text_file": "text/192/192411/74179.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192411/74179"
+    },
+    {
+      "attachment_id": 74184,
+      "bytes": 779025,
+      "fetched": "2026-12-11T05:50:33+00:00",
+      "name": "192411.pdf",
+      "sha256": "547ddd34ddba4bc86d6a5b42ab3cf619fbb0aedfa085f6671dffdea9a3cc9591",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192411/74184"
+    }
+  ],
+  "dockets": [
+    44756
+  ],
+  "document_id": 192411,
+  "filed_date": "2022-12-13",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73734,
+      "bytes": 209384,
+      "fetched": "2026-12-11T05:59:34+00:00",
+      "name": "DOCKET NO. 44662 Brantley Telephone Company.docx",
+      "sha256": "09b123b0b339e2449d7576e7ff372f3d5eefe1cc0f2ab0e2f5f8bc8618af7110",
+      "text": "docx",
+      "text_file": "text/191/191996/73734.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191996/73734"
+    },
+    {
+      "attachment_id": 73735,
+      "bytes": 329232,
+      "fetched": "2026-12-11T05:59:36+00:00",
+      "name": "191996.pdf",
+      "sha256": "331375d05dcf76e3535749590408acb8c1a5c31788d06204ebb262e8f32eb43a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191996/73735"
+    }
+  ],
+  "dockets": [
+    44662
+  ],
+  "document_id": 191996,
+  "filed_date": "2022-11-03",
+  "read": "2026-12-11"
+}

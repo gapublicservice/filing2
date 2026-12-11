@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86259,
+      "bytes": 156445,
+      "fetched": "2026-12-11T04:54:23+00:00",
+      "name": "final_georgia_finance_letter.pdf",
+      "sha256": "a38c57a0bcef647c11cebc3b9456e89c23e7ade19c636fe79bb9ab967727a8b8",
+      "text": "pdftotext",
+      "text_file": "text/204/204923/86259.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204923/86259"
+    }
+  ],
+  "dockets": [
+    3,
+    44127
+  ],
+  "document_id": 204923,
+  "filed_date": "2023-06-26",
+  "read": "2026-12-11"
+}

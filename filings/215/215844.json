@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97187,
+      "bytes": 65536,
+      "fetched": "2026-12-11T04:30:44+00:00",
+      "name": "32470 Mobilitie LLC 10-03-2023.doc",
+      "sha256": "d2ad93775effecd85dfedcb85ed2d69285069b197c66985a20f925c74ff0a1ac",
+      "text": "doc (antiword)",
+      "text_file": "text/215/215844/97187.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215844/97187"
+    },
+    {
+      "attachment_id": 97188,
+      "bytes": 976191,
+      "fetched": "2026-12-11T04:30:46+00:00",
+      "name": "215844.pdf",
+      "sha256": "d95eb2e91259cff3f0a87685b25b223557ea6ed6434fa040afcc9dd4eb672038",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215844/97188"
+    }
+  ],
+  "dockets": [
+    32470
+  ],
+  "document_id": 215844,
+  "filed_date": "2023-10-03",
+  "read": "2026-12-11"
+}

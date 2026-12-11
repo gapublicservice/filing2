@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73933,
+      "bytes": 2752011,
+      "fetched": "2026-12-11T05:57:57+00:00",
+      "name": "DN44675-192069 DJ22-041 Dalton State College NOA filed 11-10-2022.pdf",
+      "sha256": "870f1b4f7fe1f7d6d6adc1fca07b10cbc2a533919f290ea48507fb81f4f37e68",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192069/73933"
+    }
+  ],
+  "dockets": [
+    44675
+  ],
+  "document_id": 192069,
+  "filed_date": "2022-11-10",
+  "read": "2026-12-11"
+}

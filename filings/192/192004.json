@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73762,
+      "bytes": 1221599,
+      "fetched": "2026-12-11T05:59:24+00:00",
+      "name": "dn_37064_response_of_liberty_utilities_11_3_22.pdf",
+      "sha256": "fdf587b96bce58e53959c08ea8b42a916888737d7f12e188f39afa8e9a3d6a3e",
+      "text": "pdftotext",
+      "text_file": "text/192/192004/73762.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192004/73762"
+    }
+  ],
+  "dockets": [
+    37064
+  ],
+  "document_id": 192004,
+  "filed_date": "2022-11-04",
+  "read": "2026-12-11"
+}

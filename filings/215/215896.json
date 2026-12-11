@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97241,
+      "bytes": 181552,
+      "fetched": "2026-12-11T04:29:32+00:00",
+      "name": "efile_st_marys_ga_ext_request_10_5_23 (1).pdf",
+      "sha256": "a8f4f04142a9180193e3f6181f5df472d12b59910ed9aefec942f8a5e4042a7e",
+      "text": "pdftotext",
+      "text_file": "text/215/215896/97241.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215896/97241"
+    }
+  ],
+  "dockets": [
+    55402
+  ],
+  "document_id": 215896,
+  "filed_date": "2023-10-06",
+  "read": "2026-12-11"
+}

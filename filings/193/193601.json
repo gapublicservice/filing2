@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75241,
+      "bytes": 228372,
+      "fetched": "2026-12-11T05:23:26+00:00",
+      "name": "44678 City of Bainbridge 3-7-23.docx",
+      "sha256": "8a2ba482c0bce40a4563dc4a32321000398042be75708c655b2a85cc6f53323e",
+      "text": "docx",
+      "text_file": "text/193/193601/75241.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193601/75241"
+    },
+    {
+      "attachment_id": 75248,
+      "bytes": 3348932,
+      "fetched": "2026-12-11T05:23:27+00:00",
+      "name": "193601(f).pdf",
+      "sha256": "064829e6ca749a5e25cfade48068c87ce3a7ce1cb08ff8c3807be54e98f161f2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193601/75248"
+    }
+  ],
+  "dockets": [
+    44678
+  ],
+  "document_id": 193601,
+  "filed_date": "2023-03-15",
+  "read": "2026-12-11"
+}

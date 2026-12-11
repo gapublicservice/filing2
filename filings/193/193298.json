@@ -1,0 +1,30 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74892,
+      "bytes": 207968,
+      "fetched": "2026-12-11T05:31:45+00:00",
+      "name": "5929 ComSouth Teleservices Inc Resell 02-07-2023.dotx",
+      "sha256": "16dd1040ba9fe720cf1988f5f23f4b72fe106514727aa52fce0f26518a981b21",
+      "text": "not read: .dotx",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193298/74892"
+    },
+    {
+      "attachment_id": 74893,
+      "bytes": 348349,
+      "fetched": "2026-12-11T05:31:46+00:00",
+      "name": "193298.pdf",
+      "sha256": "8d3bd8044bc228c243e2fad42e4351da414e61b4f19c34da2aedde9dfb4dbba9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193298/74893"
+    }
+  ],
+  "dockets": [
+    5929
+  ],
+  "document_id": 193298,
+  "filed_date": "2023-02-13",
+  "read": "2026-12-11"
+}

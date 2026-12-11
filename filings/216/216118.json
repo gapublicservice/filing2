@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97357,
+      "bytes": 1897966,
+      "fetched": "2026-12-11T04:03:32+00:00",
+      "name": "ga_ica.pdf",
+      "sha256": "945ccfe3222df0211328df453ce0519d9daf9ee8eef34b05b479c35662f3eebb",
+      "text": "pdftotext",
+      "text_file": "text/216/216118/97357.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216118/97357"
+    }
+  ],
+  "dockets": [
+    55409
+  ],
+  "document_id": 216118,
+  "filed_date": "2023-10-20",
+  "read": "2026-12-11"
+}

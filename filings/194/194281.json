@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75731,
+      "bytes": 414414,
+      "fetched": "2026-12-11T05:09:28+00:00",
+      "name": "DN37049-194281 AT23-004 Eatonton Informal Conf Filed 5-1-2023.pdf",
+      "sha256": "2ce05589d82827371877dbb126349287d40263e3f6b44ffb1f0df4fa1dab765e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194281/75731"
+    }
+  ],
+  "dockets": [
+    37049
+  ],
+  "document_id": 194281,
+  "filed_date": "2023-05-01",
+  "read": "2026-12-11"
+}

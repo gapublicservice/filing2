@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86307,
+      "bytes": 73497,
+      "fetched": "2026-12-11T04:53:09+00:00",
+      "name": "southern_linc_letter_to_update_services.pdf",
+      "sha256": "c17d244f73150ed2e07d0d6931aa124a8083d898164694ce0a60b6613f1de22a",
+      "text": "pdftotext",
+      "text_file": "text/204/204968/86307.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204968/86307"
+    }
+  ],
+  "dockets": [
+    27241
+  ],
+  "document_id": 204968,
+  "filed_date": "2023-06-30",
+  "read": "2026-12-11"
+}

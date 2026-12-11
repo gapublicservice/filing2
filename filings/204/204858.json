@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86180,
+      "bytes": 1083583,
+      "fetched": "2026-12-11T04:56:18+00:00",
+      "name": "verified_application_for_leave_to_intervene_of_donna_n__garrett_03357257xa0b3b.pdf",
+      "sha256": "50f9d55a64b87904642ecb106831c213d96af7a23799cbcc0a0da0e5132a7336",
+      "text": "pdftotext",
+      "text_file": "text/204/204858/86180.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204858/86180"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 204858,
+  "filed_date": "2023-06-20",
+  "read": "2026-12-11"
+}

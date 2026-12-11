@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75011,
+      "bytes": 2373290,
+      "fetched": "2026-12-11T05:29:15+00:00",
+      "name": "tpa_245_parker_st_lyons.pdf",
+      "sha256": "b2269857cd92dc13cfd233deb0105eb35e9af4f55c514e8f2763cdeab15b872d",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/193/193397/75011.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193397/75011"
+    }
+  ],
+  "dockets": [
+    45006
+  ],
+  "document_id": 193397,
+  "filed_date": "2023-02-22",
+  "read": "2026-12-11"
+}

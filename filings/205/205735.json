@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87102,
+      "bytes": 99671,
+      "fetched": "2026-12-11T04:32:55+00:00",
+      "name": "tnc_ga_contact_list.pdf",
+      "sha256": "a49d62443b22ad3f26bd215cf667abc5aa5a6d36e88452144462fae583a21c6c",
+      "text": "pdftotext",
+      "text_file": "text/205/205735/87102.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205735/87102"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 205735,
+  "filed_date": "2023-09-19",
+  "read": "2026-12-11"
+}

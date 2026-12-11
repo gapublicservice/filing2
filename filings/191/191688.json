@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73509,
+      "bytes": 1755786,
+      "fetched": "2026-12-11T06:06:04+00:00",
+      "name": "DN37619-191688 DJ22-040 Dalton-Whitfield NoViolRpt Filed 10-4-2022.pdf",
+      "sha256": "965276fac277e0e9a434f57957fdd312ef70042a3ec7b347ae207ee2a07796f4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191688/73509"
+    }
+  ],
+  "dockets": [
+    37619
+  ],
+  "document_id": 191688,
+  "filed_date": "2022-10-04",
+  "read": "2026-12-11"
+}

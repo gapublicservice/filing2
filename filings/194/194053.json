@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75550,
+      "bytes": 875866,
+      "fetched": "2026-12-11T05:13:53+00:00",
+      "name": "scan_ddenney1_2023-04-12-13-55-31.pdf",
+      "sha256": "c4e6af986fa155b73421cda06ad8b9ed4bb5d983282085d3011a3baa5c2ce88a",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194053/75550"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 194053,
+  "filed_date": "2023-04-13",
+  "read": "2026-12-11"
+}

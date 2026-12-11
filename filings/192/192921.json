@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74666,
+      "bytes": 719914,
+      "fetched": "2026-12-11T05:39:05+00:00",
+      "name": "DN37024-192921 JH22-007 AGL ViolLt LOC Filed 1-26-2023.pdf",
+      "sha256": "cffe1959a7457dbc0f5031da6d4cb5b764408e2cb4f4ee93d20e6d0fb2c0e800",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192921/74666"
+    }
+  ],
+  "dockets": [
+    37024
+  ],
+  "document_id": 192921,
+  "filed_date": "2023-01-26",
+  "read": "2026-12-11"
+}

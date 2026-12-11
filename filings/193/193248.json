@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74867,
+      "bytes": 3571945,
+      "fetched": "2026-12-11T05:33:01+00:00",
+      "name": "bp_broadband_and_point_broadband_georgia_transfer_of_control_notification.pdf",
+      "sha256": "7b5793aa5fa10e6042d292e49bcefdf4c11a04f5f65cc1e889a29b7b89993721",
+      "text": "pdftotext",
+      "text_file": "text/193/193248/74867.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193248/74867"
+    }
+  ],
+  "dockets": [
+    43116
+  ],
+  "document_id": 193248,
+  "filed_date": "2023-02-13",
+  "read": "2026-12-11"
+}

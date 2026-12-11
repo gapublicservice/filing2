@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73721,
+      "bytes": 273149,
+      "fetched": "2026-12-11T05:59:47+00:00",
+      "name": "dn_15296_scana_petition_for_waiver_of_the_call_ctr_service_level_standard.zip",
+      "sha256": "7faa9e7a2ed422bcdc82a3bf44233ef95448de1643e8c9a7feff6a1b38e0c677",
+      "text": "not read yet: zip (0 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/191/191976/73721.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191976/73721"
+    }
+  ],
+  "dockets": [
+    15296
+  ],
+  "document_id": 191976,
+  "filed_date": "2022-11-02",
+  "read": "2026-12-11"
+}

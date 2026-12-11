@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75748,
+      "bytes": 880673,
+      "fetched": "2026-12-11T05:08:58+00:00",
+      "name": "hfn_ga_name_change.pdf",
+      "sha256": "68df892a72da931a595bfbcf719be06f24cda8cbdd1874b4bc46421ba08db957",
+      "text": "pdftotext",
+      "text_file": "text/194/194322/75748.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194322/75748"
+    }
+  ],
+  "dockets": [
+    42518,
+    42519
+  ],
+  "document_id": 194322,
+  "filed_date": "2023-05-03",
+  "read": "2026-12-11"
+}

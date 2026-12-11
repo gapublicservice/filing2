@@ -1,0 +1,53 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74413,
+      "bytes": 232873,
+      "fetched": "2026-12-11T05:44:50+00:00",
+      "name": "order 43453_X.docx",
+      "sha256": "87d42e5eae2f7c151532db233f0bb8df8aaed88e3d2a7433928a0c1543df8c59",
+      "text": "docx",
+      "text_file": "text/192/192635/74413.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192635/74413"
+    },
+    {
+      "attachment_id": 74414,
+      "bytes": 12196,
+      "fetched": "2026-12-11T05:44:51+00:00",
+      "name": "order 43453_X_attachmentAcoversheet.docx",
+      "sha256": "ff1446bb7c1b6253e3ed37fe90b188447b800ac547d79b84dbf5a971624cff3d",
+      "text": "docx",
+      "text_file": "text/192/192635/74414.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192635/74414"
+    },
+    {
+      "attachment_id": 74415,
+      "bytes": 442143,
+      "fetched": "2026-12-11T05:44:53+00:00",
+      "name": "order 43453_X_attachmentA.pdf",
+      "sha256": "213526b9de4684a2f3c340622212340d1a482f0843e8677bffdad0f4a1dac5ec",
+      "text": "pdftotext",
+      "text_file": "text/192/192635/74415.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192635/74415"
+    },
+    {
+      "attachment_id": 74416,
+      "bytes": 2072455,
+      "fetched": "2026-12-11T05:44:54+00:00",
+      "name": "192635.pdf",
+      "sha256": "1f061bdee83982b7b817a005bf999b29045c3e9a567e01cee3a62d42eed1fc17",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192635/74416"
+    }
+  ],
+  "dockets": [
+    43453
+  ],
+  "document_id": 192635,
+  "filed_date": "2023-01-06",
+  "read": "2026-12-11"
+}

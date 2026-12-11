@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97287,
+      "bytes": 1154125,
+      "fetched": "2026-12-11T04:23:38+00:00",
+      "name": "pro_hac_vice_application_for_william_aronin_03443115xa0b3b.pdf",
+      "sha256": "85831deb8c0f2f68b992bf6b4576eac3902fd1dfcba3a89ea665f24e4b435441",
+      "text": "pdftotext",
+      "text_file": "text/216/216031/97287.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216031/97287"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 216031,
+  "filed_date": "2023-10-16",
+  "read": "2026-12-11"
+}

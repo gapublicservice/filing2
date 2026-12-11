@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75623,
+      "bytes": 3351130,
+      "fetched": "2026-12-11T05:12:34+00:00",
+      "name": "gas_authority_walton_cwsp_amended_joint_petition.zip",
+      "sha256": "c5d87e733974e20b75912b7f1b1763fd1efb8cd7b12dd5cb76e3b17018e2e26a",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/194/194118/75623.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194118/75623"
+    }
+  ],
+  "dockets": [
+    29338
+  ],
+  "document_id": 194118,
+  "filed_date": "2023-04-18",
+  "read": "2026-12-11"
+}

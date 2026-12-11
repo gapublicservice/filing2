@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73825,
+      "bytes": 120816,
+      "fetched": "2026-12-11T05:58:37+00:00",
+      "name": "Corix Response Inspection AT22-036.pdf",
+      "sha256": "70dc6d9d6682792cbe3eb008320f8bd17c312efd82175c61ca83ef0eb3670d50",
+      "text": "pdftotext",
+      "text_file": "text/192/192042/73825.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192042/73825"
+    },
+    {
+      "attachment_id": 73826,
+      "bytes": 1601337,
+      "fetched": "2026-12-11T05:58:39+00:00",
+      "name": "DN44584-191684 AT22-036 Corix Utility Response.pdf",
+      "sha256": "1689da4c75d9cf63c359fea66060fc908daccf0d3e5f8ea11e55854ff8ba13b8",
+      "text": "pdftotext",
+      "text_file": "text/192/192042/73826.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192042/73826"
+    }
+  ],
+  "dockets": [
+    44584
+  ],
+  "document_id": 192042,
+  "filed_date": "2022-11-09",
+  "read": "2026-12-11"
+}

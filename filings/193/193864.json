@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75391,
+      "bytes": 243460,
+      "fetched": "2026-12-11T05:18:01+00:00",
+      "name": "2023_ga_company_contact_escalation_list.pdf",
+      "sha256": "dc6c62faa7a3705fbfe51da45ad499d091a221daf857076f0acefe2d2c90744e",
+      "text": "pdftotext",
+      "text_file": "text/193/193864/75391.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193864/75391"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 193864,
+  "filed_date": "2023-03-31",
+  "read": "2026-12-11"
+}

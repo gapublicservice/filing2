@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73726,
+      "bytes": 198268,
+      "fetched": "2026-12-11T05:59:40+00:00",
+      "name": "greystone_georgia_emc_authorization_letter.pdf",
+      "sha256": "2a032ea20cb07a3e7e27749128a90f96b8cd855af2834d5a7499a255c5e1b981",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191981/73726"
+    }
+  ],
+  "dockets": [
+    44757
+  ],
+  "document_id": 191981,
+  "filed_date": "2022-11-03",
+  "read": "2026-12-11"
+}

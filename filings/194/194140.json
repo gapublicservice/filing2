@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75643,
+      "bytes": 215736,
+      "fetched": "2026-12-11T05:12:04+00:00",
+      "name": "The Order for Docket Number 44160 44161 Modifying IRP-2 (F).docx",
+      "sha256": "cd14821f25ddeeb60f121a6eb209953ce77d0da59fbdb2cc88d8695af5df9fed",
+      "text": "docx",
+      "text_file": "text/194/194140/75643.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194140/75643"
+    },
+    {
+      "attachment_id": 75646,
+      "bytes": 669684,
+      "fetched": "2026-12-11T05:12:05+00:00",
+      "name": "194140.pdf",
+      "sha256": "66526a23ad58c37e8998536a53ebc8e9bcf2c237aa2c7a6497180cf0f850b593",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194140/75646"
+    }
+  ],
+  "dockets": [
+    44160,
+    44161
+  ],
+  "document_id": 194140,
+  "filed_date": "2023-04-21",
+  "read": "2026-12-11"
+}

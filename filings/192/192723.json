@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74461,
+      "bytes": 322440,
+      "fetched": "2026-12-11T05:43:15+00:00",
+      "name": "GA NBG Bundles Ltr 0123.pdf",
+      "sha256": "8513a075024f0cf84a048d207ecc56fbce7cc90dcd44d9294de8bb8ae77f3a01",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192723/74461"
+    },
+    {
+      "attachment_id": 74462,
+      "bytes": 140264,
+      "fetched": "2026-12-11T05:43:17+00:00",
+      "name": "GA NBG Bundles Tariff 0123.pdf",
+      "sha256": "f3e52a6d568bb34c605a2bf59d9b0015f44631181e8247362b9c7df600d193ba",
+      "text": "pdftotext",
+      "text_file": "text/192/192723/74462.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192723/74462"
+    }
+  ],
+  "dockets": [
+    44937
+  ],
+  "document_id": 192723,
+  "filed_date": "2023-01-12",
+  "read": "2026-12-11"
+}

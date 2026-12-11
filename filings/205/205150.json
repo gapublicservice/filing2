@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86528,
+      "bytes": 171405,
+      "fetched": "2026-12-11T04:47:53+00:00",
+      "name": "hart_telephone_company_changes_7-18-2023.zip",
+      "sha256": "528f84eef78f4966eb715568a4a25d5280dc7f12697fbd969583baa872b4a50d",
+      "text": "zip (2 read)",
+      "text_file": "text/205/205150/86528.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205150/86528"
+    }
+  ],
+  "dockets": [
+    55271
+  ],
+  "document_id": 205150,
+  "filed_date": "2023-07-18",
+  "read": "2026-12-11"
+}

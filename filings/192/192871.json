@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74620,
+      "bytes": 577551,
+      "fetched": "2026-12-11T05:40:17+00:00",
+      "name": "DN37039-192871 DJ22-054 Cordele ClearViolLt Filed 1-24-2022.pdf",
+      "sha256": "d51cddcfaed4d3143364e08be55622966337a4ccd0d0e014e222866d91c9d993",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192871/74620"
+    }
+  ],
+  "dockets": [
+    37039
+  ],
+  "document_id": 192871,
+  "filed_date": "2023-01-24",
+  "read": "2026-12-11"
+}

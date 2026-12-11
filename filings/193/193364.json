@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74977,
+      "bytes": 198026,
+      "fetched": "2026-12-11T05:30:18+00:00",
+      "name": "brightspeed_broadband_acces_filing_pkg.pdf",
+      "sha256": "03ce41f4d5737d772796be51d83bea810473eb7f3a9458c8dc1dbcafadc54edb",
+      "text": "pdftotext",
+      "text_file": "text/193/193364/74977.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193364/74977"
+    }
+  ],
+  "dockets": [
+    44127
+  ],
+  "document_id": 193364,
+  "filed_date": "2023-02-20",
+  "read": "2026-12-11"
+}

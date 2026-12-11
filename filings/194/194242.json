@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75697,
+      "bytes": 143891,
+      "fetched": "2026-12-11T05:10:17+00:00",
+      "name": "windstream_nuvox_llc_financials_-_public.pdf",
+      "sha256": "79c4853e591246fddad7c1f13fc5cb8a32a2cc6d106b3041a3b67da94583e072",
+      "text": "pdftotext",
+      "text_file": "text/194/194242/75697.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194242/75697"
+    }
+  ],
+  "dockets": [
+    19921
+  ],
+  "document_id": 194242,
+  "filed_date": "2023-04-28",
+  "read": "2026-12-11"
+}

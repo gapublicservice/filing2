@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73443,
+      "bytes": 114354,
+      "fetched": "2026-12-11T06:05:55+00:00",
+      "name": "20170109-5191_Glynn_Form 556 (recertification - correction).pdf",
+      "sha256": "36f3030ee47197ae031b74240c3c259bafccd4a2250fd2516713009dd9f2b4c9",
+      "text": "pdftotext",
+      "text_file": "text/191/191694/73443.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191694/73443"
+    }
+  ],
+  "dockets": [
+    1
+  ],
+  "document_id": 191694,
+  "filed_date": "2022-10-04",
+  "read": "2026-12-11"
+}

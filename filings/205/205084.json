@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86462,
+      "bytes": 32768,
+      "fetched": "2026-12-11T04:49:56+00:00",
+      "name": "gpsc_cover_letter_-_mwga_lifeline_sub_rep_-_36946_-_july_2023.doc",
+      "sha256": "58f1c080f8be9e76ee39b4ca2b676fe5b4ced96bb3c29b8b64dd8a324294734e",
+      "text": "doc (antiword)",
+      "text_file": "text/205/205084/86462.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205084/86462"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 205084,
+  "filed_date": "2023-07-12",
+  "read": "2026-12-11"
+}

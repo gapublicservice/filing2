@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74287,
+      "bytes": 2137532,
+      "fetched": "2026-12-11T05:48:00+00:00",
+      "name": "altamaha_emc_notice_of_filing_accountant_report.pdf",
+      "sha256": "e19e8166980ae33e57fea61febd6b8f332ca56dc3eee6460f186df241ea9e591",
+      "text": "pdftotext",
+      "text_file": "text/192/192516/74287.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192516/74287"
+    }
+  ],
+  "dockets": [
+    42744
+  ],
+  "document_id": 192516,
+  "filed_date": "2022-12-22",
+  "read": "2026-12-11"
+}

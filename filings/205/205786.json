@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87135,
+      "bytes": 207710,
+      "fetched": "2026-12-11T04:32:09+00:00",
+      "name": "45045 Order eliminating site visit from PSO.docx",
+      "sha256": "2e34194dce4765fc2b8273046bd3c814e53000445c183f692d9c1c3f077516e9",
+      "text": "docx",
+      "text_file": "text/205/205786/87135.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205786/87135"
+    },
+    {
+      "attachment_id": 87136,
+      "bytes": 471456,
+      "fetched": "2026-12-11T04:32:11+00:00",
+      "name": "205786.pdf",
+      "sha256": "30190cd56d54a477bf97b34b06ebb89bc667940917861932ddcf8d388f3969d6",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205786/87136"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205786,
+  "filed_date": "2023-09-26",
+  "read": "2026-12-11"
+}

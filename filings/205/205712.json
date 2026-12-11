@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87078,
+      "bytes": 765555,
+      "fetched": "2026-12-11T04:33:32+00:00",
+      "name": "mobilitie_llc_ga_name_change_9_15_23.pdf",
+      "sha256": "590ce25e85bf5bf7d518f655151ea7242e1e2a2568c5c196cb0b6a30d66d5b8b",
+      "text": "pdftotext",
+      "text_file": "text/205/205712/87078.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205712/87078"
+    }
+  ],
+  "dockets": [
+    32466,
+    32470
+  ],
+  "document_id": 205712,
+  "filed_date": "2023-09-15",
+  "read": "2026-12-11"
+}

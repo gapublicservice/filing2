@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87138,
+      "bytes": 1039611,
+      "fetched": "2026-12-11T04:32:08+00:00",
+      "name": "ipc-ivp_verified_application_for_approval_of_transfer.zip",
+      "sha256": "2616385dc3963a475e58e2109ed8b07ad9b152632a2fa1eee517db414ce82cca",
+      "text": "not read yet: zip (2 read; 2 not read: 2 scanned PDF, OCR time used up)",
+      "text_file": "text/205/205789/87138.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205789/87138"
+    }
+  ],
+  "dockets": [
+    25580
+  ],
+  "document_id": 205789,
+  "filed_date": "2023-09-26",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73545,
+      "bytes": 3956963,
+      "fetched": "2026-12-11T06:03:33+00:00",
+      "name": "DN37057-191802 JB22-005 Hartwell NOA Filed 10-17-2022.pdf",
+      "sha256": "db70ae29488a37f0ede792ce1a0cbfaa08d06f8e9d58ade03d674e7eea18afc5",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191802/73545"
+    }
+  ],
+  "dockets": [
+    37057
+  ],
+  "document_id": 191802,
+  "filed_date": "2022-10-17",
+  "read": "2026-12-11"
+}

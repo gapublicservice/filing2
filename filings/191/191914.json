@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73751,
+      "bytes": 766621,
+      "fetched": "2026-12-11T06:01:32+00:00",
+      "name": "DN39970-191914 KR22-024 Bainbridge Housing NOA filed 10-26-2022.pdf",
+      "sha256": "ad5714767496e3c706168087487c01f481db014bb893dba80bbff24af7410d94",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191914/73751"
+    }
+  ],
+  "dockets": [
+    39970
+  ],
+  "document_id": 191914,
+  "filed_date": "2022-10-26",
+  "read": "2026-12-11"
+}

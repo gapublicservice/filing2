@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75696,
+      "bytes": 143733,
+      "fetched": "2026-12-11T05:10:19+00:00",
+      "name": "windstream_norlight_llc_financials_-_public.pdf",
+      "sha256": "4abfe7ab10b6532016326d61c1f86c0b9ae6909d59c9a78a3c78e6e38ff5c856",
+      "text": "pdftotext",
+      "text_file": "text/194/194241/75696.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194241/75696"
+    }
+  ],
+  "dockets": [
+    17657
+  ],
+  "document_id": 194241,
+  "filed_date": "2023-04-28",
+  "read": "2026-12-11"
+}

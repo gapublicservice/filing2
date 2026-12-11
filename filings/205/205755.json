@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87120,
+      "bytes": 179800,
+      "fetched": "2026-12-11T04:32:30+00:00",
+      "name": "NUSO LLC_30 Day Notification of Intention to Obtain Numbering Resources in the State of GA_732J_08152023.pdf",
+      "sha256": "9b2f809266a22d318ef3a6198257eecd637a7df8f5dcaa6a74ea7c53c2789aad",
+      "text": "pdftotext",
+      "text_file": "text/205/205755/87120.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205755/87120"
+    }
+  ],
+  "dockets": [
+    40620
+  ],
+  "document_id": 205755,
+  "filed_date": "2023-09-20",
+  "read": "2026-12-11"
+}

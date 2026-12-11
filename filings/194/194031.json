@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75502,
+      "bytes": 342252,
+      "fetched": "2026-12-11T05:14:15+00:00",
+      "name": "dpi_cover_letter_psc_cover_letter_3.pdf",
+      "sha256": "203173adee403387bd24b01c9515317cfcc02a2c1811ecb048c3a7e4ae6c1235",
+      "text": "pdftotext",
+      "text_file": "text/194/194031/75502.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194031/75502"
+    }
+  ],
+  "dockets": [
+    45122
+  ],
+  "document_id": 194031,
+  "filed_date": "2023-04-11",
+  "read": "2026-12-11"
+}

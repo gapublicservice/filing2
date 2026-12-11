@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73431,
+      "bytes": 2579404,
+      "fetched": "2026-12-11T06:06:31+00:00",
+      "name": "liberty_gram_2023_filing_2022-09-30.zip",
+      "sha256": "f285d589f1c37ee44d268fc3923b990e19a02d62ff1d45f2a6df7b6a65f59106",
+      "text": "zip (2 read)",
+      "text_file": "text/191/191667/73431.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191667/73431"
+    }
+  ],
+  "dockets": [
+    42959
+  ],
+  "document_id": 191667,
+  "filed_date": "2022-09-30",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75128,
+      "bytes": 379158,
+      "fetched": "2026-12-11T05:25:39+00:00",
+      "name": "at_t_ga_and_south_carolina_net_inc_-_amendment.pdf",
+      "sha256": "6fa3344fcc8ce43d34a2c4188cdd6c7cb01ba89a28901d0af60acf14ec64ae2d",
+      "text": "pdftotext",
+      "text_file": "text/193/193487/75128.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193487/75128"
+    }
+  ],
+  "dockets": [
+    36001
+  ],
+  "document_id": 193487,
+  "filed_date": "2023-03-02",
+  "read": "2026-12-11"
+}

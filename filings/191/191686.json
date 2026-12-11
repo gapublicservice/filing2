@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73511,
+      "bytes": 2800781,
+      "fetched": "2026-12-11T06:06:07+00:00",
+      "name": "DN44613-191686 JJ22-036 Toccoa Falls College ViolRpt Filed 10-4-2022.pdf",
+      "sha256": "483e15b7d75e1e2610d7e85cb5ac36bb91b9970df85f28ef9a24394ca563f8a5",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191686/73511"
+    }
+  ],
+  "dockets": [
+    44613
+  ],
+  "document_id": 191686,
+  "filed_date": "2022-10-04",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75698,
+      "bytes": 471740,
+      "fetched": "2026-12-11T05:10:16+00:00",
+      "name": "sc_sace_demonstrative_hearing_exhibits.pdf",
+      "sha256": "167e4b2022af92b764bf83a73548d301eea6f6a2c303046a589842654ff206db",
+      "text": "pdftotext",
+      "text_file": "text/194/194243/75698.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194243/75698"
+    }
+  ],
+  "dockets": [
+    44902
+  ],
+  "document_id": 194243,
+  "filed_date": "2023-04-28",
+  "read": "2026-12-11"
+}

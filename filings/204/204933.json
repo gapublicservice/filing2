@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86268,
+      "bytes": 2514806,
+      "fetched": "2026-12-11T04:54:08+00:00",
+      "name": "supplement_to_verified_application_for_leave_to_intervene_-_m__and_p__smith_03363194xa0b3b.pdf",
+      "sha256": "7a40a56f1eaa932ef7772ef95158491bbb1f54ea28ef3c7458b6213ac9a06417",
+      "text": "pdftotext",
+      "text_file": "text/204/204933/86268.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204933/86268"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 204933,
+  "filed_date": "2023-06-28",
+  "read": "2026-12-11"
+}

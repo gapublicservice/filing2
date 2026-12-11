@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86200,
+      "bytes": 25112740,
+      "fetched": "2026-12-11T04:55:50+00:00",
+      "name": "verified_application_for_leave_to_intervene_of_the_no_railroad_in_our_community_coalition.pdf",
+      "sha256": "ce379a340a89ec7db14ffb6d24c41eb030b0eaaba7d52f15611f274efbfb34ed",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204880/86200"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 204880,
+  "filed_date": "2023-06-21",
+  "read": "2026-12-11"
+}

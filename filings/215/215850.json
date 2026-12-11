@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97194,
+      "bytes": 118912,
+      "fetched": "2026-12-11T04:30:37+00:00",
+      "name": "idt_domestic_telecom.pdf",
+      "sha256": "b0944bd607f3bc0fd90ed125d648fd36081693425a057d1d62b9a29e87f2c4f7",
+      "text": "pdftotext",
+      "text_file": "text/215/215850/97194.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/215850/97194"
+    }
+  ],
+  "dockets": [
+    3
+  ],
+  "document_id": 215850,
+  "filed_date": "2023-10-04",
+  "read": "2026-12-11"
+}

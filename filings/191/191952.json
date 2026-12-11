@@ -1,0 +1,75 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73686,
+      "bytes": 30720,
+      "fetched": "2026-12-11T06:00:36+00:00",
+      "name": "O&M_manual_review_record.doc",
+      "sha256": "15bdec6365bdbb029fdc2e44621c1f0b54b79a11fcd86ae7e87b6e61e82d6b24",
+      "text": "doc (antiword)",
+      "text_file": "text/191/191952/73686.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191952/73686"
+    },
+    {
+      "attachment_id": 73687,
+      "bytes": 30780,
+      "fetched": "2026-12-11T06:00:37+00:00",
+      "name": "Proc 1241_Outside_Gas_Leak_Investigation.docx",
+      "sha256": "f2e9aab0d634b238f613d2f5020ff1ae87ab64546b6b240ec84a3a25a3cd9686",
+      "text": "docx",
+      "text_file": "text/191/191952/73687.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191952/73687"
+    },
+    {
+      "attachment_id": 73688,
+      "bytes": 28874,
+      "fetched": "2026-12-11T06:00:39+00:00",
+      "name": "Proc 1261_Walking Gas Leakage Survey.docx",
+      "sha256": "31b35c0699000bf0b5e102077f7f73b12f4370fca2843a4b47cb2565bdf62421",
+      "text": "docx",
+      "text_file": "text/191/191952/73688.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191952/73688"
+    },
+    {
+      "attachment_id": 73689,
+      "bytes": 32002,
+      "fetched": "2026-12-11T06:00:40+00:00",
+      "name": "Reinhardt Methane Emissions Plan.docx",
+      "sha256": "aabe0a1e45417bb4c691d92ea6b0b69f52831328f5764b1a0e5e8261f9370d7b",
+      "text": "docx",
+      "text_file": "text/191/191952/73689.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191952/73689"
+    },
+    {
+      "attachment_id": 73690,
+      "bytes": 3691008,
+      "fetched": "2026-12-11T06:00:43+00:00",
+      "name": "Chapter 4 2022 Update.doc",
+      "sha256": "419634803d5fcd35edfd06053815906a0167487c97f0982ee0f9377893b1f60d",
+      "text": "doc (antiword)",
+      "text_file": "text/191/191952/73690.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191952/73690"
+    },
+    {
+      "attachment_id": 73691,
+      "bytes": 55900,
+      "fetched": "2026-12-11T06:00:43+00:00",
+      "name": "JS22-029 Reinhardt Response.pdf",
+      "sha256": "cbb2bff28eaca815f820494c477fd37b051067e2a2aeb1737c1319be9223ab40",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191952/73691"
+    }
+  ],
+  "dockets": [
+    40051
+  ],
+  "document_id": 191952,
+  "filed_date": "2022-10-28",
+  "read": "2026-12-11"
+}

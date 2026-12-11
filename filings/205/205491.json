@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86800,
+      "bytes": 190750,
+      "fetched": "2026-12-11T04:39:48+00:00",
+      "name": "docket_16193_usf_sharing_mechanism_report.zip",
+      "sha256": "e22524352fcccfc4c36fcd50cf27790472147475dd1fd1f7e649a608d58c3dbf",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/205/205491/86800.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205491/86800"
+    }
+  ],
+  "dockets": [
+    16193
+  ],
+  "document_id": 205491,
+  "filed_date": "2023-08-21",
+  "read": "2026-12-11"
+}

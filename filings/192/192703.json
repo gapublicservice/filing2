@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74548,
+      "bytes": 635843,
+      "fetched": "2026-12-11T05:43:42+00:00",
+      "name": "DN44906-192703 DL22-046 Capital Square Apt NOA Filed 1-12-2023.pdf",
+      "sha256": "6a05aca29117436c9cb3ec43520a84c715e1c6fea8d20c1b697deb93f4610d3b",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192703/74548"
+    }
+  ],
+  "dockets": [
+    44906
+  ],
+  "document_id": 192703,
+  "filed_date": "2023-01-12",
+  "read": "2026-12-11"
+}

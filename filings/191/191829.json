@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73566,
+      "bytes": 3360076,
+      "fetched": "2026-12-11T06:02:57+00:00",
+      "name": "tpa_1296_county_line_rd_harlem.pdf",
+      "sha256": "3000e7bb2ab4612e91ff4bc2a591c1c4b596c53e3dae2be8c43b3e72d049e352",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/191/191829/73566.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191829/73566"
+    }
+  ],
+  "dockets": [
+    44715
+  ],
+  "document_id": 191829,
+  "filed_date": "2022-10-18",
+  "read": "2026-12-11"
+}

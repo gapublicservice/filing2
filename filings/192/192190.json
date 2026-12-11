@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73980,
+      "bytes": 222229,
+      "fetched": "2026-12-11T05:55:23+00:00",
+      "name": "29329 Order on Greene CWSP Elimination.docx",
+      "sha256": "d2e70da3037c9db1dde5f5c2c7d86d5931100740f9190b9eb8994f8f3d8b2a28",
+      "text": "docx",
+      "text_file": "text/192/192190/73980.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192190/73980"
+    },
+    {
+      "attachment_id": 73981,
+      "bytes": 2055242,
+      "fetched": "2026-12-11T05:55:25+00:00",
+      "name": "192190.pdf",
+      "sha256": "5010b88a25dec269e66c375bb7540967aaef9dcb5eb16971ab0a9ce9fd012b5c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192190/73981"
+    }
+  ],
+  "dockets": [
+    29329
+  ],
+  "document_id": 192190,
+  "filed_date": "2022-11-22",
+  "read": "2026-12-11"
+}

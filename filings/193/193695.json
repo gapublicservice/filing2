@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75294,
+      "bytes": 25839,
+      "fetched": "2026-12-11T05:21:28+00:00",
+      "name": "voicecom_telecommunications_2022_financials.pdf",
+      "sha256": "b7ba9728a7a769284d41ebae271569d9346e484060ea7bcf2cec7555766a873d",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193695/75294"
+    }
+  ],
+  "dockets": [
+    16588
+  ],
+  "document_id": 193695,
+  "filed_date": "2023-03-20",
+  "read": "2026-12-11"
+}

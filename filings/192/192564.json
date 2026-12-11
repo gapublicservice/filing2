@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74345,
+      "bytes": 221554,
+      "fetched": "2026-12-11T05:46:36+00:00",
+      "name": "41837 City of Sylvester12-20-2022.docx",
+      "sha256": "3be3c04c27b3d7aa9ea3a37a5d8fd3f9ac054a1ef387d0690dbabf7f3ad2a3e0",
+      "text": "docx",
+      "text_file": "text/192/192564/74345.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192564/74345"
+    },
+    {
+      "attachment_id": 74346,
+      "bytes": 3265641,
+      "fetched": "2026-12-11T05:46:38+00:00",
+      "name": "192564.pdf",
+      "sha256": "95ca90c2c8b289424da213ab462f4889f2be0df10a96b5a0101b9abaa6d606c3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192564/74346"
+    }
+  ],
+  "dockets": [
+    41837
+  ],
+  "document_id": 192564,
+  "filed_date": "2022-12-30",
+  "read": "2026-12-11"
+}

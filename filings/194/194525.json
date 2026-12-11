@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75915,
+      "bytes": 3655987,
+      "fetched": "2026-12-11T05:03:56+00:00",
+      "name": "glenwood.zip",
+      "sha256": "63ee68e6e741ac0daa988e4288d738a5f698c9439b2d5cf2a5f1ebd4ad0268f0",
+      "text": "not read yet: zip (0 read; 4 not read: 4 scanned PDF, OCR time used up)",
+      "text_file": "text/194/194525/75915.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194525/75915"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 194525,
+  "filed_date": "2023-05-18",
+  "read": "2026-12-11"
+}

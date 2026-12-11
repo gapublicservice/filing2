@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73280,
+      "bytes": 344029,
+      "fetched": "2026-12-11T06:07:51+00:00",
+      "name": "at_t_ga_and_al-call_inc_dba_atc_-amendment- (1).pdf",
+      "sha256": "b0ed1cd9ace801179d7267a3c5014cee7c90ebe232576d30ac0a524b27a0c66a",
+      "text": "pdftotext",
+      "text_file": "text/191/191601/73280.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191601/73280"
+    }
+  ],
+  "dockets": [
+    24899
+  ],
+  "document_id": 191601,
+  "filed_date": "2022-09-21",
+  "read": "2026-12-11"
+}

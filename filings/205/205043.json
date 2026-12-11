@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86427,
+      "bytes": 334505,
+      "fetched": "2026-12-11T04:50:59+00:00",
+      "name": "public_disclosure_-_dn_14675_gng_responses_to_staffs_142nd_drs.zip",
+      "sha256": "ed6b249e881150cbebe9ca7c5493a91f493fb4ec3b24cada01d1c1bf4d9b9b90",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/205/205043/86427.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205043/86427"
+    }
+  ],
+  "dockets": [
+    14675
+  ],
+  "document_id": 205043,
+  "filed_date": "2023-07-10",
+  "read": "2026-12-11"
+}

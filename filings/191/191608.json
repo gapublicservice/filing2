@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73286,
+      "bytes": 4170321,
+      "fetched": "2026-12-11T06:07:42+00:00",
+      "name": "skmbt_c45422092118460.pdf",
+      "sha256": "aa4549ea22f3f63a67f5d7135550a19028ef1ba245ab1477ffbd6f26e6b17dc9",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191608/73286"
+    }
+  ],
+  "dockets": [
+    37028
+  ],
+  "document_id": 191608,
+  "filed_date": "2022-09-22",
+  "read": "2026-12-11"
+}

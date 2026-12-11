@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74443,
+      "bytes": 232084,
+      "fetched": "2026-12-11T05:44:12+00:00",
+      "name": "fvsca.pdf",
+      "sha256": "f9f5085d13867974d3cdb97e9b4ebf4b5972d183c34f576f8ea8e1598f9f7c4c",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192677/74443"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 192677,
+  "filed_date": "2023-01-11",
+  "read": "2026-12-11"
+}

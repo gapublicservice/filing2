@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86341,
+      "bytes": 4086698,
+      "fetched": "2026-12-11T04:52:34+00:00",
+      "name": "tpa_sapphire_ridge_subdivision_south_burson_ave_bogart.pdf",
+      "sha256": "45cd44c61d6e8d341ea6258a614290c5691fd49d7d6ab8f2b3ee606641b4493f",
+      "text": "pdftotext",
+      "text_file": "text/205/205001/86341.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205001/86341"
+    }
+  ],
+  "dockets": [
+    55260
+  ],
+  "document_id": 205001,
+  "filed_date": "2023-07-05",
+  "read": "2026-12-11"
+}

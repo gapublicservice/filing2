@@ -1,0 +1,53 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86361,
+      "bytes": 497206,
+      "fetched": "2026-12-11T04:51:21+00:00",
+      "name": "44160 REC Filing Letter 7623.pdf",
+      "sha256": "053e1a9653aa7115c915064f19ad7f29d2f287fb5109e55573be5a14b186e977",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205023/86361"
+    },
+    {
+      "attachment_id": 86362,
+      "bytes": 132283,
+      "fetched": "2026-12-11T04:51:23+00:00",
+      "name": "RCB REC Component Joint Recommendation Filing.pdf",
+      "sha256": "76e5b84c60ea7c14ed0f7036bf9bd02973de240790e09f19e17c5aa5b1fdd300",
+      "text": "pdftotext",
+      "text_file": "text/205/205023/86362.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205023/86362"
+    },
+    {
+      "attachment_id": 86363,
+      "bytes": 37160,
+      "fetched": "2026-12-11T04:51:24+00:00",
+      "name": "RCB REC Component Joint Recommendation Filing.docx",
+      "sha256": "dc8209e9dda397f7a1fe5591c7a25a3a99bccf963146ad286d2656b87b500dd2",
+      "text": "docx",
+      "text_file": "text/205/205023/86363.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205023/86363"
+    },
+    {
+      "attachment_id": 86364,
+      "bytes": 45834,
+      "fetched": "2026-12-11T04:51:26+00:00",
+      "name": "REC Filing letter.docx",
+      "sha256": "3a188dfcdf4053ad85ac5aef694af68c5017d2bbbd9e3476119640461833344b",
+      "text": "docx",
+      "text_file": "text/205/205023/86364.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205023/86364"
+    }
+  ],
+  "dockets": [
+    44160
+  ],
+  "document_id": 205023,
+  "filed_date": "2023-07-06",
+  "read": "2026-12-11"
+}

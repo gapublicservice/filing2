@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86617,
+      "bytes": 481551,
+      "fetched": "2026-12-11T04:44:48+00:00",
+      "name": "operator_response_form-jb23-007-perry-follow-up_final.pdf",
+      "sha256": "e921544ba2dc250a207868ecacbdd58c272afe00c3a4f2fe07205d5faf9a04b2",
+      "text": "pdftotext",
+      "text_file": "text/205/205269/86617.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205269/86617"
+    }
+  ],
+  "dockets": [
+    37076
+  ],
+  "document_id": 205269,
+  "filed_date": "2023-07-28",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74555,
+      "bytes": 725432,
+      "fetched": "2026-12-11T05:41:22+00:00",
+      "name": "ga_im_555_2022_e-filing_1_18_23.pdf",
+      "sha256": "4576837f6e3e548c08a8449a6f14a59a2fea837330c60d6afbbaa10aa826ad76",
+      "text": "pdftotext",
+      "text_file": "text/192/192812/74555.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192812/74555"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 192812,
+  "filed_date": "2023-01-18",
+  "read": "2026-12-11"
+}

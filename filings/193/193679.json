@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75278,
+      "bytes": 25436,
+      "fetched": "2026-12-11T05:21:52+00:00",
+      "name": "enhanced_communications_group_2022_financials.pdf",
+      "sha256": "5ff5b705a93d995f65fa38c488a87d48ea2e45d4541d6adaa0d77715f3cc2cc4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193679/75278"
+    }
+  ],
+  "dockets": [
+    11754
+  ],
+  "document_id": 193679,
+  "filed_date": "2023-03-20",
+  "read": "2026-12-11"
+}

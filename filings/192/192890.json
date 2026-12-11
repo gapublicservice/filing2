@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74595,
+      "bytes": 47857,
+      "fetched": "2026-12-11T05:39:51+00:00",
+      "name": "44846- Order Approving DERC Program Pilot Tariffs FINAL.docx",
+      "sha256": "0d30182534db08ae762afbfad45eaf787a5ca21bad0112976ee5cbc3e37d6f90",
+      "text": "docx",
+      "text_file": "text/192/192890/74595.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192890/74595"
+    },
+    {
+      "attachment_id": 74598,
+      "bytes": 1489429,
+      "fetched": "2026-12-11T05:39:53+00:00",
+      "name": "192890.pdf",
+      "sha256": "c078e5f0f58c1a99ff57fb2c79fdc3bb7f4d6335b981b517c70e85f2838545b0",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192890/74598"
+    }
+  ],
+  "dockets": [
+    44846
+  ],
+  "document_id": 192890,
+  "filed_date": "2023-01-24",
+  "read": "2026-12-11"
+}

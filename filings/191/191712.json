@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73469,
+      "bytes": 43307,
+      "fetched": "2026-12-11T06:05:21+00:00",
+      "name": "stream_georgia_gas_spe_llc_oct_2022_pricing.zip",
+      "sha256": "3d1d6120b9fcf24c71d34473a63a0e9e86c83d956dec7da2edea519b96b4dfde",
+      "text": "zip (2 read)",
+      "text_file": "text/191/191712/73469.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191712/73469"
+    }
+  ],
+  "dockets": [
+    24849
+  ],
+  "document_id": 191712,
+  "filed_date": "2022-09-28",
+  "read": "2026-12-11"
+}

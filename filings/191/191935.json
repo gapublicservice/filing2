@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73671,
+      "bytes": 208966,
+      "fetched": "2026-12-11T06:01:02+00:00",
+      "name": "VCM 26 HR Georgia Watch Cover.docx",
+      "sha256": "e178f0a10bc25daedf1f072f8f890c3c190f0c068ec04eb04551f874c5127e3f",
+      "text": "docx",
+      "text_file": "text/191/191935/73671.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191935/73671"
+    },
+    {
+      "attachment_id": 73672,
+      "bytes": 23755,
+      "fetched": "2026-12-11T06:01:03+00:00",
+      "name": "VCM 26 HR Georgia Watch Response.docx",
+      "sha256": "f04bf1617c65354f2753f412d7f43af7dca030146089876a8871b19bb2c56b9b",
+      "text": "docx",
+      "text_file": "text/191/191935/73672.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191935/73672"
+    }
+  ],
+  "dockets": [
+    29849
+  ],
+  "document_id": 191935,
+  "filed_date": "2022-10-27",
+  "read": "2026-12-11"
+}

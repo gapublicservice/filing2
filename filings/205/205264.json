@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86612,
+      "bytes": 10295400,
+      "fetched": "2026-12-11T04:45:04+00:00",
+      "name": "dkt_43838_updated_mfrs_-_july_2023_cod_filing_july_27th_pd.zip",
+      "sha256": "8fc08f4febe62d13af4237c8af1e0e67ac0635ab5e8b9a61595b6d5bd49ff172",
+      "text": "zip (109 read)",
+      "text_file": "text/205/205264/86612.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205264/86612"
+    }
+  ],
+  "dockets": [
+    43838
+  ],
+  "document_id": 205264,
+  "filed_date": "2023-07-27",
+  "read": "2026-12-11"
+}

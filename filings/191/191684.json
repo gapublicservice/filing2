@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73513,
+      "bytes": 3326413,
+      "fetched": "2026-12-11T06:06:11+00:00",
+      "name": "DN44584-191684 AT22-036 Corix Utility Viol Rpt Filed 10-4-2022.pdf",
+      "sha256": "64bbabfc1fbc7c8b9f9314cf3649e9a9a6f87d089b7692d6eab8fbcc304831a3",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191684/73513"
+    }
+  ],
+  "dockets": [
+    44584
+  ],
+  "document_id": 191684,
+  "filed_date": "2022-10-04",
+  "read": "2026-12-11"
+}

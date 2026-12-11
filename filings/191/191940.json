@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73677,
+      "bytes": 4738483,
+      "fetched": "2026-12-11T06:00:58+00:00",
+      "name": "100522_wow_ga_finalns.pdf",
+      "sha256": "1ebd91a12a77f5461d143653cbe603d21028cbf615f936f4d892453914d72479",
+      "text": "pdftotext",
+      "text_file": "text/191/191940/73677.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191940/73677"
+    }
+  ],
+  "dockets": [
+    44752
+  ],
+  "document_id": 191940,
+  "filed_date": "2022-10-27",
+  "read": "2026-12-11"
+}

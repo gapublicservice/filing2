@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75733,
+      "bytes": 488628,
+      "fetched": "2026-12-11T05:09:26+00:00",
+      "name": "DN37037-194282 AT23-002 Colquitt NoViol Filed 5-1-2023.pdf",
+      "sha256": "1d2ed6588e7216b3dd5a1320c6e0881022edb6f8c6a56bc9088f391937cd9e9e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194282/75733"
+    }
+  ],
+  "dockets": [
+    37037
+  ],
+  "document_id": 194282,
+  "filed_date": "2023-05-01",
+  "read": "2026-12-11"
+}

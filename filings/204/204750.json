@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86093,
+      "bytes": 144929,
+      "fetched": "2026-12-11T04:58:20+00:00",
+      "name": "unit_3_pre-cod_update_letter_pd.pdf",
+      "sha256": "1ea4217753a8307bfb3f858b0c8597186cb50a19ecd408440a823f23097ca5ed",
+      "text": "pdftotext",
+      "text_file": "text/204/204750/86093.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204750/86093"
+    },
+    {
+      "attachment_id": 86094,
+      "bytes": 10651187,
+      "fetched": "2026-12-11T04:58:30+00:00",
+      "name": "Unit 3 & Common Rate Adjustment Application Update - Public Disclosure.zip",
+      "sha256": "78c1c83263a9deb224a85cdf073aab14d7a2531867d2ac52f01912c1ff037864",
+      "text": "not read yet: zip (107 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/204/204750/86094.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204750/86094"
+    }
+  ],
+  "dockets": [
+    43838
+  ],
+  "document_id": 204750,
+  "filed_date": "2023-06-09",
+  "read": "2026-12-11"
+}

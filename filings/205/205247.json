@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86596,
+      "bytes": 32583,
+      "fetched": "2026-12-11T04:45:27+00:00",
+      "name": "level_3_communications_filing_ga2023-05a.pdf",
+      "sha256": "7995ea29c6c6ddcf9778de62767ddff505a0f705dfc824db5a945db8ff4c07e6",
+      "text": "pdftotext",
+      "text_file": "text/205/205247/86596.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205247/86596"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 205247,
+  "filed_date": "2023-07-27",
+  "read": "2026-12-11"
+}

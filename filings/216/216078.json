@@ -1,0 +1,32 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97317,
+      "bytes": 209843,
+      "fetched": "2026-12-11T04:05:59+00:00",
+      "name": "55399 Unitas Global Inc 10-17-2023.docx",
+      "sha256": "1ee0ef2d5ac2f34e810ac6fa26624f449dd351d8b30ab435838a65c676072c41",
+      "text": "docx",
+      "text_file": "text/216/216078/97317.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216078/97317"
+    },
+    {
+      "attachment_id": 97318,
+      "bytes": 666511,
+      "fetched": "2026-12-11T04:06:04+00:00",
+      "name": "216078.pdf",
+      "sha256": "877cb744e9f84894b786fdcd19fb9c1b41cbacf0d512fbb5947a857b520d4b7f",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "text/216/216078/97318.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216078/97318"
+    }
+  ],
+  "dockets": [
+    55399
+  ],
+  "document_id": 216078,
+  "filed_date": "2023-10-17",
+  "read": "2026-12-11"
+}

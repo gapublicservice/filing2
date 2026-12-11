@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75657,
+      "bytes": 446602,
+      "fetched": "2026-12-11T05:11:29+00:00",
+      "name": "Hargray Warning Letter.pdf",
+      "sha256": "dc733e5ebac292696ac219ff1acd13115b4993752bd9bea59c525fb287f09b52",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194170/75657"
+    }
+  ],
+  "dockets": [
+    45147
+  ],
+  "document_id": 194170,
+  "filed_date": "2023-04-24",
+  "read": "2026-12-11"
+}

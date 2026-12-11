@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74300,
+      "bytes": 14443143,
+      "fetched": "2026-12-11T05:47:43+00:00",
+      "name": "dkt_2663_operating_report_schedule_73_errata_pd.zip",
+      "sha256": "9c502ff05f0a0630067876af398b4b14c7b7a0063450995f6e210ce7672e6286",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up; 1 trade-secret-marked files skipped)",
+      "text_file": "text/192/192528/74300.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192528/74300"
+    }
+  ],
+  "dockets": [
+    2663
+  ],
+  "document_id": 192528,
+  "filed_date": "2022-12-28",
+  "read": "2026-12-11"
+}

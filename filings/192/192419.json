@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74245,
+      "bytes": 1089140,
+      "fetched": "2026-12-11T05:50:18+00:00",
+      "name": "Chickamauga Telephone Corporation - 2022 UAF Application.zip",
+      "sha256": "da71d4b07ee83dde525ff6269a23b26f21c2318be6ae7f53e70e1a69548a4ae7",
+      "text": "not read yet: zip (8 read; 1 not read: 1 scanned PDF, OCR time used up; 7 trade-secret-marked files skipped)",
+      "text_file": "text/192/192419/74245.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192419/74245"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 192419,
+  "filed_date": "2022-12-15",
+  "read": "2026-12-11"
+}

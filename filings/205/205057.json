@@ -1,0 +1,22 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86444,
+      "bytes": 1409680,
+      "fetched": "2026-12-11T04:50:43+00:00",
+      "name": "public_mbs_asset_black_dct_-_georgia_application_7_10_23.pdf",
+      "sha256": "c70562d90f3479734046cbb62871261d43ab08dd96ad38bb77f240f68bdb6f86",
+      "text": "pdftotext",
+      "text_file": "text/205/205057/86444.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205057/86444"
+    }
+  ],
+  "dockets": [
+    17656,
+    44437
+  ],
+  "document_id": 205057,
+  "filed_date": "2023-07-11",
+  "read": "2026-12-11"
+}

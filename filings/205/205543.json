@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86858,
+      "bytes": 10496357,
+      "fetched": "2026-12-11T04:38:20+00:00",
+      "name": "pre-filed_responsive_testimony_of_joel_bradford_reed_03405101xa0b3b.pdf",
+      "sha256": "fc56ba25257a2a8aced4e8a6895b10fb8d6462cdf4ede41442e166a9057730d0",
+      "text": "pdftotext",
+      "text_file": "text/205/205543/86858.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205543/86858"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205543,
+  "filed_date": "2023-08-25",
+  "read": "2026-12-11"
+}

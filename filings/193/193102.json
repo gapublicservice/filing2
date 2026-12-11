@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74793,
+      "bytes": 653840,
+      "fetched": "2026-12-11T05:35:48+00:00",
+      "name": "DN44671-193102 JB22-012 Univ of GA ViolLt Filed 2-1-2023.pdf",
+      "sha256": "f68661e1ec4155b270b025151a444ef6736d5bedf8119a2c8c10b99461a01238",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193102/74793"
+    }
+  ],
+  "dockets": [
+    44671
+  ],
+  "document_id": 193102,
+  "filed_date": "2023-02-01",
+  "read": "2026-12-11"
+}

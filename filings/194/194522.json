@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75911,
+      "bytes": 1012786,
+      "fetched": "2026-12-11T05:04:02+00:00",
+      "name": "chickamauga.zip",
+      "sha256": "d95f277160dd29bf53de47295621f106a131c0ff91aa082068a8ee48dc5f291a",
+      "text": "not read yet: zip (1 read; 3 not read: 3 scanned PDF, OCR time used up)",
+      "text_file": "text/194/194522/75911.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194522/75911"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 194522,
+  "filed_date": "2023-05-18",
+  "read": "2026-12-11"
+}

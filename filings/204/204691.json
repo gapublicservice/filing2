@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86331,
+      "bytes": 549538,
+      "fetched": "2026-12-11T04:59:57+00:00",
+      "name": "DN37091-204691 AT23-010 Tifton InformConf Filed 6-8-23.pdf",
+      "sha256": "531c87120d6d53ade166fc7e32807183ea7844a39f0ae614adebd17f67de44f4",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204691/86331"
+    }
+  ],
+  "dockets": [
+    37091
+  ],
+  "document_id": 204691,
+  "filed_date": "2023-06-08",
+  "read": "2026-12-11"
+}

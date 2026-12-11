@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75666,
+      "bytes": 2798927,
+      "fetched": "2026-12-11T05:11:17+00:00",
+      "name": "tpa_statham_place_subdivision_dooley_town_road_statham.pdf",
+      "sha256": "3db1a8f3af964be7998428532194e423ceb8ba57a67ad089a66782a790efc833",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/194/194183/75666.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194183/75666"
+    }
+  ],
+  "dockets": [
+    45150
+  ],
+  "document_id": 194183,
+  "filed_date": "2023-04-25",
+  "read": "2026-12-11"
+}

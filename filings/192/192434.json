@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74205,
+      "bytes": 784454,
+      "fetched": "2026-12-11T05:49:55+00:00",
+      "name": "waverly_hall_telephone_company_-_2022_uaf_application.zip",
+      "sha256": "d9597bd78931b2a8987e49927c49772eec319e8282ef594bfd551222036d60ef",
+      "text": "not read yet: zip (7 read; 2 not read: 1 scanned PDF, OCR time used up, 1 .xls; 7 trade-secret-marked files skipped)",
+      "text_file": "text/192/192434/74205.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192434/74205"
+    }
+  ],
+  "dockets": [
+    32235
+  ],
+  "document_id": 192434,
+  "filed_date": "2022-12-15",
+  "read": "2026-12-11"
+}

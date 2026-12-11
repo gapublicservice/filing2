@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86490,
+      "bytes": 111291,
+      "fetched": "2026-12-11T04:49:33+00:00",
+      "name": "hart_telephone_company_lifeline_semi-annual_subscribers_report_6-30-2023.zip",
+      "sha256": "a3db4fc5051750c6886dd1313dd12ebc511484cc7da869a0f8a964bdc5e62e7b",
+      "text": "zip (2 read)",
+      "text_file": "text/205/205105/86490.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205105/86490"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 205105,
+  "filed_date": "2023-07-14",
+  "read": "2026-12-11"
+}

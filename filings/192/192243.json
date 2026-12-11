@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74012,
+      "bytes": 152026,
+      "fetched": "2026-12-11T05:54:29+00:00",
+      "name": "docket_42315_cashout_report_113022.zip",
+      "sha256": "3f804eab051ba22302455210cff39a0b0d516077cad26cb40144708303ca619c",
+      "text": "zip (4 read; 1 trade-secret-marked files skipped)",
+      "text_file": "text/192/192243/74012.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192243/74012"
+    }
+  ],
+  "dockets": [
+    42315
+  ],
+  "document_id": 192243,
+  "filed_date": "2022-11-30",
+  "read": "2026-12-11"
+}

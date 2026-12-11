@@ -1,0 +1,43 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97314,
+      "bytes": 212660,
+      "fetched": "2026-12-11T04:06:04+00:00",
+      "name": "DN 55356 2024-2026 Order Issuing RFP.docx",
+      "sha256": "e88d0716131ca0eebdb16747e452eccf58ea2dad3ed089dbf3c76ccfe09a8a48",
+      "text": "docx",
+      "text_file": "text/216/216077/97314.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216077/97314"
+    },
+    {
+      "attachment_id": 97315,
+      "bytes": 250911,
+      "fetched": "2026-12-11T04:06:06+00:00",
+      "name": "Exhibit A 2024-2026 Regulated Provider RFP.docx",
+      "sha256": "349d39dc55513fc661d04e723a459dc9ff44a8d8755fbb503f749e33bbffda46",
+      "text": "docx",
+      "text_file": "text/216/216077/97315.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216077/97315"
+    },
+    {
+      "attachment_id": 97375,
+      "bytes": 8596501,
+      "fetched": "2026-12-11T04:07:00+00:00",
+      "name": "216077(f).pdf",
+      "sha256": "b6df7e4589d79d7e366c5ae2c691e60515fcec78405691608087bf9cadca7f4a",
+      "text": "ocr (tesseract; 26 pages)",
+      "text_file": "text/216/216077/97375.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216077/97375"
+    }
+  ],
+  "dockets": [
+    55356
+  ],
+  "document_id": 216077,
+  "filed_date": "2023-10-17",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74567,
+      "bytes": 77347,
+      "fetched": "2026-12-11T05:41:11+00:00",
+      "name": "ga_psc_2023_family_violence_shelter_affadavit.pdf",
+      "sha256": "05759ae2c29da616d639f9947b703882dcb96c7af885929fe739875a791952bb",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192822/74567"
+    }
+  ],
+  "dockets": [
+    19553
+  ],
+  "document_id": 192822,
+  "filed_date": "2023-01-19",
+  "read": "2026-12-11"
+}

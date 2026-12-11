@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73835,
+      "bytes": 675628,
+      "fetched": "2026-12-11T05:58:25+00:00",
+      "name": "at_t_ga_and_network_telephone_llc-amendment.pdf",
+      "sha256": "20cd5337ac5358bea798da265f7eff671ede8cd43d8d57c169498cd645f410a1",
+      "text": "pdftotext",
+      "text_file": "text/192/192050/73835.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192050/73835"
+    }
+  ],
+  "dockets": [
+    43731
+  ],
+  "document_id": 192050,
+  "filed_date": "2022-11-09",
+  "read": "2026-12-11"
+}

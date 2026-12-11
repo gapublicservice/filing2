@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75001,
+      "bytes": 120793,
+      "fetched": "2026-12-11T05:29:42+00:00",
+      "name": "operator_response_form_iinspection_number_dj22-028_02212023.pdf",
+      "sha256": "466383faaedaca24678739b9df547835c18954704a46587cbc3edcc0be5d2ab5",
+      "text": "pdftotext",
+      "text_file": "text/193/193388/75001.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193388/75001"
+    }
+  ],
+  "dockets": [
+    37092
+  ],
+  "document_id": 193388,
+  "filed_date": "2023-02-21",
+  "read": "2026-12-11"
+}

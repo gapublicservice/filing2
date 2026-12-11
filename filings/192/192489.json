@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74261,
+      "bytes": 98206,
+      "fetched": "2026-12-11T05:48:40+00:00",
+      "name": "xyz_notice_of_creation_of_affiliate_and_filing_cam.pdf",
+      "sha256": "66350c8542e16fae7eb33f8335bd7dae2d3fd3cb519c6ef40d066defdedc2b17",
+      "text": "pdftotext",
+      "text_file": "text/192/192489/74261.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192489/74261"
+    }
+  ],
+  "dockets": [
+    44882
+  ],
+  "document_id": 192489,
+  "filed_date": "2022-12-20",
+  "read": "2026-12-11"
+}

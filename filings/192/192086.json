@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73853,
+      "bytes": 509700,
+      "fetched": "2026-12-11T05:57:36+00:00",
+      "name": "tracfone_ga_biennial_audit_report_2022-11-14.pdf",
+      "sha256": "a9a812fb9bd69dee3c70d528ac1ace29899b72d53cfb8d13196ca719660996db",
+      "text": "pdftotext",
+      "text_file": "text/192/192086/73853.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192086/73853"
+    }
+  ],
+  "dockets": [
+    26282
+  ],
+  "document_id": 192086,
+  "filed_date": "2022-11-14",
+  "read": "2026-12-11"
+}

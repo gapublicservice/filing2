@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 87161,
+      "bytes": 365891,
+      "fetched": "2026-12-11T04:31:35+00:00",
+      "name": "pre-filed_rebuttal_testimony_of_benjamin_j__tarbutton_iii.zip",
+      "sha256": "a8cf0ec369852b576b89f0a5cb68dd25f9d397af13c1c726badf58dc3aac07d8",
+      "text": "zip (2 read)",
+      "text_file": "text/205/205820/87161.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205820/87161"
+    }
+  ],
+  "dockets": [
+    45045
+  ],
+  "document_id": 205820,
+  "filed_date": "2023-09-28",
+  "read": "2026-12-11"
+}

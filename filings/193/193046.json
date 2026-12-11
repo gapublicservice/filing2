@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74713,
+      "bytes": 665789,
+      "fetched": "2026-12-11T05:36:53+00:00",
+      "name": "hart_telephone_company_fcc_form_555_2023.zip",
+      "sha256": "a5ee4c6acba26ac67fdc536e149293a1dad8be963df7af92e4ec64d6c12c1690",
+      "text": "zip (2 read)",
+      "text_file": "text/193/193046/74713.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193046/74713"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 193046,
+  "filed_date": "2023-01-31",
+  "read": "2026-12-11"
+}

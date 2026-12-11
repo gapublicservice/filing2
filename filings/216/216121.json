@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97361,
+      "bytes": 0,
+      "fetched": "2026-12-11T04:03:27+00:00",
+      "name": "Walter Moore Rd Rivers TPA.pdf",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text": "not read: scanned PDF, pages could not be rendered",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216121/97361"
+    }
+  ],
+  "dockets": [
+    55412
+  ],
+  "document_id": 216121,
+  "filed_date": "2023-10-20",
+  "read": "2026-12-11"
+}

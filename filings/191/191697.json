@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73448,
+      "bytes": 799913,
+      "fetched": "2026-12-11T06:05:46+00:00",
+      "name": "191697.pdf",
+      "sha256": "790d1dc5872d7d54a5e5b63d36ea220e541c95d6b5a60d2dc5c5c5c5a5d00501",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191697/73448"
+    },
+    {
+      "attachment_id": 73449,
+      "bytes": 205858,
+      "fetched": "2026-12-11T06:05:48+00:00",
+      "name": "44670 Ocmulgee EMC Order1.docx",
+      "sha256": "03aadc3fa2cb40bcfe73ec8e78f36caab1cc47caf5779fadb5b62c2776de4634",
+      "text": "docx",
+      "text_file": "text/191/191697/73449.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191697/73449"
+    }
+  ],
+  "dockets": [
+    44670
+  ],
+  "document_id": 191697,
+  "filed_date": "2022-10-04",
+  "read": "2026-12-11"
+}

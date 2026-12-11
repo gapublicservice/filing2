@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86944,
+      "bytes": 509864,
+      "fetched": "2026-12-11T04:36:56+00:00",
+      "name": "docket_43510_-_responses_to_staffs_13th_set_of_data_requests.zip",
+      "sha256": "4eddef9b2927ed114fd86734d443da57ae2b4f369719570845598e5a2d51e802",
+      "text": "zip (1 read; 2 trade-secret-marked files skipped)",
+      "text_file": "text/205/205597/86944.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205597/86944"
+    }
+  ],
+  "dockets": [
+    43510
+  ],
+  "document_id": 205597,
+  "filed_date": "2023-09-01",
+  "read": "2026-12-11"
+}

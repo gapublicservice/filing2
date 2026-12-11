@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75351,
+      "bytes": 242796,
+      "fetched": "2026-12-11T05:19:23+00:00",
+      "name": "ga_contact_information_update_vld_2023.pdf",
+      "sha256": "6e5c4497a62e62ab6db98ce333548e1b7044f47f0e74001a58bb7420b3a6be6a",
+      "text": "pdftotext",
+      "text_file": "text/193/193784/75351.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193784/75351"
+    }
+  ],
+  "dockets": [
+    14232
+  ],
+  "document_id": 193784,
+  "filed_date": "2023-03-27",
+  "read": "2026-12-11"
+}

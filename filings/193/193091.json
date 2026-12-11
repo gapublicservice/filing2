@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74801,
+      "bytes": 466488,
+      "fetched": "2026-12-11T05:36:05+00:00",
+      "name": "DN44686-193091 JS22-035 The Cloisters Cond ClearViolRept Filed 2-1-2023.pdf",
+      "sha256": "7b432a20d3fe8a8732f65ba28050e9590f2f5a86253bab804400edb3dec422d2",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193091/74801"
+    }
+  ],
+  "dockets": [
+    44686
+  ],
+  "document_id": 193091,
+  "filed_date": "2023-02-01",
+  "read": "2026-12-11"
+}

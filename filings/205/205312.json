@@ -1,0 +1,31 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86631,
+      "bytes": 209779,
+      "fetched": "2026-12-11T04:43:58+00:00",
+      "name": "16086 Metropolitan Tel of GA 8-1-2023.docx",
+      "sha256": "780d1b4dd2673c60f65f8156be916d579eb2ecc94599bf69328c0c2c9c666672",
+      "text": "docx",
+      "text_file": "text/205/205312/86631.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205312/86631"
+    },
+    {
+      "attachment_id": 86632,
+      "bytes": 753257,
+      "fetched": "2026-12-11T04:44:00+00:00",
+      "name": "205312.pdf",
+      "sha256": "176daadf3dd3c0ad0fa04b3090b880f4407ea6906e1b704567a034a37d08ad9f",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205312/86632"
+    }
+  ],
+  "dockets": [
+    16086
+  ],
+  "document_id": 205312,
+  "filed_date": "2023-08-01",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74990,
+      "bytes": 100939,
+      "fetched": "2026-12-11T05:29:57+00:00",
+      "name": "operator_response_form_-_at22-054_-_summerville_-_construction.pdf",
+      "sha256": "8409ce4e0f9b33e5e296ae4b223ba6c971647dffe560cbc65040331748e0684e",
+      "text": "pdftotext",
+      "text_file": "text/193/193379/74990.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193379/74990"
+    }
+  ],
+  "dockets": [
+    37085
+  ],
+  "document_id": 193379,
+  "filed_date": "2023-02-21",
+  "read": "2026-12-11"
+}

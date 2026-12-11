@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75033,
+      "bytes": 197709,
+      "fetched": "2026-12-11T05:28:41+00:00",
+      "name": "gas_authority_winder_walton_county_cert_amd.zip",
+      "sha256": "67abec67e32a49a802a7064f9595d2f4da7abcc2d76ec14cb0d0200d7b89e0ca",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/193/193419/75033.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193419/75033"
+    }
+  ],
+  "dockets": [
+    24713
+  ],
+  "document_id": 193419,
+  "filed_date": "2023-02-24",
+  "read": "2026-12-11"
+}

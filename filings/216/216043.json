@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 97297,
+      "bytes": 8539452,
+      "fetched": "2026-12-11T04:23:24+00:00",
+      "name": "2023_10_16_gpc_signed_tpa_-_4050_pauline_dr_oakwood_lift_station.pdf",
+      "sha256": "1f5a20ef07b71ddd635e2ffd6c1b25074677434db1c66f6628393acaff3e6d25",
+      "text": "ocr (tesseract; 5 pages), after pdftotext found little text",
+      "text_file": "text/216/216043/97297.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216043/97297"
+    }
+  ],
+  "dockets": [
+    55406
+  ],
+  "document_id": 216043,
+  "filed_date": "2023-10-16",
+  "read": "2026-12-11"
+}

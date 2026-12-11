@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86024,
+      "bytes": 229872,
+      "fetched": "2026-12-11T05:00:57+00:00",
+      "name": "viapath_gtl_georgia_tariff_revisions_6-2-2023.pdf",
+      "sha256": "dbed61c49b425f7872c1d925bf9efffd35c93d5f15993d11c72988e5773b440b",
+      "text": "pdftotext",
+      "text_file": "text/204/204642/86024.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204642/86024"
+    }
+  ],
+  "dockets": [
+    55217
+  ],
+  "document_id": 204642,
+  "filed_date": "2023-06-02",
+  "read": "2026-12-11"
+}

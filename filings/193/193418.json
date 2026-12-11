@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75032,
+      "bytes": 182502,
+      "fetched": "2026-12-11T05:28:43+00:00",
+      "name": "gas_authority_madison_walton_county_cert_amd.zip",
+      "sha256": "d0b3ef4310560866b13ba72a46897100b6882cf5570f0e5ab97f82934ba37025",
+      "text": "not read yet: zip (2 read; 1 not read: 1 scanned PDF, OCR time used up)",
+      "text_file": "text/193/193418/75032.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193418/75032"
+    }
+  ],
+  "dockets": [
+    30691
+  ],
+  "document_id": 193418,
+  "filed_date": "2023-02-24",
+  "read": "2026-12-11"
+}

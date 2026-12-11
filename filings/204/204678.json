@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86057,
+      "bytes": 471181,
+      "fetched": "2026-12-11T05:00:09+00:00",
+      "name": "338_mt__zion_rd_request_for_transfer_of_retail_electric_service.zip",
+      "sha256": "1525e0fe8135165db535e2439034d9f712aaa301d80f9857a58e54126c5aed5d",
+      "text": "not read yet: zip (0 read; 5 not read: 5 scanned PDF, OCR time used up)",
+      "text_file": "text/204/204678/86057.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/204678/86057"
+    }
+  ],
+  "dockets": [
+    55219
+  ],
+  "document_id": 204678,
+  "filed_date": "2023-06-06",
+  "read": "2026-12-11"
+}

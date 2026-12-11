@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74540,
+      "bytes": 625129,
+      "fetched": "2026-12-11T05:41:23+00:00",
+      "name": "form_555_-_lifeline_annual_recertification_jan__2023.pdf",
+      "sha256": "f51ae0b5c1ae7b68d538892d98b5f91d60bcb872146ea35375e5ff7113de72f4",
+      "text": "pdftotext",
+      "text_file": "text/192/192811/74540.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192811/74540"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 192811,
+  "filed_date": "2023-01-18",
+  "read": "2026-12-11"
+}

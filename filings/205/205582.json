@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 86927,
+      "bytes": 71676,
+      "fetched": "2026-12-11T04:37:20+00:00",
+      "name": "docket_18638_annual_dddc_recalculations_08312023.zip",
+      "sha256": "6c78fecfa8deb79c4c72bffefe604f70d5a59bd27743c870328f962527d773cf",
+      "text": "zip (2 read)",
+      "text_file": "text/205/205582/86927.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/205582/86927"
+    }
+  ],
+  "dockets": [
+    18638
+  ],
+  "document_id": 205582,
+  "filed_date": "2023-08-31",
+  "read": "2026-12-11"
+}

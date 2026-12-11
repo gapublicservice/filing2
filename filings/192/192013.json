@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73779,
+      "bytes": 454464,
+      "fetched": "2026-12-11T05:59:15+00:00",
+      "name": "cneg_q3_22_as_efiled_public.pdf",
+      "sha256": "803e25700318e23fdd8dde18a06a6254e7137ba8e323fe2f2bd0a55aa428b83f",
+      "text": "pdftotext",
+      "text_file": "text/192/192013/73779.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192013/73779"
+    }
+  ],
+  "dockets": [
+    25425
+  ],
+  "document_id": 192013,
+  "filed_date": "2022-11-07",
+  "read": "2026-12-11"
+}

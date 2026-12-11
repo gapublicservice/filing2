@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 74496,
+      "bytes": 113426,
+      "fetched": "2026-12-11T05:42:36+00:00",
+      "name": "brantley_telephone_company_lifeline_semi-annual_subscribers_report_12-31-2022.zip",
+      "sha256": "0478af39086ddf51a5296b980a5bd4516e9f9a11730e8662d660706865cc4b08",
+      "text": "zip (2 read)",
+      "text_file": "text/192/192750/74496.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/192750/74496"
+    }
+  ],
+  "dockets": [
+    36946
+  ],
+  "document_id": 192750,
+  "filed_date": "2023-01-13",
+  "read": "2026-12-11"
+}

@@ -1,0 +1,20 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 75661,
+      "bytes": 447002,
+      "fetched": "2026-12-11T05:11:23+00:00",
+      "name": "Zayo Warning Letter.pdf",
+      "sha256": "0071911008fef1e0dedccecdbd4aff5cadd1c261f6bac9fcc09d2c6965a3169e",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194174/75661"
+    }
+  ],
+  "dockets": [
+    45142
+  ],
+  "document_id": 194174,
+  "filed_date": "2023-04-24",
+  "read": "2026-12-11"
+}

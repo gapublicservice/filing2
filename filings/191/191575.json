@@ -1,0 +1,21 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 73254,
+      "bytes": 3458825,
+      "fetched": "2026-12-11T06:08:20+00:00",
+      "name": "sept_2022_tpa_22320_lake_church_rd_metter.pdf",
+      "sha256": "9fd5549399ed0586e5fde5fa1c99f6b108c6f0d65248ee634f8ab46ef3385be6",
+      "text": "pdftotext, little text; OCR scanned PDF, OCR time for this run used up",
+      "text_file": "text/191/191575/73254.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191575/73254"
+    }
+  ],
+  "dockets": [
+    44665
+  ],
+  "document_id": 191575,
+  "filed_date": "2022-09-19",
+  "read": "2026-12-11"
+}
